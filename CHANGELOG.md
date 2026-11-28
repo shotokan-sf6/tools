@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-28 (lenses for both players)
+- `shared_core_analyze.py`: the damage lens (Walked in, Counter-hit at mid range, ...) is kept on every hit, not only on hits the focus player took, so both players get damage-taken-by-lens shares.
+- New `lens_backfill.py DB [--set KEY]`: fills the missing lenses for sets already in the database from their captures and rebuilds both players' `taken_share` / `taken_dmg` / `taken_situation_share` in set_stats and game_stats.
+
 ## 2026-11-28 (E. Honda note, admin flag)
 - `sf6-character-notes`: new E. Honda note: with an air throw, air-throw the Butt Slam rather than DP it.
 - `shared_core_db.py flag`: `admin` (the site admin) is a flag in use; the site shows it first as a "Boss Hog" badge with a pig face.
