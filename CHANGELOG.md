@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-28 (E. Honda note, admin flag)
+- `sf6-character-notes`: new E. Honda note: with an air throw, air-throw the Butt Slam rather than DP it.
+- `shared_core_db.py flag`: `admin` (the site admin) is a flag in use; the site shows it first as a "Boss Hog" badge with a pig face.
+
 ## 2026-11-27 (jump-ins and anti-air rate)
 - New analyzer step `shared_core_antiair.py`: every forward or neutral jump at the opponent, ended as anti-air, air-to-air, trade, parried, landing punished, hit, blocked (with whether the defender was opened up within 2 s) or empty, and whether the defender was **free** to anti-air it (walking, standing or crouching between a 12-frame reaction and 5 frames before it arrived) or **busy** (own move or recovery, blockstun, hitstun, knockdown). Anti-air rate = anti-aired / jump-ins they were free for; jump-ins taken while busy aren't failures. Writes `jump_ins.json` and a "Jump-ins" section in report.md.
 - `shared_core_db.py`: new `jump_ins` table; `defense_metrics()` puts the whiff-punish and jump-in totals into set_stats / game_stats (`jump_ins_free`, `jump_ins_anti_aired`, `jump_ins_stopped`, `jump_ins_hit`, `jump_ins_blocked`, `jump_ins_busy`, ...).
