@@ -217,7 +217,7 @@ When a player has history in the database, the dashboard compares this set with 
 | `tools/spectra_backfill.py`, `rescore_damage.py`, `lethal_backfill.py`, `game_stats_backfill.py`, `relabel_moves.py`, `relabel_resolve.py` | Bring an existing database up to date after a rule change: spectra, damage (white health), lethal burnouts, per-game stats, move names. |
 | `tools/shared_core_blind_manifest.py` | Pre-set facts for a blind prediction (first game's header only). |
 | `tools/full_review_decision_presses.py` | Compare players' decision presses: per round by situation, outcome rates, top moves per situation. |
-| `tools/defense_backfill.py` | Fills whiff punishes and jump-ins (and their set / game stats) for sets already in sf6.db, from their captures. |
+| `tools/defense_backfill.py` | Fills whiff punishes (including the short, unreactable whiffs in reach, 2026-11-28) and jump-ins (and their set / game stats) for sets already in sf6.db, from their captures. |
 | `tools/lens_backfill.py` | Fills the damage lens on hits the opponent took, for sets ingested before the analyzer kept lenses for both players (2026-11-28), and rebuilds both players' damage-taken shares in set_stats / game_stats. `python lens_backfill.py DB [--set KEY]`. |
 | `tools/whiff_reach.py` | Measures each character's button reach from the captures (90th percentile contact distance) into `frame_data/`, for the whiff-punish step. |
 | `tools/archetype_calibrate.py` | Calibrates the generated archetype reads from the pool (without you) and rewrites every Quick set's read; `--dry` prints the split first. |

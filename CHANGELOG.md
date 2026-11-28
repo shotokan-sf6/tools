@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-28 (short whiffs)
+- `shared_core_whiffs.py`: each whiff records `in_reach` (any of the punisher's ground normals reaches, whatever the recovery window); `whiff_windows.in_reach` column.
+- `shared_core_db.py`: new set_stats / game_stats `whiff_short_chances` (the opponent's whiffs under 15 frames of recovery, in reach of this player: too quick to react to reliably) and `whiff_short_punishes` (how many this player converted, by spacing traps or pre-pressed buttons).
+- `defense_backfill.py` fills them for sets already in the database.
+
 ## 2026-11-28 (lenses for both players)
 - `shared_core_analyze.py`: the damage lens (Walked in, Counter-hit at mid range, ...) is kept on every hit, not only on hits the focus player took, so both players get damage-taken-by-lens shares.
 - New `lens_backfill.py DB [--set KEY]`: fills the missing lenses for sets already in the database from their captures and rebuilds both players' `taken_share` / `taken_dmg` / `taken_situation_share` in set_stats and game_stats.
