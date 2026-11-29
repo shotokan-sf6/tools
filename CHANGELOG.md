@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-28 (Buckler Ranked tab, UTF-8 IDs files)
+- `batch/buckler_replays.py`: `--type ranked` alone reads Buckler's Ranked tab (`battlelog/rank.json`), which keeps its own last 100 ranked matches, so ranked games behind a run of custom-room games are still found. Other types still filter the all-matches log.
+- `batch/batch_record.py`: reads the IDs file as UTF-8 (BOM allowed); player names in Japanese or other scripts in the comments used to stop the run.
+
 ## 2026-11-28 (short whiffs)
 - `shared_core_whiffs.py`: each whiff records `in_reach` (any of the punisher's ground normals reaches, whatever the recovery window); `whiff_windows.in_reach` column.
 - `shared_core_db.py`: new set_stats / game_stats `whiff_short_chances` (the opponent's whiffs under 15 frames of recovery, in reach of this player: too quick to react to reliably) and `whiff_short_punishes` (how many this player converted, by spacing traps or pre-pressed buttons).
