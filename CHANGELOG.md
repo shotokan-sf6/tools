@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-30 (jump shimmy)
+- `sf6-coach-shog`: **jump shimmy**, a jump-in over the defender's throw tech (often on wake-up) that counter-hits the whiffed tech; its risk is the anti-air from a defender who doesn't tech. Reviews call it a jump shimmy, and the answer to a shown one is to stop teching in that spot and anti-air.
+
 ## 2026-11-30 (move names, character spellings)
 - `shared_core_analyze.py`: names for moves that still read as raw codes, from the SuperCombo Data pages matched to each code by its inputs: E. Honda (Sumo Headbutt, Hundred Hand Slap, Sumo Smash, Oicho Throw, Teppo Triple Slap, Taiho Cannon Lift, Neko Damashi, Sumo Spirit, SA2 / SA3), Zangief (Screw Piledriver, Siberian Express, Russian Suplex, Borscht Dynamite, Double Lariat, Tundra Storm, all three supers), Lily (Condor Spire / Wind / Dive, Tomahawk Buster with their wind versions, all three supers), C. Viper (Seismic Hammer, Burn Kick), Chun-Li (Hazanshu, Tensho Kicks, Hundred Lightning Kicks, Serenity Stream follow-ups, all three supers), Ed (Psycho Uppercut, Psycho Blitz, Psycho Shoot, Kill Rush, all three supers), Kimberly (Vagabond Edge, Bushin Senpukyaku, Sprint follow-ups, Spray can), Marisa (Gladius, Scutum, Dimachaerus), Guile (all three supers) and all of Yasmine's specials and supers. JP and Manon names from 2026-11-29 are included.
 - `shared_core_analyze.py`: specials without the `SPA_` prefix read `_Ex` as OD (E. Honda's OD moves lost the tag).
