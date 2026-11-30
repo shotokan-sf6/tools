@@ -1,7 +1,7 @@
 {
  "character": "Rashid",
  "built_from": "sf6.db combo_routes (100 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2MK > DRC > 2HP > 5HP > Eagle Spike",
@@ -23,7 +23,8 @@
      "median": 2347
     }
    },
-   "best": 2347
+   "best": 2347,
+   "max_dist": 1.82
   },
   {
    "route": "2MK > DRC > 5MK > 5HP > Eagle Spike",
@@ -45,7 +46,8 @@
      "median": 2143
     }
    },
-   "best": 2143
+   "best": 2143,
+   "max_dist": 1.46
   },
   {
    "route": "2MK > Arabian Cyclone",
@@ -62,7 +64,8 @@
      "median": 1140
     }
    },
-   "best": 1140
+   "best": 1140,
+   "max_dist": 1.49
   },
   {
    "route": "2MK > Spinning Mixer (L)",
@@ -79,7 +82,8 @@
      "median": 1060
     }
    },
-   "best": 1060
+   "best": 1060,
+   "max_dist": 1.36
   },
   {
    "route": "5HP > Eagle Spike",
@@ -101,7 +105,8 @@
      "median": 2460
     }
    },
-   "best": 2460
+   "best": 2460,
+   "max_dist": 1.04
   },
   {
    "route": "Spinning Mixer (L) > 5LK > Eagle Spike",
@@ -118,7 +123,8 @@
      "median": 1530
     }
    },
-   "best": 1710
+   "best": 1710,
+   "max_dist": 1.16
   }
  ],
  "hand": []

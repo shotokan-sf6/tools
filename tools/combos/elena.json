@@ -1,7 +1,7 @@
 {
  "character": "Elena",
  "built_from": "sf6.db combo_routes (489 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LP > 2MP > DRC > 5MK > 2HP > Spinning Scythe",
@@ -18,7 +18,8 @@
      "median": 1879
     }
    },
-   "best": 1879
+   "best": 1879,
+   "max_dist": 1.32
   },
   {
    "route": "2LP > 5MK > 5MK_HP > Rhino Horn",
@@ -40,7 +41,8 @@
      "median": 1834
     }
    },
-   "best": 1834
+   "best": 1834,
+   "max_dist": 1.09
   },
   {
    "route": "2LP > 5LP > Scratch Wheel",
@@ -57,7 +59,8 @@
      "median": 1475
     }
    },
-   "best": 1650
+   "best": 1650,
+   "max_dist": 1.18
   },
   {
    "route": "2LP > 5LK > DRC > 2LP > 2HP > Spinning Scythe",
@@ -79,7 +82,8 @@
      "median": 1240
     }
    },
-   "best": 1545
+   "best": 1545,
+   "max_dist": 1.22
   },
   {
    "route": "2LP > 5LK > Rhino Horn",
@@ -96,7 +100,8 @@
      "median": 1420
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 1.24
   },
   {
    "route": "2LP > 5LK > Rhino Horn",
@@ -113,7 +118,8 @@
      "median": 1470
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 0.7
   },
   {
    "route": "2MK > 2MP > Spinning Scythe (OD) > Rhino Horn",
@@ -135,7 +141,8 @@
      "median": 2500
     }
    },
-   "best": 2500
+   "best": 2500,
+   "max_dist": 1.25
   },
   {
    "route": "2MK > 2MK_HK > Rhino Horn > Scratch Wheel",
@@ -152,7 +159,8 @@
      "median": 2450
     }
    },
-   "best": 2450
+   "best": 2450,
+   "max_dist": 1.53
   },
   {
    "route": "2MK > 2MK_HK > Spinning Scythe (OD) > Rhino Horn",
@@ -174,7 +182,8 @@
      "median": 2340
     }
    },
-   "best": 2340
+   "best": 2340,
+   "max_dist": 1.51
   },
   {
    "route": "2MK > 2LP > Rhino Horn > Scratch Wheel",
@@ -191,7 +200,8 @@
      "median": 2110
     }
    },
-   "best": 2110
+   "best": 2110,
+   "max_dist": 0.83
   },
   {
    "route": "2MK > 2MK_HK > Rhino Horn",
@@ -208,7 +218,8 @@
      "median": 1950
     }
    },
-   "best": 1950
+   "best": 1950,
+   "max_dist": 1.6
   },
   {
    "route": "2MK > 2MK_HK > Rhino Horn",
@@ -230,7 +241,8 @@
      "median": 1950
     }
    },
-   "best": 1950
+   "best": 1950,
+   "max_dist": 1.55
   },
   {
    "route": "2MP > DRC > 5MK > 2HP > Spinning Scythe > Rhino Horn > SA3 Song of the Grasslands",
@@ -252,7 +264,8 @@
      "median": 4620
     }
    },
-   "best": 4620
+   "best": 4620,
+   "max_dist": 1.8
   },
   {
    "route": "2MP > Spinning Scythe > DR > 2MP > Rhino Horn > Scratch Wheel",
@@ -269,7 +282,8 @@
      "median": 3413
     }
    },
-   "best": 3413
+   "best": 3413,
+   "max_dist": 1.18
   },
   {
    "route": "2MP > Spinning Scythe > Rhino Horn > Scratch Wheel",
@@ -291,7 +305,8 @@
      "median": 3390
     }
    },
-   "best": 3390
+   "best": 3390,
+   "max_dist": 1.21
   },
   {
    "route": "2MP > DRC > 5MK > 2HP > Spinning Scythe > Rhino Horn > Scratch Wheel",
@@ -308,7 +323,8 @@
      "median": 3109
     }
    },
-   "best": 3159
+   "best": 3159,
+   "max_dist": 1.58
   },
   {
    "route": "2MP > DRC > 5MK > 2HP > Spinning Scythe > Rhino Horn",
@@ -330,7 +346,8 @@
      "median": 2901
     }
    },
-   "best": 2901
+   "best": 2901,
+   "max_dist": 1.89
   },
   {
    "route": "2MP > DRC > 5MK > 2HP > Spinning Scythe > Rhino Horn",
@@ -352,7 +369,8 @@
      "median": 2901
     }
    },
-   "best": 2901
+   "best": 2901,
+   "max_dist": 1.39
   },
   {
    "route": "2MP > Moon Glider > Moon Glider follow-up",
@@ -369,7 +387,8 @@
      "median": 2000
     }
    },
-   "best": 2000
+   "best": 2000,
+   "max_dist": 0.91
   },
   {
    "route": "5HK > Rhino Horn (OD)",
@@ -391,7 +410,8 @@
      "median": 2280
     }
    },
-   "best": 2280
+   "best": 2280,
+   "max_dist": 1.5
   },
   {
    "route": "5HK > Rhino Horn (OD)",
@@ -408,7 +428,8 @@
      "median": 2075
     }
    },
-   "best": 2280
+   "best": 2280,
+   "max_dist": 1.47
   },
   {
    "route": "5HP > 5HP_6HP > DR > 2MP > Spinning Scythe > Lynx Song > Harvest Circle > Rhino Horn",
@@ -425,7 +446,8 @@
      "median": 3668
     }
    },
-   "best": 3689
+   "best": 3689,
+   "max_dist": 1.51
   },
   {
    "route": "5MK > 5MK_HP > Spinning Scythe (OD) > Lynx Song > Harvest Circle > Rhino Horn",
@@ -447,7 +469,8 @@
      "median": 2970
     }
    },
-   "best": 2970
+   "best": 2970,
+   "max_dist": 1.05
   },
   {
    "route": "5MK > 5LK > Rhino Horn > Scratch Wheel",
@@ -469,7 +492,8 @@
      "median": 1940
     }
    },
-   "best": 2280
+   "best": 2280,
+   "max_dist": 1.24
   },
   {
    "route": "5MP > SA1 Meteor Volley > Scratch Wheel",
@@ -491,7 +515,8 @@
      "median": 3180
     }
    },
-   "best": 3180
+   "best": 3180,
+   "max_dist": 1.48
   },
   {
    "route": "5MP > 5MP_MP > Spinning Scythe (OD) > Rhino Horn",
@@ -513,7 +538,8 @@
      "median": 2640
     }
    },
-   "best": 2640
+   "best": 2640,
+   "max_dist": 1.55
   },
   {
    "route": "5MP > 5MP_MP > Spinning Scythe",
@@ -530,7 +556,8 @@
      "median": 1920
     }
    },
-   "best": 1920
+   "best": 1920,
+   "max_dist": 0.7
   },
   {
    "route": "6HP > 6HP_HP > 6HP_HP_HP",
@@ -552,7 +579,8 @@
      "median": 2180
     }
    },
-   "best": 2180
+   "best": 2180,
+   "max_dist": 1.47
   },
   {
    "route": "6HP > 6HP_HP > 6HP_HP_HP",
@@ -574,7 +602,8 @@
      "median": 2180
     }
    },
-   "best": 2180
+   "best": 2180,
+   "max_dist": 1.6
   },
   {
    "route": "6MK > 5MK > 5MK_HP > Spinning Scythe (OD) > Lynx Song > Harvest Circle > Rhino Horn",
@@ -591,7 +620,8 @@
      "median": 2970
     }
    },
-   "best": 2970
+   "best": 2970,
+   "max_dist": 0.7
   },
   {
    "route": "6MK > 6MK_MK",
@@ -613,7 +643,8 @@
      "median": 1320
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.44
   },
   {
    "route": "6MK > 6MK_MK",
@@ -630,7 +661,8 @@
      "median": 1200
     }
    },
-   "best": 1200
+   "best": 1200,
+   "max_dist": 1.4
   },
   {
    "route": "Lynx Song > Mallet Smash",
@@ -647,7 +679,8 @@
      "median": 630
     }
    },
-   "best": 1055
+   "best": 1055,
+   "max_dist": 1.3
   },
   {
    "route": "Moon Glider > Moon Glider follow-up",
@@ -664,7 +697,8 @@
      "median": 1560
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.23
   }
  ],
  "hand": []

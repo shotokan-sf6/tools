@@ -1,7 +1,7 @@
 {
  "character": "C.Viper",
  "built_from": "sf6.db combo_routes (541 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
@@ -28,7 +28,8 @@
      "median": 3790
     }
    },
-   "best": 3790
+   "best": 3790,
+   "max_dist": 1.37
   },
   {
    "route": "2HP > 2MP > Burn Kick",
@@ -45,7 +46,8 @@
      "median": 2177
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 0.7
   },
   {
    "route": "2LK > 5LP > Thunder Knuckle (H)",
@@ -62,7 +64,8 @@
      "median": 1370
     }
    },
-   "best": 1370
+   "best": 1370,
+   "max_dist": 1.08
   },
   {
    "route": "2LP > 2MP > Thunder Knuckle (L)",
@@ -84,7 +87,8 @@
      "median": 1830
     }
    },
-   "best": 1830
+   "best": 1830,
+   "max_dist": 1.24
   },
   {
    "route": "2LP > 5LK > Thunder Knuckle (M)",
@@ -116,7 +120,8 @@
      "median": 1650
     }
    },
-   "best": 1650
+   "best": 1650,
+   "max_dist": 1.33
   },
   {
    "route": "2LP > 5LK > Thunder Knuckle (M)",
@@ -143,7 +148,8 @@
      "median": 1230
     }
    },
-   "best": 1650
+   "best": 1650,
+   "max_dist": 1.31
   },
   {
    "route": "2LP > 5LK > Thunder Knuckle (H)",
@@ -165,7 +171,8 @@
      "median": 1530
     }
    },
-   "best": 1530
+   "best": 1530,
+   "max_dist": 1.23
   },
   {
    "route": "2LP > 2MP > Thunder Knuckle (L)",
@@ -182,7 +189,8 @@
      "median": 1470
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 1.1
   },
   {
    "route": "2MK > Thunder Knuckle (L)",
@@ -204,7 +212,8 @@
      "median": 2190
     }
    },
-   "best": 2190
+   "best": 2190,
+   "max_dist": 1.61
   },
   {
    "route": "2MK > 5LK > Thunder Knuckle (M)",
@@ -226,7 +235,8 @@
      "median": 1770
     }
    },
-   "best": 1950
+   "best": 1950,
+   "max_dist": 0.86
   },
   {
    "route": "2MK > Thunder Knuckle (L)",
@@ -253,7 +263,8 @@
      "median": 1860
     }
    },
-   "best": 1860
+   "best": 1860,
+   "max_dist": 1.72
   },
   {
    "route": "2MK > Thunder Knuckle (M)",
@@ -275,7 +286,8 @@
      "median": 1650
     }
    },
-   "best": 1860
+   "best": 1860,
+   "max_dist": 1.61
   },
   {
    "route": "2MK > 5LK > Thunder Knuckle (H)",
@@ -292,7 +304,8 @@
      "median": 1770
     }
    },
-   "best": 1770
+   "best": 1770,
+   "max_dist": 0.82
   },
   {
    "route": "5HP > 5HK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
@@ -309,7 +322,8 @@
      "median": 3860
     }
    },
-   "best": 4010
+   "best": 4010,
+   "max_dist": 0.7
   },
   {
    "route": "5LK > Thunder Knuckle (M)",
@@ -331,7 +345,8 @@
      "median": 1500
     }
    },
-   "best": 1500
+   "best": 1500,
+   "max_dist": 1.81
   },
   {
    "route": "5LK > Thunder Knuckle (M)",
@@ -348,7 +363,8 @@
      "median": 1290
     }
    },
-   "best": 1500
+   "best": 1500,
+   "max_dist": 1.11
   },
   {
    "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
@@ -370,7 +386,8 @@
      "median": 1746
     }
    },
-   "best": 1746
+   "best": 1746,
+   "max_dist": 1.08
   },
   {
    "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
@@ -392,7 +409,8 @@
      "median": 1600
     }
    },
-   "best": 1600
+   "best": 1600,
+   "max_dist": 0.98
   },
   {
    "route": "5MK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (H)",
@@ -414,7 +432,8 @@
      "median": 3190
     }
    },
-   "best": 3190
+   "best": 3190,
+   "max_dist": 1.72
   },
   {
    "route": "5MK > Seismic Hammer (M) > Burn Kick > 5HK",
@@ -431,7 +450,8 @@
      "median": 2890
     }
    },
-   "best": 2890
+   "best": 2890,
+   "max_dist": 1.66
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick > SA1",
@@ -448,7 +468,8 @@
      "median": 3121
     }
    },
-   "best": 3422
+   "best": 3422,
+   "max_dist": 2.38
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick > Thunder Knuckle (H)",
@@ -465,7 +486,8 @@
      "median": 2490
     }
    },
-   "best": 2490
+   "best": 2490,
+   "max_dist": 1.96
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick",
@@ -482,7 +504,8 @@
      "median": 1560
     }
    },
-   "best": 1578
+   "best": 1578,
+   "max_dist": 2.89
   },
   {
    "route": "j.MK > 5MP > 2MP > Burn Kick",
@@ -499,7 +522,8 @@
      "median": 2933
     }
    },
-   "best": 3076
+   "best": 3076,
+   "max_dist": 0.37
   }
  ],
  "hand": []

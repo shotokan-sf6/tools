@@ -1,7 +1,7 @@
 {
  "character": "Dee Jay",
  "built_from": "sf6.db combo_routes (274 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Jackknife Maximum (M)",
@@ -23,7 +23,8 @@
      "median": 2260
     }
    },
-   "best": 2260
+   "best": 2260,
+   "max_dist": 1.4
   },
   {
    "route": "2HP > Double Rolling Sobat",
@@ -45,7 +46,8 @@
      "median": 1960
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 1.42
   },
   {
    "route": "2LK > 2LP > Jackknife Maximum (M)",
@@ -62,7 +64,8 @@
      "median": 1350
     }
    },
-   "best": 1350
+   "best": 1350,
+   "max_dist": 1.21
   },
   {
    "route": "2LP > Double Rolling Sobat",
@@ -84,7 +87,8 @@
      "median": 1160
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 1.61
   },
   {
    "route": "2MP > 4_L_Macinegunapper > 4_L_Macinegunapper_HIT_1st > 4_L_Macinegunapper_HIT_2nd",
@@ -106,7 +110,8 @@
      "median": 2370
     }
    },
-   "best": 2370
+   "best": 2370,
+   "max_dist": 1.33
   },
   {
    "route": "3MK > 2LP > Double Rolling Sobat",
@@ -123,7 +128,8 @@
      "median": 1940
     }
    },
-   "best": 1940
+   "best": 1940,
+   "max_dist": 0.75
   },
   {
    "route": "5LP > LP_MK > LP_MK_MK",
@@ -145,7 +151,8 @@
      "median": 1186
     }
    },
-   "best": 1255
+   "best": 1255,
+   "max_dist": 1.18
   },
   {
    "route": "5LP > 2MP",
@@ -162,7 +169,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.32
   },
   {
    "route": "5MP > MP_MP",
@@ -179,7 +187,8 @@
      "median": 1155
     }
    },
-   "best": 1220
+   "best": 1220,
+   "max_dist": 1.12
   }
  ],
  "hand": []

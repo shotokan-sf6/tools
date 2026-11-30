@@ -1,7 +1,7 @@
 {
  "character": "Mai",
  "built_from": "sf6.db combo_routes (3780 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > 2MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -18,7 +18,8 @@
      "median": 3560
     }
    },
-   "best": 3560
+   "best": 3560,
+   "max_dist": 1.41
   },
   {
    "route": "2HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -35,7 +36,8 @@
      "median": 2680
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 1.72
   },
   {
    "route": "2HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -57,7 +59,8 @@
      "median": 2680
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 1.69
   },
   {
    "route": "2HP > 2MP > Ryuuenbu (M)",
@@ -74,7 +77,8 @@
      "median": 2360
     }
    },
-   "best": 2360
+   "best": 2360,
+   "max_dist": 1.43
   },
   {
    "route": "2HP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -96,7 +100,8 @@
      "median": 1580
     }
    },
-   "best": 1820
+   "best": 1820,
+   "max_dist": 0.97
   },
   {
    "route": "2HP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -118,7 +123,8 @@
      "median": 1420
     }
    },
-   "best": 1420
+   "best": 1420,
+   "max_dist": 0.96
   },
   {
    "route": "2LK > 2MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -135,7 +141,8 @@
      "median": 2380
     }
    },
-   "best": 2380
+   "best": 2380,
+   "max_dist": 1.27
   },
   {
    "route": "2LK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -152,7 +159,8 @@
      "median": 1640
     }
    },
-   "best": 1640
+   "best": 1640,
+   "max_dist": 0.92
   },
   {
    "route": "2LK > 2MP > Ryuuenbu (M)",
@@ -174,7 +182,8 @@
      "median": 1420
     }
    },
-   "best": 1420
+   "best": 1420,
+   "max_dist": 1.21
   },
   {
    "route": "2LK > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -196,7 +205,8 @@
      "median": 1105
     }
    },
-   "best": 1170
+   "best": 1170,
+   "max_dist": 1.09
   },
   {
    "route": "2LK > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -218,7 +228,8 @@
      "median": 1140
     }
    },
-   "best": 1170
+   "best": 1170,
+   "max_dist": 1.06
   },
   {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -235,7 +246,8 @@
      "median": 2500
     }
    },
-   "best": 2500
+   "best": 2500,
+   "max_dist": 1.12
   },
   {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -252,7 +264,8 @@
      "median": 2500
     }
    },
-   "best": 2500
+   "best": 2500,
+   "max_dist": 1.26
   },
   {
    "route": "2LP > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -279,7 +292,8 @@
      "median": 2125
     }
    },
-   "best": 2250
+   "best": 2250,
+   "max_dist": 1.4
   },
   {
    "route": "2LP > 2MP > SA1",
@@ -296,7 +310,8 @@
      "median": 2240
     }
    },
-   "best": 2240
+   "best": 2240,
+   "max_dist": 0.78
   },
   {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (OD) > j.MP > 8PP",
@@ -318,7 +333,8 @@
      "median": 2100
     }
    },
-   "best": 2100
+   "best": 2100,
+   "max_dist": 1.11
   },
   {
    "route": "2LP > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -340,7 +356,8 @@
      "median": 2000
     }
    },
-   "best": 2000
+   "best": 2000,
+   "max_dist": 1.21
   },
   {
    "route": "2LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -372,7 +389,8 @@
      "median": 1800
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 1.41
   },
   {
    "route": "2LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -399,7 +417,8 @@
      "median": 1800
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 1.07
   },
   {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (H)",
@@ -416,7 +435,8 @@
      "median": 1540
     }
    },
-   "best": 1540
+   "best": 1540,
+   "max_dist": 0.7
   },
   {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (H)",
@@ -438,7 +458,8 @@
      "median": 1540
     }
    },
-   "best": 1540
+   "best": 1540,
+   "max_dist": 0.88
   },
   {
    "route": "2LP > 2MP > Ryuuenbu (M)",
@@ -460,7 +481,8 @@
      "median": 1540
     }
    },
-   "best": 1540
+   "best": 1540,
+   "max_dist": 1.28
   },
   {
    "route": "2LP > 5LP > Hissatsu Shinobi Bachi (L)",
@@ -477,7 +499,8 @@
      "median": 1290
     }
    },
-   "best": 1350
+   "best": 1350,
+   "max_dist": 1.11
   },
   {
    "route": "2LP > Hissatsu Shinobi Bachi (L)",
@@ -509,7 +532,8 @@
      "median": 1290
     }
    },
-   "best": 1290
+   "best": 1290,
+   "max_dist": 0.97
   },
   {
    "route": "2LP > Hissatsu Shinobi Bachi (L)",
@@ -536,7 +560,8 @@
      "median": 1290
     }
    },
-   "best": 1290
+   "best": 1290,
+   "max_dist": 1.02
   },
   {
    "route": "2LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -553,7 +578,8 @@
      "median": 1210
     }
    },
-   "best": 1210
+   "best": 1210,
+   "max_dist": 0.75
   },
   {
    "route": "2LP > 2MP",
@@ -575,7 +601,8 @@
      "median": 698
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.3
   },
   {
    "route": "2LP > 2MP",
@@ -592,7 +619,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.34
   },
   {
    "route": "2MK > DRC (burnout) > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -614,7 +642,8 @@
      "median": 2642
     }
    },
-   "best": 4192
+   "best": 4192,
+   "max_dist": 1.53
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -636,7 +665,8 @@
      "median": 4020
     }
    },
-   "best": 4178
+   "best": 4178,
+   "max_dist": 1.45
   },
   {
    "route": "2MK > DRC > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -658,7 +688,8 @@
      "median": 4158
     }
    },
-   "best": 4158
+   "best": 4158,
+   "max_dist": 1.6
   },
   {
    "route": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -680,7 +711,8 @@
      "median": 3000
     }
    },
-   "best": 4078
+   "best": 4078,
+   "max_dist": 1.46
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H) > SA2",
@@ -707,7 +739,8 @@
      "median": 2740
     }
    },
-   "best": 3601
+   "best": 3601,
+   "max_dist": 1.63
   },
   {
    "route": "2MK > DRC > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA2",
@@ -724,7 +757,8 @@
      "median": 3304
     }
    },
-   "best": 3314
+   "best": 3314,
+   "max_dist": 1.55
   },
   {
    "route": "2MK > Ryuuenbu (OD) > SA1",
@@ -746,7 +780,8 @@
      "median": 2840
     }
    },
-   "best": 2840
+   "best": 2840,
+   "max_dist": 1.61
   },
   {
    "route": "2MK > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -763,7 +798,8 @@
      "median": 2550
     }
    },
-   "best": 2600
+   "best": 2600,
+   "max_dist": 1.6
   },
   {
    "route": "2MK > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -785,7 +821,8 @@
      "median": 2600
     }
    },
-   "best": 2600
+   "best": 2600,
+   "max_dist": 1.7
   },
   {
    "route": "2MK > DRC > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Ryuuenbu (M)",
@@ -807,7 +844,8 @@
      "median": 2578
     }
    },
-   "best": 2578
+   "best": 2578,
+   "max_dist": 1.66
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > SA1",
@@ -834,7 +872,8 @@
      "median": 2514
     }
    },
-   "best": 2514
+   "best": 2514,
+   "max_dist": 1.65
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > SA1",
@@ -856,7 +895,8 @@
      "median": 2514
     }
    },
-   "best": 2514
+   "best": 2514,
+   "max_dist": 1.58
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
@@ -873,7 +913,8 @@
      "median": 2486
     }
    },
-   "best": 2486
+   "best": 2486,
+   "max_dist": 1.61
   },
   {
    "route": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Ryuuenbu (M)",
@@ -895,7 +936,8 @@
      "median": 2380
     }
    },
-   "best": 2380
+   "best": 2380,
+   "max_dist": 1.61
   },
   {
    "route": "2MK > DRC > 2MP > SA1",
@@ -922,7 +964,8 @@
      "median": 2378
     }
    },
-   "best": 2378
+   "best": 2378,
+   "max_dist": 1.42
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -944,7 +987,8 @@
      "median": 2314
     }
    },
-   "best": 2314
+   "best": 2314,
+   "max_dist": 1.58
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
@@ -966,7 +1010,8 @@
      "median": 2160
     }
    },
-   "best": 2300
+   "best": 2300,
+   "max_dist": 1.76
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -993,7 +1038,8 @@
      "median": 2178
     }
    },
-   "best": 2178
+   "best": 2178,
+   "max_dist": 1.8
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -1020,7 +1066,8 @@
      "median": 2178
     }
    },
-   "best": 2178
+   "best": 2178,
+   "max_dist": 1.56
   },
   {
    "route": "2MK > DRC > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -1042,7 +1089,8 @@
      "median": 2178
     }
    },
-   "best": 2178
+   "best": 2178,
+   "max_dist": 1.66
   },
   {
    "route": "2MK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -1064,7 +1112,8 @@
      "median": 2120
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 1.13
   },
   {
    "route": "2MK > Hissatsu Shinobi Bachi (OD) > j.MP > 8PP",
@@ -1081,7 +1130,8 @@
      "median": 2100
     }
    },
-   "best": 2100
+   "best": 2100,
+   "max_dist": 1.71
   },
   {
    "route": "2MK > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -1108,7 +1158,8 @@
      "median": 2042
     }
    },
-   "best": 2092
+   "best": 2092,
+   "max_dist": 1.88
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 2HP > 4HK",
@@ -1130,7 +1181,8 @@
      "median": 1980
     }
    },
-   "best": 1996
+   "best": 1996,
+   "max_dist": 1.56
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK",
@@ -1152,7 +1204,8 @@
      "median": 1830
     }
    },
-   "best": 1830
+   "best": 1830,
+   "max_dist": 1.47
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK",
@@ -1169,7 +1222,8 @@
      "median": 1626
     }
    },
-   "best": 1826
+   "best": 1826,
+   "max_dist": 1.56
   },
   {
    "route": "2MK > DRC > 2MP > Hissatsu Shinobi Bachi (L)",
@@ -1191,7 +1245,8 @@
      "median": 1770
     }
    },
-   "best": 1770
+   "best": 1770,
+   "max_dist": 1.79
   },
   {
    "route": "2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -1213,7 +1268,8 @@
      "median": 1720
     }
    },
-   "best": 1720
+   "best": 1720,
+   "max_dist": 1.52
   },
   {
    "route": "2MK > Ryuuenbu (L)",
@@ -1240,7 +1296,8 @@
      "median": 1240
     }
    },
-   "best": 1604
+   "best": 1604,
+   "max_dist": 1.6
   },
   {
    "route": "2MK > DRC > 5MP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -1257,7 +1314,8 @@
      "median": 1593
     }
    },
-   "best": 1593
+   "best": 1593,
+   "max_dist": 1.58
   },
   {
    "route": "2MK > Hissatsu Shinobi Bachi (M)",
@@ -1284,7 +1342,8 @@
      "median": 1320
     }
    },
-   "best": 1538
+   "best": 1538,
+   "max_dist": 1.71
   },
   {
    "route": "2MK > Hissatsu Shinobi Bachi (H)",
@@ -1306,7 +1365,8 @@
      "median": 1400
     }
    },
-   "best": 1480
+   "best": 1480,
+   "max_dist": 1.89
   },
   {
    "route": "2MK > DRC > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -1323,7 +1383,8 @@
      "median": 1429
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 1.46
   },
   {
    "route": "2MK > DRC > 4HK > 2MP",
@@ -1345,7 +1406,8 @@
      "median": 1220
     }
    },
-   "best": 1426
+   "best": 1426,
+   "max_dist": 1.38
   },
   {
    "route": "2MK > Hissatsu Shinobi Bachi (H)",
@@ -1372,7 +1434,8 @@
      "median": 1400
     }
    },
-   "best": 1400
+   "best": 1400,
+   "max_dist": 1.85
   },
   {
    "route": "2MK > DRC > 2MP",
@@ -1389,7 +1452,8 @@
      "median": 1182
     }
    },
-   "best": 1362
+   "best": 1362,
+   "max_dist": 1.82
   },
   {
    "route": "2MK > Ryuuenbu (L)",
@@ -1416,7 +1480,8 @@
      "median": 1320
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.58
   },
   {
    "route": "2MK > Hissatsu Shinobi Bachi (M)",
@@ -1438,7 +1503,8 @@
      "median": 1320
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.54
   },
   {
    "route": "2MK > Kachousen (fireball)",
@@ -1465,7 +1531,8 @@
      "median": 1000
     }
    },
-   "best": 1080
+   "best": 1080,
+   "max_dist": 1.71
   },
   {
    "route": "2MK > Kachousen (fireball) (OD)",
@@ -1487,7 +1554,8 @@
      "median": 1080
     }
    },
-   "best": 1080
+   "best": 1080,
+   "max_dist": 1.62
   },
   {
    "route": "2MK > Kachousen (fireball)",
@@ -1514,7 +1582,8 @@
      "median": 1000
     }
    },
-   "best": 1000
+   "best": 1000,
+   "max_dist": 1.62
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (OD) > 4HK > 4HK target combo > Ryuuenjin (DP) (H)",
@@ -1531,7 +1600,8 @@
      "median": 3980
     }
    },
-   "best": 3980
+   "best": 3980,
+   "max_dist": 0.81
   },
   {
    "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA2",
@@ -1548,7 +1618,8 @@
      "median": 3593
     }
    },
-   "best": 3746
+   "best": 3746,
+   "max_dist": 0.66
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA1",
@@ -1570,7 +1641,8 @@
      "median": 3700
     }
    },
-   "best": 3700
+   "best": 3700,
+   "max_dist": 0.6
   },
   {
    "route": "2MP > 5HP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -1597,7 +1669,8 @@
      "median": 3520
     }
    },
-   "best": 3520
+   "best": 3520,
+   "max_dist": 1.17
   },
   {
    "route": "2MP > 5HP > SA1",
@@ -1619,7 +1692,8 @@
      "median": 3120
     }
    },
-   "best": 3486
+   "best": 3486,
+   "max_dist": 0.65
   },
   {
    "route": "2MP > Ryuuenbu (OD) > 5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -1636,7 +1710,8 @@
      "median": 3361
     }
    },
-   "best": 3441
+   "best": 3441,
+   "max_dist": 0.98
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (OD) > 5HP > Ryuuenbu (H)",
@@ -1658,7 +1733,8 @@
      "median": 3386
     }
    },
-   "best": 3386
+   "best": 3386,
+   "max_dist": 0.78
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > SA1",
@@ -1680,7 +1756,8 @@
      "median": 3360
     }
    },
-   "best": 3360
+   "best": 3360,
+   "max_dist": 0.84
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -1702,7 +1779,8 @@
      "median": 3320
     }
    },
-   "best": 3320
+   "best": 3320,
+   "max_dist": 0.92
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -1724,7 +1802,8 @@
      "median": 3320
     }
    },
-   "best": 3320
+   "best": 3320,
+   "max_dist": 0.8
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
@@ -1746,7 +1825,8 @@
      "median": 3120
     }
    },
-   "best": 3306
+   "best": 3306,
+   "max_dist": 1.02
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > SA1",
@@ -1763,7 +1843,8 @@
      "median": 3234
     }
    },
-   "best": 3234
+   "best": 3234,
+   "max_dist": 0.93
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -1785,7 +1866,8 @@
      "median": 3220
     }
    },
-   "best": 3220
+   "best": 3220,
+   "max_dist": 0.96
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
@@ -1802,7 +1884,8 @@
      "median": 3206
     }
    },
-   "best": 3206
+   "best": 3206,
+   "max_dist": 0.87
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
@@ -1819,7 +1902,8 @@
      "median": 3206
     }
    },
-   "best": 3206
+   "best": 3206,
+   "max_dist": 0.97
   },
   {
    "route": "2MP > Ryuuenbu (H) > SA1",
@@ -1846,7 +1930,8 @@
      "median": 2920
     }
    },
-   "best": 3160
+   "best": 3160,
+   "max_dist": 0.76
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > SA1",
@@ -1863,7 +1948,8 @@
      "median": 3134
     }
    },
-   "best": 3134
+   "best": 3134,
+   "max_dist": 0.94
   },
   {
    "route": "2MP > 5HP > SA1",
@@ -1885,7 +1971,8 @@
      "median": 3120
     }
    },
-   "best": 3120
+   "best": 3120,
+   "max_dist": 0.63
   },
   {
    "route": "2MP > 5HP > Hissatsu Shinobi Bachi (OD) > j.MP > Ryuuenjin (DP) (H)",
@@ -1907,7 +1994,8 @@
      "median": 3120
     }
    },
-   "best": 3120
+   "best": 3120,
+   "max_dist": 0.89
   },
   {
    "route": "2MP > Ryuuenbu (OD) > Ryuuenjin (DP) (M)",
@@ -1924,7 +2012,8 @@
      "median": 2905
     }
    },
-   "best": 3020
+   "best": 3020,
+   "max_dist": 0.7
   },
   {
    "route": "2MP > 5HP > Hissatsu Shinobi Bachi (OD) > j.MP > 8PP",
@@ -1946,7 +2035,8 @@
      "median": 3020
     }
    },
-   "best": 3020
+   "best": 3020,
+   "max_dist": 0.6
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -1963,7 +2053,8 @@
      "median": 2934
     }
    },
-   "best": 2934
+   "best": 2934,
+   "max_dist": 1.0
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (OD) > j.MP > Ryuuenjin (DP) (H)",
@@ -1980,7 +2071,8 @@
      "median": 2920
     }
    },
-   "best": 2920
+   "best": 2920,
+   "max_dist": 0.65
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2002,7 +2094,8 @@
      "median": 2616
     }
    },
-   "best": 2898
+   "best": 2898,
+   "max_dist": 0.97
   },
   {
    "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2019,7 +2112,8 @@
      "median": 2757
     }
    },
-   "best": 2898
+   "best": 2898,
+   "max_dist": 0.94
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2046,7 +2140,8 @@
      "median": 2880
     }
    },
-   "best": 2880
+   "best": 2880,
+   "max_dist": 0.91
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2063,7 +2158,8 @@
      "median": 2880
     }
    },
-   "best": 2880
+   "best": 2880,
+   "max_dist": 0.74
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2080,7 +2176,8 @@
      "median": 2798
     }
    },
-   "best": 2798
+   "best": 2798,
+   "max_dist": 1.04
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2097,7 +2194,8 @@
      "median": 2798
     }
    },
-   "best": 2798
+   "best": 2798,
+   "max_dist": 0.97
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2114,7 +2212,8 @@
      "median": 2784
     }
    },
-   "best": 2784
+   "best": 2784,
+   "max_dist": 0.71
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (OD) > j.MP > 8PP",
@@ -2136,7 +2235,8 @@
      "median": 2720
     }
    },
-   "best": 2720
+   "best": 2720,
+   "max_dist": 0.78
   },
   {
    "route": "2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2153,7 +2253,8 @@
      "median": 2520
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 0.84
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (L)",
@@ -2175,7 +2276,8 @@
      "median": 2680
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 0.96
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2202,7 +2304,8 @@
      "median": 2640
     }
    },
-   "best": 2640
+   "best": 2640,
+   "max_dist": 0.88
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2219,7 +2322,8 @@
      "median": 2640
     }
    },
-   "best": 2640
+   "best": 2640,
+   "max_dist": 0.95
   },
   {
    "route": "2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2241,7 +2345,8 @@
      "median": 2440
     }
    },
-   "best": 2440
+   "best": 2440,
+   "max_dist": 1.05
   },
   {
    "route": "2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2258,7 +2363,8 @@
      "median": 2440
     }
    },
-   "best": 2440
+   "best": 2440,
+   "max_dist": 0.65
   },
   {
    "route": "2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2280,7 +2386,8 @@
      "median": 2360
     }
    },
-   "best": 2360
+   "best": 2360,
+   "max_dist": 0.6
   },
   {
    "route": "2MP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2302,7 +2409,8 @@
      "median": 2340
     }
    },
-   "best": 2340
+   "best": 2340,
+   "max_dist": 0.98
   },
   {
    "route": "2MP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2324,7 +2432,8 @@
      "median": 2340
     }
    },
-   "best": 2340
+   "best": 2340,
+   "max_dist": 0.96
   },
   {
    "route": "2MP > Ryuuenbu (M)",
@@ -2351,7 +2460,8 @@
      "median": 1720
     }
    },
-   "best": 2200
+   "best": 2200,
+   "max_dist": 1.09
   },
   {
    "route": "2MP > Ryuuenbu (M)",
@@ -2373,7 +2483,8 @@
      "median": 2120
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 0.87
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (H)",
@@ -2395,7 +2506,8 @@
      "median": 2120
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 0.65
   },
   {
    "route": "2MP > Ryuuenbu (L)",
@@ -2417,7 +2529,8 @@
      "median": 2120
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 0.74
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (H)",
@@ -2434,7 +2547,8 @@
      "median": 2020
     }
    },
-   "best": 2020
+   "best": 2020,
+   "max_dist": 0.81
   },
   {
    "route": "2MP > Ryuuenbu (OD)",
@@ -2456,7 +2570,8 @@
      "median": 2020
     }
    },
-   "best": 2020
+   "best": 2020,
+   "max_dist": 1.0
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (H)",
@@ -2473,7 +2588,8 @@
      "median": 2020
     }
    },
-   "best": 2020
+   "best": 2020,
+   "max_dist": 1.0
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (L)",
@@ -2490,7 +2606,8 @@
      "median": 1960
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 0.73
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (L)",
@@ -2507,7 +2624,8 @@
      "median": 1860
     }
    },
-   "best": 1860
+   "best": 1860,
+   "max_dist": 1.06
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (L)",
@@ -2524,7 +2642,8 @@
      "median": 1860
     }
    },
-   "best": 1860
+   "best": 1860,
+   "max_dist": 0.93
   },
   {
    "route": "2MP > Ryuuenbu (OD)",
@@ -2546,7 +2665,8 @@
      "median": 1680
     }
    },
-   "best": 1680
+   "best": 1680,
+   "max_dist": 0.6
   },
   {
    "route": "2MP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -2568,7 +2688,8 @@
      "median": 1660
     }
    },
-   "best": 1660
+   "best": 1660,
+   "max_dist": 0.7
   },
   {
    "route": "2MP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -2585,7 +2706,8 @@
      "median": 1540
     }
    },
-   "best": 1540
+   "best": 1540,
+   "max_dist": 0.65
   },
   {
    "route": "2MP > 5HP",
@@ -2607,7 +2729,8 @@
      "median": 1520
     }
    },
-   "best": 1520
+   "best": 1520,
+   "max_dist": 0.83
   },
   {
    "route": "2MP > 2MK",
@@ -2624,7 +2747,8 @@
      "median": 1220
     }
    },
-   "best": 1220
+   "best": 1220,
+   "max_dist": 0.99
   },
   {
    "route": "4HK > 2MP > SA1",
@@ -2646,7 +2770,8 @@
      "median": 3160
     }
    },
-   "best": 3160
+   "best": 3160,
+   "max_dist": 0.7
   },
   {
    "route": "4HK > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2663,7 +2788,8 @@
      "median": 2760
     }
    },
-   "best": 2760
+   "best": 2760,
+   "max_dist": 0.7
   },
   {
    "route": "4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2685,7 +2811,8 @@
      "median": 2680
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 1.22
   },
   {
    "route": "4HK > 4HK target combo > Ryuuenjin (DP) (M)",
@@ -2702,7 +2829,8 @@
      "median": 2660
     }
    },
-   "best": 2660
+   "best": 2660,
+   "max_dist": 1.14
   },
   {
    "route": "4HK > 4HK target combo",
@@ -2724,7 +2852,8 @@
      "median": 1960
     }
    },
-   "best": 2160
+   "best": 2160,
+   "max_dist": 1.14
   },
   {
    "route": "5HK > DR > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (M)",
@@ -2746,7 +2875,8 @@
      "median": 2474
     }
    },
-   "best": 2474
+   "best": 2474,
+   "max_dist": 1.17
   },
   {
    "route": "5HK > DR > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2763,7 +2893,8 @@
      "median": 2432
     }
    },
-   "best": 2432
+   "best": 2432,
+   "max_dist": 1.56
   },
   {
    "route": "5HP > DRC > 5HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -2780,7 +2911,8 @@
      "median": 4941
     }
    },
-   "best": 4941
+   "best": 4941,
+   "max_dist": 1.45
   },
   {
    "route": "5HP > Ryuuenbu (H) > SA2",
@@ -2802,7 +2934,8 @@
      "median": 3102
     }
    },
-   "best": 3792
+   "best": 3792,
+   "max_dist": 1.28
   },
   {
    "route": "5HP > DRC > 2MP > Ryuuenbu (H) > Ryuuenbu (M) > Ryuuenjin (DP) (H)",
@@ -2819,7 +2952,8 @@
      "median": 3412
     }
    },
-   "best": 3412
+   "best": 3412,
+   "max_dist": 1.35
   },
   {
    "route": "5HP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -2841,7 +2975,8 @@
      "median": 3380
     }
    },
-   "best": 3380
+   "best": 3380,
+   "max_dist": 1.42
   },
   {
    "route": "5HP > DRC > 5HK > 2MP > SA1",
@@ -2858,7 +2993,8 @@
      "median": 3309
     }
    },
-   "best": 3309
+   "best": 3309,
+   "max_dist": 1.31
   },
   {
    "route": "5HP > Ryuuenbu (H) > SA1",
@@ -2885,7 +3021,8 @@
      "median": 3160
     }
    },
-   "best": 3160
+   "best": 3160,
+   "max_dist": 1.5
   },
   {
    "route": "5HP > DRC > 4HK > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2907,7 +3044,8 @@
      "median": 3024
     }
    },
-   "best": 3024
+   "best": 3024,
+   "max_dist": 1.35
   },
   {
    "route": "5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2934,7 +3072,8 @@
      "median": 2600
     }
    },
-   "best": 2900
+   "best": 2900,
+   "max_dist": 1.85
   },
   {
    "route": "5HP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2951,7 +3090,8 @@
      "median": 2856
     }
    },
-   "best": 2856
+   "best": 2856,
+   "max_dist": 1.51
   },
   {
    "route": "5HP > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -2973,7 +3113,8 @@
      "median": 2686
     }
    },
-   "best": 2686
+   "best": 2686,
+   "max_dist": 1.78
   },
   {
    "route": "5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -2990,7 +3131,8 @@
      "median": 2600
     }
    },
-   "best": 2600
+   "best": 2600,
+   "max_dist": 1.28
   },
   {
    "route": "5HP > Ryuuenbu (OD)",
@@ -3012,7 +3154,8 @@
      "median": 1670
     }
    },
-   "best": 2570
+   "best": 2570,
+   "max_dist": 1.18
   },
   {
    "route": "5HP > Ryuuenbu (M)",
@@ -3034,7 +3177,8 @@
      "median": 1960
     }
    },
-   "best": 2570
+   "best": 2570,
+   "max_dist": 1.27
   },
   {
    "route": "5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -3061,7 +3205,8 @@
      "median": 2320
     }
    },
-   "best": 2320
+   "best": 2320,
+   "max_dist": 1.96
   },
   {
    "route": "5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -3083,7 +3228,8 @@
      "median": 2320
     }
    },
-   "best": 2320
+   "best": 2320,
+   "max_dist": 1.36
   },
   {
    "route": "5HP > Ryuuenbu (L)",
@@ -3110,7 +3256,8 @@
      "median": 1760
     }
    },
-   "best": 2060
+   "best": 2060,
+   "max_dist": 1.66
   },
   {
    "route": "5HP > Drive Impact",
@@ -3132,7 +3279,8 @@
      "median": 1640
     }
    },
-   "best": 2060
+   "best": 2060,
+   "max_dist": 1.38
   },
   {
    "route": "5HP > Hissatsu Shinobi Bachi (H)",
@@ -3149,7 +3297,8 @@
      "median": 1960
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 1.19
   },
   {
    "route": "5HP > Ryuuenbu (M)",
@@ -3171,7 +3320,8 @@
      "median": 1960
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 1.27
   },
   {
    "route": "5HP > Ryuuenbu (L)",
@@ -3198,7 +3348,8 @@
      "median": 1760
     }
    },
-   "best": 1860
+   "best": 1860,
+   "max_dist": 1.59
   },
   {
    "route": "5HP > Ryuuenbu (H)",
@@ -3220,7 +3371,8 @@
      "median": 1464
     }
    },
-   "best": 1760
+   "best": 1760,
+   "max_dist": 1.44
   },
   {
    "route": "5HP > Ryuuenbu (H)",
@@ -3247,7 +3399,8 @@
      "median": 1760
     }
    },
-   "best": 1760
+   "best": 1760,
+   "max_dist": 0.7
   },
   {
    "route": "5HP > Kachousen (fireball)",
@@ -3274,7 +3427,8 @@
      "median": 1460
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.72
   },
   {
    "route": "5HP > Kachousen (fireball) (OD)",
@@ -3296,7 +3450,8 @@
      "median": 1460
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.47
   },
   {
    "route": "5HP > Kachousen (fireball)",
@@ -3323,7 +3478,8 @@
      "median": 1460
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.71
   },
   {
    "route": "5HP > Kachousen (fireball) (OD)",
@@ -3340,7 +3496,8 @@
      "median": 1460
     }
    },
-   "best": 1460
+   "best": 1460,
+   "max_dist": 1.32
   },
   {
    "route": "5HP > Ryuuenjin (DP) (OD)",
@@ -3357,7 +3514,8 @@
      "median": 836
     }
    },
-   "best": 860
+   "best": 860,
+   "max_dist": 0.8
   },
   {
    "route": "5LP > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -3374,7 +3532,8 @@
      "median": 3927
     }
    },
-   "best": 4154
+   "best": 4154,
+   "max_dist": 1.21
   },
   {
    "route": "5LP > 2MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -3391,7 +3550,8 @@
      "median": 2500
     }
    },
-   "best": 2500
+   "best": 2500,
+   "max_dist": 1.21
   },
   {
    "route": "5LP > 2MK > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -3408,7 +3568,8 @@
      "median": 2420
     }
    },
-   "best": 2420
+   "best": 2420,
+   "max_dist": 1.38
   },
   {
    "route": "5LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -3425,7 +3586,8 @@
      "median": 2154
     }
    },
-   "best": 2154
+   "best": 2154,
+   "max_dist": 1.31
   },
   {
    "route": "5LP > 2MP > Hissatsu Shinobi Bachi (OD) > j.MP > 8PP",
@@ -3447,7 +3609,8 @@
      "median": 2100
     }
    },
-   "best": 2100
+   "best": 2100,
+   "max_dist": 1.04
   },
   {
    "route": "5LP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -3464,7 +3627,8 @@
      "median": 2074
     }
    },
-   "best": 2074
+   "best": 2074,
+   "max_dist": 1.57
   },
   {
    "route": "5LP > 2LK > 5LP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -3481,7 +3645,8 @@
      "median": 1990
     }
    },
-   "best": 1990
+   "best": 1990,
+   "max_dist": 0.75
   },
   {
    "route": "5LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -3498,7 +3663,8 @@
      "median": 1800
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 1.07
   },
   {
    "route": "5LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -3520,7 +3686,8 @@
      "median": 1800
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 1.31
   },
   {
    "route": "5LP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -3542,7 +3709,8 @@
      "median": 1720
     }
    },
-   "best": 1720
+   "best": 1720,
+   "max_dist": 1.24
   },
   {
    "route": "5LP > 2MP > Ryuuenbu (M)",
@@ -3559,7 +3727,8 @@
      "median": 1383
     }
    },
-   "best": 1540
+   "best": 1540,
+   "max_dist": 1.22
   },
   {
    "route": "5LP > Ryuuenjin (DP) (H)",
@@ -3581,7 +3750,8 @@
      "median": 1320
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 0.7
   },
   {
    "route": "5LP > 2MK > Ryuuenbu (M)",
@@ -3598,7 +3768,8 @@
      "median": 1460
     }
    },
-   "best": 1460
+   "best": 1460,
+   "max_dist": 1.37
   },
   {
    "route": "5LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -3620,7 +3791,8 @@
      "median": 1210
     }
    },
-   "best": 1434
+   "best": 1434,
+   "max_dist": 0.8
   },
   {
    "route": "5LP > 2MP > Hissatsu Shinobi Bachi (L)",
@@ -3642,7 +3814,8 @@
      "median": 1400
     }
    },
-   "best": 1400
+   "best": 1400,
+   "max_dist": 1.15
   },
   {
    "route": "5LP > 2MK > Hissatsu Shinobi Bachi (M)",
@@ -3659,7 +3832,8 @@
      "median": 1390
     }
    },
-   "best": 1390
+   "best": 1390,
+   "max_dist": 1.36
   },
   {
    "route": "5LP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -3686,7 +3860,8 @@
      "median": 1320
     }
    },
-   "best": 1350
+   "best": 1350,
+   "max_dist": 1.2
   },
   {
    "route": "5LP > Hissatsu Shinobi Bachi (L)",
@@ -3713,7 +3888,8 @@
      "median": 1350
     }
    },
-   "best": 1350
+   "best": 1350,
+   "max_dist": 1.06
   },
   {
    "route": "5LP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -3740,7 +3916,8 @@
      "median": 1160
     }
    },
-   "best": 1290
+   "best": 1290,
+   "max_dist": 1.19
   },
   {
    "route": "5LP > Hissatsu Shinobi Bachi (L)",
@@ -3772,7 +3949,8 @@
      "median": 1197
     }
    },
-   "best": 1290
+   "best": 1290,
+   "max_dist": 0.86
   },
   {
    "route": "5LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -3789,7 +3967,8 @@
      "median": 1240
     }
    },
-   "best": 1270
+   "best": 1270,
+   "max_dist": 0.75
   },
   {
    "route": "5LP > 2MK > Kachousen (fireball)",
@@ -3806,7 +3985,8 @@
      "median": 1110
     }
    },
-   "best": 1110
+   "best": 1110,
+   "max_dist": 1.5
   },
   {
    "route": "5LP > Kachousen (fireball) (OD)",
@@ -3828,7 +4008,8 @@
      "median": 950
     }
    },
-   "best": 950
+   "best": 950,
+   "max_dist": 1.47
   },
   {
    "route": "5LP > 2MP",
@@ -3845,7 +4026,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.24
   },
   {
    "route": "5LP > 2LP",
@@ -3862,7 +4044,8 @@
      "median": 600
     }
    },
-   "best": 810
+   "best": 810,
+   "max_dist": 1.11
   },
   {
    "route": "5LP > 2LP",
@@ -3884,7 +4067,8 @@
      "median": 600
     }
    },
-   "best": 600
+   "best": 600,
+   "max_dist": 1.28
   },
   {
    "route": "5MK > 5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -3901,7 +4085,8 @@
      "median": 3000
     }
    },
-   "best": 3000
+   "best": 3000,
+   "max_dist": 0.7
   },
   {
    "route": "5MK > 2MK > Hissatsu Shinobi Bachi (M)",
@@ -3918,7 +4103,8 @@
      "median": 2060
     }
    },
-   "best": 2060
+   "best": 2060,
+   "max_dist": 1.13
   },
   {
    "route": "5MK > 2MK > Hissatsu Shinobi Bachi (L)",
@@ -3935,7 +4121,8 @@
      "median": 1980
     }
    },
-   "best": 1980
+   "best": 1980,
+   "max_dist": 1.02
   },
   {
    "route": "5MK > 2MK",
@@ -3952,7 +4139,8 @@
      "median": 1170
     }
    },
-   "best": 1340
+   "best": 1340,
+   "max_dist": 1.04
   },
   {
    "route": "5MP > Ryuuenbu (OD) > SA1",
@@ -3979,7 +4167,8 @@
      "median": 3420
     }
    },
-   "best": 3420
+   "best": 3420,
+   "max_dist": 1.47
   },
   {
    "route": "5MP > Ryuuenbu (OD) > 5HP > Ryuuenbu (H)",
@@ -4001,7 +4190,8 @@
      "median": 3220
     }
    },
-   "best": 3220
+   "best": 3220,
+   "max_dist": 1.51
   },
   {
    "route": "5MP > Hissatsu Shinobi Bachi (OD) > j.MP > SA1",
@@ -4023,7 +4213,8 @@
      "median": 3140
     }
    },
-   "best": 3140
+   "best": 3140,
+   "max_dist": 1.42
   },
   {
    "route": "5MP > DRC > 4HK > 2MP > SA1",
@@ -4040,7 +4231,8 @@
      "median": 2984
     }
    },
-   "best": 2984
+   "best": 2984,
+   "max_dist": 1.65
   },
   {
    "route": "5MP > DRC > 4HK > 2MP > SA1",
@@ -4057,7 +4249,8 @@
      "median": 2984
     }
    },
-   "best": 2984
+   "best": 2984,
+   "max_dist": 1.31
   },
   {
    "route": "5MP > DRC > 2MP > Ryuuenbu (H) > SA1",
@@ -4079,7 +4272,8 @@
      "median": 2950
     }
    },
-   "best": 2950
+   "best": 2950,
+   "max_dist": 1.8
   },
   {
    "route": "5MP > DRC > 2MP > SA1",
@@ -4096,7 +4290,8 @@
      "median": 2814
     }
    },
-   "best": 2814
+   "best": 2814,
+   "max_dist": 1.17
   },
   {
    "route": "5MP > Ryuuenbu (OD) > Ryuuenjin (DP) (M)",
@@ -4113,7 +4308,8 @@
      "median": 2790
     }
    },
-   "best": 2790
+   "best": 2790,
+   "max_dist": 1.45
   },
   {
    "route": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -4135,7 +4331,8 @@
      "median": 2784
     }
    },
-   "best": 2784
+   "best": 2784,
+   "max_dist": 1.19
   },
   {
    "route": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -4152,7 +4349,8 @@
      "median": 2616
     }
    },
-   "best": 2616
+   "best": 2616,
+   "max_dist": 1.52
   },
   {
    "route": "5MP > DRC > 2MP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -4169,7 +4367,8 @@
      "median": 2614
     }
    },
-   "best": 2614
+   "best": 2614,
+   "max_dist": 1.62
   },
   {
    "route": "5MP > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -4191,7 +4390,8 @@
      "median": 2446
     }
    },
-   "best": 2446
+   "best": 2446,
+   "max_dist": 1.56
   },
   {
    "route": "5MP > DRC > 2MP > Hissatsu Shinobi Bachi (L)",
@@ -4213,7 +4413,8 @@
      "median": 2110
     }
    },
-   "best": 2110
+   "best": 2110,
+   "max_dist": 1.28
   },
   {
    "route": "5MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -4230,7 +4431,8 @@
      "median": 2080
     }
    },
-   "best": 2080
+   "best": 2080,
+   "max_dist": 1.81
   },
   {
    "route": "5MP > Hissatsu Shinobi Bachi (H)",
@@ -4247,7 +4449,8 @@
      "median": 1870
     }
    },
-   "best": 2020
+   "best": 2020,
+   "max_dist": 1.76
   },
   {
    "route": "5MP > Hissatsu Shinobi Bachi (OD) > j.MP",
@@ -4269,7 +4472,8 @@
      "median": 1940
     }
    },
-   "best": 1940
+   "best": 1940,
+   "max_dist": 1.71
   },
   {
    "route": "5MP > Ryuuenbu (L)",
@@ -4291,7 +4495,8 @@
      "median": 1570
     }
    },
-   "best": 1620
+   "best": 1620,
+   "max_dist": 1.53
   },
   {
    "route": "6MP > 2MP > Ryuuenbu (OD) > SA1",
@@ -4308,7 +4513,8 @@
      "median": 3120
     }
    },
-   "best": 3440
+   "best": 3440,
+   "max_dist": 0.8
   },
   {
    "route": "6MP > 2MP > SA1",
@@ -4330,7 +4536,8 @@
      "median": 2920
     }
    },
-   "best": 2920
+   "best": 2920,
+   "max_dist": 0.75
   },
   {
    "route": "6MP > 2MP > Ryuuenbu (M) > Ryuuenjin (DP) (M)",
@@ -4352,7 +4559,8 @@
      "median": 2750
     }
    },
-   "best": 2750
+   "best": 2750,
+   "max_dist": 1.19
   },
   {
    "route": "6MP > 2MP > Hissatsu Shinobi Bachi (H)",
@@ -4374,7 +4582,8 @@
      "median": 2120
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 0.75
   },
   {
    "route": "6MP > 2MP > Ryuuenbu (M)",
@@ -4391,7 +4600,8 @@
      "median": 2080
     }
    },
-   "best": 2080
+   "best": 2080,
+   "max_dist": 0.7
   },
   {
    "route": "6MP > 2MP > Hissatsu Shinobi Bachi (L)",
@@ -4413,7 +4623,8 @@
      "median": 2040
     }
    },
-   "best": 2040
+   "best": 2040,
+   "max_dist": 0.8
   },
   {
    "route": "6MP > 2MP > Hissatsu Shinobi Bachi (L)",
@@ -4430,7 +4641,8 @@
      "median": 1840
     }
    },
-   "best": 1840
+   "best": 1840,
+   "max_dist": 0.75
   },
   {
    "route": "6MP > 2MP",
@@ -4452,7 +4664,8 @@
      "median": 1204
     }
    },
-   "best": 1380
+   "best": 1380,
+   "max_dist": 0.86
   },
   {
    "route": "Drive Impact > 5HP > Ryuuenbu (H) > SA1",
@@ -4469,7 +4682,8 @@
      "median": 2680
     }
    },
-   "best": 3160
+   "best": 3160,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > 5HP > SA1",
@@ -4486,7 +4700,8 @@
      "median": 2040
     }
    },
-   "best": 2040
+   "best": 2040,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Ryuuenjin (DP) (L)",
@@ -4503,7 +4718,8 @@
      "median": 1470
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 0.84
   },
   {
    "route": "Drive Impact > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (M)",
@@ -4520,7 +4736,8 @@
      "median": 1650
     }
    },
-   "best": 1650
+   "best": 1650,
+   "max_dist": 0.79
   },
   {
    "route": "Drive Impact > 5HP",
@@ -4537,7 +4754,8 @@
      "median": 1186
     }
    },
-   "best": 1600
+   "best": 1600,
+   "max_dist": 0.84
   },
   {
    "route": "Drive Impact > 5HP > Ryuuenbu (H)",
@@ -4554,7 +4772,8 @@
      "median": 868
     }
    },
-   "best": 1094
+   "best": 1094,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > Throw",
@@ -4571,7 +4790,8 @@
      "median": 227
     }
    },
-   "best": 360
+   "best": 360,
+   "max_dist": 0.74
   },
   {
    "route": "Kachousen (fireball) > DR > 4HK > 2MP > SA1",
@@ -4588,7 +4808,8 @@
      "median": 2684
     }
    },
-   "best": 2684
+   "best": 2684,
+   "max_dist": 2.87
   },
   {
    "route": "Kachousen (fireball) > Drive Impact",
@@ -4605,7 +4826,8 @@
      "median": 1235
     }
    },
-   "best": 1260
+   "best": 1260,
+   "max_dist": 3.19
   },
   {
    "route": "Kachousen (fireball) > Drive Impact",
@@ -4622,7 +4844,8 @@
      "median": 1235
     }
    },
-   "best": 1260
+   "best": 1260,
+   "max_dist": 1.93
   },
   {
    "route": "Ryuuenbu (OD) > SA1",
@@ -4639,7 +4862,8 @@
      "median": 2500
     }
    },
-   "best": 2760
+   "best": 2760,
+   "max_dist": 0.83
   },
   {
    "route": "Ryuuenbu (OD) > Ryuuenjin (DP) (M)",
@@ -4656,7 +4880,8 @@
      "median": 2220
     }
    },
-   "best": 2220
+   "best": 2220,
+   "max_dist": 0.75
   },
   {
    "route": "j.HK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -4673,7 +4898,8 @@
      "median": 4880
     }
    },
-   "best": 4880
+   "best": 4880,
+   "max_dist": 0.85
   },
   {
    "route": "j.HK > 5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
@@ -4690,7 +4916,8 @@
      "median": 3120
     }
    },
-   "best": 3498
+   "best": 3498,
+   "max_dist": 1.15
   },
   {
    "route": "j.HK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -4712,7 +4939,8 @@
      "median": 2880
     }
    },
-   "best": 3252
+   "best": 3252,
+   "max_dist": 1.7
   },
   {
    "route": "j.HK > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -4729,7 +4957,8 @@
      "median": 3138
     }
    },
-   "best": 3138
+   "best": 3138,
+   "max_dist": 1.1
   },
   {
    "route": "j.HK > Drive Impact",
@@ -4746,7 +4975,8 @@
      "median": 1360
     }
    },
-   "best": 1360
+   "best": 1360,
+   "max_dist": 0.98
   },
   {
    "route": "j.HP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
@@ -4763,7 +4993,8 @@
      "median": 2880
     }
    },
-   "best": 2958
+   "best": 2958,
+   "max_dist": 0.95
   },
   {
    "route": "j.LK > 5LP > Hissatsu Shinobi Bachi (L)",
@@ -4785,7 +5016,8 @@
      "median": 1620
     }
    },
-   "best": 2058
+   "best": 2058,
+   "max_dist": 0.34
   },
   {
    "route": "j.LK > 5LP > Hissatsu Shinobi Bachi (L)",
@@ -4807,7 +5039,8 @@
      "median": 1590
     }
    },
-   "best": 1650
+   "best": 1650,
+   "max_dist": 0.14
   },
   {
    "route": "j.LK > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -4824,7 +5057,8 @@
      "median": 1460
     }
    },
-   "best": 1590
+   "best": 1590,
+   "max_dist": 0.19
   },
   {
    "route": "j.LK > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -4841,7 +5075,8 @@
      "median": 1590
     }
    },
-   "best": 1590
+   "best": 1590,
+   "max_dist": 0.65
   },
   {
    "route": "j.LK > 5LP > 2LP > Hissatsu Shinobi Bachi (L)",
@@ -4858,7 +5093,8 @@
      "median": 1590
     }
    },
-   "best": 1590
+   "best": 1590,
+   "max_dist": 0.61
   },
   {
    "route": "j.MP > 8PP",
@@ -4875,7 +5111,8 @@
      "median": 1770
     }
    },
-   "best": 1820
+   "best": 1820,
+   "max_dist": 1.32
   },
   {
    "route": "j.MP > 8PP",
@@ -4897,7 +5134,8 @@
      "median": 1720
     }
    },
-   "best": 1720
+   "best": 1720,
+   "max_dist": 0.71
   }
  ],
  "hand": []

@@ -1,7 +1,7 @@
 {
  "character": "Luke",
  "built_from": "sf6.db combo_routes (472 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 2LP > Flash Knuckle (L)",
@@ -23,7 +23,8 @@
      "median": 1110
     }
    },
-   "best": 1110
+   "best": 1110,
+   "max_dist": 1.14
   },
   {
    "route": "2LK > 2LP > Flash Knuckle (L)",
@@ -40,7 +41,8 @@
      "median": 930
     }
    },
-   "best": 930
+   "best": 930,
+   "max_dist": 1.12
   },
   {
    "route": "2LP > 5LP > 5MP > 5HP > Flash Knuckle (H)",
@@ -62,7 +64,8 @@
      "median": 1860
     }
    },
-   "best": 1860
+   "best": 1860,
+   "max_dist": 1.41
   },
   {
    "route": "2LP > 2MP > 2LP > Flash Knuckle (L)",
@@ -84,7 +87,8 @@
      "median": 1470
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 0.85
   },
   {
    "route": "2LP > Flash Knuckle (L)",
@@ -106,7 +110,8 @@
      "median": 1090
     }
    },
-   "best": 1230
+   "best": 1230,
+   "max_dist": 1.08
   },
   {
    "route": "2LP > Flash Knuckle (L)",
@@ -128,7 +133,8 @@
      "median": 1090
     }
    },
-   "best": 1090
+   "best": 1090,
+   "max_dist": 1.23
   },
   {
    "route": "2LP > 2MP",
@@ -150,7 +156,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.33
   },
   {
    "route": "2MK > DRC > 2MP > 2HP > Flash Knuckle (M) > Flash Knuckle (L)",
@@ -177,7 +184,8 @@
      "median": 2614
     }
    },
-   "best": 2614
+   "best": 2614,
+   "max_dist": 1.5
   },
   {
    "route": "2MK > DRC > 4HK > 2HP > Flash Knuckle (M) > Flash Knuckle (L)",
@@ -194,7 +202,8 @@
      "median": 2582
     }
    },
-   "best": 2582
+   "best": 2582,
+   "max_dist": 1.63
   },
   {
    "route": "2MK > DRC > 2MP > 2HP > Flash Knuckle (M) > Flash Knuckle (L) > Flash Knuckle (H)",
@@ -216,7 +225,8 @@
      "median": 2520
     }
    },
-   "best": 2520
+   "best": 2520,
+   "max_dist": 1.31
   },
   {
    "route": "2MK > DRC > 2MP > 2HP > Flash Knuckle (M)",
@@ -238,7 +248,8 @@
      "median": 1940
     }
    },
-   "best": 1986
+   "best": 1986,
+   "max_dist": 1.44
   },
   {
    "route": "2MK > Sand Blast",
@@ -265,7 +276,8 @@
      "median": 1080
     }
    },
-   "best": 1080
+   "best": 1080,
+   "max_dist": 1.51
   },
   {
    "route": "2MP > DRC > 2MP > 2HP > Flash Knuckle (M) > Flash Knuckle (L)",
@@ -287,7 +299,8 @@
      "median": 2578
     }
    },
-   "best": 2578
+   "best": 2578,
+   "max_dist": 1.48
   },
   {
    "route": "5HK > 2LP > Flash Knuckle (OD) > Drive Reversal",
@@ -304,7 +317,8 @@
      "median": 3146
     }
    },
-   "best": 3320
+   "best": 3320,
+   "max_dist": 0.88
   },
   {
    "route": "5HK > Rising Uppercut",
@@ -321,7 +335,8 @@
      "median": 2380
     }
    },
-   "best": 2380
+   "best": 2380,
+   "max_dist": 1.26
   },
   {
    "route": "5HP > Sand Blast",
@@ -348,7 +363,8 @@
      "median": 1440
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.24
   },
   {
    "route": "5HP > Sand Blast",
@@ -365,7 +381,8 @@
      "median": 1440
     }
    },
-   "best": 1440
+   "best": 1440,
+   "max_dist": 0.7
   },
   {
    "route": "5LK > Sand Blast",
@@ -382,7 +399,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.47
   },
   {
    "route": "5LP > 5MP > 5HP > Flash Knuckle (H)",
@@ -399,7 +417,8 @@
      "median": 1840
     }
    },
-   "best": 1840
+   "best": 1840,
+   "max_dist": 0.84
   },
   {
    "route": "5MP > 2LP > Flash Knuckle (L)",
@@ -416,7 +435,8 @@
      "median": 1665
     }
    },
-   "best": 1750
+   "best": 1750,
+   "max_dist": 1.1
   },
   {
    "route": "5MP > 5MP_TC1 > 5MP_TC2 > 5MP_TC3",
@@ -438,7 +458,8 @@
      "median": 1610
     }
    },
-   "best": 1610
+   "best": 1610,
+   "max_dist": 1.4
   },
   {
    "route": "6HP > 6HP_2nd > Flash Knuckle (H)",
@@ -460,7 +481,8 @@
      "median": 2260
     }
    },
-   "best": 2260
+   "best": 2260,
+   "max_dist": 0.78
   },
   {
    "route": "j.HP > 5HP > Flash Knuckle (L) > j.MP > Air Flash Knuckle (OD) > Rising Uppercut",
@@ -482,7 +504,8 @@
      "median": 3630
     }
    },
-   "best": 3630
+   "best": 3630,
+   "max_dist": 0.75
   }
  ],
  "hand": []

@@ -1,7 +1,7 @@
 {
  "character": "Blanka",
  "built_from": "sf6.db combo_routes (693 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 2LP",
@@ -23,7 +23,8 @@
      "median": 480
     }
    },
-   "best": 480
+   "best": 480,
+   "max_dist": 1.16
   },
   {
    "route": "2LP > Blanka Ball",
@@ -40,7 +41,8 @@
      "median": 1440
     }
    },
-   "best": 1440
+   "best": 1440,
+   "max_dist": 1.42
   },
   {
    "route": "2LP > Blanka Ball",
@@ -62,7 +64,8 @@
      "median": 1440
     }
    },
-   "best": 1440
+   "best": 1440,
+   "max_dist": 1.23
   },
   {
    "route": "2LP > Electric Thunder",
@@ -79,7 +82,8 @@
      "median": 1000
     }
    },
-   "best": 1000
+   "best": 1000,
+   "max_dist": 1.65
   },
   {
    "route": "2MK > DRC > 5HK > 4HP > 2MPK_P > Backstep Rolling",
@@ -96,7 +100,8 @@
      "median": 2294
     }
    },
-   "best": 2468
+   "best": 2468,
+   "max_dist": 1.41
   },
   {
    "route": "2MK > Electric Thunder (OD) > Blanka Ball",
@@ -118,7 +123,8 @@
      "median": 1730
     }
    },
-   "best": 2280
+   "best": 2280,
+   "max_dist": 1.84
   },
   {
    "route": "2MP > DRC > 5HK > 4HP > 2MPK_P > Backstep Rolling",
@@ -140,7 +146,8 @@
      "median": 2961
     }
    },
-   "best": 2961
+   "best": 2961,
+   "max_dist": 1.86
   },
   {
    "route": "2MP > DRC > 4MK > 4HP > 2MPK_P > Backstep Rolling",
@@ -157,7 +164,8 @@
      "median": 2791
     }
    },
-   "best": 2791
+   "best": 2791,
+   "max_dist": 1.81
   },
   {
    "route": "2MP > Blanka Ball (OD) > j.MP > Blanka Ball",
@@ -174,7 +182,8 @@
      "median": 2780
     }
    },
-   "best": 2780
+   "best": 2780,
+   "max_dist": 1.9
   },
   {
    "route": "2MP > DRC > 5HK > 4HP > 2MPK_P > 2HK",
@@ -196,7 +205,8 @@
      "median": 2757
     }
    },
-   "best": 2757
+   "best": 2757,
+   "max_dist": 1.52
   },
   {
    "route": "2MP > DRC > 5HK > 4HP > Electric Thunder",
@@ -218,7 +228,8 @@
      "median": 2416
     }
    },
-   "best": 2416
+   "best": 2416,
+   "max_dist": 1.78
   },
   {
    "route": "4HP > 2MPK_P",
@@ -235,7 +246,8 @@
      "median": 1120
     }
    },
-   "best": 1120
+   "best": 1120,
+   "max_dist": 0.8
   },
   {
    "route": "5HK > 4HP > 2MPK_P > Backstep Rolling",
@@ -262,7 +274,8 @@
      "median": 3080
     }
    },
-   "best": 3150
+   "best": 3150,
+   "max_dist": 1.03
   },
   {
    "route": "5HK > 4HP > 2MPK_P > Backstep Rolling",
@@ -284,7 +297,8 @@
      "median": 3080
     }
    },
-   "best": 3080
+   "best": 3080,
+   "max_dist": 0.8
   },
   {
    "route": "5HK > 4HP > 2MPK_P",
@@ -306,7 +320,8 @@
      "median": 1960
     }
    },
-   "best": 2240
+   "best": 2240,
+   "max_dist": 0.8
   },
   {
    "route": "5HK > 3HP",
@@ -323,7 +338,8 @@
      "median": 1960
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 1.25
   },
   {
    "route": "5HK > 4HP",
@@ -345,7 +361,8 @@
      "median": 1760
     }
    },
-   "best": 1760
+   "best": 1760,
+   "max_dist": 1.01
   },
   {
    "route": "5HK > 4HP",
@@ -367,7 +384,8 @@
      "median": 1047
     }
    },
-   "best": 1047
+   "best": 1047,
+   "max_dist": 0.82
   },
   {
    "route": "5LK > DRC (burnout) > 5LK > 5HK > 2LP > SA1",
@@ -384,7 +402,8 @@
      "median": 1645
     }
    },
-   "best": 1840
+   "best": 1840,
+   "max_dist": 0.8
   },
   {
    "route": "5LK > 2LP > Electric Thunder",
@@ -411,7 +430,8 @@
      "median": 1160
     }
    },
-   "best": 1230
+   "best": 1230,
+   "max_dist": 1.13
   },
   {
    "route": "5LK > Electric Thunder",
@@ -438,7 +458,8 @@
      "median": 1000
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 1.46
   },
   {
    "route": "5LK > Electric Thunder",
@@ -460,7 +481,8 @@
      "median": 1000
     }
    },
-   "best": 1080
+   "best": 1080,
+   "max_dist": 1.44
   },
   {
    "route": "5LP > Electric Thunder (OD)",
@@ -477,7 +499,8 @@
      "median": 1160
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 1.62
   },
   {
    "route": "5LP > Electric Thunder",
@@ -494,7 +517,8 @@
      "median": 1000
     }
    },
-   "best": 1000
+   "best": 1000,
+   "max_dist": 1.53
   },
   {
    "route": "5MP > SA1",
@@ -516,7 +540,8 @@
      "median": 2840
     }
    },
-   "best": 2840
+   "best": 2840,
+   "max_dist": 2.21
   },
   {
    "route": "6MK > 4HP > 2MPK_P > Backstep Rolling",
@@ -533,7 +558,8 @@
      "median": 2910
     }
    },
-   "best": 2910
+   "best": 2910,
+   "max_dist": 0.97
   },
   {
    "route": "6MK > 5LK > Electric Thunder",
@@ -555,7 +581,8 @@
      "median": 1660
     }
    },
-   "best": 1660
+   "best": 1660,
+   "max_dist": 0.91
   },
   {
    "route": "6MK > 4HP > BST_ROLLING_START_OD > Blanka Ball > 3HP",
@@ -572,7 +599,8 @@
      "median": 1510
     }
    },
-   "best": 1510
+   "best": 1510,
+   "max_dist": 0.98
   },
   {
    "route": "6MP > BST_ROLLING > Blanka Ball > Backstep Rolling",
@@ -589,7 +617,8 @@
      "median": 2770
     }
    },
-   "best": 2880
+   "best": 2880,
+   "max_dist": 0.93
   },
   {
    "route": "Backstep Rolling (OD) > Blanka Ball (OD)",
@@ -606,7 +635,8 @@
      "median": 2105
     }
    },
-   "best": 2170
+   "best": 2170,
+   "max_dist": 0.6
   },
   {
    "route": "Blanka Ball > 3HP",
@@ -623,7 +653,8 @@
      "median": 2720
     }
    },
-   "best": 2720
+   "best": 2720,
+   "max_dist": 0.9
   },
   {
    "route": "Blanka Ball > Backstep Rolling",
@@ -640,7 +671,8 @@
      "median": 2550
     }
    },
-   "best": 2600
+   "best": 2600,
+   "max_dist": 0.6
   },
   {
    "route": "Blanka Ball > Backstep Rolling > Blanka Ball",
@@ -657,7 +689,8 @@
      "median": 2100
     }
    },
-   "best": 2265
+   "best": 2265,
+   "max_dist": 0.86
   },
   {
    "route": "Blanka Ball (OD) > j.MP > Blanka Ball",
@@ -674,7 +707,8 @@
      "median": 2220
     }
    },
-   "best": 2220
+   "best": 2220,
+   "max_dist": 0.66
   },
   {
    "route": "Blanka Ball (OD) > Backstep Rolling",
@@ -691,7 +725,8 @@
      "median": 1920
     }
    },
-   "best": 1920
+   "best": 1920,
+   "max_dist": 0.73
   },
   {
    "route": "Drive Impact > 4HP > 2MPK_P",
@@ -708,7 +743,8 @@
      "median": 2020
     }
    },
-   "best": 2020
+   "best": 2020,
+   "max_dist": 0.8
   },
   {
    "route": "Drive Impact > 4HP > 2MPK_P > Backstep Rolling",
@@ -725,7 +761,8 @@
      "median": 1840
     }
    },
-   "best": 1840
+   "best": 1840,
+   "max_dist": 0.85
   },
   {
    "route": "Drive Impact > 4HP > 2MPK_P",
@@ -742,7 +779,8 @@
      "median": 1060
     }
    },
-   "best": 1060
+   "best": 1060,
+   "max_dist": 0.84
   },
   {
    "route": "j.HK > 4HP > 2MPK_P > Backstep Rolling",
@@ -759,7 +797,8 @@
      "median": 2905
     }
    },
-   "best": 3150
+   "best": 3150,
+   "max_dist": 1.1
   },
   {
    "route": "j.HK > 5LP",
@@ -781,7 +820,8 @@
      "median": 1260
     }
    },
-   "best": 1260
+   "best": 1260,
+   "max_dist": 0.97
   }
  ],
  "hand": []

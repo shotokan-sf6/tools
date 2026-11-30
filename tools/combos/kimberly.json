@@ -1,7 +1,7 @@
 {
  "character": "Kimberly",
  "built_from": "sf6.db combo_routes (305 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LP > 5LP > Vagabond Edge (L)",
@@ -18,7 +18,8 @@
      "median": 1215
     }
    },
-   "best": 1215
+   "best": 1215,
+   "max_dist": 0.7
   },
   {
    "route": "2MP > 5HP",
@@ -35,7 +36,8 @@
      "median": 1204
     }
    },
-   "best": 1230
+   "best": 1230,
+   "max_dist": 1.15
   },
   {
    "route": "4HK > 2LP > Bushin Senpukyaku",
@@ -52,7 +54,8 @@
      "median": 1653
     }
    },
-   "best": 1682
+   "best": 1682,
+   "max_dist": 0.7
   },
   {
    "route": "5HP > 2HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK",
@@ -74,7 +77,8 @@
      "median": 2988
     }
    },
-   "best": 2988
+   "best": 2988,
+   "max_dist": 1.1
   },
   {
    "route": "5HP > 2HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK",
@@ -96,7 +100,8 @@
      "median": 2988
     }
    },
-   "best": 2988
+   "best": 2988,
+   "max_dist": 0.7
   },
   {
    "route": "5HP > 5LP > 5MP > ATK_GOKUSA_Guy_5MP_5HP_TC > ATK_GOKUSA_Guy_NGA",
@@ -118,7 +123,8 @@
      "median": 2217
     }
    },
-   "best": 2217
+   "best": 2217,
+   "max_dist": 1.12
   },
   {
    "route": "5HP > Sprint > jump > Sprint > jump kick",
@@ -135,7 +141,8 @@
      "median": 1710
     }
    },
-   "best": 1710
+   "best": 1710,
+   "max_dist": 1.47
   },
   {
    "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
@@ -152,7 +159,8 @@
      "median": 2348
     }
    },
-   "best": 2613
+   "best": 2613,
+   "max_dist": 1.71
   },
   {
    "route": "Sprint > HK (OD)",
@@ -169,7 +177,8 @@
      "median": 1296
     }
    },
-   "best": 1296
+   "best": 1296,
+   "max_dist": 0.7
   },
   {
    "route": "Sprint > HK (OD)",
@@ -186,7 +195,8 @@
      "median": 1080
     }
    },
-   "best": 1296
+   "best": 1296,
+   "max_dist": 0.7
   },
   {
    "route": "Sprint > HK",
@@ -203,7 +213,8 @@
      "median": 949
     }
    },
-   "best": 1080
+   "best": 1080,
+   "max_dist": 1.43
   },
   {
    "route": "Sprint > HK",
@@ -220,7 +231,8 @@
      "median": 900
     }
    },
-   "best": 900
+   "best": 900,
+   "max_dist": 0.7
   },
   {
    "route": "Sprint > jump > Sprint > jump kick",
@@ -237,7 +249,8 @@
      "median": 1170
     }
    },
-   "best": 1297
+   "best": 1297,
+   "max_dist": 0.7
   },
   {
    "route": "Sprint > jump",
@@ -254,7 +267,8 @@
      "median": 313
     }
    },
-   "best": 324
+   "best": 324,
+   "max_dist": 0.7
   }
  ],
  "hand": []

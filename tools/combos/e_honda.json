@@ -1,7 +1,7 @@
 {
  "character": "E Honda",
  "built_from": "sf6.db combo_routes (243 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > 2LP > Sumo Headbutt (M)",
@@ -18,7 +18,8 @@
      "median": 2380
     }
    },
-   "best": 2380
+   "best": 2380,
+   "max_dist": 1.05
   },
   {
    "route": "2LP > Sumo Headbutt (M)",
@@ -45,7 +46,8 @@
      "median": 1240
     }
    },
-   "best": 1580
+   "best": 1580,
+   "max_dist": 1.63
   },
   {
    "route": "2LP > Sumo Headbutt (M)",
@@ -67,7 +69,8 @@
      "median": 1370
     }
    },
-   "best": 1520
+   "best": 1520,
+   "max_dist": 1.19
   },
   {
    "route": "5MP > 2LP",
@@ -84,7 +87,8 @@
      "median": 1000
     }
    },
-   "best": 1000
+   "best": 1000,
+   "max_dist": 1.04
   },
   {
    "route": "Teppo Triple Slap 1 > Teppo Triple Slap 2",
@@ -101,7 +105,8 @@
      "median": 1200
     }
    },
-   "best": 1400
+   "best": 1400,
+   "max_dist": 1.71
   }
  ],
  "hand": []

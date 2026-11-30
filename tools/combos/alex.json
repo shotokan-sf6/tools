@@ -1,7 +1,7 @@
 {
  "character": "Alex",
  "built_from": "sf6.db combo_routes (294 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 5LK > Air Knee Smash (H) > Air Knee Smash",
@@ -23,7 +23,8 @@
      "median": 1530
     }
    },
-   "best": 1530
+   "best": 1530,
+   "max_dist": 1.51
   },
   {
    "route": "2LK > 2LK_HK",
@@ -40,7 +41,8 @@
      "median": 1040
     }
    },
-   "best": 1040
+   "best": 1040,
+   "max_dist": 1.61
   },
   {
    "route": "2LP > Flash Axe (L)",
@@ -67,7 +69,8 @@
      "median": 1290
     }
    },
-   "best": 1328
+   "best": 1328,
+   "max_dist": 1.59
   },
   {
    "route": "5LK > Flash Axe (L)",
@@ -89,7 +92,8 @@
      "median": 1000
     }
    },
-   "best": 1000
+   "best": 1000,
+   "max_dist": 1.57
   },
   {
    "route": "5LP > 5MP > Flash Axe (M)",
@@ -111,7 +115,8 @@
      "median": 1540
     }
    },
-   "best": 1540
+   "best": 1540,
+   "max_dist": 1.29
   },
   {
    "route": "5LP > Flash Axe (L)",
@@ -128,7 +133,8 @@
      "median": 852
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 1.44
   },
   {
    "route": "5LP > 2LP",
@@ -150,7 +156,8 @@
      "median": 600
     }
    },
-   "best": 600
+   "best": 600,
+   "max_dist": 1.31
   },
   {
    "route": "5[HP] (hold) > Flash Chop (OD) > 4MK_HAIMEN_NGA",
@@ -167,7 +174,8 @@
      "median": 3340
     }
    },
-   "best": 3388
+   "best": 3388,
+   "max_dist": 1.66
   },
   {
    "route": "5[HP] (hold) > Flash Chop (OD)",
@@ -184,7 +192,8 @@
      "median": 1980
     }
    },
-   "best": 2080
+   "best": 2080,
+   "max_dist": 1.35
   },
   {
    "route": "Prowler > Air Stampede",
@@ -201,7 +210,8 @@
      "median": 1320
     }
    },
-   "best": 1464
+   "best": 1464,
+   "max_dist": 1.01
   },
   {
    "route": "Prowler > Air Stampede",
@@ -218,7 +228,8 @@
      "median": 1090
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 0.72
   },
   {
    "route": "Prowler > Heavy Lariat (hold) > Air Knee Smash (H) > Air Knee Smash",
@@ -235,7 +246,8 @@
      "median": 2640
     }
    },
-   "best": 2640
+   "best": 2640,
+   "max_dist": 1.65
   },
   {
    "route": "Prowler > Heavy Lariat (hold)",
@@ -252,7 +264,8 @@
      "median": 1200
     }
    },
-   "best": 1200
+   "best": 1200,
+   "max_dist": 1.19
   },
   {
    "route": "Prowler > Palm Jab",
@@ -269,7 +282,8 @@
      "median": 360
     }
    },
-   "best": 360
+   "best": 360,
+   "max_dist": 1.89
   },
   {
    "route": "Prowler > Shoulder Launcher",
@@ -286,7 +300,8 @@
      "median": 2680
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 0.98
   },
   {
    "route": "Prowler > Slashing Elbow > Air Knee Smash",
@@ -303,7 +318,8 @@
      "median": 2320
     }
    },
-   "best": 2592
+   "best": 2592,
+   "max_dist": 1.07
   },
   {
    "route": "Prowler > Slashing Elbow > DR > 5LP > Air Knee Smash (H) > Air Knee Smash",
@@ -320,7 +336,8 @@
      "median": 2289
     }
    },
-   "best": 2289
+   "best": 2289,
+   "max_dist": 0.75
   },
   {
    "route": "Prowler > Slashing Elbow > DR > 5LP > Flash Axe (M)",
@@ -337,7 +354,8 @@
      "median": 1994
     }
    },
-   "best": 1994
+   "best": 1994,
+   "max_dist": 0.75
   },
   {
    "route": "Prowler > Slashing Elbow",
@@ -354,7 +372,8 @@
      "median": 1000
     }
    },
-   "best": 1200
+   "best": 1200,
+   "max_dist": 1.36
   },
   {
    "route": "j.LK > 5LP > Air Knee Smash (H) > Air Knee Smash",
@@ -371,7 +390,8 @@
      "median": 1892
     }
    },
-   "best": 2010
+   "best": 2010,
+   "max_dist": 0.86
   },
   {
    "route": "j.LK > 5LP > 2LP > Flash Axe (L)",
@@ -388,7 +408,8 @@
      "median": 1460
     }
    },
-   "best": 1460
+   "best": 1460,
+   "max_dist": 0.57
   }
  ],
  "hand": []

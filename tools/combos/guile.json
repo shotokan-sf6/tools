@@ -1,7 +1,7 @@
 {
  "character": "Guile",
  "built_from": "sf6.db combo_routes (510 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LP > 2MP > Flash Kick",
@@ -23,7 +23,8 @@
      "median": 1820
     }
    },
-   "best": 1820
+   "best": 1820,
+   "max_dist": 1.37
   },
   {
    "route": "2LP > 2MP > Flash Kick",
@@ -40,7 +41,8 @@
      "median": 1715
     }
    },
-   "best": 1820
+   "best": 1820,
+   "max_dist": 1.12
   },
   {
    "route": "2LP > 2MP > 2MP_TC > Flash Kick",
@@ -57,7 +59,8 @@
      "median": 1780
     }
    },
-   "best": 1780
+   "best": 1780,
+   "max_dist": 0.77
   },
   {
    "route": "2LP > Sonic Boom",
@@ -74,7 +77,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.14
   },
   {
    "route": "2MK > 6MP > Flash Kick",
@@ -91,7 +95,8 @@
      "median": 2208
     }
    },
-   "best": 2208
+   "best": 2208,
+   "max_dist": 1.09
   },
   {
    "route": "2MK > 2MP > Flash Kick",
@@ -108,7 +113,8 @@
      "median": 1990
     }
    },
-   "best": 2060
+   "best": 2060,
+   "max_dist": 1.08
   },
   {
    "route": "2MK > 2LP > Flash Kick",
@@ -130,7 +136,8 @@
      "median": 1785
     }
    },
-   "best": 1820
+   "best": 1820,
+   "max_dist": 0.79
   },
   {
    "route": "2MK > Flash Kick",
@@ -152,7 +159,8 @@
      "median": 1720
     }
    },
-   "best": 1720
+   "best": 1720,
+   "max_dist": 1.52
   },
   {
    "route": "2MK > 6MP",
@@ -179,7 +187,8 @@
      "median": 1368
     }
    },
-   "best": 1368
+   "best": 1368,
+   "max_dist": 0.94
   },
   {
    "route": "2MP > Flash Kick",
@@ -196,7 +205,8 @@
      "median": 2360
     }
    },
-   "best": 2440
+   "best": 2440,
+   "max_dist": 1.87
   },
   {
    "route": "2MP > 2MP_TC > Flash Kick",
@@ -218,7 +228,8 @@
      "median": 1990
     }
    },
-   "best": 2060
+   "best": 2060,
+   "max_dist": 1.42
   },
   {
    "route": "2MP > 2MP_TC > Flash Kick",
@@ -245,7 +256,8 @@
      "median": 1780
     }
    },
-   "best": 1990
+   "best": 1990,
+   "max_dist": 1.42
   },
   {
    "route": "2MP > Sonic Boom",
@@ -262,7 +274,8 @@
      "median": 1320
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.67
   },
   {
    "route": "2MP > Sonic Boom",
@@ -279,7 +292,8 @@
      "median": 1295
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.52
   },
   {
    "route": "4LK > 2LP > Flash Kick",
@@ -296,7 +310,8 @@
      "median": 2085
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 0.66
   },
   {
    "route": "5HK > SA1 Sonic Hurricane",
@@ -318,7 +333,8 @@
      "median": 2560
     }
    },
-   "best": 2560
+   "best": 2560,
+   "max_dist": 1.67
   },
   {
    "route": "5HP > 4HK > Flash Kick",
@@ -340,7 +356,8 @@
      "median": 2720
     }
    },
-   "best": 2720
+   "best": 2720,
+   "max_dist": 0.7
   },
   {
    "route": "6MP > 2MP > Flash Kick",
@@ -357,7 +374,8 @@
      "median": 2440
     }
    },
-   "best": 2520
+   "best": 2520,
+   "max_dist": 1.01
   },
   {
    "route": "j.HK > 2MK",
@@ -379,7 +397,8 @@
      "median": 1460
     }
    },
-   "best": 1460
+   "best": 1460,
+   "max_dist": 1.51
   },
   {
    "route": "j.LK > 2LP > 5LK > DRC > 2LP > 5MP > 5MP_TC > Flash Kick",
@@ -396,7 +415,8 @@
      "median": 2090
     }
    },
-   "best": 2111
+   "best": 2111,
+   "max_dist": 0.6
   },
   {
    "route": "j.LK > 2LP > Flash Kick",
@@ -413,7 +433,8 @@
      "median": 1810
     }
    },
-   "best": 1880
+   "best": 1880,
+   "max_dist": 0.48
   },
   {
    "route": "j.LK > 2LK > 2LP > Flash Kick",
@@ -435,7 +456,8 @@
      "median": 1710
     }
    },
-   "best": 1710
+   "best": 1710,
+   "max_dist": 0.14
   }
  ],
  "hand": []

@@ -1,7 +1,7 @@
 {
  "character": "Ryu",
  "built_from": "sf6.db combo_routes (3509 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP_H > Hashogeki (OD)",
@@ -18,7 +18,8 @@
      "median": 2060
     }
    },
-   "best": 2060
+   "best": 2060,
+   "max_dist": 1.04
   },
   {
    "route": "2HP_H > Tatsumaki",
@@ -35,7 +36,8 @@
      "median": 975
     }
    },
-   "best": 1270
+   "best": 1270,
+   "max_dist": 0.7
   },
   {
    "route": "2LK > 5LP > Shoryuken",
@@ -57,7 +59,8 @@
      "median": 1460
     }
    },
-   "best": 1460
+   "best": 1460,
+   "max_dist": 0.99
   },
   {
    "route": "2LK > 5LP > Shoryuken",
@@ -74,7 +77,8 @@
      "median": 1420
     }
    },
-   "best": 1420
+   "best": 1420,
+   "max_dist": 1.03
   },
   {
    "route": "2LK > 2LP > Tatsumaki",
@@ -96,7 +100,8 @@
      "median": 1110
     }
    },
-   "best": 1150
+   "best": 1150,
+   "max_dist": 1.01
   },
   {
    "route": "2LK > 5LP > Tatsumaki",
@@ -118,7 +123,8 @@
      "median": 1110
     }
    },
-   "best": 1110
+   "best": 1110,
+   "max_dist": 1.16
   },
   {
    "route": "2LP > 5LP > Shoryuken > SA3 Shin Shoryuken",
@@ -135,7 +141,8 @@
      "median": 3650
     }
    },
-   "best": 3650
+   "best": 3650,
+   "max_dist": 0.7
   },
   {
    "route": "2LP > 2MP > Tatsumaki",
@@ -162,7 +169,8 @@
      "median": 1470
     }
    },
-   "best": 1680
+   "best": 1680,
+   "max_dist": 1.08
   },
   {
    "route": "2LP > Shoryuken",
@@ -179,7 +187,8 @@
      "median": 1650
     }
    },
-   "best": 1650
+   "best": 1650,
+   "max_dist": 0.75
   },
   {
    "route": "2LP > Tatsumaki",
@@ -206,7 +215,8 @@
      "median": 1290
     }
    },
-   "best": 1590
+   "best": 1590,
+   "max_dist": 1.14
   },
   {
    "route": "2LP > 5MP > 5LK > 5HK_2",
@@ -223,7 +233,8 @@
      "median": 1590
     }
    },
-   "best": 1590
+   "best": 1590,
+   "max_dist": 0.81
   },
   {
    "route": "2LP > 2LK > 5LP > Shoryuken",
@@ -245,7 +256,8 @@
      "median": 1570
     }
    },
-   "best": 1570
+   "best": 1570,
+   "max_dist": 0.7
   },
   {
    "route": "2LP > 2LK > 5LP > Shoryuken",
@@ -262,7 +274,8 @@
      "median": 1570
     }
    },
-   "best": 1570
+   "best": 1570,
+   "max_dist": 0.7
   },
   {
    "route": "2LP > 2MP > Tatsumaki",
@@ -289,7 +302,8 @@
      "median": 1540
     }
    },
-   "best": 1540
+   "best": 1540,
+   "max_dist": 1.31
   },
   {
    "route": "2LP > High Blade Kick",
@@ -311,7 +325,8 @@
      "median": 1410
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 0.96
   },
   {
    "route": "2LP > 5LK > High Blade Kick",
@@ -328,7 +343,8 @@
      "median": 1370
     }
    },
-   "best": 1370
+   "best": 1370,
+   "max_dist": 1.3
   },
   {
    "route": "2LP > 5LP > Tatsumaki",
@@ -350,7 +366,8 @@
      "median": 1230
     }
    },
-   "best": 1290
+   "best": 1290,
+   "max_dist": 1.07
   },
   {
    "route": "2LP > 2LK > 5LP > Tatsumaki",
@@ -367,7 +384,8 @@
      "median": 1270
     }
    },
-   "best": 1270
+   "best": 1270,
+   "max_dist": 0.7
   },
   {
    "route": "2LP > 5LK > Tatsumaki",
@@ -389,7 +407,8 @@
      "median": 1230
     }
    },
-   "best": 1230
+   "best": 1230,
+   "max_dist": 1.14
   },
   {
    "route": "2LP > Hashogeki",
@@ -411,7 +430,8 @@
      "median": 920
     }
    },
-   "best": 920
+   "best": 920,
+   "max_dist": 1.54
   },
   {
    "route": "2LP > Hashogeki",
@@ -433,7 +453,8 @@
      "median": 920
     }
    },
-   "best": 920
+   "best": 920,
+   "max_dist": 1.32
   },
   {
    "route": "2LP > 2MP",
@@ -450,7 +471,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.14
   },
   {
    "route": "2LP > 2MP",
@@ -472,7 +494,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 1.22
   },
   {
    "route": "2LP > 5LP",
@@ -494,7 +517,8 @@
      "median": 600
     }
    },
-   "best": 810
+   "best": 810,
+   "max_dist": 0.97
   },
   {
    "route": "2LP > 5LP > 2LK",
@@ -511,7 +535,8 @@
      "median": 740
     }
    },
-   "best": 740
+   "best": 740,
+   "max_dist": 0.73
   },
   {
    "route": "2MK > Hashogeki > SA3 Shin Shoryuken",
@@ -533,7 +558,8 @@
      "median": 3860
     }
    },
-   "best": 3940
+   "best": 3940,
+   "max_dist": 1.42
   },
   {
    "route": "2MK > DRC > 5HP > 4HP_H > Shoryuken",
@@ -555,7 +581,8 @@
      "median": 2330
     }
    },
-   "best": 2330
+   "best": 2330,
+   "max_dist": 1.27
   },
   {
    "route": "2MK > DRC > 5HP > 4HP_H > Tatsumaki",
@@ -577,7 +604,8 @@
      "median": 2075
     }
    },
-   "best": 2207
+   "best": 2207,
+   "max_dist": 1.46
   },
   {
    "route": "2MK > DRC > 5HK > 5HP > 5HK",
@@ -599,7 +627,8 @@
      "median": 2194
     }
    },
-   "best": 2194
+   "best": 2194,
+   "max_dist": 1.47
   },
   {
    "route": "2MK > DRC > 5MP > 4HP_H > High Blade Kick",
@@ -626,7 +655,8 @@
      "median": 2143
     }
    },
-   "best": 2143
+   "best": 2143,
+   "max_dist": 1.38
   },
   {
    "route": "2MK > DRC (burnout) > 5MP > 4HP_H > High Blade Kick",
@@ -648,7 +678,8 @@
      "median": 2143
     }
    },
-   "best": 2143
+   "best": 2143,
+   "max_dist": 1.09
   },
   {
    "route": "2MK > DRC > 2HP_H > Hashogeki > Tatsumaki",
@@ -670,7 +701,8 @@
      "median": 2126
     }
    },
-   "best": 2126
+   "best": 2126,
+   "max_dist": 1.37
   },
   {
    "route": "2MK > DRC > 2HP_H > Hashogeki > Tatsumaki",
@@ -692,7 +724,8 @@
      "median": 2126
     }
    },
-   "best": 2126
+   "best": 2126,
+   "max_dist": 1.38
   },
   {
    "route": "2MK > DRC > 5MP > 2HP_H > Tatsumaki",
@@ -714,7 +747,8 @@
      "median": 2015
     }
    },
-   "best": 2092
+   "best": 2092,
+   "max_dist": 1.38
   },
   {
    "route": "2MK > DRC > 2MP > 5MP > Shoryuken",
@@ -736,7 +770,8 @@
      "median": 2076
     }
    },
-   "best": 2076
+   "best": 2076,
+   "max_dist": 1.36
   },
   {
    "route": "2MK > DRC > 5MP > 2HP_H > High Blade Kick",
@@ -758,7 +793,8 @@
      "median": 2041
     }
    },
-   "best": 2041
+   "best": 2041,
+   "max_dist": 0.7
   },
   {
    "route": "2MK > DRC > 5MP > 2MP > Tatsumaki",
@@ -775,7 +811,8 @@
      "median": 1923
     }
    },
-   "best": 1974
+   "best": 1974,
+   "max_dist": 1.39
   },
   {
    "route": "2MK > DRC > 5MP > Tatsumaki",
@@ -792,7 +829,8 @@
      "median": 1974
     }
    },
-   "best": 1974
+   "best": 1974,
+   "max_dist": 1.55
   },
   {
    "route": "2MK > High Blade Kick",
@@ -819,7 +857,8 @@
      "median": 1560
     }
    },
-   "best": 1930
+   "best": 1930,
+   "max_dist": 1.46
   },
   {
    "route": "2MK > DRC > 2MP > 5MP > Tatsumaki",
@@ -841,7 +880,8 @@
      "median": 1821
     }
    },
-   "best": 1821
+   "best": 1821,
+   "max_dist": 1.5
   },
   {
    "route": "2MK > High Blade Kick",
@@ -868,7 +908,8 @@
      "median": 1560
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.74
   },
   {
    "route": "2MK > DRC > 5MP > 2HP_H",
@@ -890,7 +931,8 @@
      "median": 1480
     }
    },
-   "best": 1480
+   "best": 1480,
+   "max_dist": 1.21
   },
   {
    "route": "2MK > Tatsumaki",
@@ -907,7 +949,8 @@
      "median": 1320
     }
    },
-   "best": 1400
+   "best": 1400,
+   "max_dist": 1.13
   },
   {
    "route": "2MK > Tatsumaki",
@@ -934,7 +977,8 @@
      "median": 1320
     }
    },
-   "best": 1400
+   "best": 1400,
+   "max_dist": 1.45
   },
   {
    "route": "2MK > Hadoken",
@@ -961,7 +1005,8 @@
      "median": 1160
     }
    },
-   "best": 1266
+   "best": 1266,
+   "max_dist": 1.58
   },
   {
    "route": "2MK > Hashogeki",
@@ -983,7 +1028,8 @@
      "median": 1240
     }
    },
-   "best": 1240
+   "best": 1240,
+   "max_dist": 1.61
   },
   {
    "route": "2MK > Hadoken",
@@ -1005,7 +1051,8 @@
      "median": 1160
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 1.33
   },
   {
    "route": "2MK > Hashogeki",
@@ -1027,7 +1074,8 @@
      "median": 1160
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 1.08
   },
   {
    "route": "2MK > DRC > 5MP",
@@ -1044,7 +1092,8 @@
      "median": 908
     }
    },
-   "best": 908
+   "best": 908,
+   "max_dist": 1.41
   },
   {
    "route": "2MP > DRC (burnout) > 5HP > 4HP_H > Shoryuken > SA3 Shin Shoryuken",
@@ -1061,7 +1110,8 @@
      "median": 3950
     }
    },
-   "best": 4720
+   "best": 4720,
+   "max_dist": 1.14
   },
   {
    "route": "2MP > 4HP_H > High Blade Kick > Shoryuken",
@@ -1078,7 +1128,8 @@
      "median": 3365
     }
    },
-   "best": 3400
+   "best": 3400,
+   "max_dist": 0.71
   },
   {
    "route": "2MP > DRC > 5HP > 4HP_H > High Blade Kick > Shoryuken",
@@ -1095,7 +1146,8 @@
      "median": 3152
     }
    },
-   "best": 3152
+   "best": 3152,
+   "max_dist": 1.33
   },
   {
    "route": "2MP > SA1 Shinku Hadoken",
@@ -1117,7 +1169,8 @@
      "median": 1614
     }
    },
-   "best": 2920
+   "best": 2920,
+   "max_dist": 1.61
   },
   {
    "route": "2MP > DRC > 5HP > 4HP_H > High Blade Kick",
@@ -1134,7 +1187,8 @@
      "median": 2711
     }
    },
-   "best": 2711
+   "best": 2711,
+   "max_dist": 1.6
   },
   {
    "route": "2MP > DRC > 5HP > 4HP_H > Tatsumaki",
@@ -1156,7 +1210,8 @@
      "median": 2504
     }
    },
-   "best": 2534
+   "best": 2534,
+   "max_dist": 1.5
   },
   {
    "route": "2MP > Shoryuken (OD)",
@@ -1173,7 +1228,8 @@
      "median": 2320
     }
    },
-   "best": 2320
+   "best": 2320,
+   "max_dist": 0.7
   },
   {
    "route": "2MP > Tatsumaki",
@@ -1195,7 +1251,8 @@
      "median": 2040
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 1.42
   },
   {
    "route": "2MP > High Blade Kick",
@@ -1217,7 +1274,8 @@
      "median": 1920
     }
    },
-   "best": 1920
+   "best": 1920,
+   "max_dist": 1.91
   },
   {
    "route": "2MP > Hashogeki",
@@ -1234,7 +1292,8 @@
      "median": 1520
     }
    },
-   "best": 1520
+   "best": 1520,
+   "max_dist": 1.31
   },
   {
    "route": "2MP > Hashogeki",
@@ -1256,7 +1315,8 @@
      "median": 1520
     }
    },
-   "best": 1520
+   "best": 1520,
+   "max_dist": 1.39
   },
   {
    "route": "2MP > Drive Impact",
@@ -1273,7 +1333,8 @@
      "median": 1520
     }
    },
-   "best": 1520
+   "best": 1520,
+   "max_dist": 1.43
   },
   {
    "route": "3HK > Air Tatsumaki (OD) > SA1 Shinku Hadoken",
@@ -1290,7 +1351,8 @@
      "median": 3760
     }
    },
-   "best": 3760
+   "best": 3760,
+   "max_dist": 1.49
   },
   {
    "route": "3HK > Air Tatsumaki (OD) > Shoryuken",
@@ -1307,7 +1369,8 @@
      "median": 3370
     }
    },
-   "best": 3370
+   "best": 3370,
+   "max_dist": 1.45
   },
   {
    "route": "3HK > Air Tatsumaki",
@@ -1324,7 +1387,8 @@
      "median": 1860
     }
    },
-   "best": 2300
+   "best": 2300,
+   "max_dist": 1.43
   },
   {
    "route": "3HK > Air Tatsumaki",
@@ -1341,7 +1405,8 @@
      "median": 1860
     }
    },
-   "best": 1860
+   "best": 1860,
+   "max_dist": 1.54
   },
   {
    "route": "4HP_H > Hashogeki",
@@ -1358,7 +1423,8 @@
      "median": 1550
     }
    },
-   "best": 1660
+   "best": 1660,
+   "max_dist": 1.1
   },
   {
    "route": "5HK > 5HP > Tatsumaki",
@@ -1375,7 +1441,8 @@
      "median": 2680
     }
    },
-   "best": 2680
+   "best": 2680,
+   "max_dist": 1.07
   },
   {
    "route": "5HK > 2MK > Tatsumaki",
@@ -1392,7 +1459,8 @@
      "median": 2540
     }
    },
-   "best": 2540
+   "best": 2540,
+   "max_dist": 0.7
   },
   {
    "route": "5HK > 5HP > Drive Impact",
@@ -1409,7 +1477,8 @@
      "median": 2520
     }
    },
-   "best": 2520
+   "best": 2520,
+   "max_dist": 0.83
   },
   {
    "route": "5HK > 2MK",
@@ -1431,7 +1500,8 @@
      "median": 1580
     }
    },
-   "best": 1580
+   "best": 1580,
+   "max_dist": 0.72
   },
   {
    "route": "5HP > DRC (burnout) > 5HK > 5HP > Shoryuken > SA3 Shin Shoryuken",
@@ -1453,7 +1523,8 @@
      "median": 4757
     }
    },
-   "best": 5095
+   "best": 5095,
+   "max_dist": 1.35
   },
   {
    "route": "5HP > Hashogeki > DR > 5HP > 5HK > Shoryuken",
@@ -1470,7 +1541,8 @@
      "median": 3608
     }
    },
-   "best": 3608
+   "best": 3608,
+   "max_dist": 1.02
   },
   {
    "route": "5HP > Hashogeki > DR > 4HP_H > High Blade Kick > Shoryuken",
@@ -1487,7 +1559,8 @@
      "median": 3565
     }
    },
-   "best": 3565
+   "best": 3565,
+   "max_dist": 1.34
   },
   {
    "route": "5HP > DRC > 5HK > 5HP > SA1 Shinku Hadoken",
@@ -1504,7 +1577,8 @@
      "median": 3404
     }
    },
-   "best": 3449
+   "best": 3449,
+   "max_dist": 1.11
   },
   {
    "route": "5HP > DRC > 5HK > 5HP > SA1 Shinku Hadoken",
@@ -1526,7 +1600,8 @@
      "median": 3449
     }
    },
-   "best": 3449
+   "best": 3449,
+   "max_dist": 0.7
   },
   {
    "route": "5HP > DRC > 5HK > 5HP > Shoryuken",
@@ -1548,7 +1623,8 @@
      "median": 3095
     }
    },
-   "best": 3095
+   "best": 3095,
+   "max_dist": 1.23
   },
   {
    "route": "5HP > DRC > 5HK > 5HP > Shoryuken",
@@ -1565,7 +1641,8 @@
      "median": 3095
     }
    },
-   "best": 3095
+   "best": 3095,
+   "max_dist": 1.48
   },
   {
    "route": "5HP > DRC > 5HK > 5HP > Tatsumaki",
@@ -1587,7 +1664,8 @@
      "median": 2859
     }
    },
-   "best": 2977
+   "best": 2977,
+   "max_dist": 1.42
   },
   {
    "route": "5HP > SA1 Shinku Hadoken",
@@ -1609,7 +1687,8 @@
      "median": 2206
     }
    },
-   "best": 2960
+   "best": 2960,
+   "max_dist": 0.72
   },
   {
    "route": "5HP > Hashogeki > DR > 5HP > Tatsumaki",
@@ -1626,7 +1705,8 @@
      "median": 2894
     }
    },
-   "best": 2894
+   "best": 2894,
+   "max_dist": 0.87
   },
   {
    "route": "5HP > Hashogeki > DR > 5MP > Tatsumaki",
@@ -1653,7 +1733,8 @@
      "median": 2817
     }
    },
-   "best": 2876
+   "best": 2876,
+   "max_dist": 1.51
   },
   {
    "route": "5HP > Hashogeki > High Blade Kick",
@@ -1675,7 +1756,8 @@
      "median": 2640
     }
    },
-   "best": 2640
+   "best": 2640,
+   "max_dist": 1.78
   },
   {
    "route": "5HP > Hashogeki > Tatsumaki",
@@ -1692,7 +1774,8 @@
      "median": 2560
     }
    },
-   "best": 2560
+   "best": 2560,
+   "max_dist": 1.38
   },
   {
    "route": "5HP > Shoryuken",
@@ -1709,7 +1792,8 @@
      "median": 2360
     }
    },
-   "best": 2360
+   "best": 2360,
+   "max_dist": 1.11
   },
   {
    "route": "5HP > Shoryuken",
@@ -1736,7 +1820,8 @@
      "median": 2360
     }
    },
-   "best": 2360
+   "best": 2360,
+   "max_dist": 0.7
   },
   {
    "route": "5HP > DRC > 5HK > 5HP",
@@ -1753,7 +1838,8 @@
      "median": 2269
     }
    },
-   "best": 2269
+   "best": 2269,
+   "max_dist": 0.93
   },
   {
    "route": "5HP > Tatsumaki",
@@ -1770,7 +1856,8 @@
      "median": 2160
     }
    },
-   "best": 2160
+   "best": 2160,
+   "max_dist": 1.14
   },
   {
    "route": "5HP > Hashogeki (OD)",
@@ -1792,7 +1879,8 @@
      "median": 2082
     }
    },
-   "best": 2104
+   "best": 2104,
+   "max_dist": 1.19
   },
   {
    "route": "5HP > Hashogeki (OD)",
@@ -1809,7 +1897,8 @@
      "median": 2060
     }
    },
-   "best": 2060
+   "best": 2060,
+   "max_dist": 1.21
   },
   {
    "route": "5HP > Hadoken",
@@ -1826,7 +1915,8 @@
      "median": 1810
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 1.39
   },
   {
    "route": "5HP > 5HK",
@@ -1848,7 +1938,8 @@
      "median": 1960
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 1.42
   },
   {
    "route": "5HP > Hashogeki",
@@ -1865,7 +1956,8 @@
      "median": 1600
     }
    },
-   "best": 1760
+   "best": 1760,
+   "max_dist": 1.37
   },
   {
    "route": "5HP > Hashogeki",
@@ -1882,7 +1974,8 @@
      "median": 1760
     }
    },
-   "best": 1760
+   "best": 1760,
+   "max_dist": 0.97
   },
   {
    "route": "5LK > High Blade Kick (OD) > Tatsumaki",
@@ -1904,7 +1997,8 @@
      "median": 1650
     }
    },
-   "best": 1650
+   "best": 1650,
+   "max_dist": 1.83
   },
   {
    "route": "5LK > High Blade Kick",
@@ -1936,7 +2030,8 @@
      "median": 1240
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.87
   },
   {
    "route": "5LK > Tatsumaki",
@@ -1958,7 +2053,8 @@
      "median": 1080
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.66
   },
   {
    "route": "5LK > Tatsumaki",
@@ -1980,7 +2076,8 @@
      "median": 1320
     }
    },
-   "best": 1320
+   "best": 1320,
+   "max_dist": 1.75
   },
   {
    "route": "5LK > High Blade Kick",
@@ -2002,7 +2099,8 @@
      "median": 1240
     }
    },
-   "best": 1240
+   "best": 1240,
+   "max_dist": 1.74
   },
   {
    "route": "5LK > Hadoken (OD)",
@@ -2024,7 +2122,8 @@
      "median": 1160
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 1.88
   },
   {
    "route": "5LK > Hadoken",
@@ -2051,7 +2150,8 @@
      "median": 920
     }
    },
-   "best": 920
+   "best": 920,
+   "max_dist": 1.82
   },
   {
    "route": "5LK > Hadoken",
@@ -2068,7 +2168,8 @@
      "median": 920
     }
    },
-   "best": 920
+   "best": 920,
+   "max_dist": 1.72
   },
   {
    "route": "5LP > 2MP > Tatsumaki",
@@ -2090,7 +2191,8 @@
      "median": 1470
     }
    },
-   "best": 1680
+   "best": 1680,
+   "max_dist": 1.04
   },
   {
    "route": "5LP > 2MK > High Blade Kick",
@@ -2112,7 +2214,8 @@
      "median": 1600
     }
    },
-   "best": 1600
+   "best": 1600,
+   "max_dist": 1.55
   },
   {
    "route": "5LP > 2LP > High Blade Kick",
@@ -2129,7 +2232,8 @@
      "median": 1470
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 0.87
   },
   {
    "route": "5LP > 2MK > Tatsumaki",
@@ -2146,7 +2250,8 @@
      "median": 1390
     }
    },
-   "best": 1390
+   "best": 1390,
+   "max_dist": 1.52
   },
   {
    "route": "5LP > 5LK > High Blade Kick",
@@ -2163,7 +2268,8 @@
      "median": 1370
     }
    },
-   "best": 1370
+   "best": 1370,
+   "max_dist": 1.46
   },
   {
    "route": "5LP > 2LP > Tatsumaki",
@@ -2180,7 +2286,8 @@
      "median": 1290
     }
    },
-   "best": 1350
+   "best": 1350,
+   "max_dist": 0.97
   },
   {
    "route": "5LP > Tatsumaki",
@@ -2212,7 +2319,8 @@
      "median": 1350
     }
    },
-   "best": 1350
+   "best": 1350,
+   "max_dist": 1.21
   },
   {
    "route": "5LP > Tatsumaki",
@@ -2239,7 +2347,8 @@
      "median": 1230
     }
    },
-   "best": 1230
+   "best": 1230,
+   "max_dist": 1.17
   },
   {
    "route": "5LP > Hashogeki",
@@ -2261,7 +2370,8 @@
      "median": 920
     }
    },
-   "best": 1090
+   "best": 1090,
+   "max_dist": 1.46
   },
   {
    "route": "5LP > Hashogeki",
@@ -2283,7 +2393,8 @@
      "median": 920
     }
    },
-   "best": 920
+   "best": 920,
+   "max_dist": 1.4
   },
   {
    "route": "5LP > 2LP",
@@ -2300,7 +2411,8 @@
      "median": 705
     }
    },
-   "best": 810
+   "best": 810,
+   "max_dist": 0.98
   },
   {
    "route": "5MK > 2MP > Tatsumaki",
@@ -2317,7 +2429,8 @@
      "median": 2160
     }
    },
-   "best": 2160
+   "best": 2160,
+   "max_dist": 1.15
   },
   {
    "route": "5MP > High Blade Kick",
@@ -2334,7 +2447,8 @@
      "median": 2240
     }
    },
-   "best": 2280
+   "best": 2280,
+   "max_dist": 1.25
   },
   {
    "route": "5MP > 5LK > 5HK_2",
@@ -2356,7 +2470,8 @@
      "median": 1740
     }
    },
-   "best": 2190
+   "best": 2190,
+   "max_dist": 1.36
   },
   {
    "route": "5MP > 2MK > High Blade Kick",
@@ -2373,7 +2488,8 @@
      "median": 2180
     }
    },
-   "best": 2180
+   "best": 2180,
+   "max_dist": 1.28
   },
   {
    "route": "5MP > 2MP > Tatsumaki",
@@ -2395,7 +2511,8 @@
      "median": 2040
     }
    },
-   "best": 2120
+   "best": 2120,
+   "max_dist": 0.88
   },
   {
    "route": "5MP > 5LK > High Blade Kick",
@@ -2417,7 +2534,8 @@
      "median": 1900
     }
    },
-   "best": 1900
+   "best": 1900,
+   "max_dist": 1.14
   },
   {
    "route": "5MP > 5LK > 5HK_2",
@@ -2439,7 +2557,8 @@
      "median": 1740
     }
    },
-   "best": 1740
+   "best": 1740,
+   "max_dist": 1.35
   },
   {
    "route": "5MP > 5LK",
@@ -2461,7 +2580,8 @@
      "median": 1020
     }
    },
-   "best": 1440
+   "best": 1440,
+   "max_dist": 1.12
   },
   {
    "route": "5MP > 5LP",
@@ -2483,7 +2603,8 @@
      "median": 1260
     }
    },
-   "best": 1260
+   "best": 1260,
+   "max_dist": 0.8
   },
   {
    "route": "5MP > 2MK",
@@ -2500,7 +2621,8 @@
      "median": 1220
     }
    },
-   "best": 1220
+   "best": 1220,
+   "max_dist": 1.35
   },
   {
    "route": "6HP > 4HP_H > High Blade Kick > Shoryuken",
@@ -2517,7 +2639,8 @@
      "median": 3780
     }
    },
-   "best": 3920
+   "best": 3920,
+   "max_dist": 0.84
   },
   {
    "route": "6HP > 4HP_H > Tatsumaki",
@@ -2534,7 +2657,8 @@
      "median": 2480
     }
    },
-   "best": 2480
+   "best": 2480,
+   "max_dist": 0.8
   },
   {
    "route": "6HP > 2MP > Tatsumaki",
@@ -2556,7 +2680,8 @@
      "median": 2360
     }
    },
-   "best": 2360
+   "best": 2360,
+   "max_dist": 1.15
   },
   {
    "route": "6MP > 2MP > Tatsumaki",
@@ -2573,7 +2698,8 @@
      "median": 1960
     }
    },
-   "best": 2000
+   "best": 2000,
+   "max_dist": 0.7
   },
   {
    "route": "6MP > 2LP > Shoryuken",
@@ -2590,7 +2716,8 @@
      "median": 1588
     }
    },
-   "best": 1720
+   "best": 1720,
+   "max_dist": 0.7
   },
   {
    "route": "Drive Impact > 5HP > DRC > 5HK > 5HP > Hashogeki > SA3 Shin Shoryuken",
@@ -2607,7 +2734,8 @@
      "median": 3729
     }
    },
-   "best": 3873
+   "best": 3873,
+   "max_dist": 1.04
   },
   {
    "route": "Drive Impact > Shoryuken",
@@ -2624,7 +2752,8 @@
      "median": 1760
     }
    },
-   "best": 2080
+   "best": 2080,
+   "max_dist": 0.63
   },
   {
    "route": "Drive Impact > 5HP > SA1 Shinku Hadoken",
@@ -2641,7 +2770,8 @@
      "median": 1628
     }
    },
-   "best": 2040
+   "best": 2040,
+   "max_dist": 0.84
   },
   {
    "route": "Drive Impact > 5HK > 2MK > High Blade Kick",
@@ -2658,7 +2788,8 @@
      "median": 1790
     }
    },
-   "best": 1790
+   "best": 1790,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > 5HP > Shoryuken",
@@ -2675,7 +2806,8 @@
      "median": 1620
     }
    },
-   "best": 1620
+   "best": 1620,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > 5HP",
@@ -2692,7 +2824,8 @@
      "median": 1440
     }
    },
-   "best": 1600
+   "best": 1600,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > 5HP > Tatsumaki",
@@ -2709,7 +2842,8 @@
      "median": 1480
     }
    },
-   "best": 1480
+   "best": 1480,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > 5HP > Tatsumaki",
@@ -2726,7 +2860,8 @@
      "median": 1480
     }
    },
-   "best": 1480
+   "best": 1480,
+   "max_dist": 0.74
   },
   {
    "route": "Drive Impact > 2HP_H > Tatsumaki",
@@ -2743,7 +2878,8 @@
      "median": 1270
     }
    },
-   "best": 1270
+   "best": 1270,
+   "max_dist": 0.7
   },
   {
    "route": "Hadoken (OD) > SA1 Shinku Hadoken",
@@ -2765,7 +2901,8 @@
      "median": 2600
     }
    },
-   "best": 3040
+   "best": 3040,
+   "max_dist": 2.5
   },
   {
    "route": "Hadoken (OD) > Shoryuken",
@@ -2782,7 +2919,8 @@
      "median": 2120
     }
    },
-   "best": 2320
+   "best": 2320,
+   "max_dist": 1.41
   },
   {
    "route": "Hadoken (OD) > Denjin Charge",
@@ -2804,7 +2942,8 @@
      "median": 1100
     }
    },
-   "best": 1200
+   "best": 1200,
+   "max_dist": 3.98
   },
   {
    "route": "Hadoken (OD) > 5LP",
@@ -2821,7 +2960,8 @@
      "median": 1200
     }
    },
-   "best": 1200
+   "best": 1200,
+   "max_dist": 3.92
   },
   {
    "route": "Hashogeki > SA3 Shin Shoryuken",
@@ -2838,7 +2978,8 @@
      "median": 3130
     }
    },
-   "best": 4400
+   "best": 4400,
+   "max_dist": 1.04
   },
   {
    "route": "Hashogeki > DR > 2MP > Tatsumaki",
@@ -2855,7 +2996,8 @@
      "median": 2030
     }
    },
-   "best": 2342
+   "best": 2342,
+   "max_dist": 1.04
   },
   {
    "route": "Hashogeki > DR > 2MK > Tatsumaki",
@@ -2872,7 +3014,8 @@
      "median": 1945
     }
    },
-   "best": 1945
+   "best": 1945,
+   "max_dist": 1.58
   },
   {
    "route": "High Blade Kick > Shoryuken",
@@ -2889,7 +3032,8 @@
      "median": 2660
     }
    },
-   "best": 2660
+   "best": 2660,
+   "max_dist": 0.95
   },
   {
    "route": "j.HK > 5HP > SA1 Shinku Hadoken",
@@ -2911,7 +3055,8 @@
      "median": 3360
     }
    },
-   "best": 3738
+   "best": 3738,
+   "max_dist": 1.67
   },
   {
    "route": "j.HK > 5HP > SA1 Shinku Hadoken",
@@ -2938,7 +3083,8 @@
      "median": 2017
     }
    },
-   "best": 3680
+   "best": 3680,
+   "max_dist": 1.52
   },
   {
    "route": "j.HK > 5HP > Shoryuken",
@@ -2960,7 +3106,8 @@
      "median": 2880
     }
    },
-   "best": 3306
+   "best": 3306,
+   "max_dist": 1.21
   },
   {
    "route": "j.HK > 5HP > Shoryuken > SA3 Shin Shoryuken",
@@ -2982,7 +3129,8 @@
      "median": 3060
     }
    },
-   "best": 3060
+   "best": 3060,
+   "max_dist": 0.59
   },
   {
    "route": "j.HK > 5HP > Shoryuken",
@@ -3009,7 +3157,8 @@
      "median": 2880
     }
    },
-   "best": 2880
+   "best": 2880,
+   "max_dist": 1.69
   },
   {
    "route": "j.HK > 5HP",
@@ -3026,7 +3175,8 @@
      "median": 1760
     }
    },
-   "best": 1760
+   "best": 1760,
+   "max_dist": 1.78
   },
   {
    "route": "j.HK > 5MP",
@@ -3043,7 +3193,8 @@
      "median": 1560
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 0.9
   },
   {
    "route": "j.HK > 2MK",
@@ -3065,7 +3216,8 @@
      "median": 1460
     }
    },
-   "best": 1460
+   "best": 1460,
+   "max_dist": 1.44
   },
   {
    "route": "j.HK > 5LP",
@@ -3082,7 +3234,8 @@
      "median": 1260
     }
    },
-   "best": 1260
+   "best": 1260,
+   "max_dist": 1.15
   },
   {
    "route": "j.HP > 5HK > 2MK > High Blade Kick (OD) > Tatsumaki",
@@ -3104,7 +3257,8 @@
      "median": 3370
     }
    },
-   "best": 3370
+   "best": 3370,
+   "max_dist": 1.2
   },
   {
    "route": "j.HP > 5HP > Shoryuken",
@@ -3121,7 +3275,8 @@
      "median": 2880
     }
    },
-   "best": 2880
+   "best": 2880,
+   "max_dist": 1.22
   },
   {
    "route": "j.HP > 5HP > Shoryuken",
@@ -3138,7 +3293,8 @@
      "median": 2341
     }
    },
-   "best": 2880
+   "best": 2880,
+   "max_dist": 1.02
   },
   {
    "route": "j.HP > 5MP > 2MP > Tatsumaki",
@@ -3155,7 +3311,8 @@
      "median": 2670
     }
    },
-   "best": 2670
+   "best": 2670,
+   "max_dist": 0.63
   },
   {
    "route": "j.HP > 2HP_H > Tatsumaki",
@@ -3172,7 +3329,8 @@
      "median": 2560
     }
    },
-   "best": 2560
+   "best": 2560,
+   "max_dist": 0.97
   },
   {
    "route": "j.HP > 2MP > Tatsumaki",
@@ -3189,7 +3347,8 @@
      "median": 2280
     }
    },
-   "best": 2280
+   "best": 2280,
+   "max_dist": 1.11
   },
   {
    "route": "j.HP > 2HP_H",
@@ -3211,7 +3370,8 @@
      "median": 1568
     }
    },
-   "best": 1568
+   "best": 1568,
+   "max_dist": 0.76
   },
   {
    "route": "j.HP > 2MP",
@@ -3233,7 +3393,8 @@
      "median": 1560
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.0
   },
   {
    "route": "j.LK > 2LK > 2LP > 5LP > Shoryuken",
@@ -3250,7 +3411,8 @@
      "median": 1850
     }
    },
-   "best": 1850
+   "best": 1850,
+   "max_dist": 0.72
   },
   {
    "route": "j.LK > 2LK > 2LP > 5LP > Tatsumaki",
@@ -3267,7 +3429,8 @@
      "median": 1550
     }
    },
-   "best": 1550
+   "best": 1550,
+   "max_dist": 0.6
   },
   {
    "route": "j.LK > 5LP",
@@ -3289,7 +3452,8 @@
      "median": 660
     }
    },
-   "best": 660
+   "best": 660,
+   "max_dist": 0.34
   },
   {
    "route": "j.MK > 5MP > 2MP > High Blade Kick (OD) > 3HK > Air Tatsumaki",
@@ -3316,7 +3480,8 @@
      "median": 3085
     }
    },
-   "best": 3085
+   "best": 3085,
+   "max_dist": 0.87
   },
   {
    "route": "j.MK > 5MP > 4HP_H > Tatsumaki",
@@ -3333,7 +3498,8 @@
      "median": 2545
     }
    },
-   "best": 2620
+   "best": 2620,
+   "max_dist": 0.65
   },
   {
    "route": "j.MK > 5MP > 2MP > High Blade Kick",
@@ -3355,7 +3521,8 @@
      "median": 2450
     }
    },
-   "best": 2450
+   "best": 2450,
+   "max_dist": 0.43
   },
   {
    "route": "j.MK > 5MP > 2MP > High Blade Kick",
@@ -3377,7 +3544,8 @@
      "median": 2090
     }
    },
-   "best": 2450
+   "best": 2450,
+   "max_dist": 0.55
   },
   {
    "route": "j.MK > 5LP > Tatsumaki",
@@ -3399,7 +3567,8 @@
      "median": 1770
     }
    },
-   "best": 1770
+   "best": 1770,
+   "max_dist": 0.76
   },
   {
    "route": "j.MK > 5LP > Tatsumaki",
@@ -3421,7 +3590,8 @@
      "median": 1770
     }
    },
-   "best": 1770
+   "best": 1770,
+   "max_dist": 0.79
   },
   {
    "route": "j.MK > 5MP",
@@ -3438,7 +3608,8 @@
      "median": 1108
     }
    },
-   "best": 1200
+   "best": 1200,
+   "max_dist": 0.34
   },
   {
    "route": "j.MK > 5LP",
@@ -3460,7 +3631,8 @@
      "median": 1140
     }
    },
-   "best": 1140
+   "best": 1140,
+   "max_dist": 0.81
   },
   {
    "route": "j.MK > 5LP",
@@ -3477,7 +3649,8 @@
      "median": 1140
     }
    },
-   "best": 1140
+   "best": 1140,
+   "max_dist": 0.75
   }
  ],
  "hand": []

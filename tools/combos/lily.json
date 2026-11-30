@@ -1,7 +1,7 @@
 {
  "character": "Lily",
  "built_from": "sf6.db combo_routes (153 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Condor Wind",
@@ -23,7 +23,8 @@
      "median": 1800
     }
    },
-   "best": 2100
+   "best": 2100,
+   "max_dist": 1.35
   },
   {
    "route": "2HP > DRC > 4HP > Condor Wind",
@@ -45,7 +46,8 @@
      "median": 2062
     }
    },
-   "best": 2062
+   "best": 2062,
+   "max_dist": 2.0
   },
   {
    "route": "2LK > 2LP",
@@ -62,7 +64,8 @@
      "median": 407
     }
    },
-   "best": 440
+   "best": 440,
+   "max_dist": 1.49
   },
   {
    "route": "2LP > Condor Spire (wind)",
@@ -79,7 +82,8 @@
      "median": 1180
     }
    },
-   "best": 1180
+   "best": 1180,
+   "max_dist": 1.6
   },
   {
    "route": "4HP > DRC > 4HP > Condor Wind",
@@ -96,7 +100,8 @@
      "median": 2598
     }
    },
-   "best": 2598
+   "best": 2598,
+   "max_dist": 1.91
   },
   {
    "route": "4HP > Condor Wind",
@@ -118,7 +123,8 @@
      "median": 2100
     }
    },
-   "best": 2100
+   "best": 2100,
+   "max_dist": 2.08
   },
   {
    "route": "5LK > 5LP",
@@ -135,7 +141,8 @@
      "median": 640
     }
    },
-   "best": 885
+   "best": 885,
+   "max_dist": 1.12
   },
   {
    "route": "6MP > Condor Wind",
@@ -152,7 +159,8 @@
      "median": 1810
     }
    },
-   "best": 2000
+   "best": 2000,
+   "max_dist": 1.26
   }
  ],
  "hand": []

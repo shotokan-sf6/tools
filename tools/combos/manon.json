@@ -1,7 +1,7 @@
 {
  "character": "Manon",
  "built_from": "sf6.db combo_routes (377 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > 2HP_TC",
@@ -23,7 +23,8 @@
      "median": 1220
     }
    },
-   "best": 1220
+   "best": 1220,
+   "max_dist": 0.99
   },
   {
    "route": "2LP > Rond-point",
@@ -45,7 +46,8 @@
      "median": 1160
     }
    },
-   "best": 1160
+   "best": 1160,
+   "max_dist": 0.84
   },
   {
    "route": "2MK > 5MP",
@@ -67,7 +69,8 @@
      "median": 1200
     }
    },
-   "best": 1200
+   "best": 1200,
+   "max_dist": 0.73
   },
   {
    "route": "2MP > Rond-point",
@@ -84,7 +87,8 @@
      "median": 1740
     }
    },
-   "best": 1960
+   "best": 1960,
+   "max_dist": 1.74
   },
   {
    "route": "4HP > Renversé (hit grab)",
@@ -106,7 +110,8 @@
      "median": 2310
     }
    },
-   "best": 2500
+   "best": 2500,
+   "max_dist": 0.7
   },
   {
    "route": "4HP > Renversé > Grand Fouetté > Rond-point (OD) > Renversé (hit grab)",
@@ -123,7 +128,8 @@
      "median": 2378
     }
    },
-   "best": 2456
+   "best": 2456,
+   "max_dist": 0.8
   },
   {
    "route": "4HP > Renversé (hit grab)",
@@ -145,7 +151,8 @@
      "median": 2310
     }
    },
-   "best": 2310
+   "best": 2310,
+   "max_dist": 1.07
   },
   {
    "route": "5HP > 5HP_TC",
@@ -162,7 +169,8 @@
      "median": 1560
     }
    },
-   "best": 1560
+   "best": 1560,
+   "max_dist": 1.33
   },
   {
    "route": "5MP > DRC > 2MP > 4HP > Renversé (hit grab)",
@@ -184,7 +192,8 @@
      "median": 2777
     }
    },
-   "best": 2865
+   "best": 2865,
+   "max_dist": 1.57
   },
   {
    "route": "5MP > DRC > 2MP > 4HP > Renversé (hit grab)",
@@ -201,7 +210,8 @@
      "median": 2600
     }
    },
-   "best": 2600
+   "best": 2600,
+   "max_dist": 1.34
   },
   {
    "route": "5MP > Renversé (hit grab)",
@@ -218,7 +228,8 @@
      "median": 2295
     }
    },
-   "best": 2370
+   "best": 2370,
+   "max_dist": 1.2
   },
   {
    "route": "5MP > DRC > 2MP",
@@ -235,7 +246,8 @@
      "median": 1230
     }
    },
-   "best": 1230
+   "best": 1230,
+   "max_dist": 1.35
   },
   {
    "route": "5MP > 5MP_MK",
@@ -252,7 +264,8 @@
      "median": 1220
     }
    },
-   "best": 1220
+   "best": 1220,
+   "max_dist": 1.32
   }
  ],
  "hand": []

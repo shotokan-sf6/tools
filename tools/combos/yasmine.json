@@ -1,7 +1,7 @@
 {
  "character": "Yasmine",
  "built_from": "sf6.db combo_routes (217 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -23,7 +23,8 @@
      "median": 1450
     }
    },
-   "best": 1450
+   "best": 1450,
+   "max_dist": 0.99
   },
   {
    "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -40,7 +41,8 @@
      "median": 1310
     }
    },
-   "best": 1410
+   "best": 1410,
+   "max_dist": 0.99
   },
   {
    "route": "2LP > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -57,7 +59,8 @@
      "median": 1510
     }
    },
-   "best": 1510
+   "best": 1510,
+   "max_dist": 1.01
   },
   {
    "route": "2MK > DRC > 2MP > 2HP > Talim ng Hangin (M) > Talim ng Hangin",
@@ -79,7 +82,8 @@
      "median": 2041
     }
    },
-   "best": 2041
+   "best": 2041,
+   "max_dist": 0.89
   },
   {
    "route": "2MP > Talim ng Hangin (OD) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -101,7 +105,8 @@
      "median": 3240
     }
    },
-   "best": 3240
+   "best": 3240,
+   "max_dist": 1.72
   },
   {
    "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
@@ -118,7 +123,8 @@
      "median": 2881
     }
    },
-   "best": 3136
+   "best": 3136,
+   "max_dist": 1.32
   },
   {
    "route": "2MP > Talim ng Hangin (OD) > 5HP",
@@ -140,7 +146,8 @@
      "median": 1840
     }
    },
-   "best": 1840
+   "best": 1840,
+   "max_dist": 1.49
   },
   {
    "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
@@ -162,7 +169,8 @@
      "median": 3316
     }
    },
-   "best": 3316
+   "best": 3316,
+   "max_dist": 0.97
   },
   {
    "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP",
@@ -184,7 +192,8 @@
      "median": 2480
     }
    },
-   "best": 2480
+   "best": 2480,
+   "max_dist": 1.25
   },
   {
    "route": "5LK > ATK_SPA_236P_01_L > ATK_SPA_236P_02 > ATK_SPA_236P_03_L",
@@ -201,7 +210,8 @@
      "median": 1240
     }
    },
-   "best": 1310
+   "best": 1310,
+   "max_dist": 1.19
   },
   {
    "route": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -218,7 +228,8 @@
      "median": 1170
     }
    },
-   "best": 1310
+   "best": 1310,
+   "max_dist": 1.45
   },
   {
    "route": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -235,7 +246,8 @@
      "median": 1310
     }
    },
-   "best": 1310
+   "best": 1310,
+   "max_dist": 1.42
   },
   {
    "route": "5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -252,7 +264,8 @@
      "median": 1250
     }
    },
-   "best": 1500
+   "best": 1500,
+   "max_dist": 1.36
   },
   {
    "route": "623K_START_OD > 623K > 623K_HIT",
@@ -274,7 +287,8 @@
      "median": 1800
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 0.7
   },
   {
    "route": "Lipad ng Agila (OD) > Lipad ng Agila",
@@ -291,7 +305,8 @@
      "median": 1800
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 0.7
   }
  ],
  "hand": []

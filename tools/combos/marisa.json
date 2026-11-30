@@ -1,7 +1,7 @@
 {
  "character": "Marisa",
  "built_from": "sf6.db combo_routes (382 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LP > Dimachaerus",
@@ -18,7 +18,8 @@
      "median": 1425
     }
    },
-   "best": 1470
+   "best": 1470,
+   "max_dist": 0.84
   },
   {
    "route": "2LP > 5LP",
@@ -40,7 +41,8 @@
      "median": 680
     }
    },
-   "best": 680
+   "best": 680,
+   "max_dist": 1.1
   },
   {
    "route": "2MP > DRC > 5MK > 4HP_HIT > Dimachaerus",
@@ -62,7 +64,8 @@
      "median": 2910
     }
    },
-   "best": 2910
+   "best": 2910,
+   "max_dist": 1.84
   },
   {
    "route": "2MP > Gladius",
@@ -84,7 +87,8 @@
      "median": 2240
     }
    },
-   "best": 2240
+   "best": 2240,
+   "max_dist": 1.45
   },
   {
    "route": "2MP > Gladius",
@@ -101,7 +105,8 @@
      "median": 2100
     }
    },
-   "best": 2100
+   "best": 2100,
+   "max_dist": 1.54
   },
   {
    "route": "2MP > DRC > 5MK",
@@ -123,7 +128,8 @@
      "median": 1380
     }
    },
-   "best": 1520
+   "best": 1520,
+   "max_dist": 1.82
   },
   {
    "route": "4HP_HIT > Dimachaerus > DR > 4HP_HIT > Phalanx",
@@ -140,7 +146,8 @@
      "median": 1762
     }
    },
-   "best": 4116
+   "best": 4116,
+   "max_dist": 0.8
   },
   {
    "route": "5HP > 5MP > Dimachaerus",
@@ -157,7 +164,8 @@
      "median": 3160
     }
    },
-   "best": 3160
+   "best": 3160,
+   "max_dist": 1.33
   },
   {
    "route": "5HP > 5MP",
@@ -179,7 +187,8 @@
      "median": 2224
     }
    },
-   "best": 2224
+   "best": 2224,
+   "max_dist": 1.52
   },
   {
    "route": "5LP > Gladius",
@@ -196,7 +205,8 @@
      "median": 1770
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 1.32
   },
   {
    "route": "5MP > Dimachaerus",
@@ -223,7 +233,8 @@
      "median": 2420
     }
    },
-   "best": 2420
+   "best": 2420,
+   "max_dist": 1.21
   },
   {
    "route": "5MP > Dimachaerus",
@@ -250,7 +261,8 @@
      "median": 2420
     }
    },
-   "best": 2420
+   "best": 2420,
+   "max_dist": 1.25
   },
   {
    "route": "6MP > 2LP > Dimachaerus",
@@ -267,7 +279,8 @@
      "median": 2220
     }
    },
-   "best": 2280
+   "best": 2280,
+   "max_dist": 1.15
   },
   {
    "route": "6MP > 2LP > Dimachaerus",
@@ -284,7 +297,8 @@
      "median": 2160
     }
    },
-   "best": 2160
+   "best": 2160,
+   "max_dist": 1.14
   },
   {
    "route": "Scutum > P (OD)",
@@ -301,7 +315,8 @@
      "median": 900
     }
    },
-   "best": 900
+   "best": 900,
+   "max_dist": 0.75
   },
   {
    "route": "Scutum > step (OD)",
@@ -318,7 +333,8 @@
      "median": 840
     }
    },
-   "best": 1332
+   "best": 1332,
+   "max_dist": 1.06
   },
   {
    "route": "Scutum > step (OD)",
@@ -335,7 +351,8 @@
      "median": 840
     }
    },
-   "best": 920
+   "best": 920,
+   "max_dist": 0.8
   },
   {
    "route": "Scutum > step",
@@ -352,7 +369,8 @@
      "median": 840
     }
    },
-   "best": 840
+   "best": 840,
+   "max_dist": 0.8
   },
   {
    "route": "j.LK > 5MP > Dimachaerus",
@@ -369,7 +387,8 @@
      "median": 2153
     }
    },
-   "best": 2390
+   "best": 2390,
+   "max_dist": 0.38
   },
   {
    "route": "j.LK > 2LP > Dimachaerus",
@@ -386,7 +405,8 @@
      "median": 1680
     }
    },
-   "best": 1680
+   "best": 1680,
+   "max_dist": 0.3
   },
   {
    "route": "j.LK > 2LP > Dimachaerus",
@@ -403,7 +423,8 @@
      "median": 1680
     }
    },
-   "best": 1680
+   "best": 1680,
+   "max_dist": 0.48
   }
  ],
  "hand": []

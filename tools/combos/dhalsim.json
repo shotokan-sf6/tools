@@ -1,7 +1,7 @@
 {
  "character": "Dhalsim",
  "built_from": "sf6.db combo_routes (376 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "1HP > Yoga Flame",
@@ -23,7 +23,8 @@
      "median": 1860
     }
    },
-   "best": 2160
+   "best": 2160,
+   "max_dist": 1.77
   },
   {
    "route": "2LP > Yoga Fire",
@@ -40,7 +41,8 @@
      "median": 1229
     }
    },
-   "best": 1438
+   "best": 1438,
+   "max_dist": 0.96
   },
   {
    "route": "2LP > Yoga Fire (OD)",
@@ -62,7 +64,8 @@
      "median": 1160
     }
    },
-   "best": 1300
+   "best": 1300,
+   "max_dist": 1.52
   },
   {
    "route": "2MP > DRC > 4MK > Yoga Blast",
@@ -84,7 +87,8 @@
      "median": 2346
     }
    },
-   "best": 2346
+   "best": 2346,
+   "max_dist": 1.97
   },
   {
    "route": "4HP > Yoga Flame",
@@ -101,7 +105,8 @@
      "median": 1800
     }
    },
-   "best": 1800
+   "best": 1800,
+   "max_dist": 1.24
   },
   {
    "route": "4MK > Yoga Blast > SA1 Yoga Inferno",
@@ -118,7 +123,8 @@
      "median": 3426
     }
    },
-   "best": 3504
+   "best": 3504,
+   "max_dist": 1.42
   },
   {
    "route": "4MK > DRC > 1HP > 4MK > Yoga Blast",
@@ -140,7 +146,8 @@
      "median": 2516
     }
    },
-   "best": 2516
+   "best": 2516,
+   "max_dist": 1.59
   },
   {
    "route": "4MK > Yoga Flame",
@@ -157,7 +164,8 @@
      "median": 1620
     }
    },
-   "best": 2040
+   "best": 2040,
+   "max_dist": 1.46
   },
   {
    "route": "4MK > Yoga Flame",
@@ -174,7 +182,8 @@
      "median": 1620
     }
    },
-   "best": 1620
+   "best": 1620,
+   "max_dist": 1.21
   },
   {
    "route": "5LP > 2LP > Yoga Fire (OD)",
@@ -196,7 +205,8 @@
      "median": 1300
     }
    },
-   "best": 1300
+   "best": 1300,
+   "max_dist": 0.85
   },
   {
    "route": "5LP > 2LP",
@@ -213,7 +223,8 @@
      "median": 705
     }
    },
-   "best": 810
+   "best": 810,
+   "max_dist": 0.76
   },
   {
    "route": "Yoga Arch (OD) > DR > 4MP > Yoga Blast > 3HK",
@@ -230,7 +241,8 @@
      "median": 2643
     }
    },
-   "best": 2643
+   "best": 2643,
+   "max_dist": 1.17
   }
  ],
  "hand": []
