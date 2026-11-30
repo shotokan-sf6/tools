@@ -1,0 +1,25 @@
+{
+ "character": "Ed",
+ "built_from": "sf6.db combo_routes (88 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "5HK > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Uppercut (H)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3540,
+     "median": 3540
+    }
+   },
+   "best": 3540
+  }
+ ],
+ "hand": []
+}

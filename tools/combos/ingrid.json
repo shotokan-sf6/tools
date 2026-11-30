@@ -1,0 +1,493 @@
+{
+ "character": "Ingrid",
+ "built_from": "sf6.db combo_routes (511 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2HP > DRC > 2HP > Sun Rise (H) > Solar Burst (M)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2983,
+     "median": 2983
+    }
+   },
+   "best": 2983
+  },
+  {
+   "route": "2HP > DRC > 2HP > Sun Rise (H)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2364,
+     "median": 2364
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2524,
+     "median": 2524
+    }
+   },
+   "best": 2524
+  },
+  {
+   "route": "2HP > Sun Flare (M)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1700,
+     "median": 1700
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1860,
+     "median": 1860
+    }
+   },
+   "best": 1860
+  },
+  {
+   "route": "2LK > 2LP > Sun Rise (M)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1280,
+     "median": 1280
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    }
+   },
+   "best": 1410
+  },
+  {
+   "route": "2LK > 2LP > Sun Rise (M)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1280,
+     "median": 1280
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "2LP > 5LP > Sun Rise (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1530,
+     "median": 1530
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1530,
+     "median": 1530
+    }
+   },
+   "best": 1530
+  },
+  {
+   "route": "2LP > Sun Rise (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1530,
+     "median": 1530
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1440,
+     "median": 1440
+    }
+   },
+   "best": 1530
+  },
+  {
+   "route": "2MK > Critical Art (Cosmic Ray)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4100,
+     "median": 4100
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3356,
+     "median": 3356
+    }
+   },
+   "best": 4100
+  },
+  {
+   "route": "2MK > DRC > 5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 2263,
+     "median": 2263
+    }
+   },
+   "best": 2263
+  },
+  {
+   "route": "2MK > DRC > 5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2163,
+     "median": 2163
+    }
+   },
+   "best": 2163
+  },
+  {
+   "route": "2MK > Sun Flare (H, 1 stock)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1380,
+     "median": 1380
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1480,
+     "median": 1480
+    }
+   },
+   "best": 1480
+  },
+  {
+   "route": "4MK > Glowing Touch 2 (4MK~HP)",
+   "starter": "4MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 1640
+  },
+  {
+   "route": "5HK > 5MK > DRC > 5HK > 5MK > DRC (burnout) > 5HK > 5MK > Sun Rise (M)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 6,
+   "super": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3460,
+     "median": 3429
+    }
+   },
+   "best": 3460
+  },
+  {
+   "route": "5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 7,
+     "best": 2840,
+     "median": 2840
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2360,
+     "median": 2360
+    }
+   },
+   "best": 2840
+  },
+  {
+   "route": "5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Flare (M)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2660,
+     "median": 2660
+    }
+   },
+   "best": 2660
+  },
+  {
+   "route": "5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Flare (L)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2566,
+     "median": 2543
+    }
+   },
+   "best": 2566
+  },
+  {
+   "route": "5HK > 5MP",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1387,
+     "median": 1385
+    }
+   },
+   "best": 1387
+  },
+  {
+   "route": "5LP > 5LK > Sun Rise (M)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1470,
+     "median": 1425
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1440,
+     "median": 1440
+    }
+   },
+   "best": 1470
+  },
+  {
+   "route": "5MK > Sun Flare (M)",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 1740,
+     "median": 1740
+    }
+   },
+   "best": 1740
+  },
+  {
+   "route": "5MP > Pretty Heel Kick (5MP~MK) > DRC > 2MP > Sun Rise (OD)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 5,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2470,
+     "median": 2470
+    }
+   },
+   "best": 2470
+  },
+  {
+   "route": "5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2140,
+     "median": 2140
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    }
+   },
+   "best": 2260
+  },
+  {
+   "route": "Sun Flare (H, 2 stock) > Vanishing Sun",
+   "starter": "Sun Flare (H, 2 stock)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2050,
+     "median": 1905
+    }
+   },
+   "best": 2050
+  },
+  {
+   "route": "Sun Flare (OD) > Vanishing Sun",
+   "starter": "Sun Flare (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2320,
+     "median": 2320
+    }
+   },
+   "best": 2320
+  },
+  {
+   "route": "Sun Shot (M) > DR > 6HP",
+   "starter": "Sun Shot (M)",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1452,
+     "median": 1382
+    }
+   },
+   "best": 1452
+  },
+  {
+   "route": "j.LK > 5LP > 5LK > Sun Rise (M)",
+   "starter": "j.LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    }
+   },
+   "best": 1740
+  }
+ ],
+ "hand": []
+}

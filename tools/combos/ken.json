@@ -1,0 +1,973 @@
+{
+ "character": "Ken",
+ "built_from": "sf6.db combo_routes (833 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2HP > 2MP",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "2LP > 2MK > Jinrai Kick > Senka Snap Kick",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1660,
+     "median": 1631
+    }
+   },
+   "best": 1660
+  },
+  {
+   "route": "2LP > 5LP > Shoryuken",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1650,
+     "median": 1650
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1650,
+     "median": 1650
+    }
+   },
+   "best": 1650
+  },
+  {
+   "route": "2LP > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 760,
+     "median": 760
+    }
+   },
+   "best": 760
+  },
+  {
+   "route": "2MK > DRC > 2HP > 2MP > 5MP > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2224,
+     "median": 2224
+    }
+   },
+   "best": 2224
+  },
+  {
+   "route": "2MK > DRC > 2HP > 2MP > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2072,
+     "median": 2072
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2172,
+     "median": 2172
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 2172,
+     "median": 2172
+    }
+   },
+   "best": 2172
+  },
+  {
+   "route": "2MK > Shoryuken",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 980,
+     "median": 980
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1960,
+     "median": 1960
+    }
+   },
+   "best": 1960
+  },
+  {
+   "route": "2MK > Shoryuken",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1960,
+     "median": 1960
+    }
+   },
+   "best": 1960
+  },
+  {
+   "route": "2MK > DRC > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1682,
+     "median": 1682
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1838,
+     "median": 1838
+    }
+   },
+   "best": 1838
+  },
+  {
+   "route": "2MK > Jinrai Kick > Senka Snap Kick",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 11,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 6,
+     "best": 1540,
+     "median": 1540
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1640,
+     "median": 1544
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1640,
+     "median": 1640
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1540,
+     "median": 1540
+    }
+   },
+   "best": 1640
+  },
+  {
+   "route": "2MK > Jinrai Kick > Senka Snap Kick",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 18,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 12,
+     "best": 1540,
+     "median": 1540
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 1640,
+     "median": 1640
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 1640
+  },
+  {
+   "route": "2MK > Jinrai Kick > Kazekama Shin Kick",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1404,
+     "median": 1404
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 1500,
+     "median": 1500
+    }
+   },
+   "best": 1500
+  },
+  {
+   "route": "2MK > Jinrai Kick > Kazekama Shin Kick",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1400,
+     "median": 1400
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1500,
+     "median": 1500
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1500,
+     "median": 1309
+    }
+   },
+   "best": 1500
+  },
+  {
+   "route": "2MP > DRC > 2HP > 2MP > 5MP > Chin Buster (5MP~HP) > Dragonlash Kick (OD)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 5,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2711,
+     "median": 2711
+    }
+   },
+   "best": 2711
+  },
+  {
+   "route": "2MP > 2MK > Shoryuken",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2580,
+     "median": 2580
+    }
+   },
+   "best": 2580
+  },
+  {
+   "route": "2MP > 5LK > Shoryuken",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2140,
+     "median": 1586
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2140,
+     "median": 2140
+    }
+   },
+   "best": 2140
+  },
+  {
+   "route": "2MP > 5LK > Shoryuken",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2020,
+     "median": 2020
+    }
+   },
+   "best": 2020
+  },
+  {
+   "route": "2MP > Jinrai Kick > Kazekama Shin Kick",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1680,
+     "median": 1680
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800
+  },
+  {
+   "route": "5HK > Shoryuken",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2150,
+     "median": 2150
+    }
+   },
+   "best": 2150
+  },
+  {
+   "route": "5HK > DR > 5HP > Tatsumaki",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1840,
+     "median": 1840
+    }
+   },
+   "best": 1840
+  },
+  {
+   "route": "5HP > DRC > 2HP > 2MP > 5MP > Shoryuken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3267,
+     "median": 3267
+    }
+   },
+   "best": 3267
+  },
+  {
+   "route": "5HP > Jinrai Kick > Senka Snap Kick > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2440,
+     "median": 2440
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3070,
+     "median": 3070
+    }
+   },
+   "best": 3070
+  },
+  {
+   "route": "5HP > 2MP > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2920,
+     "median": 2920
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1629,
+     "median": 1629
+    }
+   },
+   "best": 2920
+  },
+  {
+   "route": "5HP > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2000,
+     "median": 1665
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2880,
+     "median": 2880
+    }
+   },
+   "best": 2880
+  },
+  {
+   "route": "5HP > 2MK > Shoryuken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 2820,
+     "median": 2548
+    }
+   },
+   "best": 2820
+  },
+  {
+   "route": "5HP > 5LP > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2220,
+     "median": 2220
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2380,
+     "median": 2248
+    }
+   },
+   "best": 2380
+  },
+  {
+   "route": "5HP > 5LK > Shoryuken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2380,
+     "median": 2380
+    }
+   },
+   "best": 2380
+  },
+  {
+   "route": "5HP > Jinrai Kick > Senka Snap Kick",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2300,
+     "median": 2300
+    }
+   },
+   "best": 2300
+  },
+  {
+   "route": "5HP > Jinrai Kick > Senka Snap Kick",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1712,
+     "median": 1712
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2200,
+     "median": 2200
+    }
+   },
+   "best": 2200
+  },
+  {
+   "route": "5LK > DRC > 5MP > 2HP > Shoryuken",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2105,
+     "median": 2105
+    }
+   },
+   "best": 2105
+  },
+  {
+   "route": "5LK > DRC > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 1598,
+     "median": 1598
+    }
+   },
+   "best": 1598
+  },
+  {
+   "route": "5LK > Jinrai Kick > Senka Snap Kick",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1320
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "5LP > 2MP > DRC > 5HP > 2MP > Shoryuken",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2332,
+     "median": 2332
+    }
+   },
+   "best": 2332
+  },
+  {
+   "route": "5LP > 5MP > Chin Buster (5MP~HP) > Shoryuken",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1970,
+     "median": 1885
+    }
+   },
+   "best": 1970
+  },
+  {
+   "route": "5LP > 2MK > Jinrai Kick > Senka Snap Kick",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1660,
+     "median": 1618
+    }
+   },
+   "best": 1660
+  },
+  {
+   "route": "5LP > Shoryuken",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1590,
+     "median": 1590
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1480,
+     "median": 1480
+    }
+   },
+   "best": 1590
+  },
+  {
+   "route": "5LP > 5LK > Shoryuken",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1580,
+     "median": 1580
+    }
+   },
+   "best": 1580
+  },
+  {
+   "route": "5LP > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1520,
+     "median": 1480
+    }
+   },
+   "best": 1520
+  },
+  {
+   "route": "5LP > Jinrai Kick > Kazekama Shin Kick",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1410,
+     "median": 1295
+    }
+   },
+   "best": 1410
+  },
+  {
+   "route": "5LP > 2LP",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 600,
+     "median": 600
+    }
+   },
+   "best": 600
+  },
+  {
+   "route": "5MK > Triple Flash Kick (5MK~MK) > Triple Flash Kick (5MK~MK~HK)",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "5MP > Chin Buster (5MP~HP) > Quick Dash > Forward Step Kick",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "Drive Impact > 2HP > Drive Impact",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1200,
+     "median": 1200
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "Jinrai Kick > Kazekama Shin Kick",
+   "starter": "Jinrai Kick",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1320,
+     "median": 1200
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "Jinrai Kick > Kazekama Shin Kick",
+   "starter": "Jinrai Kick",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1200,
+     "median": 1188
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "Quick Dash > Forward Step Kick",
+   "starter": "Quick Dash > Forward Step Kick",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 8,
+     "best": 960,
+     "median": 800
+    }
+   },
+   "best": 960
+  },
+  {
+   "route": "Quick Dash > Thunder Kick > 2LP > 5MP > DRC > 5HP > Dragonlash Kick (M) > Tatsumaki > Shoryuken",
+   "starter": "Quick Dash > Thunder Kick",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3209,
+     "median": 3192
+    }
+   },
+   "best": 3209
+  },
+  {
+   "route": "Quick Dash > Thunder Kick",
+   "starter": "Quick Dash > Thunder Kick",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1200,
+     "median": 1000
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "Quick Dash > Thunder Kick",
+   "starter": "Quick Dash > Thunder Kick",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 9,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 9,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1000
+  },
+  {
+   "route": "j.HP > 2HP > Jinrai Kick > Senka Snap Kick > Shoryuken",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2460,
+     "median": 2460
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3540,
+     "median": 3540
+    }
+   },
+   "best": 3540
+  }
+ ],
+ "hand": []
+}

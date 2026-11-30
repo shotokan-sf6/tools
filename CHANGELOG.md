@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-30 (combo libraries)
+- Combo routes keep a move only if one of the combo's hits lands during it (moves that whiffed inside the combo window are dropped); a Drive Rush after the last hit is dropped. `combo_library.py --all` builds every character.
+- New `tools/combos/<char>.json`: route libraries for 32 characters (34,648 combos), built with `combo_library.py DB --all` and kept in sync with each rebuild.
+
 ## 2026-11-30 (burnouts, combo routes)
 - Analyzer: a burnout still running when the capture ends is now recorded (it was dropped before, so many burnouts in a game's last round went uncounted).
 - Analyzer: the lethal-burnout rule counts a super's cinematic hold (HOLD) as still in the combo and waits up to 15 s, so combos ending in a super that killed are no longer counted as burnouts.

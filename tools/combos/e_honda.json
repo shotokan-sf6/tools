@@ -1,0 +1,108 @@
+{
+ "character": "E Honda",
+ "built_from": "sf6.db combo_routes (243 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2HP > 2LP > Sumo Headbutt (M)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2380,
+     "median": 2380
+    }
+   },
+   "best": 2380
+  },
+  {
+   "route": "2LP > Sumo Headbutt (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1420,
+     "median": 1420
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1580,
+     "median": 1530
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1240,
+     "median": 1240
+    }
+   },
+   "best": 1580
+  },
+  {
+   "route": "2LP > Sumo Headbutt (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1520,
+     "median": 1520
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1370,
+     "median": 1370
+    }
+   },
+   "best": 1520
+  },
+  {
+   "route": "5MP > 2LP",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1000
+  },
+  {
+   "route": "Teppo Triple Slap 1 > Teppo Triple Slap 2",
+   "starter": "Teppo Triple Slap 1",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1400,
+     "median": 1200
+    }
+   },
+   "best": 1400
+  }
+ ],
+ "hand": []
+}

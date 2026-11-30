@@ -1,0 +1,298 @@
+{
+ "character": "Yasmine",
+ "built_from": "sf6.db combo_routes (217 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1310,
+     "median": 1310
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1450,
+     "median": 1450
+    }
+   },
+   "best": 1450
+  },
+  {
+   "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1410,
+     "median": 1310
+    }
+   },
+   "best": 1410
+  },
+  {
+   "route": "2LP > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1510,
+     "median": 1510
+    }
+   },
+   "best": 1510
+  },
+  {
+   "route": "2MK > DRC > 2MP > 2HP > Talim ng Hangin (M) > Talim ng Hangin",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2041,
+     "median": 2041
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2041,
+     "median": 2041
+    }
+   },
+   "best": 2041
+  },
+  {
+   "route": "2MP > Talim ng Hangin (OD) > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 1,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3240,
+     "median": 3240
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3240,
+     "median": 3240
+    }
+   },
+   "best": 3240
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3136,
+     "median": 2881
+    }
+   },
+   "best": 3136
+  },
+  {
+   "route": "2MP > Talim ng Hangin (OD) > 5HP",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1840,
+     "median": 1840
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1840,
+     "median": 1840
+    }
+   },
+   "best": 1840
+  },
+  {
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3316,
+     "median": 3316
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3316,
+     "median": 3316
+    }
+   },
+   "best": 3316
+  },
+  {
+   "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2480,
+     "median": 2480
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2480,
+     "median": 2480
+    }
+   },
+   "best": 2480
+  },
+  {
+   "route": "5LK > ATK_SPA_236P_01_L > ATK_SPA_236P_02 > ATK_SPA_236P_03_L",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1310,
+     "median": 1240
+    }
+   },
+   "best": 1310
+  },
+  {
+   "route": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 1310,
+     "median": 1170
+    }
+   },
+   "best": 1310
+  },
+  {
+   "route": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1310,
+     "median": 1310
+    }
+   },
+   "best": 1310
+  },
+  {
+   "route": "5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1500,
+     "median": 1250
+    }
+   },
+   "best": 1500
+  },
+  {
+   "route": "623K_START_OD > 623K > 623K_HIT",
+   "starter": "623K_START_OD",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1800,
+     "median": 1800
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800
+  },
+  {
+   "route": "Lipad ng Agila (OD) > Lipad ng Agila",
+   "starter": "Lipad ng Agila (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 4,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800
+  }
+ ],
+ "hand": []
+}

@@ -1,0 +1,788 @@
+{
+ "character": "Blanka",
+ "built_from": "sf6.db combo_routes (693 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2LK > 2LP",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 440,
+     "median": 440
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 480,
+     "median": 480
+    }
+   },
+   "best": 480
+  },
+  {
+   "route": "2LP > Blanka Ball",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 1440,
+     "median": 1440
+    }
+   },
+   "best": 1440
+  },
+  {
+   "route": "2LP > Blanka Ball",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1380,
+     "median": 1380
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1440,
+     "median": 1440
+    }
+   },
+   "best": 1440
+  },
+  {
+   "route": "2LP > Electric Thunder",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1000
+  },
+  {
+   "route": "2MK > DRC > 5HK > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2468,
+     "median": 2294
+    }
+   },
+   "best": 2468
+  },
+  {
+   "route": "2MK > Electric Thunder (OD) > Blanka Ball",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2280,
+     "median": 2280
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1730,
+     "median": 1730
+    }
+   },
+   "best": 2280
+  },
+  {
+   "route": "2MP > DRC > 5HK > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2841,
+     "median": 2841
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 2961,
+     "median": 2961
+    }
+   },
+   "best": 2961
+  },
+  {
+   "route": "2MP > DRC > 4MK > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 6,
+     "best": 2791,
+     "median": 2791
+    }
+   },
+   "best": 2791
+  },
+  {
+   "route": "2MP > Blanka Ball (OD) > j.MP > Blanka Ball",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2780,
+     "median": 2780
+    }
+   },
+   "best": 2780
+  },
+  {
+   "route": "2MP > DRC > 5HK > 4HP > 2MPK_P > 2HK",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2757,
+     "median": 2757
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2757,
+     "median": 2757
+    }
+   },
+   "best": 2757
+  },
+  {
+   "route": "2MP > DRC > 5HK > 4HP > Electric Thunder",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2296,
+     "median": 2296
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2416,
+     "median": 2416
+    }
+   },
+   "best": 2416
+  },
+  {
+   "route": "4HP > 2MPK_P",
+   "starter": "4HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1120,
+     "median": 1120
+    }
+   },
+   "best": 1120
+  },
+  {
+   "route": "5HK > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1540,
+     "median": 1540
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3150,
+     "median": 3150
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3080,
+     "median": 3080
+    }
+   },
+   "best": 3150
+  },
+  {
+   "route": "5HK > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1575,
+     "median": 1575
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3080,
+     "median": 3080
+    }
+   },
+   "best": 3080
+  },
+  {
+   "route": "5HK > 4HP > 2MPK_P",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2240,
+     "median": 2240
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1960,
+     "median": 1960
+    }
+   },
+   "best": 2240
+  },
+  {
+   "route": "5HK > 3HP",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 1960,
+     "median": 1960
+    }
+   },
+   "best": 1960
+  },
+  {
+   "route": "5HK > 4HP",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 880,
+     "median": 880
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "5HK > 4HP",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 880,
+     "median": 880
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1047,
+     "median": 1047
+    }
+   },
+   "best": 1047
+  },
+  {
+   "route": "5LK > DRC (burnout) > 5LK > 5HK > 2LP > SA1",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 1,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1840,
+     "median": 1645
+    }
+   },
+   "best": 1840
+  },
+  {
+   "route": "5LK > 2LP > Electric Thunder",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1160,
+     "median": 1160
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1230
+  },
+  {
+   "route": "5LK > Electric Thunder",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 940,
+     "median": 940
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 1160,
+     "median": 1000
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "5LK > Electric Thunder",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1080,
+     "median": 1040
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1080
+  },
+  {
+   "route": "5LP > Electric Thunder (OD)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "5LP > Electric Thunder",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1000
+  },
+  {
+   "route": "5MP > SA1",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2840,
+     "median": 2840
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2840,
+     "median": 2840
+    }
+   },
+   "best": 2840
+  },
+  {
+   "route": "6MK > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "6MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2910,
+     "median": 2910
+    }
+   },
+   "best": 2910
+  },
+  {
+   "route": "6MK > 5LK > Electric Thunder",
+   "starter": "6MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1540,
+     "median": 1540
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1660,
+     "median": 1660
+    }
+   },
+   "best": 1660
+  },
+  {
+   "route": "6MK > 4HP > BST_ROLLING_START_OD > Blanka Ball > 3HP",
+   "starter": "6MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1510,
+     "median": 1510
+    }
+   },
+   "best": 1510
+  },
+  {
+   "route": "6MP > BST_ROLLING > Blanka Ball > Backstep Rolling",
+   "starter": "6MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2880,
+     "median": 2770
+    }
+   },
+   "best": 2880
+  },
+  {
+   "route": "Backstep Rolling (OD) > Blanka Ball (OD)",
+   "starter": "Backstep Rolling",
+   "position": "corner",
+   "drive": 4,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2170,
+     "median": 2105
+    }
+   },
+   "best": 2170
+  },
+  {
+   "route": "Blanka Ball > 3HP",
+   "starter": "Blanka Ball",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2720,
+     "median": 2720
+    }
+   },
+   "best": 2720
+  },
+  {
+   "route": "Blanka Ball > Backstep Rolling",
+   "starter": "Blanka Ball",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2600,
+     "median": 2550
+    }
+   },
+   "best": 2600
+  },
+  {
+   "route": "Blanka Ball > Backstep Rolling > Blanka Ball",
+   "starter": "Blanka Ball",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 2265,
+     "median": 2100
+    }
+   },
+   "best": 2265
+  },
+  {
+   "route": "Blanka Ball (OD) > j.MP > Blanka Ball",
+   "starter": "Blanka Ball (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2220,
+     "median": 2220
+    }
+   },
+   "best": 2220
+  },
+  {
+   "route": "Blanka Ball (OD) > Backstep Rolling",
+   "starter": "Blanka Ball (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1920,
+     "median": 1920
+    }
+   },
+   "best": 1920
+  },
+  {
+   "route": "Drive Impact > 4HP > 2MPK_P",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2020,
+     "median": 2020
+    }
+   },
+   "best": 2020
+  },
+  {
+   "route": "Drive Impact > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1840,
+     "median": 1840
+    }
+   },
+   "best": 1840
+  },
+  {
+   "route": "Drive Impact > 4HP > 2MPK_P",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1060,
+     "median": 1060
+    }
+   },
+   "best": 1060
+  },
+  {
+   "route": "j.HK > 4HP > 2MPK_P > Backstep Rolling",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3150,
+     "median": 2905
+    }
+   },
+   "best": 3150
+  },
+  {
+   "route": "j.HK > 5LP",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1100,
+     "median": 1100
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1260,
+     "median": 1260
+    }
+   },
+   "best": 1260
+  }
+ ],
+ "hand": []
+}

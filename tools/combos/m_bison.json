@@ -1,0 +1,659 @@
+{
+ "character": "M Bison",
+ "built_from": "sf6.db combo_routes (557 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2HP > Scissor Kicks (OD) > Psycho Crusher Attack",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3070,
+     "median": 3070
+    }
+   },
+   "best": 3070
+  },
+  {
+   "route": "2LK > 2LP > 5LP > Scissor Kicks",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1130,
+     "median": 1130
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1170,
+     "median": 1170
+    }
+   },
+   "best": 1170
+  },
+  {
+   "route": "2LP > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1850,
+     "median": 1850
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1850,
+     "median": 1850
+    }
+   },
+   "best": 1850
+  },
+  {
+   "route": "2LP > 5LP > Psycho Crusher Attack",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1380,
+     "median": 1380
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1530,
+     "median": 1530
+    }
+   },
+   "best": 1530
+  },
+  {
+   "route": "2LP > 5LP > Psycho Crusher Attack",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1440,
+     "median": 1440
+    }
+   },
+   "best": 1440
+  },
+  {
+   "route": "2LP > 2MP > Scissor Kicks",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1400,
+     "median": 1400
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 969,
+     "median": 969
+    }
+   },
+   "best": 1400
+  },
+  {
+   "route": "2LP > 5LP > Scissor Kicks",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1290,
+     "median": 1225
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1290,
+     "median": 1290
+    }
+   },
+   "best": 1290
+  },
+  {
+   "route": "2LP > 5LP > Scissor Kicks",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2HP > Backfist Combo (H)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 9,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 2340,
+     "median": 1898
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1998,
+     "median": 1998
+    }
+   },
+   "best": 2340
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2HP > Backfist Combo (H)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1898,
+     "median": 1898
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1998,
+     "median": 1998
+    }
+   },
+   "best": 1998
+  },
+  {
+   "route": "2MK > Scissor Kicks",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1140,
+     "median": 1140
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1240,
+     "median": 1240
+    }
+   },
+   "best": 1240
+  },
+  {
+   "route": "2MK > Scissor Kicks",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1140,
+     "median": 1140
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1240,
+     "median": 1240
+    }
+   },
+   "best": 1240
+  },
+  {
+   "route": "2MP > DRC > 5HK > 4HK > Backfist Combo (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2560,
+     "median": 2560
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2560,
+     "median": 2560
+    }
+   },
+   "best": 2560
+  },
+  {
+   "route": "2MP > DRC > 5MP > 2HP > Backfist Combo (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2253,
+     "median": 2253
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2373,
+     "median": 2373
+    }
+   },
+   "best": 2373
+  },
+  {
+   "route": "2MP > Scissor Kicks",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1960,
+     "median": 1740
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1520,
+     "median": 1520
+    }
+   },
+   "best": 1960
+  },
+  {
+   "route": "2MP > Backfist Combo (L)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 710,
+     "median": 710
+    }
+   },
+   "best": 710
+  },
+  {
+   "route": "4HK > 2MP > Backfist Combo (M)",
+   "starter": "4HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2200,
+     "median": 2200
+    }
+   },
+   "best": 2200
+  },
+  {
+   "route": "5HK > 2HP > Backfist Combo (H)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1350,
+     "median": 1350
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2700,
+     "median": 2700
+    }
+   },
+   "best": 2700
+  },
+  {
+   "route": "5HK > 2HP > Backfist Combo (H)",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2700,
+     "median": 2700
+    }
+   },
+   "best": 2700
+  },
+  {
+   "route": "5HK > 2HP > Scissor Kicks (OD)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2620,
+     "median": 2420
+    }
+   },
+   "best": 2620
+  },
+  {
+   "route": "5HP > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2690,
+     "median": 2690
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2690,
+     "median": 2690
+    }
+   },
+   "best": 2690
+  },
+  {
+   "route": "5HP > 2MP > Backfist Combo (M)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2240,
+     "median": 2240
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2240,
+     "median": 2240
+    }
+   },
+   "best": 2240
+  },
+  {
+   "route": "5MP > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 2500,
+     "median": 2500
+    }
+   },
+   "best": 2500
+  },
+  {
+   "route": "5MP > 5MP > K target combo",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1300,
+     "median": 1300
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1420,
+     "median": 1420
+    }
+   },
+   "best": 1420
+  },
+  {
+   "route": "5MP > 5MP > K target combo",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1420,
+     "median": 1317
+    }
+   },
+   "best": 1420
+  },
+  {
+   "route": "5MP > 2MP",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "5MP > K target combo",
+   "starter": "5MP > K target combo",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 700,
+     "median": 700
+    }
+   },
+   "best": 700
+  },
+  {
+   "route": "5MP > P target combo",
+   "starter": "5MP > P target combo",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 7,
+     "best": 1300,
+     "median": 800
+    }
+   },
+   "best": 1300
+  },
+  {
+   "route": "5MP > P target combo",
+   "starter": "5MP > P target combo",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 8,
+     "best": 800,
+     "median": 800
+    }
+   },
+   "best": 800
+  },
+  {
+   "route": "Drive Impact > 2HP",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1330,
+     "median": 935
+    }
+   },
+   "best": 1330
+  },
+  {
+   "route": "Scissor Kicks > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
+   "starter": "Scissor Kicks",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2640,
+     "median": 2220
+    }
+   },
+   "best": 2640
+  },
+  {
+   "route": "Scissor Kicks > 2LP > Backfist Combo (L)",
+   "starter": "Scissor Kicks",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1700,
+     "median": 1645
+    }
+   },
+   "best": 1700
+  },
+  {
+   "route": "j.MP > Backfist Combo (H)",
+   "starter": "j.MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2120,
+     "median": 2120
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    }
+   },
+   "best": 2260
+  }
+ ],
+ "hand": []
+}

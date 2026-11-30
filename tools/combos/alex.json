@@ -1,0 +1,395 @@
+{
+ "character": "Alex",
+ "built_from": "sf6.db combo_routes (294 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2LK > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1490,
+     "median": 1490
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1530,
+     "median": 1530
+    }
+   },
+   "best": 1530
+  },
+  {
+   "route": "2LK > 2LK_HK",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1040,
+     "median": 1040
+    }
+   },
+   "best": 1040
+  },
+  {
+   "route": "2LP > Flash Axe (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1328,
+     "median": 1328
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1290,
+     "median": 1290
+    }
+   },
+   "best": 1328
+  },
+  {
+   "route": "5LK > Flash Axe (L)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 940,
+     "median": 940
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1000
+  },
+  {
+   "route": "5LP > 5MP > Flash Axe (M)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1480,
+     "median": 1480
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1540,
+     "median": 1540
+    }
+   },
+   "best": 1540
+  },
+  {
+   "route": "5LP > Flash Axe (L)",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1160,
+     "median": 852
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "5LP > 2LP",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 540,
+     "median": 540
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 600,
+     "median": 600
+    }
+   },
+   "best": 600
+  },
+  {
+   "route": "5[HP] (hold) > Flash Chop (OD) > 4MK_HAIMEN_NGA",
+   "starter": "5[HP] (hold)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 3388,
+     "median": 3340
+    }
+   },
+   "best": 3388
+  },
+  {
+   "route": "5[HP] (hold) > Flash Chop (OD)",
+   "starter": "5[HP] (hold)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2080,
+     "median": 1980
+    }
+   },
+   "best": 2080
+  },
+  {
+   "route": "Prowler > Air Stampede",
+   "starter": "Prowler > Air Stampede",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1464,
+     "median": 1320
+    }
+   },
+   "best": 1464
+  },
+  {
+   "route": "Prowler > Air Stampede",
+   "starter": "Prowler > Air Stampede",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1320,
+     "median": 1090
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "Prowler > Heavy Lariat (hold) > Air Knee Smash (H) > Air Knee Smash",
+   "starter": "Prowler > Heavy Lariat (hold)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2640,
+     "median": 2640
+    }
+   },
+   "best": 2640
+  },
+  {
+   "route": "Prowler > Heavy Lariat (hold)",
+   "starter": "Prowler > Heavy Lariat (hold)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1200,
+     "median": 1200
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "Prowler > Palm Jab",
+   "starter": "Prowler > Palm Jab",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 360,
+     "median": 360
+    }
+   },
+   "best": 360
+  },
+  {
+   "route": "Prowler > Shoulder Launcher",
+   "starter": "Prowler > Shoulder Launcher",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 2680,
+     "median": 2680
+    }
+   },
+   "best": 2680
+  },
+  {
+   "route": "Prowler > Slashing Elbow > Air Knee Smash",
+   "starter": "Prowler > Slashing Elbow",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2592,
+     "median": 2320
+    }
+   },
+   "best": 2592
+  },
+  {
+   "route": "Prowler > Slashing Elbow > DR > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "starter": "Prowler > Slashing Elbow",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2289,
+     "median": 2289
+    }
+   },
+   "best": 2289
+  },
+  {
+   "route": "Prowler > Slashing Elbow > DR > 5LP > Flash Axe (M)",
+   "starter": "Prowler > Slashing Elbow",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1994,
+     "median": 1994
+    }
+   },
+   "best": 1994
+  },
+  {
+   "route": "Prowler > Slashing Elbow",
+   "starter": "Prowler > Slashing Elbow",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1200,
+     "median": 1000
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "j.LK > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "starter": "j.LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2010,
+     "median": 1892
+    }
+   },
+   "best": 2010
+  },
+  {
+   "route": "j.LK > 5LP > 2LP > Flash Axe (L)",
+   "starter": "j.LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1460,
+     "median": 1460
+    }
+   },
+   "best": 1460
+  }
+ ],
+ "hand": []
+}

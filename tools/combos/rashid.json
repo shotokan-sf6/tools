@@ -1,0 +1,125 @@
+{
+ "character": "Rashid",
+ "built_from": "sf6.db combo_routes (100 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2MK > DRC > 2HP > 5HP > Eagle Spike",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2347,
+     "median": 2347
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2347,
+     "median": 2347
+    }
+   },
+   "best": 2347
+  },
+  {
+   "route": "2MK > DRC > 5MK > 5HP > Eagle Spike",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2043,
+     "median": 2043
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2143,
+     "median": 2143
+    }
+   },
+   "best": 2143
+  },
+  {
+   "route": "2MK > Arabian Cyclone",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1140,
+     "median": 1140
+    }
+   },
+   "best": 1140
+  },
+  {
+   "route": "2MK > Spinning Mixer (L)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1060,
+     "median": 1060
+    }
+   },
+   "best": 1060
+  },
+  {
+   "route": "5HP > Eagle Spike",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1230,
+     "median": 1230
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2460,
+     "median": 2460
+    }
+   },
+   "best": 2460
+  },
+  {
+   "route": "Spinning Mixer (L) > 5LK > Eagle Spike",
+   "starter": "Spinning Mixer (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1710,
+     "median": 1530
+    }
+   },
+   "best": 1710
+  }
+ ],
+ "hand": []
+}

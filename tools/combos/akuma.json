@@ -1,0 +1,815 @@
+{
+ "character": "Akuma",
+ "built_from": "sf6.db combo_routes (685 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2LK > 2LP",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 440,
+     "median": 440
+    }
+   },
+   "best": 440
+  },
+  {
+   "route": "2LP > 5LP > Gou Shoryuken",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1710,
+     "median": 1710
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1650,
+     "median": 1650
+    }
+   },
+   "best": 1710
+  },
+  {
+   "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > 2HK",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1470,
+     "median": 1470
+    }
+   },
+   "best": 1470
+  },
+  {
+   "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1350,
+     "median": 1295
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1300,
+     "median": 1300
+    }
+   },
+   "best": 1350
+  },
+  {
+   "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 1300,
+     "median": 1300
+    }
+   },
+   "best": 1300
+  },
+  {
+   "route": "2LP > 5LK",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 600,
+     "median": 600
+    }
+   },
+   "best": 600
+  },
+  {
+   "route": "2MK > DRC > 2MP > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2255,
+     "median": 2255
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2355,
+     "median": 2101
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2355,
+     "median": 2355
+    }
+   },
+   "best": 2355
+  },
+  {
+   "route": "2MK > DRC > 2MP > 2HP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1949,
+     "median": 1949
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2049,
+     "median": 2049
+    }
+   },
+   "best": 2049
+  },
+  {
+   "route": "2MK > Adamant Flame > Adamant Flame (L)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1510,
+     "median": 1510
+    }
+   },
+   "best": 1510
+  },
+  {
+   "route": "2MK > Gou Hadoken",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1060,
+     "median": 1060
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "2MK > Gou Hadoken",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "2MP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2956,
+     "median": 2956
+    }
+   },
+   "best": 2956
+  },
+  {
+   "route": "2MP > 2MK > DRC > 2MP > 2HP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2669,
+     "median": 2669
+    }
+   },
+   "best": 2669
+  },
+  {
+   "route": "2MP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2482,
+     "median": 2482
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2602,
+     "median": 2602
+    }
+   },
+   "best": 2602
+  },
+  {
+   "route": "2MP > Adamant Flame",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2380,
+     "median": 2170
+    }
+   },
+   "best": 2380
+  },
+  {
+   "route": "2MP > Adamant Flame",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2000,
+     "median": 2000
+    }
+   },
+   "best": 2260
+  },
+  {
+   "route": "2MP > Gou Hadoken",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1420,
+     "median": 1420
+    }
+   },
+   "best": 1420
+  },
+  {
+   "route": "2MP > 5HP > Adamant Flame > Adamant Flame (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1330,
+     "median": 1330
+    }
+   },
+   "best": 1330
+  },
+  {
+   "route": "5HK > 2MP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3291,
+     "median": 3291
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3451,
+     "median": 3451
+    }
+   },
+   "best": 3451
+  },
+  {
+   "route": "5HK > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2281,
+     "median": 2140
+    }
+   },
+   "best": 2281
+  },
+  {
+   "route": "5HP > DRC > 5MP > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2866,
+     "median": 2866
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3026,
+     "median": 3026
+    }
+   },
+   "best": 3026
+  },
+  {
+   "route": "5HP > Adamant Flame > Adamant Flame (H)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2180,
+     "median": 2180
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2340,
+     "median": 2340
+    }
+   },
+   "best": 2340
+  },
+  {
+   "route": "5HP > Adamant Flame > Adamant Flame (H)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1170,
+     "median": 1170
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2340,
+     "median": 2340
+    }
+   },
+   "best": 2340
+  },
+  {
+   "route": "5HP > Gou Hadoken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1660,
+     "median": 1660
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1660,
+     "median": 1660
+    }
+   },
+   "best": 1660
+  },
+  {
+   "route": "5LK > DRC > 2LP > 2HP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1545,
+     "median": 1545
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1605,
+     "median": 1605
+    }
+   },
+   "best": 1605
+  },
+  {
+   "route": "5LK > DRC > 2LP > 5MK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1427,
+     "median": 1427
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1487,
+     "median": 1487
+    }
+   },
+   "best": 1487
+  },
+  {
+   "route": "5LK > Adamant Flame > Adamant Flame (L)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1270,
+     "median": 1270
+    }
+   },
+   "best": 1270
+  },
+  {
+   "route": "5LK > Gou Hadoken",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 860,
+     "median": 860
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 920,
+     "median": 920
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "5LK > Gou Hadoken",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 860,
+     "median": 860
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "5MK > Adamant Flame",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2120,
+     "median": 2120
+    }
+   },
+   "best": 2120
+  },
+  {
+   "route": "6HP > 2MP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "6HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3451,
+     "median": 3451
+    }
+   },
+   "best": 3451
+  },
+  {
+   "route": "6HP > 2MP > Adamant Flame (OD) > Adamant Flame (OD) (OD)",
+   "starter": "6HP",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2610,
+     "median": 2610
+    }
+   },
+   "best": 2610
+  },
+  {
+   "route": "6MP > 2MP > Gou Shoryuken",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2400,
+     "median": 2400
+    }
+   },
+   "best": 2400
+  },
+  {
+   "route": "Ashura Senku > Oboro Throw",
+   "starter": "Ashura Senku > Oboro Throw",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2200,
+     "median": 2200
+    }
+   },
+   "best": 2200
+  },
+  {
+   "route": "Demon Raid > Demon Blade Kick (H) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "Demon Raid > Demon Blade Kick (H)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1780,
+     "median": 1685
+    }
+   },
+   "best": 1780
+  },
+  {
+   "route": "Demon Raid > Demon Blade Kick (H)",
+   "starter": "Demon Raid > Demon Blade Kick (H)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 840,
+     "median": 840
+    }
+   },
+   "best": 840
+  },
+  {
+   "route": "Demon Raid > Demon Guillotine",
+   "starter": "Demon Raid > Demon Guillotine",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 13,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 13,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "Demon Raid > Demon Guillotine",
+   "starter": "Demon Raid > Demon Guillotine",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 8,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "Gou Shoryuken (OD) > Misogi (level 2 super)",
+   "starter": "Gou Shoryuken (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 13,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1760,
+     "median": 1760
+    },
+    "reversal": {
+     "n": 10,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "Gou Shoryuken (OD) > Misogi (level 2 super)",
+   "starter": "Gou Shoryuken (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 12,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1760,
+     "median": 1760
+    },
+    "reversal": {
+     "n": 11,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "j.HP > 2HP > Adamant Flame",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1777,
+     "median": 1777
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2160,
+     "median": 2160
+    }
+   },
+   "best": 2160
+  }
+ ],
+ "hand": []
+}

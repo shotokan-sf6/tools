@@ -1,0 +1,3484 @@
+{
+ "character": "Ryu",
+ "built_from": "sf6.db combo_routes (3509 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2HP_H > Hashogeki (OD)",
+   "starter": "2HP_H",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2060,
+     "median": 2060
+    }
+   },
+   "best": 2060
+  },
+  {
+   "route": "2HP_H > Tatsumaki",
+   "starter": "2HP_H",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1270,
+     "median": 975
+    }
+   },
+   "best": 1270
+  },
+  {
+   "route": "2LK > 5LP > Shoryuken",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1460,
+     "median": 1460
+    }
+   },
+   "best": 1460
+  },
+  {
+   "route": "2LK > 5LP > Shoryuken",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1420,
+     "median": 1420
+    }
+   },
+   "best": 1420
+  },
+  {
+   "route": "2LK > 2LP > Tatsumaki",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1070,
+     "median": 1070
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1150,
+     "median": 1110
+    }
+   },
+   "best": 1150
+  },
+  {
+   "route": "2LK > 5LP > Tatsumaki",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1070,
+     "median": 1070
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1110,
+     "median": 1110
+    }
+   },
+   "best": 1110
+  },
+  {
+   "route": "2LP > 5LP > Shoryuken > SA3 Shin Shoryuken",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3650,
+     "median": 3650
+    }
+   },
+   "best": 3650
+  },
+  {
+   "route": "2LP > 2MP > Tatsumaki",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1680,
+     "median": 1575
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1680,
+     "median": 1680
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1470,
+     "median": 1470
+    }
+   },
+   "best": 1680
+  },
+  {
+   "route": "2LP > Shoryuken",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1650,
+     "median": 1650
+    }
+   },
+   "best": 1650
+  },
+  {
+   "route": "2LP > Tatsumaki",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 11,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 8,
+     "best": 1590,
+     "median": 1230
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1350,
+     "median": 1290
+    }
+   },
+   "best": 1590
+  },
+  {
+   "route": "2LP > 5MP > 5LK > 5HK_2",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1590,
+     "median": 1590
+    }
+   },
+   "best": 1590
+  },
+  {
+   "route": "2LP > 2LK > 5LP > Shoryuken",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1510,
+     "median": 1510
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1570,
+     "median": 1570
+    }
+   },
+   "best": 1570
+  },
+  {
+   "route": "2LP > 2LK > 5LP > Shoryuken",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1570,
+     "median": 1570
+    }
+   },
+   "best": 1570
+  },
+  {
+   "route": "2LP > 2MP > Tatsumaki",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 1470,
+     "median": 1470
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1540,
+     "median": 1540
+    }
+   },
+   "best": 1540
+  },
+  {
+   "route": "2LP > High Blade Kick",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1470,
+     "median": 1470
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    }
+   },
+   "best": 1470
+  },
+  {
+   "route": "2LP > 5LK > High Blade Kick",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1370,
+     "median": 1370
+    }
+   },
+   "best": 1370
+  },
+  {
+   "route": "2LP > 5LP > Tatsumaki",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1290,
+     "median": 1290
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1290
+  },
+  {
+   "route": "2LP > 2LK > 5LP > Tatsumaki",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 1270,
+     "median": 1270
+    }
+   },
+   "best": 1270
+  },
+  {
+   "route": "2LP > 5LK > Tatsumaki",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1230
+  },
+  {
+   "route": "2LP > Hashogeki",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 10,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 860,
+     "median": 860
+    },
+    "counter hit": {
+     "n": 8,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "2LP > Hashogeki",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 860,
+     "median": 860
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "2LP > 2MP",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 840,
+     "median": 840
+    }
+   },
+   "best": 840
+  },
+  {
+   "route": "2LP > 2MP",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 840,
+     "median": 840
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 840,
+     "median": 840
+    }
+   },
+   "best": 840
+  },
+  {
+   "route": "2LP > 5LP",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 540,
+     "median": 540
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 810,
+     "median": 600
+    }
+   },
+   "best": 810
+  },
+  {
+   "route": "2LP > 5LP > 2LK",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 740,
+     "median": 740
+    }
+   },
+   "best": 740
+  },
+  {
+   "route": "2MK > Hashogeki > SA3 Shin Shoryuken",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "seen": 6,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3540,
+     "median": 3540
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 3940,
+     "median": 3860
+    }
+   },
+   "best": 3940
+  },
+  {
+   "route": "2MK > DRC > 5HP > 4HP_H > Shoryuken",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2230,
+     "median": 2230
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2330,
+     "median": 2330
+    }
+   },
+   "best": 2330
+  },
+  {
+   "route": "2MK > DRC > 5HP > 4HP_H > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 11,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 6,
+     "best": 2207,
+     "median": 1975
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 2126,
+     "median": 2075
+    }
+   },
+   "best": 2207
+  },
+  {
+   "route": "2MK > DRC > 5HK > 5HP > 5HK",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2194,
+     "median": 2194
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2194,
+     "median": 2194
+    }
+   },
+   "best": 2194
+  },
+  {
+   "route": "2MK > DRC > 5MP > 4HP_H > High Blade Kick",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 18,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 12,
+     "best": 2043,
+     "median": 2043
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 2143,
+     "median": 2143
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2143,
+     "median": 2143
+    }
+   },
+   "best": 2143
+  },
+  {
+   "route": "2MK > DRC (burnout) > 5MP > 4HP_H > High Blade Kick",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2043,
+     "median": 2043
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2143,
+     "median": 2143
+    }
+   },
+   "best": 2143
+  },
+  {
+   "route": "2MK > DRC > 2HP_H > Hashogeki > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2026,
+     "median": 2026
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2126,
+     "median": 2126
+    }
+   },
+   "best": 2126
+  },
+  {
+   "route": "2MK > DRC > 2HP_H > Hashogeki > Tatsumaki",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2026,
+     "median": 2026
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2126,
+     "median": 2126
+    }
+   },
+   "best": 2126
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2HP_H > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1839,
+     "median": 1839
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2092,
+     "median": 2015
+    }
+   },
+   "best": 2092
+  },
+  {
+   "route": "2MK > DRC > 2MP > 5MP > Shoryuken",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1976,
+     "median": 1976
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2076,
+     "median": 2076
+    }
+   },
+   "best": 2076
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2HP_H > High Blade Kick",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1992,
+     "median": 1992
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2041,
+     "median": 2041
+    }
+   },
+   "best": 2041
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2MP > Tatsumaki",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1974,
+     "median": 1923
+    }
+   },
+   "best": 1974
+  },
+  {
+   "route": "2MK > DRC > 5MP > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 1974,
+     "median": 1974
+    }
+   },
+   "best": 1974
+  },
+  {
+   "route": "2MK > High Blade Kick",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 24,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 11,
+     "best": 1930,
+     "median": 1460
+    },
+    "counter hit": {
+     "n": 11,
+     "best": 1560,
+     "median": 1560
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1930
+  },
+  {
+   "route": "2MK > DRC > 2MP > 5MP > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1721,
+     "median": 1721
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1821,
+     "median": 1821
+    }
+   },
+   "best": 1821
+  },
+  {
+   "route": "2MK > High Blade Kick",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 12,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 8,
+     "best": 1460,
+     "median": 1460
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2HP_H",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1380,
+     "median": 1380
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1480,
+     "median": 1480
+    }
+   },
+   "best": 1480
+  },
+  {
+   "route": "2MK > Tatsumaki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1400,
+     "median": 1320
+    }
+   },
+   "best": 1400
+  },
+  {
+   "route": "2MK > Tatsumaki",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 780,
+     "median": 780
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1400,
+     "median": 1400
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1400
+  },
+  {
+   "route": "2MK > Hadoken",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 16,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 11,
+     "best": 1060,
+     "median": 1060
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1160,
+     "median": 1160
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 1266,
+     "median": 1160
+    }
+   },
+   "best": 1266
+  },
+  {
+   "route": "2MK > Hashogeki",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1140,
+     "median": 1100
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1240,
+     "median": 1240
+    }
+   },
+   "best": 1240
+  },
+  {
+   "route": "2MK > Hadoken",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1060,
+     "median": 1060
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "2MK > Hashogeki",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1140,
+     "median": 1140
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "2MK > DRC > 5MP",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 908,
+     "median": 908
+    }
+   },
+   "best": 908
+  },
+  {
+   "route": "2MP > DRC (burnout) > 5HP > 4HP_H > Shoryuken > SA3 Shin Shoryuken",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4720,
+     "median": 3950
+    }
+   },
+   "best": 4720
+  },
+  {
+   "route": "2MP > 4HP_H > High Blade Kick > Shoryuken",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3400,
+     "median": 3365
+    }
+   },
+   "best": 3400
+  },
+  {
+   "route": "2MP > DRC > 5HP > 4HP_H > High Blade Kick > Shoryuken",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3152,
+     "median": 3152
+    }
+   },
+   "best": 3152
+  },
+  {
+   "route": "2MP > SA1 Shinku Hadoken",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2920,
+     "median": 2920
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1614,
+     "median": 1614
+    }
+   },
+   "best": 2920
+  },
+  {
+   "route": "2MP > DRC > 5HP > 4HP_H > High Blade Kick",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2711,
+     "median": 2711
+    }
+   },
+   "best": 2711
+  },
+  {
+   "route": "2MP > DRC > 5HP > 4HP_H > Tatsumaki",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2355,
+     "median": 2355
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2534,
+     "median": 2504
+    }
+   },
+   "best": 2534
+  },
+  {
+   "route": "2MP > Shoryuken (OD)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2320,
+     "median": 2320
+    }
+   },
+   "best": 2320
+  },
+  {
+   "route": "2MP > Tatsumaki",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 810,
+     "median": 810
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2120,
+     "median": 2040
+    }
+   },
+   "best": 2120
+  },
+  {
+   "route": "2MP > High Blade Kick",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1800,
+     "median": 1800
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1920,
+     "median": 1920
+    }
+   },
+   "best": 1920
+  },
+  {
+   "route": "2MP > Hashogeki",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1520,
+     "median": 1520
+    }
+   },
+   "best": 1520
+  },
+  {
+   "route": "2MP > Hashogeki",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1400,
+     "median": 1400
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1520,
+     "median": 1520
+    }
+   },
+   "best": 1520
+  },
+  {
+   "route": "2MP > Drive Impact",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1520,
+     "median": 1520
+    }
+   },
+   "best": 1520
+  },
+  {
+   "route": "3HK > Air Tatsumaki (OD) > SA1 Shinku Hadoken",
+   "starter": "3HK",
+   "position": "corner",
+   "drive": 2,
+   "super": 1,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3760,
+     "median": 3760
+    }
+   },
+   "best": 3760
+  },
+  {
+   "route": "3HK > Air Tatsumaki (OD) > Shoryuken",
+   "starter": "3HK",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 7,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 7,
+     "best": 3370,
+     "median": 3370
+    }
+   },
+   "best": 3370
+  },
+  {
+   "route": "3HK > Air Tatsumaki",
+   "starter": "3HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 7,
+     "best": 2300,
+     "median": 1860
+    }
+   },
+   "best": 2300
+  },
+  {
+   "route": "3HK > Air Tatsumaki",
+   "starter": "3HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 21,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 21,
+     "best": 1860,
+     "median": 1860
+    }
+   },
+   "best": 1860
+  },
+  {
+   "route": "4HP_H > Hashogeki",
+   "starter": "4HP_H",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1660,
+     "median": 1550
+    }
+   },
+   "best": 1660
+  },
+  {
+   "route": "5HK > 5HP > Tatsumaki",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 2680,
+     "median": 2680
+    }
+   },
+   "best": 2680
+  },
+  {
+   "route": "5HK > 2MK > Tatsumaki",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2540,
+     "median": 2540
+    }
+   },
+   "best": 2540
+  },
+  {
+   "route": "5HK > 5HP > Drive Impact",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2520,
+     "median": 2520
+    }
+   },
+   "best": 2520
+  },
+  {
+   "route": "5HK > 2MK",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1580,
+     "median": 1580
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1580,
+     "median": 1580
+    }
+   },
+   "best": 1580
+  },
+  {
+   "route": "5HP > DRC (burnout) > 5HK > 5HP > Shoryuken > SA3 Shin Shoryuken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "seen": 3,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4660,
+     "median": 4660
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 5095,
+     "median": 4757
+    }
+   },
+   "best": 5095
+  },
+  {
+   "route": "5HP > Hashogeki > DR > 5HP > 5HK > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3608,
+     "median": 3608
+    }
+   },
+   "best": 3608
+  },
+  {
+   "route": "5HP > Hashogeki > DR > 4HP_H > High Blade Kick > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 1,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 3,
+     "best": 3565,
+     "median": 3565
+    }
+   },
+   "best": 3565
+  },
+  {
+   "route": "5HP > DRC > 5HK > 5HP > SA1 Shinku Hadoken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 1,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3449,
+     "median": 3404
+    }
+   },
+   "best": 3449
+  },
+  {
+   "route": "5HP > DRC > 5HK > 5HP > SA1 Shinku Hadoken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 1,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2280,
+     "median": 2280
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3449,
+     "median": 3449
+    }
+   },
+   "best": 3449
+  },
+  {
+   "route": "5HP > DRC > 5HK > 5HP > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2935,
+     "median": 2935
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3095,
+     "median": 3095
+    }
+   },
+   "best": 3095
+  },
+  {
+   "route": "5HP > DRC > 5HK > 5HP > Shoryuken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3095,
+     "median": 3095
+    }
+   },
+   "best": 3095
+  },
+  {
+   "route": "5HP > DRC > 5HK > 5HP > Tatsumaki",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2817,
+     "median": 2728
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2977,
+     "median": 2859
+    }
+   },
+   "best": 2977
+  },
+  {
+   "route": "5HP > SA1 Shinku Hadoken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2960,
+     "median": 2960
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2960,
+     "median": 2206
+    }
+   },
+   "best": 2960
+  },
+  {
+   "route": "5HP > Hashogeki > DR > 5HP > Tatsumaki",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2894,
+     "median": 2894
+    }
+   },
+   "best": 2894
+  },
+  {
+   "route": "5HP > Hashogeki > DR > 5MP > Tatsumaki",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 8,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2598,
+     "median": 2598
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 2876,
+     "median": 2758
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2876,
+     "median": 2817
+    }
+   },
+   "best": 2876
+  },
+  {
+   "route": "5HP > Hashogeki > High Blade Kick",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2640,
+     "median": 2640
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2640,
+     "median": 2640
+    }
+   },
+   "best": 2640
+  },
+  {
+   "route": "5HP > Hashogeki > Tatsumaki",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2560,
+     "median": 2560
+    }
+   },
+   "best": 2560
+  },
+  {
+   "route": "5HP > Shoryuken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2360,
+     "median": 2360
+    }
+   },
+   "best": 2360
+  },
+  {
+   "route": "5HP > Shoryuken",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1760,
+     "median": 1760
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2060,
+     "median": 2060
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2360,
+     "median": 2360
+    }
+   },
+   "best": 2360
+  },
+  {
+   "route": "5HP > DRC > 5HK > 5HP",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2269,
+     "median": 2269
+    }
+   },
+   "best": 2269
+  },
+  {
+   "route": "5HP > Tatsumaki",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2160,
+     "median": 2160
+    }
+   },
+   "best": 2160
+  },
+  {
+   "route": "5HP > Hashogeki (OD)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2060,
+     "median": 2060
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2104,
+     "median": 2082
+    }
+   },
+   "best": 2104
+  },
+  {
+   "route": "5HP > Hashogeki (OD)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2060,
+     "median": 2060
+    }
+   },
+   "best": 2060
+  },
+  {
+   "route": "5HP > Hadoken",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1960,
+     "median": 1810
+    }
+   },
+   "best": 1960
+  },
+  {
+   "route": "5HP > 5HK",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1800,
+     "median": 1800
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1960,
+     "median": 1960
+    }
+   },
+   "best": 1960
+  },
+  {
+   "route": "5HP > Hashogeki",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 1760,
+     "median": 1600
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "5HP > Hashogeki",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "5LK > High Blade Kick (OD) > Tatsumaki",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1650,
+     "median": 1650
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1650,
+     "median": 1650
+    }
+   },
+   "best": 1650
+  },
+  {
+   "route": "5LK > High Blade Kick",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 13,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1180,
+     "median": 1180
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 1320,
+     "median": 1240
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1320,
+     "median": 1280
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1240,
+     "median": 1240
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "5LK > Tatsumaki",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1080,
+     "median": 1080
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "5LK > Tatsumaki",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1080,
+     "median": 1080
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320
+  },
+  {
+   "route": "5LK > High Blade Kick",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 1240,
+     "median": 1240
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1240,
+     "median": 1240
+    }
+   },
+   "best": 1240
+  },
+  {
+   "route": "5LK > Hadoken (OD)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1100,
+     "median": 980
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1160,
+     "median": 1160
+    }
+   },
+   "best": 1160
+  },
+  {
+   "route": "5LK > Hadoken",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 860,
+     "median": 860
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 920,
+     "median": 920
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "5LK > Hadoken",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "5LP > 2MP > Tatsumaki",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1680,
+     "median": 1680
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1470,
+     "median": 1470
+    }
+   },
+   "best": 1680
+  },
+  {
+   "route": "5LP > 2MK > High Blade Kick",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1600,
+     "median": 1600
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1600,
+     "median": 1600
+    }
+   },
+   "best": 1600
+  },
+  {
+   "route": "5LP > 2LP > High Blade Kick",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1470,
+     "median": 1470
+    }
+   },
+   "best": 1470
+  },
+  {
+   "route": "5LP > 2MK > Tatsumaki",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1390,
+     "median": 1390
+    }
+   },
+   "best": 1390
+  },
+  {
+   "route": "5LP > 5LK > High Blade Kick",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1370,
+     "median": 1370
+    }
+   },
+   "best": 1370
+  },
+  {
+   "route": "5LP > 2LP > Tatsumaki",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1350,
+     "median": 1290
+    }
+   },
+   "best": 1350
+  },
+  {
+   "route": "5LP > Tatsumaki",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 16,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1020,
+     "median": 1020
+    },
+    "counter hit": {
+     "n": 11,
+     "best": 1350,
+     "median": 1230
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 1350,
+     "median": 1230
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1350,
+     "median": 1350
+    }
+   },
+   "best": 1350
+  },
+  {
+   "route": "5LP > Tatsumaki",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1127,
+     "median": 1127
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1230,
+     "median": 1230
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1230
+  },
+  {
+   "route": "5LP > Hashogeki",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 860,
+     "median": 723
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 1090,
+     "median": 920
+    }
+   },
+   "best": 1090
+  },
+  {
+   "route": "5LP > Hashogeki",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 10,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 860,
+     "median": 860
+    },
+    "counter hit": {
+     "n": 9,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "5LP > 2LP",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 810,
+     "median": 705
+    }
+   },
+   "best": 810
+  },
+  {
+   "route": "5MK > 2MP > Tatsumaki",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2160,
+     "median": 2160
+    }
+   },
+   "best": 2160
+  },
+  {
+   "route": "5MP > High Blade Kick",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2280,
+     "median": 2240
+    }
+   },
+   "best": 2280
+  },
+  {
+   "route": "5MP > 5LK > 5HK_2",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2190,
+     "median": 2190
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    }
+   },
+   "best": 2190
+  },
+  {
+   "route": "5MP > 2MK > High Blade Kick",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 2180,
+     "median": 2180
+    }
+   },
+   "best": 2180
+  },
+  {
+   "route": "5MP > 2MP > Tatsumaki",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2120,
+     "median": 2040
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2040,
+     "median": 2040
+    }
+   },
+   "best": 2120
+  },
+  {
+   "route": "5MP > 5LK > High Blade Kick",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1780,
+     "median": 1780
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1900,
+     "median": 1900
+    }
+   },
+   "best": 1900
+  },
+  {
+   "route": "5MP > 5LK > 5HK_2",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1620,
+     "median": 1620
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    }
+   },
+   "best": 1740
+  },
+  {
+   "route": "5MP > 5LK",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1440,
+     "median": 1440
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1020,
+     "median": 1020
+    }
+   },
+   "best": 1440
+  },
+  {
+   "route": "5MP > 5LP",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 900,
+     "median": 900
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1260,
+     "median": 1260
+    }
+   },
+   "best": 1260
+  },
+  {
+   "route": "5MP > 2MK",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1220,
+     "median": 1220
+    }
+   },
+   "best": 1220
+  },
+  {
+   "route": "6HP > 4HP_H > High Blade Kick > Shoryuken",
+   "starter": "6HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3920,
+     "median": 3780
+    }
+   },
+   "best": 3920
+  },
+  {
+   "route": "6HP > 4HP_H > Tatsumaki",
+   "starter": "6HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2480,
+     "median": 2480
+    }
+   },
+   "best": 2480
+  },
+  {
+   "route": "6HP > 2MP > Tatsumaki",
+   "starter": "6HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2200,
+     "median": 2200
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2360,
+     "median": 2360
+    }
+   },
+   "best": 2360
+  },
+  {
+   "route": "6MP > 2MP > Tatsumaki",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2000,
+     "median": 1960
+    }
+   },
+   "best": 2000
+  },
+  {
+   "route": "6MP > 2LP > Shoryuken",
+   "starter": "6MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1720,
+     "median": 1588
+    }
+   },
+   "best": 1720
+  },
+  {
+   "route": "Drive Impact > 5HP > DRC > 5HK > 5HP > Hashogeki > SA3 Shin Shoryuken",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3873,
+     "median": 3729
+    }
+   },
+   "best": 3873
+  },
+  {
+   "route": "Drive Impact > Shoryuken",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2080,
+     "median": 1760
+    }
+   },
+   "best": 2080
+  },
+  {
+   "route": "Drive Impact > 5HP > SA1 Shinku Hadoken",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2040,
+     "median": 1628
+    }
+   },
+   "best": 2040
+  },
+  {
+   "route": "Drive Impact > 5HK > 2MK > High Blade Kick",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1790,
+     "median": 1790
+    }
+   },
+   "best": 1790
+  },
+  {
+   "route": "Drive Impact > 5HP > Shoryuken",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1620,
+     "median": 1620
+    }
+   },
+   "best": 1620
+  },
+  {
+   "route": "Drive Impact > 5HP",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1600,
+     "median": 1440
+    }
+   },
+   "best": 1600
+  },
+  {
+   "route": "Drive Impact > 5HP > Tatsumaki",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1480,
+     "median": 1480
+    }
+   },
+   "best": 1480
+  },
+  {
+   "route": "Drive Impact > 5HP > Tatsumaki",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1480,
+     "median": 1480
+    }
+   },
+   "best": 1480
+  },
+  {
+   "route": "Drive Impact > 2HP_H > Tatsumaki",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1270,
+     "median": 1270
+    }
+   },
+   "best": 1270
+  },
+  {
+   "route": "Hadoken (OD) > SA1 Shinku Hadoken",
+   "starter": "Hadoken (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 1,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3040,
+     "median": 3040
+    },
+    "reversal": {
+     "n": 1,
+     "best": 2600,
+     "median": 2600
+    }
+   },
+   "best": 3040
+  },
+  {
+   "route": "Hadoken (OD) > Shoryuken",
+   "starter": "Hadoken (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 6,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 6,
+     "best": 2320,
+     "median": 2120
+    }
+   },
+   "best": 2320
+  },
+  {
+   "route": "Hadoken (OD) > Denjin Charge",
+   "starter": "Hadoken (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1200,
+     "median": 1200
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1200,
+     "median": 1100
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "Hadoken (OD) > 5LP",
+   "starter": "Hadoken (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1200,
+     "median": 1200
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "Hashogeki > SA3 Shin Shoryuken",
+   "starter": "Hashogeki",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "seen": 3,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 4400,
+     "median": 3130
+    }
+   },
+   "best": 4400
+  },
+  {
+   "route": "Hashogeki > DR > 2MP > Tatsumaki",
+   "starter": "Hashogeki",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 2342,
+     "median": 2030
+    }
+   },
+   "best": 2342
+  },
+  {
+   "route": "Hashogeki > DR > 2MK > Tatsumaki",
+   "starter": "Hashogeki",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1945,
+     "median": 1945
+    }
+   },
+   "best": 1945
+  },
+  {
+   "route": "High Blade Kick > Shoryuken",
+   "starter": "High Blade Kick",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2660,
+     "median": 2660
+    }
+   },
+   "best": 2660
+  },
+  {
+   "route": "j.HK > 5HP > SA1 Shinku Hadoken",
+   "starter": "j.HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "seen": 7,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 3360,
+     "median": 3360
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3738,
+     "median": 3360
+    }
+   },
+   "best": 3738
+  },
+  {
+   "route": "j.HK > 5HP > SA1 Shinku Hadoken",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "seen": 11,
+   "killed": 3,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3200,
+     "median": 3200
+    },
+    "counter hit": {
+     "n": 8,
+     "best": 3680,
+     "median": 3360
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2017,
+     "median": 2017
+    }
+   },
+   "best": 3680
+  },
+  {
+   "route": "j.HK > 5HP > Shoryuken",
+   "starter": "j.HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1920,
+     "median": 1920
+    },
+    "punish counter": {
+     "n": 4,
+     "best": 3306,
+     "median": 2880
+    }
+   },
+   "best": 3306
+  },
+  {
+   "route": "j.HK > 5HP > Shoryuken > SA3 Shin Shoryuken",
+   "starter": "j.HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2840,
+     "median": 2840
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3060,
+     "median": 3060
+    }
+   },
+   "best": 3060
+  },
+  {
+   "route": "j.HK > 5HP > Shoryuken",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 20,
+   "killed": 4,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2720,
+     "median": 2720
+    },
+    "counter hit": {
+     "n": 11,
+     "best": 2880,
+     "median": 2880
+    },
+    "punish counter": {
+     "n": 8,
+     "best": 2880,
+     "median": 2880
+    }
+   },
+   "best": 2880
+  },
+  {
+   "route": "j.HK > 5HP",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "j.HK > 5MP",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "j.HK > 2MK",
+   "starter": "j.HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1213,
+     "median": 1213
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1460,
+     "median": 1460
+    }
+   },
+   "best": 1460
+  },
+  {
+   "route": "j.HK > 5LP",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1260,
+     "median": 1260
+    }
+   },
+   "best": 1260
+  },
+  {
+   "route": "j.HP > 5HK > 2MK > High Blade Kick (OD) > Tatsumaki",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3370,
+     "median": 3370
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3370,
+     "median": 3370
+    }
+   },
+   "best": 3370
+  },
+  {
+   "route": "j.HP > 5HP > Shoryuken",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2880,
+     "median": 2880
+    }
+   },
+   "best": 2880
+  },
+  {
+   "route": "j.HP > 5HP > Shoryuken",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2880,
+     "median": 2341
+    }
+   },
+   "best": 2880
+  },
+  {
+   "route": "j.HP > 5MP > 2MP > Tatsumaki",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2670,
+     "median": 2670
+    }
+   },
+   "best": 2670
+  },
+  {
+   "route": "j.HP > 2HP_H > Tatsumaki",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2560,
+     "median": 2560
+    }
+   },
+   "best": 2560
+  },
+  {
+   "route": "j.HP > 2MP > Tatsumaki",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2280,
+     "median": 2280
+    }
+   },
+   "best": 2280
+  },
+  {
+   "route": "j.HP > 2HP_H",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1200,
+     "median": 1200
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1568,
+     "median": 1568
+    }
+   },
+   "best": 1568
+  },
+  {
+   "route": "j.HP > 2MP",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 936,
+     "median": 936
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1560,
+     "median": 1560
+    }
+   },
+   "best": 1560
+  },
+  {
+   "route": "j.LK > 2LK > 2LP > 5LP > Shoryuken",
+   "starter": "j.LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1850,
+     "median": 1850
+    }
+   },
+   "best": 1850
+  },
+  {
+   "route": "j.LK > 2LK > 2LP > 5LP > Tatsumaki",
+   "starter": "j.LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1550,
+     "median": 1550
+    }
+   },
+   "best": 1550
+  },
+  {
+   "route": "j.LK > 5LP",
+   "starter": "j.LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 600,
+     "median": 600
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 660,
+     "median": 660
+    }
+   },
+   "best": 660
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > High Blade Kick (OD) > 3HK > Air Tatsumaki",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 10,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2985,
+     "median": 2985
+    },
+    "counter hit": {
+     "n": 8,
+     "best": 3085,
+     "median": 3085
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3085,
+     "median": 3085
+    }
+   },
+   "best": 3085
+  },
+  {
+   "route": "j.MK > 5MP > 4HP_H > Tatsumaki",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2620,
+     "median": 2545
+    }
+   },
+   "best": 2620
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > High Blade Kick",
+   "starter": "j.MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2450,
+     "median": 2450
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2450,
+     "median": 2450
+    }
+   },
+   "best": 2450
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > High Blade Kick",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2450,
+     "median": 2450
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2090,
+     "median": 2090
+    }
+   },
+   "best": 2450
+  },
+  {
+   "route": "j.MK > 5LP > Tatsumaki",
+   "starter": "j.MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1684,
+     "median": 1677
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1770,
+     "median": 1770
+    }
+   },
+   "best": 1770
+  },
+  {
+   "route": "j.MK > 5LP > Tatsumaki",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1670,
+     "median": 1670
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 1770,
+     "median": 1770
+    }
+   },
+   "best": 1770
+  },
+  {
+   "route": "j.MK > 5MP",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1200,
+     "median": 1108
+    }
+   },
+   "best": 1200
+  },
+  {
+   "route": "j.MK > 5LP",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1040,
+     "median": 1040
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1140,
+     "median": 1140
+    }
+   },
+   "best": 1140
+  },
+  {
+   "route": "j.MK > 5LP",
+   "starter": "j.MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1140,
+     "median": 1140
+    }
+   },
+   "best": 1140
+  }
+ ],
+ "hand": []
+}

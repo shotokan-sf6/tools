@@ -1,0 +1,410 @@
+{
+ "character": "Marisa",
+ "built_from": "sf6.db combo_routes (382 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2LP > Dimachaerus",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1470,
+     "median": 1425
+    }
+   },
+   "best": 1470
+  },
+  {
+   "route": "2LP > 5LP",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 680,
+     "median": 680
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 680,
+     "median": 680
+    }
+   },
+   "best": 680
+  },
+  {
+   "route": "2MP > DRC > 5MK > 4HP_HIT > Dimachaerus",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2360,
+     "median": 2360
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2910,
+     "median": 2910
+    }
+   },
+   "best": 2910
+  },
+  {
+   "route": "2MP > Gladius",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2100,
+     "median": 2100
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2240,
+     "median": 2240
+    }
+   },
+   "best": 2240
+  },
+  {
+   "route": "2MP > Gladius",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2100,
+     "median": 2100
+    }
+   },
+   "best": 2100
+  },
+  {
+   "route": "2MP > DRC > 5MK",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 1,
+     "best": 1520,
+     "median": 1520
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1380,
+     "median": 1380
+    }
+   },
+   "best": 1520
+  },
+  {
+   "route": "4HP_HIT > Dimachaerus > DR > 4HP_HIT > Phalanx",
+   "starter": "4HP_HIT",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 4116,
+     "median": 1762
+    }
+   },
+   "best": 4116
+  },
+  {
+   "route": "5HP > 5MP > Dimachaerus",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3160,
+     "median": 3160
+    }
+   },
+   "best": 3160
+  },
+  {
+   "route": "5HP > 5MP",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1550,
+     "median": 1550
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2224,
+     "median": 2224
+    }
+   },
+   "best": 2224
+  },
+  {
+   "route": "5LP > Gladius",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1800,
+     "median": 1770
+    }
+   },
+   "best": 1800
+  },
+  {
+   "route": "5MP > Dimachaerus",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2280,
+     "median": 2280
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2420,
+     "median": 2420
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2420,
+     "median": 2420
+    }
+   },
+   "best": 2420
+  },
+  {
+   "route": "5MP > Dimachaerus",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2280,
+     "median": 2280
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2420,
+     "median": 2420
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2420,
+     "median": 2420
+    }
+   },
+   "best": 2420
+  },
+  {
+   "route": "6MP > 2LP > Dimachaerus",
+   "starter": "6MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 2280,
+     "median": 2220
+    }
+   },
+   "best": 2280
+  },
+  {
+   "route": "6MP > 2LP > Dimachaerus",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2160,
+     "median": 2160
+    }
+   },
+   "best": 2160
+  },
+  {
+   "route": "Scutum > P (OD)",
+   "starter": "Scutum > P",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 900,
+     "median": 900
+    }
+   },
+   "best": 900
+  },
+  {
+   "route": "Scutum > step (OD)",
+   "starter": "Scutum > step",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 14,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 14,
+     "best": 1332,
+     "median": 840
+    }
+   },
+   "best": 1332
+  },
+  {
+   "route": "Scutum > step (OD)",
+   "starter": "Scutum > step",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "seen": 7,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 7,
+     "best": 920,
+     "median": 840
+    }
+   },
+   "best": 920
+  },
+  {
+   "route": "Scutum > step",
+   "starter": "Scutum > step",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 840,
+     "median": 840
+    }
+   },
+   "best": 840
+  },
+  {
+   "route": "j.LK > 5MP > Dimachaerus",
+   "starter": "j.LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2390,
+     "median": 2153
+    }
+   },
+   "best": 2390
+  },
+  {
+   "route": "j.LK > 2LP > Dimachaerus",
+   "starter": "j.LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1680,
+     "median": 1680
+    }
+   },
+   "best": 1680
+  },
+  {
+   "route": "j.LK > 2LP > Dimachaerus",
+   "starter": "j.LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1680,
+     "median": 1680
+    }
+   },
+   "best": 1680
+  }
+ ],
+ "hand": []
+}

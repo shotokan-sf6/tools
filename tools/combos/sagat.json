@@ -1,0 +1,690 @@
+{
+ "character": "Sagat",
+ "built_from": "sf6.db combo_routes (720 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1390,
+     "median": 1390
+    }
+   },
+   "best": 1390
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1390,
+     "median": 1390
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1310,
+     "median": 1310
+    }
+   },
+   "best": 1390
+  },
+  {
+   "route": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2320,
+     "median": 2320
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2320,
+     "median": 2320
+    }
+   },
+   "best": 2320
+  },
+  {
+   "route": "2LP > 5LP > Tiger Uppercut (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1580,
+     "median": 1580
+    }
+   },
+   "best": 1580
+  },
+  {
+   "route": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1370,
+     "median": 1370
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1550,
+     "median": 1490
+    }
+   },
+   "best": 1550
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2902,
+     "median": 2750
+    }
+   },
+   "best": 2902
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2793,
+     "median": 2793
+    }
+   },
+   "best": 2793
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2472,
+     "median": 2472
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2720,
+     "median": 2720
+    }
+   },
+   "best": 2720
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 6HK",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2615,
+     "median": 2615
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2615,
+     "median": 2615
+    }
+   },
+   "best": 2615
+  },
+  {
+   "route": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1895,
+     "median": 1820
+    }
+   },
+   "best": 1895
+  },
+  {
+   "route": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1895,
+     "median": 1895
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1745,
+     "median": 1745
+    }
+   },
+   "best": 1895
+  },
+  {
+   "route": "2MP > Low Tiger Shot",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1110,
+     "median": 1110
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 880,
+     "median": 880
+    }
+   },
+   "best": 1110
+  },
+  {
+   "route": "4HP > Tiger Uppercut (H)",
+   "starter": "4HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2656,
+     "median": 1790
+    }
+   },
+   "best": 2656
+  },
+  {
+   "route": "5HP > Tiger Sting (5HP~HK)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2000,
+     "median": 2000
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 2160,
+     "median": 2160
+    }
+   },
+   "best": 2160
+  },
+  {
+   "route": "5HP > Tiger Sting (5HP~HK)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1120,
+     "median": 1120
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 2160,
+     "median": 2160
+    }
+   },
+   "best": 2160
+  },
+  {
+   "route": "5LP > DRC > 5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2365,
+     "median": 2365
+    }
+   },
+   "best": 2365
+  },
+  {
+   "route": "5LP > DRC > 5MP > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1938,
+     "median": 1938
+    }
+   },
+   "best": 1938
+  },
+  {
+   "route": "5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1400,
+     "median": 1400
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1400
+  },
+  {
+   "route": "5MK > 5MK~MK target combo",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 6,
+     "best": 1640,
+     "median": 1640
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 1640
+  },
+  {
+   "route": "5MK > 5MK~MK target combo",
+   "starter": "5MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 1640
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3480,
+     "median": 3480
+    }
+   },
+   "best": 3480
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3379,
+     "median": 3295
+    }
+   },
+   "best": 3379
+  },
+  {
+   "route": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3330,
+     "median": 3330
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3330,
+     "median": 3330
+    }
+   },
+   "best": 3330
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2000,
+     "median": 2000
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2510,
+     "median": 2450
+    }
+   },
+   "best": 2510
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2510,
+     "median": 2510
+    }
+   },
+   "best": 2510
+  },
+  {
+   "route": "5MP > 5LP > Tiger Uppercut (M)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2020,
+     "median": 2020
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1966,
+     "median": 1966
+    }
+   },
+   "best": 2020
+  },
+  {
+   "route": "6LK > 2LP > 5LP > Tiger Uppercut (M)",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1930,
+     "median": 1930
+    }
+   },
+   "best": 1930
+  },
+  {
+   "route": "6LK > 5LP > Tiger Uppercut (M)",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1890,
+     "median": 1890
+    }
+   },
+   "best": 1890
+  },
+  {
+   "route": "6LK > 2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 7,
+     "best": 1880,
+     "median": 1880
+    }
+   },
+   "best": 1880
+  },
+  {
+   "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1880,
+     "median": 1865
+    }
+   },
+   "best": 1880
+  },
+  {
+   "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "6LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1850,
+     "median": 1825
+    }
+   },
+   "best": 1850
+  },
+  {
+   "route": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2390,
+     "median": 2390
+    }
+   },
+   "best": 2390
+  },
+  {
+   "route": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2390,
+     "median": 2390
+    }
+   },
+   "best": 2390
+  },
+  {
+   "route": "j.HP > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3619,
+     "median": 3619
+    }
+   },
+   "best": 3619
+  },
+  {
+   "route": "j.HP > 4HP",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1760,
+     "median": 1571
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "j.MK > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3499,
+     "median": 3499
+    }
+   },
+   "best": 3499
+  }
+ ],
+ "hand": []
+}

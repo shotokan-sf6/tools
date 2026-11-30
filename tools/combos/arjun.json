@@ -1,0 +1,608 @@
+{
+ "character": "Arjun",
+ "built_from": "sf6.db combo_routes (516 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2HP > Divine Pillar",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2442,
+     "median": 2442
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 2442
+  },
+  {
+   "route": "2LK > 2LP > Arm of Justice (L)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1655,
+     "median": 1377
+    }
+   },
+   "best": 1655
+  },
+  {
+   "route": "2LK > 2LP > DRC > 2LP > 5MK > Cruel Shoulder (L)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1494,
+     "median": 1494
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1554,
+     "median": 1554
+    }
+   },
+   "best": 1554
+  },
+  {
+   "route": "2LP > 5MK > Cruel Shoulder (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 810,
+     "median": 810
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3271,
+     "median": 3271
+    }
+   },
+   "best": 3271
+  },
+  {
+   "route": "2LP > Arm of Justice (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 12,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1740,
+     "median": 1230
+    },
+    "counter hit": {
+     "n": 8,
+     "best": 1620,
+     "median": 1080
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2960,
+     "median": 2960
+    }
+   },
+   "best": 2960
+  },
+  {
+   "route": "2LP > Arm of Justice (L)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 11,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2902,
+     "median": 1872
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 1790,
+     "median": 1160
+    },
+    "reversal": {
+     "n": 1,
+     "best": 2000,
+     "median": 2000
+    }
+   },
+   "best": 2902
+  },
+  {
+   "route": "2LP > Arm of Justice (L) > Arm of Justice follow-up > Divine Pillar",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1712,
+     "median": 1712
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1682,
+     "median": 1682
+    }
+   },
+   "best": 1712
+  },
+  {
+   "route": "2MK > 2LP > DRC > 2LP > 5MK > Cruel Shoulder (L)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1794,
+     "median": 1794
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1568,
+     "median": 1568
+    }
+   },
+   "best": 1794
+  },
+  {
+   "route": "5HK > 5HK_TC",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1960,
+     "median": 1960
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1960,
+     "median": 1960
+    }
+   },
+   "best": 1960
+  },
+  {
+   "route": "5HK > 5HK_TC > Divine Pillar",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "5LK > Arm of Justice (L)",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1040,
+     "median": 1040
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1120,
+     "median": 1120
+    }
+   },
+   "best": 1120
+  },
+  {
+   "route": "5LK > Arm of Justice (L)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1120,
+     "median": 1120
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1120,
+     "median": 1120
+    }
+   },
+   "best": 1120
+  },
+  {
+   "route": "5LP > 2LP > Arm of Justice (L)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1160,
+     "median": 1160
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1160,
+     "median": 1160
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1290,
+     "median": 1290
+    }
+   },
+   "best": 1290
+  },
+  {
+   "route": "5LP > 2LP > Arm of Justice (L)",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1290,
+     "median": 1225
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1290,
+     "median": 1290
+    }
+   },
+   "best": 1290
+  },
+  {
+   "route": "5MP > DRC > 2HP > Arm of Justice (H) > Arm of Justice follow-up > Divine Pillar",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2672,
+     "median": 2672
+    }
+   },
+   "best": 2672
+  },
+  {
+   "route": "5MP > DRC > 2HP > Arm of Justice (H) > Arm of Justice follow-up > Divine Pillar",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2672,
+     "median": 2672
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2672,
+     "median": 2672
+    }
+   },
+   "best": 2672
+  },
+  {
+   "route": "5MP > Divine Pillar",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2600,
+     "median": 2600
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 2600
+  },
+  {
+   "route": "5MP > DRC > 2HP > Arm of Justice (H) > Arm of Justice follow-up",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2532,
+     "median": 2532
+    }
+   },
+   "best": 2532
+  },
+  {
+   "route": "Arm of Justice (L) > Arm of Justice follow-up > Divine Pillar",
+   "starter": "Arm of Justice (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 21,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 21,
+     "best": 3298,
+     "median": 1760
+    }
+   },
+   "best": 3298
+  },
+  {
+   "route": "Arm of Justice (L) > Arm of Justice follow-up > Divine Pillar",
+   "starter": "Arm of Justice (L)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "Arm of Justice (L) > Arm of Justice follow-up",
+   "starter": "Arm of Justice (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760
+  },
+  {
+   "route": "Arm of Justice (M) > Arm of Justice follow-up > Divine Pillar",
+   "starter": "Arm of Justice (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1880,
+     "median": 1880
+    }
+   },
+   "best": 1880
+  },
+  {
+   "route": "Arm of Justice follow-up > Divine Pillar",
+   "starter": "Arm of Justice follow-up",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 9,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 9,
+     "best": 1800,
+     "median": 1460
+    }
+   },
+   "best": 1800
+  },
+  {
+   "route": "Cruel Shoulder (L) > Justice Beyond (pillar strike) > Moral Breakdown",
+   "starter": "Cruel Shoulder (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 5400,
+     "median": 4892
+    }
+   },
+   "best": 5400
+  },
+  {
+   "route": "Divine Pillar > Justice Beyond (pillar strike) > Moral Breakdown",
+   "starter": "Divine Pillar",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3790,
+     "median": 3780
+    },
+    "reversal": {
+     "n": 3,
+     "best": 3940,
+     "median": 3940
+    }
+   },
+   "best": 3940
+  },
+  {
+   "route": "Divine Pillar > Cruel Shoulder (L) > Justice Beyond (pillar strike) > Moral Breakdown",
+   "starter": "Divine Pillar",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3794,
+     "median": 3787
+    }
+   },
+   "best": 3794
+  },
+  {
+   "route": "Drive Impact > 2HP > Divine Pillar",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2000,
+     "median": 1600
+    }
+   },
+   "best": 2000
+  },
+  {
+   "route": "Justice Beyond (pillar strike) > Moral Breakdown",
+   "starter": "Justice Beyond (pillar strike)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 3,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 5220,
+     "median": 2800
+    }
+   },
+   "best": 5220
+  },
+  {
+   "route": "Justice Beyond (pillar strike) > Moral Breakdown",
+   "starter": "Justice Beyond (pillar strike)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4590,
+     "median": 4295
+    }
+   },
+   "best": 4590
+  },
+  {
+   "route": "j.HP > 2HP > Divine Pillar",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2400,
+     "median": 2400
+    }
+   },
+   "best": 2400
+  }
+ ],
+ "hand": []
+}

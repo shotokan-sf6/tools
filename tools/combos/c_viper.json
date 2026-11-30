@@ -1,0 +1,506 @@
+{
+ "character": "C.Viper",
+ "built_from": "sf6.db combo_routes (541 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, and how often it killed. A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "seen": [
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3210,
+     "median": 3210
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3790,
+     "median": 3790
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3790,
+     "median": 3790
+    }
+   },
+   "best": 3790
+  },
+  {
+   "route": "2HP > 2MP > Burn Kick",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2680,
+     "median": 2177
+    }
+   },
+   "best": 2680
+  },
+  {
+   "route": "2LK > 5LP > Thunder Knuckle (H)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1370,
+     "median": 1370
+    }
+   },
+   "best": 1370
+  },
+  {
+   "route": "2LP > 2MP > Thunder Knuckle (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1830,
+     "median": 1830
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1830,
+     "median": 1830
+    }
+   },
+   "best": 1830
+  },
+  {
+   "route": "2LP > 5LK > Thunder Knuckle (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 10,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1530,
+     "median": 1530
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 1590,
+     "median": 1590
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 1230,
+     "median": 1230
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1650,
+     "median": 1650
+    }
+   },
+   "best": 1650
+  },
+  {
+   "route": "2LP > 5LK > Thunder Knuckle (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 12,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1530,
+     "median": 1455
+    },
+    "counter hit": {
+     "n": 9,
+     "best": 1650,
+     "median": 1350
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1650
+  },
+  {
+   "route": "2LP > 5LK > Thunder Knuckle (H)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1530,
+     "median": 1530
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1530,
+     "median": 1530
+    }
+   },
+   "best": 1530
+  },
+  {
+   "route": "2LP > 2MP > Thunder Knuckle (L)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1470,
+     "median": 1470
+    }
+   },
+   "best": 1470
+  },
+  {
+   "route": "2MK > Thunder Knuckle (L)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1210,
+     "median": 1210
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2190,
+     "median": 2190
+    }
+   },
+   "best": 2190
+  },
+  {
+   "route": "2MK > 5LK > Thunder Knuckle (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1470,
+     "median": 1470
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1950,
+     "median": 1770
+    }
+   },
+   "best": 1950
+  },
+  {
+   "route": "2MK > Thunder Knuckle (L)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1860,
+     "median": 1860
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1860,
+     "median": 1860
+    }
+   },
+   "best": 1860
+  },
+  {
+   "route": "2MK > Thunder Knuckle (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1320
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1860,
+     "median": 1650
+    }
+   },
+   "best": 1860
+  },
+  {
+   "route": "2MK > 5LK > Thunder Knuckle (H)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1770,
+     "median": 1770
+    }
+   },
+   "best": 1770
+  },
+  {
+   "route": "5HP > 5HK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4010,
+     "median": 3860
+    }
+   },
+   "best": 4010
+  },
+  {
+   "route": "5LK > Thunder Knuckle (M)",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1440,
+     "median": 1440
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 1500,
+     "median": 1500
+    }
+   },
+   "best": 1500
+  },
+  {
+   "route": "5LK > Thunder Knuckle (M)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1500,
+     "median": 1290
+    }
+   },
+   "best": 1500
+  },
+  {
+   "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1540,
+     "median": 1540
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1746,
+     "median": 1746
+    }
+   },
+   "best": 1746
+  },
+  {
+   "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1540,
+     "median": 1540
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1600,
+     "median": 1600
+    }
+   },
+   "best": 1600
+  },
+  {
+   "route": "5MK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (H)",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3190,
+     "median": 3190
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3190,
+     "median": 3190
+    }
+   },
+   "best": 3190
+  },
+  {
+   "route": "5MK > Seismic Hammer (M) > Burn Kick > 5HK",
+   "starter": "5MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2890,
+     "median": 2890
+    }
+   },
+   "best": 2890
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick > SA1",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3422,
+     "median": 3121
+    }
+   },
+   "best": 3422
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick > Thunder Knuckle (H)",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2490,
+     "median": 2490
+    }
+   },
+   "best": 2490
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1578,
+     "median": 1560
+    }
+   },
+   "best": 1578
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > Burn Kick",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3076,
+     "median": 2933
+    }
+   },
+   "best": 3076
+  }
+ ],
+ "hand": []
+}
