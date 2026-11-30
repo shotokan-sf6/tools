@@ -31,5 +31,7 @@ Ideas and planned work for SHOTOKAN (the replay-review tooling and skills). Newe
 - [ ] Measure conditioning: how players condition each other over a set.
 - [ ] Respect `sets.excluded` (1v1me betting matches) in the other tools that read the sets table: quick_review_reads, character_baselines, spectra_calibrate, full_review_fireball_drive_rush, sf6db_export. `shared_core_db.py history` and SHOTOKAN Web's publish already leave excluded sets out (2026-11-26).
 - [ ] Winner weighting for the Economy of Buttons.
-- [ ] Correct the hand-written burnout counts in older review docs (cadii, Grozznuy) for the lethal-burnout rule.
+- [ ] Correct the hand-written burnout counts in older review docs (cadii, Grozznuy) for the lethal-burnout rule (and since 2026-11-30 the end-of-game and killing-super recount, obs-0047).
+- [ ] Lethal check: add Critical Art routes (needs the attacker's life before the combo stored in `combo_routes`), and recheck route damage per starter scaling once more sets exist (many routes are still `likely`, seen once per starter type).
+- [ ] Combo routes: a few steps still show raw move codes (e.g. Mai "8PP"); name them in the analyzer's tables.
 - [ ] Stick-figure viewer: character looks for characters beyond Cammy and Akuma.
