@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-30 (burnouts, combo routes)
+- Analyzer: a burnout still running when the capture ends is now recorded (it was dropped before, so many burnouts in a game's last round went uncounted).
+- Analyzer: the lethal-burnout rule counts a super's cinematic hold (HOLD) as still in the combo and waits up to 15 s, so combos ending in a super that killed are no longer counted as burnouts.
+- Analyzer + `shared_core_db.py`: new `combo_routes` table, one row per combo: the route (DR = 1-bar Drive Rush from a Drive Parry, DRC = Drive Rush cancel, "DRC (burnout)" when it drains the gauge), Drive and super before, the victim's life before and after, whether it killed, and the starting corner distance.
+- New `burnout_backfill.py` (adds missed end-of-game burnouts; `--relabel` re-judges existing ones with the new lethal rule), `combo_routes_backfill.py` (routes for sets ingested earlier) and `combo_library.py` (builds `tools/combos/<char>.json`, a per-character route library with the Drive and super each route needs, for missed-lethal checks).
+
 ## 2026-11-30 (jump shimmy)
 - `sf6-coach-shog`: **jump shimmy**, a jump-in over the defender's throw tech (often on wake-up) that counter-hits the whiffed tech; its risk is the anti-air from a defender who doesn't tech. Reviews call it a jump shimmy, and the answer to a shown one is to stop teching in that spot and anti-air.
 
