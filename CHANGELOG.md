@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-30 (TODO: first-action window)
+- TODO: revisit the 30-frame window behind "first action after blocking / on wake-up".
+
 ## 2026-11-30 (docs: combo routes, lethal check, burnouts)
 - README: combo routes, route libraries and the lethal check; the burnout and routes backfills.
 - shared-core-review: burnout rule (killing super, end of game) and the lethals rule; `shared-core-capture-data.md`: the per-combo route fields and the burnout rule.

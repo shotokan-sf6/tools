@@ -3,6 +3,7 @@
 Ideas and planned work for SHOTOKAN (the replay-review tooling and skills). Newest additions at the top of each section.
 
 ## Analysis depth
+- [ ] **Revisit the 30-frame window for "first action after blocking / on wake-up"** (Sean, 2026-11-30, undecided). The analyzer's timings count any attack in the 30 frames after blockstun or wake-up as "attacked first" (set_stats `after_block_attack` / `wake_up_attack`; the site's "Attacks first after blocking" tile and the Quick read's "N of M first actions were attacks"), so a press 20+ frames late counts the same as a mash on frame 0; the frame 0-1 presses are only the separate `after_block_attack_f0` count. Decide how to split or narrow it (e.g. a within-2f number), then backfill.
 - [ ] **Button sequencing:** define it, with Cammy-specific examples (Sean to explain the concept).
 - [ ] **Structured gameplay:** better definition of offensive structure, and analysis of it in reviews (defaults, checkpoints, what follows each initiator).
 - [ ] **Matchup-specific punishes:** know what is and isn't punishable per matchup (e.g. Cammy can't always punish Blanka Ball), so reviews don't flag a "missed punish" that wasn't there.
