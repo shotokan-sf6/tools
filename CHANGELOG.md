@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-30 (move names, character spellings)
+- `shared_core_analyze.py`: names for moves that still read as raw codes, from the SuperCombo Data pages matched to each code by its inputs: E. Honda (Sumo Headbutt, Hundred Hand Slap, Sumo Smash, Oicho Throw, Teppo Triple Slap, Taiho Cannon Lift, Neko Damashi, Sumo Spirit, SA2 / SA3), Zangief (Screw Piledriver, Siberian Express, Russian Suplex, Borscht Dynamite, Double Lariat, Tundra Storm, all three supers), Lily (Condor Spire / Wind / Dive, Tomahawk Buster with their wind versions, all three supers), C. Viper (Seismic Hammer, Burn Kick), Chun-Li (Hazanshu, Tensho Kicks, Hundred Lightning Kicks, Serenity Stream follow-ups, all three supers), Ed (Psycho Uppercut, Psycho Blitz, Psycho Shoot, Kill Rush, all three supers), Kimberly (Vagabond Edge, Bushin Senpukyaku, Sprint follow-ups, Spray can), Marisa (Gladius, Scutum, Dimachaerus), Guile (all three supers) and all of Yasmine's specials and supers. JP and Manon names from 2026-11-29 are included.
+- `shared_core_analyze.py`: specials without the `SPA_` prefix read `_Ex` as OD (E. Honda's OD moves lost the tag).
+- `shared_core_db.py`: `char_key()` maps any spelling of a character's name (Buckler's "Edmond Honda", "A.K.I.", "C. Viper", "M. Bison") to the one sf6.db stores; `history` uses it for `--opp-char` / `--my-char`, so pre-set history no longer misses matchups.
+- Sets already in a database keep their old labels until relabelled (`relabel_moves.py`, or re-run the analyzer on them).
+
 ## 2026-11-28 (Buckler Ranked tab, UTF-8 IDs files)
 - `batch/buckler_replays.py`: `--type ranked` alone reads Buckler's Ranked tab (`battlelog/rank.json`), which keeps its own last 100 ranked matches, so ranked games behind a run of custom-room games are still found. Other types still filter the all-matches log.
 - `batch/batch_record.py`: reads the IDs file as UTF-8 (BOM allowed); player names in Japanese or other scripts in the comments used to stop the run.
