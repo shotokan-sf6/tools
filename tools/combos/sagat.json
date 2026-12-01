@@ -1,7 +1,7 @@
 {
  "character": "Sagat",
  "built_from": "sf6.db combo_routes (720 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -9,6 +9,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -34,6 +35,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -64,6 +66,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -94,6 +97,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -119,6 +123,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -149,6 +154,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -174,6 +180,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -199,6 +206,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -229,6 +237,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -259,6 +268,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -284,6 +294,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -314,6 +325,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -344,6 +356,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -369,6 +382,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -399,6 +413,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 1,
    "damage": {
@@ -429,6 +444,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -454,6 +470,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -479,6 +496,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -509,6 +527,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -539,6 +558,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -564,6 +584,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -589,6 +610,7 @@
    "position": "midscreen",
    "drive": 1,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -614,6 +636,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -644,6 +667,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -674,6 +698,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -699,6 +724,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -729,6 +755,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -754,6 +781,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -779,6 +807,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -804,6 +833,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -829,6 +859,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -854,6 +885,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -879,6 +911,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -904,6 +937,7 @@
    "position": "midscreen",
    "drive": 1,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -929,6 +963,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -954,6 +989,7 @@
    "position": "midscreen",
    "drive": 1,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {

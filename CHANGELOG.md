@@ -2,6 +2,14 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-01 (Mai flame stocks)
+- mai_stocks.py (new): Mai's flame stocks (Homura) per frame from action IDs. SA1 sets 5 on hit or whiff (not on block or when punished), each powered special costs 1, stocks reset each round. Checked on 333 Mai captures (no powered special at 0 stocks).
+- shared_core_analyze.py: powered specials are tagged "(Homura)" in combo routes; each combo stores `stocks_before` for Mai.
+- shared_core_db.py: `combo_routes.stocks_before` (added to existing databases on the next connect). combo_routes_backfill.py writes it.
+- combo_library.py: each route carries `stocks` (how many flame stocks it uses); libraries rebuilt.
+- lethal_check.py: a route that uses stocks is only offered when Mai had that many.
+- TODO: Mai's flame stocks marked done.
+
 ## 2026-11-30 (route oki, TODO)
 - combo_library.py: each route carries `oki` (median frame advantage it leaves when it doesn't kill, range, count, usual knockdown, from `hits.kd_adv`); libraries rebuilt.
 - lethal_check.py: `lethal_chances.lethal_route_oki` (added to existing databases on the next run).

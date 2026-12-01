@@ -1,7 +1,7 @@
 {
  "character": "Cammy",
- "built_from": "sf6.db combo_routes (6776 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "built_from": "sf6.db combo_routes (6855 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -9,6 +9,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -39,6 +40,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 4,
    "killed": 2,
    "damage": {
@@ -74,6 +76,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 3,
    "killed": 3,
    "damage": {
@@ -98,6 +101,7 @@
    "position": "corner",
    "drive": 6,
    "super": 2,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -117,6 +121,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -142,6 +147,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 1,
    "damage": {
@@ -172,6 +178,7 @@
    "position": "corner",
    "drive": 3,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -191,6 +198,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -210,6 +218,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -240,6 +249,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -275,6 +285,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 1,
    "damage": {
@@ -305,6 +316,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -330,6 +342,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -355,6 +368,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 1,
    "damage": {
@@ -385,6 +399,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -415,6 +430,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 15,
    "killed": 0,
    "damage": {
@@ -445,6 +461,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 14,
    "killed": 0,
    "damage": {
@@ -480,6 +497,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -510,6 +528,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -540,6 +559,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 21,
    "killed": 0,
    "damage": {
@@ -575,11 +595,12 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 26,
+   "stocks": 0,
+   "seen": 27,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 14,
+     "n": 15,
      "best": 2100,
      "median": 2100
     },
@@ -595,7 +616,7 @@
     "adv": 29,
     "min": 29,
     "max": 52,
-    "n": 23,
+    "n": 24,
     "knockdown": "back recovery"
    }
   },
@@ -605,6 +626,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 3,
    "damage": {
@@ -635,6 +657,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -665,6 +688,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -689,6 +713,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -719,11 +744,12 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 17,
+   "stocks": 0,
+   "seen": 19,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 13,
+     "n": 15,
      "best": 1190,
      "median": 1070
     },
@@ -739,7 +765,7 @@
     "adv": 26,
     "min": 26,
     "max": 36,
-    "n": 17,
+    "n": 19,
     "knockdown": "back recovery"
    }
   },
@@ -749,6 +775,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -779,6 +806,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -809,6 +837,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -834,6 +863,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -859,6 +889,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -889,6 +920,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -919,6 +951,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -944,6 +977,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -974,6 +1008,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -999,6 +1034,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -1029,6 +1065,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 1,
    "damage": {
@@ -1059,6 +1096,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 0,
    "damage": {
@@ -1094,6 +1132,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -1124,6 +1163,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 30,
    "killed": 1,
    "damage": {
@@ -1154,11 +1194,12 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 13,
+   "stocks": 0,
+   "seen": 14,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 10,
+     "n": 11,
      "best": 1540,
      "median": 1540
     },
@@ -1174,7 +1215,7 @@
     "adv": 29,
     "min": 29,
     "max": 29,
-    "n": 13,
+    "n": 14,
     "knockdown": "back recovery"
    }
   },
@@ -1184,6 +1225,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -1209,6 +1251,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -1234,6 +1277,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 21,
    "killed": 1,
    "damage": {
@@ -1274,6 +1318,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 19,
    "killed": 0,
    "damage": {
@@ -1309,6 +1354,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -1334,6 +1380,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 14,
    "killed": 1,
    "damage": {
@@ -1374,6 +1421,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 13,
    "killed": 0,
    "damage": {
@@ -1414,6 +1462,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -1444,6 +1493,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 1,
    "damage": {
@@ -1474,6 +1524,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -1504,6 +1555,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -1529,6 +1581,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -1564,6 +1617,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -1589,6 +1643,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -1619,6 +1674,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -1649,6 +1705,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 3,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -1679,6 +1736,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 4,
    "killed": 4,
    "damage": {
@@ -1708,6 +1766,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 3,
+   "stocks": 0,
    "seen": 4,
    "killed": 2,
    "damage": {
@@ -1738,6 +1797,7 @@
    "position": "corner",
    "drive": 6,
    "super": 2,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -1768,6 +1828,7 @@
    "position": "corner",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 3,
    "killed": 1,
    "damage": {
@@ -1798,6 +1859,7 @@
    "position": "corner",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 4,
    "killed": 2,
    "damage": {
@@ -1828,6 +1890,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 5,
    "killed": 5,
    "damage": {
@@ -1857,6 +1920,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -1881,6 +1945,7 @@
    "position": "corner",
    "drive": 3,
    "super": 1,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -1911,6 +1976,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -1941,6 +2007,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 3,
    "damage": {
@@ -1965,6 +2032,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 21,
    "killed": 0,
    "damage": {
@@ -1995,6 +2063,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -2025,6 +2094,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 1,
+   "stocks": 0,
    "seen": 4,
    "killed": 1,
    "damage": {
@@ -2060,7 +2130,8 @@
    "position": "midscreen",
    "drive": 3,
    "super": 1,
-   "seen": 16,
+   "stocks": 0,
+   "seen": 17,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2069,7 +2140,7 @@
      "median": 2390
     },
     "counter hit": {
-     "n": 10,
+     "n": 11,
      "best": 2490,
      "median": 2490
     },
@@ -2080,12 +2151,12 @@
     }
    },
    "best": 2490,
-   "max_dist": 1.53,
+   "max_dist": 1.6,
    "oki": {
     "adv": 11,
     "min": 11,
     "max": 11,
-    "n": 16,
+    "n": 17,
     "knockdown": "hard knockdown"
    }
   },
@@ -2095,6 +2166,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2120,6 +2192,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 12,
    "killed": 0,
    "damage": {
@@ -2150,6 +2223,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 12,
    "killed": 0,
    "damage": {
@@ -2185,16 +2259,17 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
-   "seen": 179,
+   "stocks": 0,
+   "seen": 186,
    "killed": 3,
    "damage": {
     "clean hit": {
-     "n": 91,
+     "n": 92,
      "best": 2258,
      "median": 1958
     },
     "counter hit": {
-     "n": 70,
+     "n": 76,
      "best": 2090,
      "median": 2058
     },
@@ -2210,7 +2285,7 @@
     "adv": 29,
     "min": 29,
     "max": 52,
-    "n": 171,
+    "n": 178,
     "knockdown": "back recovery"
    }
   },
@@ -2220,6 +2295,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 0,
    "damage": {
@@ -2250,6 +2326,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 0,
    "damage": {
@@ -2285,6 +2362,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 31,
    "killed": 0,
    "damage": {
@@ -2320,6 +2398,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 4,
    "damage": {
@@ -2344,6 +2423,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2369,6 +2449,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 13,
    "killed": 0,
    "damage": {
@@ -2404,6 +2485,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 1,
    "damage": {
@@ -2439,6 +2521,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -2458,6 +2541,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2483,6 +2567,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2513,13 +2598,19 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
-   "seen": 4,
+   "stocks": 0,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 3,
      "best": 1820,
      "median": 1820
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1920,
+     "median": 1920
     },
     "punish counter": {
      "n": 1,
@@ -2528,12 +2619,12 @@
     }
    },
    "best": 1920,
-   "max_dist": 1.45,
+   "max_dist": 1.66,
    "oki": {
     "adv": 48,
     "min": 48,
     "max": 48,
-    "n": 4,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -2543,6 +2634,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2573,6 +2665,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2603,6 +2696,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2628,6 +2722,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 3,
    "damage": {
@@ -2657,6 +2752,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 15,
    "killed": 0,
    "damage": {
@@ -2692,11 +2788,12 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
-   "seen": 3,
+   "stocks": 0,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 4,
      "best": 1645,
      "median": 1645
     },
@@ -2712,7 +2809,7 @@
     "adv": 74,
     "min": 74,
     "max": 97,
-    "n": 3,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -2722,6 +2819,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -2741,6 +2839,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -2771,6 +2870,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2801,6 +2901,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -2831,6 +2932,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2861,6 +2963,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -2880,6 +2983,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -2899,6 +3003,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 26,
    "killed": 1,
    "damage": {
@@ -2934,6 +3039,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -2964,6 +3070,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -2988,6 +3095,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -3013,6 +3121,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -3038,6 +3147,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 2,
    "damage": {
@@ -3068,6 +3178,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -3098,6 +3209,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -3117,6 +3229,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -3142,6 +3255,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -3161,6 +3275,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 3,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -3191,6 +3306,7 @@
    "position": "corner",
    "drive": 3,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -3216,6 +3332,7 @@
    "position": "corner",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -3240,6 +3357,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -3264,6 +3382,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -3283,6 +3402,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -3313,7 +3433,8 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
-   "seen": 22,
+   "stocks": 0,
+   "seen": 23,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -3327,7 +3448,7 @@
      "median": 3002
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 3002,
      "median": 3002
     }
@@ -3338,7 +3459,7 @@
     "adv": 22,
     "min": 21,
     "max": 22,
-    "n": 21,
+    "n": 22,
     "knockdown": "back recovery"
    }
   },
@@ -3348,6 +3469,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -3378,6 +3500,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 1,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -3413,6 +3536,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -3438,6 +3562,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 47,
    "killed": 0,
    "damage": {
@@ -3473,6 +3598,7 @@
    "position": "midscreen",
    "drive": 5,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -3498,6 +3624,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -3528,6 +3655,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -3563,7 +3691,8 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
-   "seen": 11,
+   "stocks": 0,
+   "seen": 12,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -3572,7 +3701,7 @@
      "median": 2451
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 2605,
      "median": 2605
     },
@@ -3588,7 +3717,7 @@
     "adv": 36,
     "min": 36,
     "max": 39,
-    "n": 11,
+    "n": 12,
     "knockdown": "back recovery"
    }
   },
@@ -3598,6 +3727,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -3623,6 +3753,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -3653,6 +3784,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -3678,6 +3810,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 1,
    "damage": {
@@ -3708,6 +3841,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -3738,6 +3872,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -3763,6 +3898,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 17,
    "killed": 0,
    "damage": {
@@ -3798,6 +3934,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -3828,6 +3965,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 1,
    "damage": {
@@ -3858,6 +3996,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 42,
    "killed": 0,
    "damage": {
@@ -3893,6 +4032,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -3923,6 +4063,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -3942,6 +4083,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -3961,6 +4103,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -3991,6 +4134,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 3,
    "damage": {
@@ -4016,6 +4160,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4041,6 +4186,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -4066,6 +4212,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4091,6 +4238,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4121,11 +4269,12 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 17,
+   "stocks": 0,
+   "seen": 19,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 8,
+     "n": 10,
      "best": 1670,
      "median": 1520
     },
@@ -4141,7 +4290,7 @@
     "adv": 26,
     "min": 26,
     "max": 49,
-    "n": 17,
+    "n": 19,
     "knockdown": "back recovery"
    }
   },
@@ -4151,6 +4300,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 14,
    "killed": 1,
    "damage": {
@@ -4181,6 +4331,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -4211,6 +4362,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4236,6 +4388,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4266,6 +4419,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 1,
    "damage": {
@@ -4291,6 +4445,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 4,
    "killed": 3,
    "damage": {
@@ -4321,6 +4476,7 @@
    "position": "corner",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 5,
    "killed": 5,
    "damage": {
@@ -4340,6 +4496,7 @@
    "position": "corner",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -4365,6 +4522,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4390,6 +4548,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -4420,6 +4579,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -4445,7 +4605,8 @@
    "position": "midscreen",
    "drive": 0,
    "super": 1,
-   "seen": 2,
+   "stocks": 0,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4454,18 +4615,18 @@
      "median": 1585
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 3170,
      "median": 3170
     }
    },
    "best": 3170,
-   "max_dist": 1.07,
+   "max_dist": 1.17,
    "oki": {
     "adv": 10,
     "min": 10,
     "max": 10,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -4475,6 +4636,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -4500,11 +4662,12 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 10,
+   "stocks": 0,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 9,
+     "n": 10,
      "best": 2690,
      "median": 2690
     },
@@ -4520,7 +4683,7 @@
     "adv": 22,
     "min": 21,
     "max": 32,
-    "n": 10,
+    "n": 11,
     "knockdown": "back recovery"
    }
   },
@@ -4530,6 +4693,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -4549,6 +4713,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4574,6 +4739,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4604,6 +4770,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -4639,6 +4806,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -4664,6 +4832,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -4689,6 +4858,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -4719,6 +4889,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 11,
    "killed": 0,
    "damage": {
@@ -4749,6 +4920,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -4774,6 +4946,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -4799,6 +4972,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 28,
    "killed": 0,
    "damage": {
@@ -4834,7 +5008,8 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 11,
+   "stocks": 0,
+   "seen": 12,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4843,7 +5018,7 @@
      "median": 1255
     },
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 2510,
      "median": 2510
     },
@@ -4859,7 +5034,7 @@
     "adv": 26,
     "min": 26,
     "max": 36,
-    "n": 11,
+    "n": 12,
     "knockdown": "back recovery"
    }
   },
@@ -4869,6 +5044,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 0,
    "damage": {
@@ -4904,6 +5080,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -4934,6 +5111,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -4964,6 +5142,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -4994,6 +5173,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5019,6 +5199,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -5049,6 +5230,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -5084,6 +5266,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -5108,6 +5291,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5133,6 +5317,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -5158,6 +5343,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 12,
    "killed": 4,
    "damage": {
@@ -5183,6 +5369,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 12,
    "killed": 0,
    "damage": {
@@ -5218,6 +5405,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -5243,6 +5431,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -5268,6 +5457,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5293,6 +5483,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -5317,6 +5508,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5336,6 +5528,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5366,6 +5559,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -5391,6 +5585,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 5,
    "killed": 4,
    "damage": {
@@ -5416,6 +5611,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5441,6 +5637,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5466,6 +5663,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -5496,6 +5694,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5526,7 +5725,8 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
-   "seen": 9,
+   "stocks": 0,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5535,7 +5735,7 @@
      "median": 1486
     },
     "counter hit": {
-     "n": 6,
+     "n": 7,
      "best": 1546,
      "median": 1546
     }
@@ -5546,7 +5746,7 @@
     "adv": 29,
     "min": 29,
     "max": 29,
-    "n": 9,
+    "n": 10,
     "knockdown": "back recovery"
    }
   },
@@ -5556,6 +5756,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5581,6 +5782,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 18,
    "killed": 0,
    "damage": {
@@ -5616,6 +5818,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -5646,6 +5849,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5676,6 +5880,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -5706,6 +5911,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5725,6 +5931,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -5760,6 +5967,7 @@
    "position": "corner",
    "drive": 3,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -5785,6 +5993,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -5810,11 +6019,43 @@
    }
   },
   {
+   "route": "5LP > 2MP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2422,
+     "median": 2422
+    },
+    "reversal": {
+     "n": 1,
+     "best": 3965,
+     "median": 3965
+    }
+   },
+   "best": 3965,
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -5839,6 +6080,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 2,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -5864,6 +6106,7 @@
    "position": "corner",
    "drive": 6,
    "super": 2,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -5883,6 +6126,7 @@
    "position": "corner",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -5913,6 +6157,7 @@
    "position": "midscreen",
    "drive": 6,
    "super": 1,
+   "stocks": 0,
    "seen": 3,
    "killed": 3,
    "damage": {
@@ -5932,6 +6177,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -5962,6 +6208,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -5992,6 +6239,7 @@
    "position": "corner",
    "drive": 6,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -6022,6 +6270,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6047,6 +6296,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6072,6 +6322,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6102,6 +6353,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6132,6 +6384,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -6162,6 +6415,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -6187,6 +6441,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -6217,6 +6472,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -6252,6 +6508,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -6282,6 +6539,7 @@
    "position": "corner",
    "drive": 3,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -6306,6 +6564,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -6336,6 +6595,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -6366,6 +6626,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 61,
    "killed": 0,
    "damage": {
@@ -6401,6 +6662,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -6420,6 +6682,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6450,6 +6713,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6480,6 +6744,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 0,
    "damage": {
@@ -6510,6 +6775,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6540,6 +6806,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -6575,6 +6842,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6605,6 +6873,7 @@
    "position": "corner",
    "drive": 5,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -6629,7 +6898,8 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 99,
+   "stocks": 0,
+   "seen": 100,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -6638,7 +6908,7 @@
      "median": 770
     },
     "counter hit": {
-     "n": 73,
+     "n": 74,
      "best": 1540,
      "median": 1540
     },
@@ -6654,7 +6924,7 @@
     "adv": 29,
     "min": 29,
     "max": 39,
-    "n": 95,
+    "n": 96,
     "knockdown": "back recovery"
    }
   },
@@ -6664,6 +6934,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 31,
    "killed": 1,
    "damage": {
@@ -6699,6 +6970,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6724,6 +6996,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -6749,6 +7022,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -6779,6 +7053,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 8,
    "killed": 0,
    "damage": {
@@ -6809,6 +7084,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6839,6 +7115,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -6858,6 +7135,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 26,
    "killed": 1,
    "damage": {
@@ -6888,7 +7166,8 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 25,
+   "stocks": 0,
+   "seen": 26,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -6897,7 +7176,7 @@
      "median": 1170
     },
     "counter hit": {
-     "n": 17,
+     "n": 18,
      "best": 1350,
      "median": 1230
     },
@@ -6913,7 +7192,7 @@
     "adv": 26,
     "min": 26,
     "max": 26,
-    "n": 24,
+    "n": 25,
     "knockdown": "back recovery"
    }
   },
@@ -6923,6 +7202,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 15,
    "killed": 0,
    "damage": {
@@ -6958,6 +7238,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 12,
    "killed": 0,
    "damage": {
@@ -6998,6 +7279,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 11,
    "killed": 0,
    "damage": {
@@ -7033,6 +7315,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -7058,6 +7341,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 8,
    "killed": 1,
    "damage": {
@@ -7098,6 +7382,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -7123,6 +7408,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -7147,6 +7433,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7177,6 +7464,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -7212,6 +7500,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7242,6 +7531,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -7267,6 +7557,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -7297,6 +7588,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -7327,6 +7619,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7357,6 +7650,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -7387,6 +7681,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 13,
    "killed": 2,
    "damage": {
@@ -7422,6 +7717,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 8,
    "killed": 0,
    "damage": {
@@ -7452,6 +7748,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -7482,6 +7779,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -7507,6 +7805,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -7537,6 +7836,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7562,6 +7862,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7587,6 +7888,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7612,6 +7914,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7637,6 +7940,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7662,6 +7966,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -7697,6 +8002,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -7727,6 +8033,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -7757,6 +8064,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 13,
    "killed": 0,
    "damage": {
@@ -7787,6 +8095,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -7822,6 +8131,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -7852,6 +8162,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -7882,6 +8193,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -7912,6 +8224,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -7942,6 +8255,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -7972,6 +8286,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -8002,6 +8317,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -8027,6 +8343,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 4,
    "damage": {
@@ -8046,6 +8363,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8071,6 +8389,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 2,
    "damage": {
@@ -8101,6 +8420,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8126,6 +8446,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -8151,6 +8472,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8176,6 +8498,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 1,
    "damage": {
@@ -8201,6 +8524,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -8226,11 +8550,12 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 45,
+   "stocks": 0,
+   "seen": 46,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 45,
+     "n": 46,
      "best": 1950,
      "median": 1590
     }
@@ -8241,7 +8566,7 @@
     "adv": 26,
     "min": 26,
     "max": 36,
-    "n": 43,
+    "n": 44,
     "knockdown": "back recovery"
    }
   },
@@ -8251,6 +8576,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 1,
    "damage": {
@@ -8276,6 +8602,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8301,6 +8628,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -8326,6 +8654,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 18,
    "killed": 0,
    "damage": {
@@ -8351,6 +8680,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8376,6 +8706,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 11,
    "killed": 0,
    "damage": {
@@ -8401,6 +8732,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8426,6 +8758,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -8451,6 +8784,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -8476,6 +8810,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 1,
    "damage": {
@@ -8501,6 +8836,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -8526,6 +8862,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8551,6 +8888,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 5,
    "killed": 0,
    "damage": {
@@ -8576,6 +8914,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8601,6 +8940,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -8626,6 +8966,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 9,
    "killed": 0,
    "damage": {
@@ -8651,11 +8992,12 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 13,
+   "stocks": 0,
+   "seen": 14,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 13,
+     "n": 14,
      "best": 1710,
      "median": 1590
     }
@@ -8666,7 +9008,7 @@
     "adv": 26,
     "min": 26,
     "max": 49,
-    "n": 13,
+    "n": 14,
     "knockdown": "back recovery"
    }
   },
@@ -8676,6 +9018,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8701,6 +9044,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -8726,6 +9070,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8751,6 +9096,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8776,6 +9122,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -8801,6 +9148,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8826,6 +9174,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8851,6 +9200,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 13,
    "killed": 0,
    "damage": {
@@ -8876,6 +9226,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -8901,6 +9252,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -8926,6 +9278,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 1,
    "damage": {
@@ -8951,6 +9304,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -8976,6 +9330,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -9001,6 +9356,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -9026,6 +9382,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -9051,6 +9408,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -9076,6 +9434,7 @@
    "position": "corner",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9101,6 +9460,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 12,
    "killed": 0,
    "damage": {
@@ -9126,6 +9486,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -9151,6 +9512,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -9176,6 +9538,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -9195,6 +9558,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -9220,6 +9584,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9245,6 +9610,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -9264,6 +9630,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -9289,6 +9656,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -9308,6 +9676,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9333,6 +9702,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9358,6 +9728,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -9383,6 +9754,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9408,11 +9780,12 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 15,
-   "killed": 3,
+   "stocks": 0,
+   "seen": 16,
+   "killed": 4,
    "damage": {
     "clean hit": {
-     "n": 15,
+     "n": 16,
      "best": 2070,
      "median": 1800
     }
@@ -9433,6 +9806,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 8,
    "killed": 0,
    "damage": {
@@ -9458,6 +9832,7 @@
    "position": "midscreen",
    "drive": 2,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -9483,6 +9858,7 @@
    "position": "corner",
    "drive": 2,
    "super": 3,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -9502,6 +9878,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -9527,6 +9904,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9552,6 +9930,7 @@
    "position": "corner",
    "drive": 6,
    "super": 3,
+   "stocks": 0,
    "seen": 3,
    "killed": 3,
    "damage": {
@@ -9571,6 +9950,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9596,6 +9976,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 4,
    "killed": 0,
    "damage": {
@@ -9621,6 +10002,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9646,6 +10028,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9671,6 +10054,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -9690,6 +10074,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -9709,6 +10094,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 1,
    "damage": {
@@ -9734,6 +10120,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9759,6 +10146,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 1,
+   "stocks": 0,
    "seen": 2,
    "killed": 2,
    "damage": {
@@ -9783,6 +10171,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 16,
    "killed": 0,
    "damage": {
@@ -9813,6 +10202,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9838,6 +10228,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 12,
    "killed": 0,
    "damage": {
@@ -9863,6 +10254,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -9888,6 +10280,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -9913,6 +10306,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -9938,6 +10332,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 6,
    "killed": 0,
    "damage": {
@@ -9963,6 +10358,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -9988,6 +10384,7 @@
    "position": "corner",
    "drive": 6,
    "super": 2,
+   "stocks": 0,
    "seen": 2,
    "killed": 1,
    "damage": {
@@ -10013,6 +10410,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -10038,6 +10436,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -10063,6 +10462,7 @@
    "position": "midscreen",
    "drive": 3,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -10093,6 +10493,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -10123,6 +10524,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 8,
    "killed": 0,
    "damage": {
@@ -10148,6 +10550,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -10178,6 +10581,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 7,
    "killed": 0,
    "damage": {
@@ -10203,6 +10607,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -10228,6 +10633,7 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -10253,6 +10659,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 10,
    "killed": 0,
    "damage": {
@@ -10288,7 +10695,8 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 10,
+   "stocks": 0,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -10297,7 +10705,7 @@
      "median": 1590
     },
     "counter hit": {
-     "n": 8,
+     "n": 9,
      "best": 1650,
      "median": 1650
     },
@@ -10313,7 +10721,7 @@
     "adv": 26,
     "min": 26,
     "max": 26,
-    "n": 10,
+    "n": 11,
     "knockdown": "back recovery"
    }
   },
@@ -10323,6 +10731,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 3,
    "killed": 0,
    "damage": {
@@ -10348,6 +10757,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
