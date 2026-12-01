@@ -1,8 +1,39 @@
 {
  "character": "Marisa",
- "built_from": "sf6.db combo_routes (382 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (436 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
+  {
+   "route": "2HP > 6MP",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1700,
+     "median": 1700
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1880,
+     "median": 1880
+    }
+   },
+   "best": 1880,
+   "max_dist": 0.6,
+   "oki": {
+    "adv": 8,
+    "min": 7,
+    "max": 9,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
   {
    "route": "2LP > Dimachaerus",
    "starter": "2LP",
@@ -61,19 +92,50 @@
    }
   },
   {
-   "route": "2MP > DRC > 5MK > 4HP_HIT > Dimachaerus",
+   "route": "2MP > DRC > 5MK > 4HP_HIT > Dimachaerus > 5HP",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 1,
+   "killed": 0,
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 2360,
-     "median": 2360
+     "best": 3568,
+     "median": 3568
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3568,
+     "median": 3568
+    }
+   },
+   "best": 3568,
+   "max_dist": 1.75,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > DRC > 5MK > 4HP_HIT > Dimachaerus",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2910,
+     "median": 2635
     },
     "punish counter": {
      "n": 1,
@@ -82,12 +144,12 @@
     }
    },
    "best": 2910,
-   "max_dist": 1.84,
+   "max_dist": 2.08,
    "oki": {
     "adv": 56,
     "min": 56,
     "max": 56,
-    "n": 1,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -155,9 +217,14 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1380,
+     "median": 1380
+    },
     "punish counter": {
      "n": 1,
      "best": 1520,
@@ -175,7 +242,7 @@
     "adv": 8,
     "min": 8,
     "max": 8,
-    "n": 2,
+    "n": 3,
     "knockdown": "none"
    }
   },
@@ -289,6 +356,32 @@
    }
   },
   {
+   "route": "5MP > Dimachaerus (OD) > DR > 6HK > j.MP",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3233,
+     "median": 3233
+    }
+   },
+   "best": 3233,
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5MP > Dimachaerus",
    "starter": "5MP",
    "position": "corner",
@@ -331,11 +424,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 2280,
      "median": 2280
     },
@@ -356,7 +449,7 @@
     "adv": 46,
     "min": 36,
     "max": 46,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },

@@ -220,7 +220,7 @@
    "starter": "2MK",
    "position": "corner",
    "drive": 0,
-   "super": 0,
+   "super": 3,
    "stocks": 0,
    "seen": 2,
    "killed": 1,

@@ -1,6 +1,6 @@
 {
  "character": "Luke",
- "built_from": "sf6.db combo_routes (607 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (698 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
@@ -120,6 +120,37 @@
     "max": 46,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 2MP > Flash Knuckle (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1470,
+     "median": 1470
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1470,
+     "median": 1470
+    }
+   },
+   "best": 1470,
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -371,6 +402,32 @@
    }
   },
   {
+   "route": "2MK > Flash Knuckle (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320,
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2MK > Sand Blast",
    "starter": "2MK",
    "position": "midscreen",
@@ -521,6 +578,32 @@
    }
   },
   {
+   "route": "5HK > 2LP",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1380,
+     "median": 1380
+    }
+   },
+   "best": 1380,
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "5HP > Flash Knuckle (M) > Flash Knuckle (L) > Flash Knuckle (H)",
    "starter": "5HP",
    "position": "midscreen",
@@ -625,22 +708,32 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 13,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1400,
+     "median": 1400
+    },
     "counter hit": {
-     "n": 7,
+     "n": 11,
+     "best": 1560,
+     "median": 1560
+    },
+    "punish counter": {
+     "n": 1,
      "best": 1560,
      "median": 1560
     }
    },
    "best": 1560,
-   "max_dist": 1.13,
+   "max_dist": 1.52,
    "oki": {
-    "adv": 0,
+    "adv": 3,
     "min": 0,
     "max": 42,
-    "n": 7,
+    "n": 13,
     "knockdown": "none"
    }
   },
@@ -667,6 +760,32 @@
     "min": 0,
     "max": 0,
     "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5LK > Sand Blast",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 840,
+     "median": 840
+    }
+   },
+   "best": 840,
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 0,
+    "min": 0,
+    "max": 0,
+    "n": 1,
     "knockdown": "none"
    }
   },
@@ -746,6 +865,32 @@
     "max": 49,
     "n": 5,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5LP > 5MP > 5HP",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1240,
+     "median": 1240
+    }
+   },
+   "best": 1240,
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -834,6 +979,37 @@
     "max": 41,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "j.HK > 2MP > Flash Knuckle (M)",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2120,
+     "median": 2120
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2280,
+     "median": 2280
+    }
+   },
+   "best": 2280,
+   "max_dist": 0.95,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {

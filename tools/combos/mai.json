@@ -1,6 +1,6 @@
 {
  "character": "Mai",
- "built_from": "sf6.db combo_routes (4117 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (4295 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
@@ -259,11 +259,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 15,
+   "seen": 16,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 11,
      "best": 1130,
      "median": 1000
     },
@@ -279,7 +279,7 @@
     "adv": 27,
     "min": 27,
     "max": 37,
-    "n": 15,
+    "n": 16,
     "knockdown": "back recovery"
    }
   },
@@ -290,7 +290,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -299,19 +299,45 @@
      "median": 1130
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1170,
      "median": 1170
     }
    },
    "best": 1170,
-   "max_dist": 0.8,
+   "max_dist": 0.85,
    "oki": {
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 4,
-    "knockdown": "hard knockdown"
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LK > 2LP",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 440,
+     "median": 440
+    }
+   },
+   "best": 440,
+   "max_dist": 1.02,
+   "oki": {
+    "adv": 8,
+    "min": 4,
+    "max": 13,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -734,13 +760,44 @@
    }
   },
   {
+   "route": "2LP > Hissatsu Shinobi Bachi (L) (Homura)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 1,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1290,
+     "median": 1290
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1350,
+     "median": 1148
+    }
+   },
+   "best": 1350,
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "2LP > Hissatsu Shinobi Bachi (L)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 18,
+   "seen": 19,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -754,7 +811,7 @@
      "median": 1290
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 1290,
      "median": 1290
     },
@@ -770,7 +827,7 @@
     "adv": 27,
     "min": 27,
     "max": 37,
-    "n": 17,
+    "n": 18,
     "knockdown": "back recovery"
    }
   },
@@ -842,37 +899,6 @@
    }
   },
   {
-   "route": "2LP > Hissatsu Shinobi Bachi (L) (Homura)",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 1,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1290,
-     "median": 1290
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 946,
-     "median": 946
-    }
-   },
-   "best": 1290,
-   "max_dist": 0.8,
-   "oki": {
-    "adv": 27,
-    "min": 27,
-    "max": 27,
-    "n": 1,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
    "route": "2LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "starter": "2LP",
    "position": "corner",
@@ -897,6 +923,31 @@
     "n": 2,
     "knockdown": "back recovery"
    }
+  },
+  {
+   "route": "2LP > 2MP > DRC > 4HK",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1090,
+     "median": 1090
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 922,
+     "median": 922
+    }
+   },
+   "best": 1090,
+   "max_dist": 1.15,
+   "oki": null
   },
   {
    "route": "2LP > 2MP",
@@ -991,7 +1042,7 @@
    "starter": "2MK",
    "position": "midscreen",
    "drive": 3,
-   "super": 0,
+   "super": 3,
    "stocks": 0,
    "seen": 2,
    "killed": 1,
@@ -1024,11 +1075,11 @@
    "drive": 3,
    "super": 3,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 4078,
      "median": 4078
     },
@@ -1044,12 +1095,12 @@
     }
    },
    "best": 4178,
-   "max_dist": 1.46,
+   "max_dist": 1.74,
    "oki": {
     "adv": 19,
     "min": 19,
     "max": 19,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -1317,7 +1368,7 @@
    "drive": 3,
    "super": 1,
    "stocks": 0,
-   "seen": 12,
+   "seen": 16,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1326,23 +1377,23 @@
      "median": 2414
     },
     "counter hit": {
-     "n": 9,
+     "n": 12,
      "best": 2514,
      "median": 2514
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2514,
      "median": 2514
     }
    },
    "best": 2514,
-   "max_dist": 1.65,
+   "max_dist": 1.75,
    "oki": {
     "adv": 26,
     "min": 26,
     "max": 26,
-    "n": 12,
+    "n": 16,
     "knockdown": "back recovery"
    }
   },
@@ -1466,7 +1517,7 @@
    "drive": 3,
    "super": 1,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1480,7 +1531,7 @@
      "median": 2378
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2378,
      "median": 2378
     }
@@ -1491,7 +1542,7 @@
     "adv": 26,
     "min": 26,
     "max": 26,
-    "n": 4,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -1558,11 +1609,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 46,
+   "seen": 48,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 19,
+     "n": 21,
      "best": 2078,
      "median": 2078
     },
@@ -1583,7 +1634,7 @@
     "adv": 30,
     "min": 30,
     "max": 45,
-    "n": 44,
+    "n": 46,
     "knockdown": "back recovery"
    }
   },
@@ -1661,11 +1712,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 2020,
      "median": 2020
     },
@@ -1681,7 +1732,7 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 4,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -1718,11 +1769,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 20,
+   "seen": 21,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 11,
+     "n": 12,
      "best": 2092,
      "median": 1942
     },
@@ -1743,7 +1794,7 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 17,
+    "n": 18,
     "knockdown": "back recovery"
    }
   },
@@ -1770,6 +1821,26 @@
    },
    "best": 1996,
    "max_dist": 1.56,
+   "oki": null
+  },
+  {
+   "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) (Homura)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 1,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1836,
+     "median": 1783
+    }
+   },
+   "best": 1836,
+   "max_dist": 1.68,
    "oki": null
   },
   {
@@ -2226,11 +2297,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1320,
      "median": 1320
     },
@@ -2245,8 +2316,8 @@
    "oki": {
     "adv": 23,
     "min": 23,
-    "max": 23,
-    "n": 2,
+    "max": 33,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -2352,6 +2423,26 @@
     "n": 5,
     "knockdown": "none"
    }
+  },
+  {
+   "route": "2MK > DRC (burnout) > 2MP",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 790,
+     "median": 746
+    }
+   },
+   "best": 790,
+   "max_dist": 1.43,
+   "oki": null
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (OD) (Homura) > 4HK > 4HK target combo > Ryuuenjin (DP) (H) (Homura)",
@@ -2761,11 +2852,11 @@
    "drive": 3,
    "super": 1,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 3206,
      "median": 3206
     }
@@ -2776,7 +2867,7 @@
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -2988,11 +3079,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 2934,
      "median": 2934
     }
@@ -3003,7 +3094,7 @@
     "adv": 45,
     "min": 45,
     "max": 45,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -3216,11 +3307,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 2798,
      "median": 2798
     }
@@ -3231,7 +3322,7 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -3412,21 +3503,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 21,
+   "seen": 25,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 7,
+     "n": 9,
      "best": 1220,
-     "median": 1220
+     "median": 1040
     },
     "counter hit": {
-     "n": 13,
+     "n": 14,
      "best": 2440,
      "median": 2440
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2080,
      "median": 2080
     }
@@ -3434,10 +3525,10 @@
    "best": 2440,
    "max_dist": 1.05,
    "oki": {
-    "adv": 30,
+    "adv": 35,
     "min": 30,
     "max": 40,
-    "n": 19,
+    "n": 22,
     "knockdown": "back recovery"
    }
   },
@@ -3471,6 +3562,26 @@
     "n": 4,
     "knockdown": "back recovery"
    }
+  },
+  {
+   "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 1,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2434,
+     "median": 2334
+    }
+   },
+   "best": 2434,
+   "max_dist": 0.6,
+   "oki": null
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (M)",
@@ -3639,27 +3750,32 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 8,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 860,
+     "median": 860
+    },
     "counter hit": {
      "n": 5,
      "best": 2120,
      "median": 2120
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2120,
-     "median": 2120
+     "median": 1920
     }
    },
    "best": 2120,
-   "max_dist": 0.87,
+   "max_dist": 0.95,
    "oki": {
     "adv": 35,
     "min": 35,
     "max": 45,
-    "n": 6,
+    "n": 8,
     "knockdown": "hard knockdown"
    }
   },
@@ -4151,6 +4267,32 @@
    }
   },
   {
+   "route": "5HK > DR > 5HP > SA1",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2800,
+     "median": 2800
+    }
+   },
+   "best": 2800,
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 28,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5HK > DR > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (M)",
    "starter": "5HK",
    "position": "midscreen",
@@ -4203,6 +4345,32 @@
     "adv": 38,
     "min": 38,
     "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HK > 2LP",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320,
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 31,
+    "min": 4,
+    "max": 59,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -4266,8 +4434,8 @@
    "drive": 2,
    "super": 0,
    "stocks": 2,
-   "seen": 2,
-   "killed": 1,
+   "seen": 3,
+   "killed": 2,
    "damage": {
     "clean hit": {
      "n": 1,
@@ -4278,6 +4446,11 @@
      "n": 1,
      "best": 3460,
      "median": 3460
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3338,
+     "median": 3338
     }
    },
    "best": 3460,
@@ -4498,7 +4671,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 24,
+   "seen": 25,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4507,7 +4680,7 @@
      "median": 1660
     },
     "counter hit": {
-     "n": 15,
+     "n": 16,
      "best": 2720,
      "median": 2320
     },
@@ -4523,7 +4696,7 @@
     "adv": 30,
     "min": 30,
     "max": 66,
-    "n": 23,
+    "n": 24,
     "knockdown": "back recovery"
    }
   },
@@ -5029,7 +5202,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 1,
-   "seen": 11,
+   "seen": 12,
    "killed": 2,
    "damage": {
     "clean hit": {
@@ -5038,9 +5211,9 @@
      "median": 1400
     },
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 1560,
-     "median": 1550
+     "median": 1560
     },
     "punish counter": {
      "n": 4,
@@ -5054,7 +5227,7 @@
     "adv": 1,
     "min": -3,
     "max": 4,
-    "n": 9,
+    "n": 10,
     "knockdown": "none"
    }
   },
@@ -5065,7 +5238,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 52,
+   "seen": 56,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5074,23 +5247,23 @@
      "median": 1300
     },
     "counter hit": {
-     "n": 32,
+     "n": 35,
      "best": 1460,
      "median": 1460
     },
     "punish counter": {
-     "n": 9,
+     "n": 10,
      "best": 1460,
      "median": 1460
     }
    },
    "best": 1460,
-   "max_dist": 1.72,
+   "max_dist": 1.89,
    "oki": {
     "adv": -1,
     "min": -5,
     "max": 22,
-    "n": 52,
+    "n": 56,
     "knockdown": "none"
    }
   },
@@ -5132,21 +5305,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 44,
+   "seen": 47,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 12,
+     "n": 13,
      "best": 1300,
      "median": 1300
     },
     "counter hit": {
-     "n": 23,
+     "n": 24,
      "best": 1460,
      "median": 1460
     },
     "punish counter": {
-     "n": 9,
+     "n": 10,
      "best": 1460,
      "median": 1460
     }
@@ -5157,7 +5330,7 @@
     "adv": 1,
     "min": -35,
     "max": 7,
-    "n": 43,
+    "n": 46,
     "knockdown": "none"
    }
   },
@@ -5246,23 +5419,23 @@
    "drive": 3,
    "super": 1,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2524,
      "median": 2524
     }
    },
    "best": 2524,
-   "max_dist": 1.23,
+   "max_dist": 1.32,
    "oki": {
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 2,
-    "knockdown": "back recovery"
+    "n": 3,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -5464,22 +5637,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 1800,
      "median": 1800
     }
    },
    "best": 1800,
-   "max_dist": 1.07,
+   "max_dist": 1.24,
    "oki": {
     "adv": 30,
     "min": 30,
-    "max": 30,
-    "n": 4,
+    "max": 40,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -5490,16 +5663,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 15,
+   "seen": 18,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 8,
+     "n": 9,
      "best": 1800,
      "median": 1800
     },
     "punish counter": {
-     "n": 7,
+     "n": 9,
      "best": 1800,
      "median": 1800
     }
@@ -5509,8 +5682,8 @@
    "oki": {
     "adv": 30,
     "min": 30,
-    "max": 40,
-    "n": 13,
+    "max": 63,
+    "n": 16,
     "knockdown": "back recovery"
    }
   },
@@ -5521,11 +5694,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1738,
      "median": 1540
     }
@@ -5533,10 +5706,10 @@
    "best": 1738,
    "max_dist": 1.42,
    "oki": {
-    "adv": 45,
-    "min": 45,
+    "adv": 40,
+    "min": 35,
     "max": 45,
-    "n": 1,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -5790,7 +5963,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -5799,9 +5972,9 @@
      "median": 1230
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1290,
-     "median": 1000
+     "median": 1145
     },
     "punish counter": {
      "n": 2,
@@ -5817,10 +5990,10 @@
    "best": 1290,
    "max_dist": 0.86,
    "oki": {
-    "adv": 32,
+    "adv": 27,
     "min": 27,
     "max": 41,
-    "n": 6,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -5831,7 +6004,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 17,
+   "seen": 18,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5840,7 +6013,7 @@
      "median": 1100
     },
     "counter hit": {
-     "n": 12,
+     "n": 13,
      "best": 1290,
      "median": 1290
     },
@@ -5861,7 +6034,7 @@
     "adv": 27,
     "min": 27,
     "max": 37,
-    "n": 17,
+    "n": 18,
     "knockdown": "back recovery"
    }
   },
@@ -5980,11 +6153,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 840,
      "median": 840
     }
@@ -5995,7 +6168,7 @@
     "adv": 5,
     "min": 5,
     "max": 5,
-    "n": 4,
+    "n": 5,
     "knockdown": "none"
    }
   },
@@ -6006,11 +6179,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
-   "killed": 1,
+   "seen": 7,
+   "killed": 2,
    "damage": {
     "counter hit": {
-     "n": 6,
+     "n": 7,
      "best": 810,
      "median": 600
     }
@@ -6523,6 +6696,32 @@
    }
   },
   {
+   "route": "5MP > Hissatsu Shinobi Bachi (OD) > j.MP > 8PP",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2540,
+     "median": 2540
+    }
+   },
+   "best": 2540,
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5MP > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "starter": "5MP",
    "position": "midscreen",
@@ -6870,17 +7069,43 @@
    }
   },
   {
+   "route": "6MP > 2MP > Hissatsu Shinobi Bachi (M)",
+   "starter": "6MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1920,
+     "median": 1920
+    }
+   },
+   "best": 1920,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "6MP > 2MP > Hissatsu Shinobi Bachi (L)",
    "starter": "6MP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 5,
+     "n": 7,
      "best": 1840,
      "median": 1840
     }
@@ -6891,8 +7116,8 @@
     "adv": 27,
     "min": 27,
     "max": 50,
-    "n": 5,
-    "knockdown": "hard knockdown"
+    "n": 7,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -6959,22 +7184,22 @@
    "drive": 0,
    "super": 1,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 3160,
-     "median": 2200
+     "median": 2680
     }
    },
    "best": 3160,
-   "max_dist": 0.74,
+   "max_dist": 1.11,
    "oki": {
     "adv": 27,
     "min": 26,
     "max": 27,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -7319,6 +7544,26 @@
    }
   },
   {
+   "route": "j.HK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3660,
+     "median": 3402
+    }
+   },
+   "best": 3660,
+   "max_dist": 1.7,
+   "oki": null
+  },
+  {
    "route": "j.HK > 5HP > Ryuuenbu (H) > Ryuuenjin (DP) (H)",
    "starter": "j.HK",
    "position": "midscreen",
@@ -7476,6 +7721,37 @@
     "max": 45,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2520,
+     "median": 2520
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2978,
+     "median": 2978
+    }
+   },
+   "best": 2978,
+   "max_dist": 0.52,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 40,
+    "n": 1,
+    "knockdown": "hard knockdown"
    }
   },
   {

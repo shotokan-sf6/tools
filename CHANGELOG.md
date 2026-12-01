@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-01 (neutral skips, Critical Art in the lethal check, Mai stock fix)
+- Neutral skips (new): shared_core_antiair.py `NEUTRAL_SKIP` lists moves that cover the distance in one go and skip footsies (Yoga Teleport, Dragonlash Kick, Quick Spin Knuckle, Hooligan Combination, Demon Raid, Somersault Skull Diver, Kill Rush). A jump that turns into an air teleport is no longer a jump-in. shared_core_analyze.py gives hits set up by one (within 1.5 s, nothing in between) the lens "Neutral skip" and lists every use in report.md ("Neutral skips": hit / blocked / punished / nothing). The new lens is mapped in quick_review_reads.py, ranked_build.py, sf6db_export.py, overview_from_db.py, profiles_from_db.py and the sf6-review-dashboard lens list.
+- lens_backfill.py: `--overwrite` re-reads games and replaces lenses that changed (not only missing ones).
+- Lethal check: routes labelled "Critical Art" (not only "CA") are recognised; combo_library.py now charges them 3 super bars (they were free). Critical Art routes are offered only when the attacker was at 25% life or less (2,500) before the combo: the analyzer stores `attacker_hp_before` (combo_routes, added to existing databases on the next connect); attacker_hp_backfill.py (new) fills it for older sets. combo_routes_backfill.py writes the new column. Libraries rebuilt.
+- mai_stocks.py: `is_powered(a, prev, state)` needs the action state SPECIAL; the same IDs show up as HOLD when Mai is grabbed (1018-1021, 1057-1061), which were counted as powered uses at 0 stocks. 829 powered uses on 343 Mai sides, none at 0 stocks.
+
 ## 2026-12-01 (Mai flame stocks: fixes)
 - mai_stocks.py: an OD fan not straight after another fan now costs a stock (956 no longer resets the move). Added the missing powered IDs: Ryuuenjin 1058 / 1060 (powered starts mirror the plain 1047-1051) and Shinobi Bachi 1018 / 1019 / 1021. 1056 > 1058 / 1060 is a plain Ryuuenjin. New `is_powered(a, prev)`. 826 powered uses on 338 Mai sides, 2 at 0 stocks (unexplained).
 - shared_core_analyze.py: "(Homura)" tags use `is_powered`; `stocks_before` is read before an opening special, so a combo that starts with a powered special counts its own stock.
