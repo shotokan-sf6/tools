@@ -1,7 +1,7 @@
 {
  "character": "Dee Jay",
  "built_from": "sf6.db combo_routes (274 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Jackknife Maximum (M)",
@@ -24,7 +24,14 @@
     }
    },
    "best": 2260,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > Double Rolling Sobat",
@@ -47,7 +54,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 39,
+    "min": 34,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LP > Jackknife Maximum (M)",
@@ -65,7 +79,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 47,
+    "min": 42,
+    "max": 52,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Double Rolling Sobat",
@@ -88,7 +109,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 4_L_Macinegunapper > 4_L_Macinegunapper_HIT_1st > 4_L_Macinegunapper_HIT_2nd",
@@ -111,7 +139,14 @@
     }
    },
    "best": 2370,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "3MK > 2LP > Double Rolling Sobat",
@@ -129,7 +164,14 @@
     }
    },
    "best": 1940,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 39,
+    "min": 34,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > LP_MK > LP_MK_MK",
@@ -152,7 +194,14 @@
     }
    },
    "best": 1255,
-   "max_dist": 1.18
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2MP",
@@ -170,7 +219,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > MP_MP",
@@ -188,7 +244,14 @@
     }
    },
    "best": 1220,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 1,
+    "knockdown": "none"
+   }
   }
  ],
  "hand": []

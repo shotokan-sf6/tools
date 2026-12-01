@@ -1,7 +1,7 @@
 {
  "character": "Cammy",
- "built_from": "sf6.db combo_routes (6725 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "built_from": "sf6.db combo_routes (6776 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -24,7 +24,14 @@
     }
    },
    "best": 5655,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -52,7 +59,14 @@
     }
    },
    "best": 5655,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -75,7 +89,27 @@
     }
    },
    "best": 4652,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": null
+  },
+  {
+   "route": "2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA2 Killer Bee Spin",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 6,
+   "super": 2,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4470,
+     "median": 4357
+    }
+   },
+   "best": 4470,
+   "max_dist": 1.29,
+   "oki": null
   },
   {
    "route": "2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -93,7 +127,14 @@
     }
    },
    "best": 3887,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > 5HP > DRC > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -116,7 +157,14 @@
     }
    },
    "best": 3619,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > 2MP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -134,7 +182,8 @@
     }
    },
    "best": 3540,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": null
   },
   {
    "route": "2HP > 5HP > DRC > 2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK",
@@ -152,7 +201,8 @@
     }
    },
    "best": 3520,
-   "max_dist": 0.98
+   "max_dist": 0.98,
+   "oki": null
   },
   {
    "route": "2HP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -175,7 +225,14 @@
     }
    },
    "best": 3351,
-   "max_dist": 1.03
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > 5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -203,7 +260,14 @@
     }
    },
    "best": 3330,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -226,7 +290,14 @@
     }
    },
    "best": 3200,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 22,
+    "min": 21,
+    "max": 22,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 4HK > Quick Spin Knuckle > Cannon Spike",
@@ -244,7 +315,14 @@
     }
    },
    "best": 3120,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 30,
+    "min": 25,
+    "max": 35,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 4HK > Quick Spin Knuckle > Cannon Spike",
@@ -252,17 +330,24 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 6,
+     "n": 7,
      "best": 3120,
      "median": 3120
     }
    },
    "best": 3120,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 25,
+    "min": 24,
+    "max": 25,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -285,7 +370,14 @@
     }
    },
    "best": 3040,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 8,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -308,7 +400,14 @@
     }
    },
    "best": 3040,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -316,7 +415,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 14,
+   "seen": 15,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -325,13 +424,20 @@
      "median": 1345
     },
     "counter hit": {
-     "n": 8,
+     "n": 9,
      "best": 2690,
      "median": 2690
     }
    },
    "best": 2690,
-   "max_dist": 0.93
+   "max_dist": 0.93,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 46,
+    "n": 14,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 5HP > Spiral Arrow (H)",
@@ -359,7 +465,14 @@
     }
    },
    "best": 2440,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 14,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 5HP > Spiral Arrow (H)",
@@ -382,7 +495,14 @@
     }
    },
    "best": 2440,
-   "max_dist": 0.73
+   "max_dist": 0.73,
+   "oki": {
+    "adv": 34,
+    "min": 29,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 2MP > DRC > 2HP > 4HK",
@@ -405,7 +525,14 @@
     }
    },
    "best": 2248,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > 2MP > Spiral Arrow (H)",
@@ -413,11 +540,11 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 20,
+   "seen": 21,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 12,
+     "n": 13,
      "best": 2100,
      "median": 2100
     },
@@ -433,7 +560,14 @@
     }
    },
    "best": 2240,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 18,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 2MP > Spiral Arrow (H)",
@@ -456,7 +590,14 @@
     }
    },
    "best": 2240,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 23,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 5HP",
@@ -479,7 +620,14 @@
     }
    },
    "best": 1640,
-   "max_dist": 0.89
+   "max_dist": 0.89,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2HP > 5HP",
@@ -502,7 +650,14 @@
     }
    },
    "best": 1500,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2HP > 2MP",
@@ -525,7 +680,8 @@
     }
    },
    "best": 1340,
-   "max_dist": 0.92
+   "max_dist": 0.92,
+   "oki": null
   },
   {
    "route": "2LK > 2MP > Spiral Arrow (H)",
@@ -548,7 +704,14 @@
     }
    },
    "best": 1420,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LP > Spiral Arrow (L)",
@@ -571,7 +734,14 @@
     }
    },
    "best": 1230,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 36,
+    "n": 17,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 5LP > Spiral Arrow (L)",
@@ -594,7 +764,14 @@
     }
    },
    "best": 1230,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 5LP > Spiral Arrow (L)",
@@ -617,7 +794,14 @@
     }
    },
    "best": 1230,
-   "max_dist": 0.97
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 49,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LP > 5LP",
@@ -635,7 +819,14 @@
     }
    },
    "best": 690,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LK > 2LP",
@@ -653,7 +844,14 @@
     }
    },
    "best": 480,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LK > 2LP",
@@ -676,7 +874,14 @@
     }
    },
    "best": 480,
-   "max_dist": 1.07
+   "max_dist": 1.07,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2MP > DRC (burnout) > 2HP > 5HP > Spiral Arrow (H)",
@@ -699,7 +904,39 @@
     }
    },
    "best": 2081,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LP > 2MP > DRC > 2HP > 5HP > Spiral Arrow (H)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2081,
+     "median": 2081
+    }
+   },
+   "best": 2081,
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Spiral Arrow (OD) > Cannon Spike",
@@ -722,7 +959,14 @@
     }
    },
    "best": 2060,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -740,7 +984,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Spiral Arrow (OD) > Cannon Spike",
@@ -763,7 +1014,14 @@
     }
    },
    "best": 1830,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 22,
+    "min": 21,
+    "max": 32,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Spiral Arrow (L)",
@@ -786,7 +1044,14 @@
     }
    },
    "best": 1820,
-   "max_dist": 0.91
+   "max_dist": 0.91,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5HP > Spiral Arrow (H)",
@@ -814,7 +1079,14 @@
     }
    },
    "best": 1700,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5HP > Spiral Arrow (H)",
@@ -837,7 +1109,14 @@
     }
    },
    "best": 1700,
-   "max_dist": 1.11
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Spiral Arrow (H)",
@@ -860,7 +1139,14 @@
     }
    },
    "best": 1630,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 28,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Spiral Arrow (H)",
@@ -883,7 +1169,14 @@
     }
    },
    "best": 1540,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MK > Spiral Arrow (H)",
@@ -901,7 +1194,14 @@
     }
    },
    "best": 1460,
-   "max_dist": 1.56
+   "max_dist": 1.56,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > Spiral Arrow (OD)",
@@ -919,7 +1219,14 @@
     }
    },
    "best": 1400,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 71,
+    "min": 66,
+    "max": 77,
+    "n": 2,
+    "knockdown": "normal recovery"
+   }
   },
   {
    "route": "2LP > Spiral Arrow (L)",
@@ -952,7 +1259,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 19,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Spiral Arrow (L)",
@@ -980,7 +1294,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 28,
+    "n": 18,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Spiral Arrow (L)",
@@ -998,7 +1319,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LK > Spiral Arrow (L)",
@@ -1031,7 +1359,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 27,
+    "min": 26,
+    "max": 38,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LK > Spiral Arrow (L)",
@@ -1064,7 +1399,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 27,
+    "min": 26,
+    "max": 28,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Spiral Arrow (OD)",
@@ -1087,7 +1429,14 @@
     }
    },
    "best": 1290,
-   "max_dist": 0.76
+   "max_dist": 0.76,
+   "oki": {
+    "adv": 72,
+    "min": 67,
+    "max": 77,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP",
@@ -1110,7 +1459,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 8,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2MP",
@@ -1133,7 +1489,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.18
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 5LP",
@@ -1151,7 +1514,14 @@
     }
    },
    "best": 801,
-   "max_dist": 0.94
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2LK",
@@ -1179,7 +1549,14 @@
     }
    },
    "best": 680,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 7,
+    "n": 7,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2LK",
@@ -1197,7 +1574,14 @@
     }
    },
    "best": 520,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 7,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -1220,7 +1604,14 @@
     }
    },
    "best": 4615,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -1243,7 +1634,14 @@
     }
    },
    "best": 4377,
-   "max_dist": 1.47
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -1266,7 +1664,14 @@
     }
    },
    "best": 4109,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -1294,7 +1699,8 @@
     }
    },
    "best": 3970,
-   "max_dist": 1.6
+   "max_dist": 1.6,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -1317,7 +1723,14 @@
     }
    },
    "best": 3920,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA2 Killer Bee Spin",
@@ -1340,7 +1753,14 @@
     }
    },
    "best": 3441,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 12,
+    "min": 12,
+    "max": 12,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 4HK > Quick Spin Knuckle > SA1 Spin Drive Smasher",
@@ -1363,7 +1783,14 @@
     }
    },
    "best": 3113,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -1386,7 +1813,14 @@
     }
    },
    "best": 3047,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -1414,7 +1848,8 @@
     }
    },
    "best": 2920,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -1437,7 +1872,8 @@
     }
    },
    "best": 2894,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 4HK > Spiral Arrow (H) > SA1 Spin Drive Smasher",
@@ -1460,7 +1896,14 @@
     }
    },
    "best": 2786,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 11,
+    "min": 10,
+    "max": 11,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 4HK > 6HK > Spiral Arrow (L) > Cannon Spike",
@@ -1483,7 +1926,14 @@
     }
    },
    "best": 2579,
-   "max_dist": 1.59
+   "max_dist": 1.59,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L)",
@@ -1506,7 +1956,8 @@
     }
    },
    "best": 2530,
-   "max_dist": 1.55
+   "max_dist": 1.55,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -1529,7 +1980,14 @@
     }
    },
    "best": 2511,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 22,
+    "min": 20,
+    "max": 32,
+    "n": 19,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -1552,7 +2010,14 @@
     }
    },
    "best": 2511,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -1580,7 +2045,14 @@
     }
    },
    "best": 2490,
-   "max_dist": 1.47
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -1608,7 +2080,14 @@
     }
    },
    "best": 2490,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 16,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike",
@@ -1626,7 +2105,14 @@
     }
    },
    "best": 2447,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 24,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -1649,7 +2135,14 @@
     }
    },
    "best": 2290,
-   "max_dist": 1.72
+   "max_dist": 1.72,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 31,
+    "n": 11,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -1677,7 +2170,14 @@
     }
    },
    "best": 2290,
-   "max_dist": 1.6
+   "max_dist": 1.6,
+   "oki": {
+    "adv": 21,
+    "min": 20,
+    "max": 44,
+    "n": 12,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -1705,7 +2205,14 @@
     }
    },
    "best": 2258,
-   "max_dist": 1.74
+   "max_dist": 1.74,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 171,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (M)",
@@ -1728,7 +2235,14 @@
     }
    },
    "best": 2201,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 30,
+    "min": 29,
+    "max": 31,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (H)",
@@ -1756,7 +2270,14 @@
     }
    },
    "best": 2201,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 30,
+    "min": 29,
+    "max": 53,
+    "n": 9,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -1784,7 +2305,38 @@
     }
    },
    "best": 2145,
-   "max_dist": 1.67
+   "max_dist": 1.67,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 39,
+    "n": 27,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 6,
+   "super": 0,
+   "seen": 4,
+   "killed": 4,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2140,
+     "median": 2055
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2050,
+     "median": 2021
+    }
+   },
+   "best": 2140,
+   "max_dist": 1.64,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (M)",
@@ -1802,7 +2354,14 @@
     }
    },
    "best": 2101,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 29,
+    "min": 28,
+    "max": 30,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -1830,7 +2389,14 @@
     }
    },
    "best": 2058,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC (burnout) > 2HP > 5HP > Spiral Arrow (H)",
@@ -1858,30 +2424,14 @@
     }
    },
    "best": 2058,
-   "max_dist": 1.7
-  },
-  {
-   "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 6,
-   "super": 0,
-   "seen": 3,
-   "killed": 3,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1970,
-     "median": 1970
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 2050,
-     "median": 2021
-    }
-   },
-   "best": 2050,
-   "max_dist": 1.64
+   "max_dist": 1.7,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
@@ -1899,7 +2449,8 @@
     }
    },
    "best": 2007,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK)",
@@ -1917,7 +2468,14 @@
     }
    },
    "best": 1920,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
@@ -1940,7 +2498,14 @@
     }
    },
    "best": 1920,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK)",
@@ -1963,7 +2528,14 @@
     }
    },
    "best": 1920,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2MP > Spiral Arrow (H)",
@@ -1986,7 +2558,14 @@
     }
    },
    "best": 1872,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 40,
+    "min": 29,
+    "max": 52,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 4HK > Spiral Arrow (H)",
@@ -2009,7 +2588,14 @@
     }
    },
    "best": 1846,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 2,
+    "knockdown": "normal recovery"
+   }
   },
   {
    "route": "2MK > Cannon Spike (OD)",
@@ -2027,7 +2613,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 35,
+    "min": 35,
+    "max": 35,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP",
@@ -2055,7 +2648,8 @@
     }
    },
    "best": 1750,
-   "max_dist": 1.56
+   "max_dist": 1.56,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK)",
@@ -2083,7 +2677,14 @@
     }
    },
    "best": 1745,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 97,
+    "n": 15,
+    "knockdown": "normal recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK)",
@@ -2106,7 +2707,14 @@
     }
    },
    "best": 1745,
-   "max_dist": 1.55
+   "max_dist": 1.55,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 97,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP",
@@ -2124,7 +2732,8 @@
     }
    },
    "best": 1742,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 2HP > 4HK",
@@ -2147,7 +2756,14 @@
     }
    },
    "best": 1548,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 5LP > 2LP > Spiral Arrow (L)",
@@ -2170,7 +2786,14 @@
     }
    },
    "best": 1512,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5LP > Spiral Arrow (L)",
@@ -2193,7 +2816,14 @@
     }
    },
    "best": 1512,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 5LP > Spiral Arrow (L)",
@@ -2216,7 +2846,14 @@
     }
    },
    "best": 1512,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5HP",
@@ -2234,7 +2871,8 @@
     }
    },
    "best": 1440,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 2HP > 5HP",
@@ -2252,7 +2890,8 @@
     }
    },
    "best": 1410,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": null
   },
   {
    "route": "2MK > Spiral Arrow (H)",
@@ -2280,7 +2919,14 @@
     }
    },
    "best": 1400,
-   "max_dist": 2.57
+   "max_dist": 2.57,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 31,
+    "n": 22,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Spiral Arrow (H)",
@@ -2303,7 +2949,14 @@
     }
    },
    "best": 1400,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5HP > 4MP",
@@ -2326,7 +2979,8 @@
     }
    },
    "best": 1241,
-   "max_dist": 1.79
+   "max_dist": 1.79,
+   "oki": null
   },
   {
    "route": "2MK > Spiral Arrow (L)",
@@ -2344,7 +2998,14 @@
     }
    },
    "best": 1240,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC (burnout) > 5HP",
@@ -2362,7 +3023,14 @@
     }
    },
    "best": 1144,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 6,
+    "min": 6,
+    "max": 6,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2HP",
@@ -2385,7 +3053,14 @@
     }
    },
    "best": 1076,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2HP",
@@ -2408,7 +3083,14 @@
     }
    },
    "best": 1002,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -2426,7 +3108,8 @@
     }
    },
    "best": 5190,
-   "max_dist": 1.87
+   "max_dist": 1.87,
+   "oki": null
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -2444,7 +3127,14 @@
     }
    },
    "best": 5142,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -2462,7 +3152,8 @@
     }
    },
    "best": 4742,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": null
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -2485,7 +3176,14 @@
     }
    },
    "best": 4508,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -2503,7 +3201,14 @@
     }
    },
    "best": 4508,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -2526,7 +3231,8 @@
     }
    },
    "best": 3710,
-   "max_dist": 1.73
+   "max_dist": 1.73,
+   "oki": null
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -2549,7 +3255,8 @@
     }
    },
    "best": 3430,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": null
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -2567,7 +3274,38 @@
     }
    },
    "best": 3395,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": null
+  },
+  {
+   "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3010,
+     "median": 2915
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2821,
+     "median": 2821
+    }
+   },
+   "best": 3010,
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -2575,7 +3313,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
-   "seen": 21,
+   "seen": 22,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2589,13 +3327,20 @@
      "median": 3002
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3002,
-     "median": 2951
+     "median": 3002
     }
    },
    "best": 3002,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 22,
+    "min": 21,
+    "max": 22,
+    "n": 21,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -2618,7 +3363,14 @@
     }
    },
    "best": 3002,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -2646,7 +3398,14 @@
     }
    },
    "best": 2945,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -2664,7 +3423,14 @@
     }
    },
    "best": 2821,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -2692,7 +3458,14 @@
     }
    },
    "best": 2778,
-   "max_dist": 1.7
+   "max_dist": 1.7,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 44,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC (burnout) > 2HP > 5HP > Cannon Spike > Cannon Spike (OD)",
@@ -2710,7 +3483,14 @@
     }
    },
    "best": 2744,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 1,
+    "knockdown": "normal recovery"
+   }
   },
   {
    "route": "2MP > Quick Spin Knuckle (OD) > 2MP > Cannon Spike",
@@ -2733,7 +3513,14 @@
     }
    },
    "best": 2660,
-   "max_dist": 1.13
+   "max_dist": 1.13,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (H)",
@@ -2761,7 +3548,14 @@
     }
    },
    "best": 2652,
-   "max_dist": 1.75
+   "max_dist": 1.75,
+   "oki": {
+    "adv": 30,
+    "min": 29,
+    "max": 30,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -2789,7 +3583,14 @@
     }
    },
    "best": 2605,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 39,
+    "n": 11,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Quick Spin Knuckle (OD) > 2MP > Spiral Arrow (H)",
@@ -2807,7 +3608,14 @@
     }
    },
    "best": 2540,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Spiral Arrow (H) > Cannon Spike",
@@ -2830,7 +3638,14 @@
     }
    },
    "best": 2480,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 5HP > 4MP > Lift Combination (4MP~HK)",
@@ -2848,7 +3663,14 @@
     }
    },
    "best": 2465,
-   "max_dist": 1.09
+   "max_dist": 1.09,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 2,
+    "knockdown": "normal recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -2871,7 +3693,14 @@
     }
    },
    "best": 2449,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Spiral Arrow (OD) > Cannon Spike",
@@ -2894,7 +3723,14 @@
     }
    },
    "best": 2420,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Spiral Arrow (OD) > Cannon Spike",
@@ -2912,7 +3748,14 @@
     }
    },
    "best": 2420,
-   "max_dist": 3.62
+   "max_dist": 3.62,
+   "oki": {
+    "adv": 22,
+    "min": 21,
+    "max": 31,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Spiral Arrow (H)",
@@ -2940,7 +3783,14 @@
     }
    },
    "best": 2304,
-   "max_dist": 2.12
+   "max_dist": 2.12,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 16,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
@@ -2963,7 +3813,14 @@
     }
    },
    "best": 2299,
-   "max_dist": 1.65
+   "max_dist": 1.65,
+   "oki": {
+    "adv": 48,
+    "min": 26,
+    "max": 48,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
@@ -2986,7 +3843,14 @@
     }
    },
    "best": 2299,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Spiral Arrow (H)",
@@ -2994,7 +3858,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 40,
+   "seen": 42,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -3008,13 +3872,20 @@
      "median": 1720
     },
     "punish counter": {
-     "n": 5,
+     "n": 7,
      "best": 2120,
      "median": 1720
     }
    },
    "best": 2120,
-   "max_dist": 2.94
+   "max_dist": 2.94,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 45,
+    "n": 39,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 4HK",
@@ -3037,7 +3908,14 @@
     }
    },
    "best": 1859,
-   "max_dist": 1.11
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5HP",
@@ -3055,7 +3933,27 @@
     }
    },
    "best": 1830,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": null
+  },
+  {
+   "route": "2MP > DRC > 2HP > 5HP",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1730,
+     "median": 1580
+    }
+   },
+   "best": 1730,
+   "max_dist": 1.37,
+   "oki": null
   },
   {
    "route": "2MP > DRC > 2HP",
@@ -3078,7 +3976,14 @@
     }
    },
    "best": 1611,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > DRC > 2HP",
@@ -3096,7 +4001,14 @@
     }
    },
    "best": 1315,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "4HK > Spiral Arrow (L)",
@@ -3114,7 +4026,14 @@
     }
    },
    "best": 1680,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (H)",
@@ -3132,7 +4051,14 @@
     }
    },
    "best": 2360,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "4MP > 5MP > 5LK > Spiral Arrow (L)",
@@ -3150,7 +4076,14 @@
     }
    },
    "best": 1970,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "4MP > 5LP > Cannon Spike",
@@ -3173,7 +4106,14 @@
     }
    },
    "best": 1700,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MP > 5LP > Spiral Arrow (L)",
@@ -3196,7 +4136,14 @@
     }
    },
    "best": 1670,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 49,
+    "n": 17,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "4MP > 5LP > Spiral Arrow (L)",
@@ -3219,7 +4166,14 @@
     }
    },
    "best": 1620,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "4MP > 2LP > Spiral Arrow (L)",
@@ -3242,7 +4196,14 @@
     }
    },
    "best": 1620,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MP > 2LP > Spiral Arrow (L)",
@@ -3260,7 +4221,14 @@
     }
    },
    "best": 1620,
-   "max_dist": 0.83
+   "max_dist": 0.83,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MP > 5LP",
@@ -3283,7 +4251,14 @@
     }
    },
    "best": 900,
-   "max_dist": 0.98
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > Cannon Spike",
@@ -3301,7 +4276,14 @@
     }
    },
    "best": 2280,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 23,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -3324,7 +4306,14 @@
     }
    },
    "best": 5222,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -3342,7 +4331,33 @@
     }
    },
    "best": 3648,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": null
+  },
+  {
+   "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 4HK > SA1 Spin Drive Smasher",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3634,
+     "median": 3552
+    }
+   },
+   "best": 3634,
+   "max_dist": 0.92,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -3360,7 +4375,14 @@
     }
    },
    "best": 3320,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 33,
+    "min": 22,
+    "max": 45,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -3383,7 +4405,14 @@
     }
    },
    "best": 3242,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 22,
+    "min": 20,
+    "max": 22,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
@@ -3401,7 +4430,14 @@
     }
    },
    "best": 3224,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LK > SA1 Spin Drive Smasher",
@@ -3424,7 +4460,14 @@
     }
    },
    "best": 3170,
-   "max_dist": 1.07
+   "max_dist": 1.07,
+   "oki": {
+    "adv": 10,
+    "min": 10,
+    "max": 10,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 2HP > 2MP > DRC > 2HP > 5HP",
@@ -3442,7 +4485,14 @@
     }
    },
    "best": 3161,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LK > Cannon Spike",
@@ -3465,7 +4515,14 @@
     }
    },
    "best": 3070,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 22,
+    "min": 21,
+    "max": 32,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
@@ -3483,7 +4540,8 @@
     }
    },
    "best": 2860,
-   "max_dist": 1.13
+   "max_dist": 1.13,
+   "oki": null
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -3501,7 +4559,14 @@
     }
    },
    "best": 2845,
-   "max_dist": 1.55
+   "max_dist": 1.55,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -3524,7 +4589,14 @@
     }
    },
    "best": 2845,
-   "max_dist": 1.43
+   "max_dist": 1.43,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 2HP > 2MP > Spiral Arrow (H)",
@@ -3552,7 +4624,14 @@
     }
    },
    "best": 2840,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -3570,7 +4649,14 @@
     }
    },
    "best": 2689,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -3588,7 +4674,14 @@
     }
    },
    "best": 2689,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LP > Spiral Arrow (L)",
@@ -3611,7 +4704,14 @@
     }
    },
    "best": 2660,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -3634,7 +4734,14 @@
     }
    },
    "best": 2660,
-   "max_dist": 1.44
+   "max_dist": 1.44,
+   "oki": {
+    "adv": 21,
+    "min": 20,
+    "max": 21,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LP > 5LK > Spiral Arrow (L)",
@@ -3652,7 +4759,14 @@
     }
    },
    "best": 2600,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
@@ -3670,7 +4784,14 @@
     }
    },
    "best": 2539,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LK > Spiral Arrow (L)",
@@ -3698,7 +4819,14 @@
     }
    },
    "best": 2510,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 26,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LK > Spiral Arrow (L)",
@@ -3726,7 +4854,14 @@
     }
    },
    "best": 2510,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 36,
+    "n": 11,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LP > Spiral Arrow (L)",
@@ -3754,7 +4889,14 @@
     }
    },
    "best": 2510,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -3777,7 +4919,14 @@
     }
    },
    "best": 2220,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 5LP > Spiral Arrow (L)",
@@ -3800,7 +4949,14 @@
     }
    },
    "best": 2130,
-   "max_dist": 1.0
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 36,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 5LP > 5LK > Spiral Arrow (L)",
@@ -3823,7 +4979,14 @@
     }
    },
    "best": 2130,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 39,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Spiral Arrow (L) > Cannon Spike",
@@ -3841,7 +5004,14 @@
     }
    },
    "best": 2048,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 21,
+    "min": 20,
+    "max": 22,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 5LP > Spiral Arrow (L)",
@@ -3864,7 +5034,14 @@
     }
    },
    "best": 1980,
-   "max_dist": 1.02
+   "max_dist": 1.02,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Spiral Arrow (H)",
@@ -3892,7 +5069,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC (burnout) > 2HP > 5HP",
@@ -3915,7 +5099,8 @@
     }
    },
    "best": 1910,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5HP > Spiral Arrow (L)",
@@ -3933,7 +5118,14 @@
     }
    },
    "best": 1860,
-   "max_dist": 0.9
+   "max_dist": 0.9,
+   "oki": {
+    "adv": 42,
+    "min": 37,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Spiral Arrow (H) > Cannon Spike",
@@ -3951,7 +5143,14 @@
     }
    },
    "best": 1776,
-   "max_dist": 1.11
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 20,
+    "min": 20,
+    "max": 20,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle",
@@ -3969,7 +5168,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 5,
+    "n": 8,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HP > Quick Spin Knuckle",
@@ -3997,7 +5203,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.23
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 5,
+    "n": 12,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HP > Drive Impact",
@@ -4015,7 +5228,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 35,
+    "min": 35,
+    "max": 35,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Cannon Spike",
@@ -4033,7 +5253,14 @@
     }
    },
    "best": 1600,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP",
@@ -4051,7 +5278,14 @@
     }
    },
    "best": 1555,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 0,
+    "min": -12,
+    "max": 11,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HP > DRC (burnout) > 5HP",
@@ -4074,7 +5308,8 @@
     }
    },
    "best": 1490,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": null
   },
   {
    "route": "5HP > DRC > Drive Impact",
@@ -4092,7 +5327,8 @@
     }
    },
    "best": 1360,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": null
   },
   {
    "route": "5HP > 5LP",
@@ -4115,7 +5351,14 @@
     }
    },
    "best": 1260,
-   "max_dist": 0.93
+   "max_dist": 0.93,
+   "oki": {
+    "adv": 11,
+    "min": 5,
+    "max": 18,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HP > Spiral Arrow (H)",
@@ -4133,7 +5376,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 67,
+    "min": 38,
+    "max": 67,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > DRC > 5MP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -4151,7 +5401,14 @@
     }
    },
    "best": 4307,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > DRC > 5LP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -4169,7 +5426,14 @@
     }
    },
    "best": 4103,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > DRC > 5MP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -4187,7 +5451,14 @@
     }
    },
    "best": 1837,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > DRC > 5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -4195,7 +5466,7 @@
    "position": "corner",
    "drive": 3,
    "super": 0,
-   "seen": 9,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4204,13 +5475,20 @@
      "median": 1718
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 1778,
      "median": 1778
     }
    },
    "best": 1778,
-   "max_dist": 1.82
+   "max_dist": 1.82,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > DRC > 5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -4233,7 +5511,14 @@
     }
    },
    "best": 1633,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > DRC > 5LP > 5HP > Spiral Arrow (H)",
@@ -4256,7 +5541,14 @@
     }
    },
    "best": 1546,
-   "max_dist": 1.62
+   "max_dist": 1.62,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > DRC > 5LP > 5HP > Spiral Arrow (H)",
@@ -4274,7 +5566,14 @@
     }
    },
    "best": 1546,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Spiral Arrow (L)",
@@ -4302,7 +5601,14 @@
     }
    },
    "best": 1478,
-   "max_dist": 1.94
+   "max_dist": 1.94,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 51,
+    "n": 18,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > 2LP > Spiral Arrow (L)",
@@ -4325,7 +5631,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 0.91
+   "max_dist": 0.91,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Spiral Arrow (H)",
@@ -4348,7 +5661,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Spiral Arrow (H)",
@@ -4371,7 +5691,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 7,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > Drive Impact",
@@ -4389,7 +5716,8 @@
     }
    },
    "best": 1110,
-   "max_dist": 1.63
+   "max_dist": 1.63,
+   "oki": null
   },
   {
    "route": "5LK > Spiral Arrow (L)",
@@ -4417,7 +5745,14 @@
     }
    },
    "best": 1080,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 28,
+    "min": 26,
+    "max": 29,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -4435,7 +5770,44 @@
     }
    },
    "best": 4123,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3129,
+     "median": 3129
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3965,
+     "median": 3965
+    }
+   },
+   "best": 3965,
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -4458,7 +5830,8 @@
     }
    },
    "best": 3791,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": null
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA2 Killer Bee Spin",
@@ -4476,7 +5849,14 @@
     }
    },
    "best": 3427,
-   "max_dist": 1.16
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 12,
+    "min": 12,
+    "max": 12,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA2 Killer Bee Spin",
@@ -4494,7 +5874,8 @@
     }
    },
    "best": 3239,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": null
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -4517,7 +5898,14 @@
     }
    },
    "best": 2965,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -4535,7 +5923,8 @@
     }
    },
    "best": 2802,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": null
   },
   {
    "route": "5LP > 2MP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -4558,7 +5947,14 @@
     }
    },
    "best": 2535,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -4581,7 +5977,14 @@
     }
    },
    "best": 2447,
-   "max_dist": 1.44
+   "max_dist": 1.44,
+   "oki": {
+    "adv": 22,
+    "min": 21,
+    "max": 22,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK",
@@ -4604,7 +6007,14 @@
     }
    },
    "best": 2429,
-   "max_dist": 0.91
+   "max_dist": 0.91,
+   "oki": {
+    "adv": 56,
+    "min": 56,
+    "max": 56,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -4622,7 +6032,14 @@
     }
    },
    "best": 2181,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 32,
+    "min": 21,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -4640,7 +6057,14 @@
     }
    },
    "best": 2181,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -4663,7 +6087,14 @@
     }
    },
    "best": 2140,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -4686,7 +6117,14 @@
     }
    },
    "best": 2118,
-   "max_dist": 1.16
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -4709,7 +6147,14 @@
     }
    },
    "best": 2081,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > Spiral Arrow (OD) > Cannon Spike",
@@ -4727,7 +6172,14 @@
     }
    },
    "best": 2060,
-   "max_dist": 1.09
+   "max_dist": 1.09,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MK > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -4750,7 +6202,14 @@
     }
    },
    "best": 2001,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -4778,7 +6237,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 46,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (H)",
@@ -4801,7 +6267,14 @@
     }
    },
    "best": 1840,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 30,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2LP > DRC (burnout) > 5LP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -4824,7 +6297,8 @@
     }
    },
    "best": 1838,
-   "max_dist": 0.9
+   "max_dist": 0.9,
+   "oki": null
   },
   {
    "route": "5LP > 2LP > Spiral Arrow (OD) > Cannon Spike",
@@ -4847,7 +6321,14 @@
     }
    },
    "best": 1830,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 5HP > 4MP > Lift Combination (4MP~HK)",
@@ -4870,7 +6351,14 @@
     }
    },
    "best": 1819,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 4,
+    "knockdown": "normal recovery"
+   }
   },
   {
    "route": "5LP > 2LP > Spiral Arrow (L)",
@@ -4898,7 +6386,14 @@
     }
    },
    "best": 1816,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 36,
+    "n": 60,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5HP > DRC > 2HP > 5HP",
@@ -4916,7 +6411,8 @@
     }
    },
    "best": 1810,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": null
   },
   {
    "route": "5LP > 2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK)",
@@ -4939,7 +6435,14 @@
     }
    },
    "best": 1739,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -4962,7 +6465,14 @@
     }
    },
    "best": 1705,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 5HP > Spiral Arrow (H)",
@@ -4985,7 +6495,14 @@
     }
    },
    "best": 1700,
-   "max_dist": 1.47
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 9,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > DRC > 5LP > 5HP > Spiral Arrow (H)",
@@ -5008,7 +6525,14 @@
     }
    },
    "best": 1639,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 5MP > 5LK > Spiral Arrow (L)",
@@ -5036,7 +6560,14 @@
     }
    },
    "best": 1590,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 28,
+    "min": 27,
+    "max": 29,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5MP > 5LK > Spiral Arrow (L)",
@@ -5059,7 +6590,14 @@
     }
    },
    "best": 1590,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > DRC > 5LP > 5HP > Cannon Spike (OD)",
@@ -5082,7 +6620,8 @@
     }
    },
    "best": 1541,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": null
   },
   {
    "route": "5LP > 2MP > Spiral Arrow (H)",
@@ -5090,7 +6629,7 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 98,
+   "seen": 99,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5099,7 +6638,7 @@
      "median": 770
     },
     "counter hit": {
-     "n": 72,
+     "n": 73,
      "best": 1540,
      "median": 1540
     },
@@ -5110,7 +6649,14 @@
     }
    },
    "best": 1540,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 39,
+    "n": 95,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > Spiral Arrow (H)",
@@ -5138,7 +6684,14 @@
     }
    },
    "best": 1540,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 29,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK)",
@@ -5156,7 +6709,14 @@
     }
    },
    "best": 1489,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > Spiral Arrow (L)",
@@ -5164,17 +6724,24 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1470,
      "median": 1470
     }
    },
    "best": 1470,
-   "max_dist": 1.15
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > Spiral Arrow (L)",
@@ -5197,7 +6764,14 @@
     }
    },
    "best": 1470,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MK > Spiral Arrow (H)",
@@ -5220,7 +6794,14 @@
     }
    },
    "best": 1460,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MK > Spiral Arrow (H)",
@@ -5243,7 +6824,14 @@
     }
    },
    "best": 1460,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > Drive Impact",
@@ -5261,7 +6849,8 @@
     }
    },
    "best": 1410,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": null
   },
   {
    "route": "5LP > 5LK > Spiral Arrow (L)",
@@ -5284,7 +6873,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 28,
+    "min": 26,
+    "max": 29,
+    "n": 25,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2LP > Spiral Arrow (L)",
@@ -5312,7 +6908,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 24,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5LK > Spiral Arrow (L)",
@@ -5340,7 +6943,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.43
+   "max_dist": 1.43,
+   "oki": {
+    "adv": 28,
+    "min": 26,
+    "max": 39,
+    "n": 15,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > Spiral Arrow (L)",
@@ -5373,7 +6983,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 30,
+    "min": 26,
+    "max": 47,
+    "n": 12,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2LP > 5LK > Spiral Arrow (L)",
@@ -5401,7 +7018,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 0.94
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 29,
+    "n": 11,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2LP > 5LK > Spiral Arrow (L)",
@@ -5419,7 +7043,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.07
+   "max_dist": 1.07,
+   "oki": {
+    "adv": 29,
+    "min": 26,
+    "max": 29,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > Spiral Arrow (L)",
@@ -5452,7 +7083,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 0.96
+   "max_dist": 0.96,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 36,
+    "n": 6,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2LK > 2LP > Spiral Arrow (L)",
@@ -5470,7 +7108,14 @@
     }
    },
    "best": 1210,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 2HP",
@@ -5493,7 +7138,8 @@
     }
    },
    "best": 1140,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": null
   },
   {
    "route": "5LP > 2HK",
@@ -5516,7 +7162,14 @@
     }
    },
    "best": 1080,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 43,
+    "min": 38,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5HP",
@@ -5544,7 +7197,14 @@
     }
    },
    "best": 940,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 18,
+    "min": 18,
+    "max": 18,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 5MK",
@@ -5567,7 +7227,14 @@
     }
    },
    "best": 920,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2MP",
@@ -5585,7 +7252,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 21,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 5MP",
@@ -5608,7 +7282,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 12,
+    "min": 12,
+    "max": 12,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2MP",
@@ -5631,7 +7312,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 21,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 5MP",
@@ -5654,7 +7342,14 @@
     }
    },
    "best": 840,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 6,
+    "min": 6,
+    "max": 6,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 4MP",
@@ -5677,7 +7372,14 @@
     }
    },
    "best": 760,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP",
@@ -5705,7 +7407,14 @@
     }
    },
    "best": 600,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 9,
+    "n": 11,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP",
@@ -5728,7 +7437,14 @@
     }
    },
    "best": 600,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 8,
+    "n": 8,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 5LK",
@@ -5751,7 +7467,14 @@
     }
    },
    "best": 600,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LK",
@@ -5769,7 +7492,14 @@
     }
    },
    "best": 520,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 10,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LK",
@@ -5792,7 +7522,14 @@
     }
    },
    "best": 520,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 7,
+    "n": 5,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 5HP > DRC > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -5810,7 +7547,14 @@
     }
    },
    "best": 3499,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -5828,7 +7572,14 @@
     }
    },
    "best": 3410,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -5846,7 +7597,14 @@
     }
    },
    "best": 3231,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -5864,7 +7622,14 @@
     }
    },
    "best": 3210,
-   "max_dist": 1.13
+   "max_dist": 1.13,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -5882,7 +7647,14 @@
     }
    },
    "best": 3070,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -5910,7 +7682,14 @@
     }
    },
    "best": 2920,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MK > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -5933,7 +7712,14 @@
     }
    },
    "best": 2678,
-   "max_dist": 1.43
+   "max_dist": 1.43,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -5956,7 +7742,14 @@
     }
    },
    "best": 2570,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 46,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > Spiral Arrow (H)",
@@ -5964,11 +7757,11 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 12,
+   "seen": 13,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 10,
+     "n": 11,
      "best": 2320,
      "median": 2320
     },
@@ -5979,7 +7772,14 @@
     }
    },
    "best": 2356,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 12,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > Spiral Arrow (H)",
@@ -6007,7 +7807,14 @@
     }
    },
    "best": 2320,
-   "max_dist": 1.47
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 6,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5LK > Spiral Arrow (L)",
@@ -6030,7 +7837,14 @@
     }
    },
    "best": 2190,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 27,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Spiral Arrow (H)",
@@ -6053,7 +7867,14 @@
     }
    },
    "best": 2120,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Spiral Arrow (H)",
@@ -6061,9 +7882,14 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2000,
+     "median": 2000
+    },
     "counter hit": {
      "n": 2,
      "best": 2120,
@@ -6071,7 +7897,14 @@
     }
    },
    "best": 2120,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5HP > Target combo (5HP~HK)",
@@ -6094,7 +7927,14 @@
     }
    },
    "best": 2120,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5LK > Spiral Arrow (L)",
@@ -6117,7 +7957,14 @@
     }
    },
    "best": 2070,
-   "max_dist": 1.03
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 27,
+    "min": 26,
+    "max": 28,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MK > Spiral Arrow (H)",
@@ -6140,7 +7987,14 @@
     }
    },
    "best": 2020,
-   "max_dist": 1.44
+   "max_dist": 1.44,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MK > Spiral Arrow (H)",
@@ -6158,7 +8012,14 @@
     }
    },
    "best": 2020,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 5,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5HP > DRC > 2HP",
@@ -6176,7 +8037,8 @@
     }
    },
    "best": 1920,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": null
   },
   {
    "route": "5MP > 5HK",
@@ -6194,7 +8056,14 @@
     }
    },
    "best": 1620,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 7,
+    "min": 7,
+    "max": 8,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 5HP",
@@ -6217,7 +8086,14 @@
     }
    },
    "best": 1520,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 5MK",
@@ -6235,7 +8111,14 @@
     }
    },
    "best": 1420,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 2MK",
@@ -6253,7 +8136,14 @@
     }
    },
    "best": 1220,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 1,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "6HK > Quick Spin Knuckle > Cannon Spike",
@@ -6271,7 +8161,14 @@
     }
    },
    "best": 2440,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 30,
+    "min": 26,
+    "max": 35,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 2MP > DRC > 2HP > 5HP > Spiral Arrow (H)",
@@ -6289,7 +8186,14 @@
     }
    },
    "best": 2441,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 2LP > Spiral Arrow (L)",
@@ -6307,7 +8211,14 @@
     }
    },
    "best": 2090,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > Spiral Arrow (L)",
@@ -6325,7 +8236,14 @@
     }
    },
    "best": 1950,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 36,
+    "n": 43,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 2MP > Spiral Arrow (H)",
@@ -6343,7 +8261,14 @@
     }
    },
    "best": 1900,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 2MP > Spiral Arrow (H)",
@@ -6361,7 +8286,14 @@
     }
    },
    "best": 1900,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > 5LK > Spiral Arrow (L)",
@@ -6379,7 +8311,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 28,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > 5LK > Spiral Arrow (L)",
@@ -6397,7 +8336,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.5
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 28,
+    "min": 26,
+    "max": 36,
+    "n": 17,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > Cannon Spike",
@@ -6415,7 +8361,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > Spiral Arrow (L)",
@@ -6433,7 +8386,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 11,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > 2LP > Spiral Arrow (L)",
@@ -6451,7 +8411,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 2LP > 5LK > Spiral Arrow (L)",
@@ -6469,7 +8436,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 29,
+    "min": 26,
+    "max": 38,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 2LP > Spiral Arrow (L)",
@@ -6487,7 +8461,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP",
@@ -6505,7 +8486,14 @@
     }
    },
    "best": 960,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 7,
+    "min": 5,
+    "max": 9,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike",
@@ -6523,7 +8511,14 @@
     }
    },
    "best": 2560,
-   "max_dist": 1.0
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (M)",
@@ -6541,7 +8536,14 @@
     }
    },
    "best": 2200,
-   "max_dist": 0.76
+   "max_dist": 0.76,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (H)",
@@ -6559,7 +8561,14 @@
     }
    },
    "best": 2200,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 30,
+    "min": 28,
+    "max": 30,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > Spiral Arrow (OD) > Cannon Spike",
@@ -6577,7 +8586,14 @@
     }
    },
    "best": 2190,
-   "max_dist": 0.89
+   "max_dist": 0.89,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 2MP > Spiral Arrow (H)",
@@ -6595,7 +8611,14 @@
     }
    },
    "best": 1900,
-   "max_dist": 1.23
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > 5LK > Spiral Arrow (L)",
@@ -6613,7 +8636,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 27,
+    "min": 26,
+    "max": 36,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > Spiral Arrow (L)",
@@ -6631,7 +8661,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 49,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > 5LK > Spiral Arrow (L)",
@@ -6649,7 +8686,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 27,
+    "min": 26,
+    "max": 29,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 2LP > 5LP > Spiral Arrow (L)",
@@ -6667,7 +8711,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.11
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > Spiral Arrow (L)",
@@ -6685,7 +8736,14 @@
     }
    },
    "best": 1590,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 2LP > Spiral Arrow (L)",
@@ -6703,7 +8761,14 @@
     }
    },
    "best": 1590,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 4MP > Lift Combination (4MP~HK)",
@@ -6721,7 +8786,14 @@
     }
    },
    "best": 1540,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5MP",
@@ -6739,7 +8811,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 6,
+    "min": 6,
+    "max": 6,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP",
@@ -6757,7 +8836,39 @@
     }
    },
    "best": 960,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "Cannon Strike (dive kick) (M) > 5LP > 5LK > Spiral Arrow (L)",
+   "starter": "Cannon Strike (dive kick) (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "seen": 13,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 13,
+     "best": 1800,
+     "median": 1710
+    }
+   },
+   "best": 1800,
+   "max_dist": 1.76,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 50,
+    "n": 12,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (M) > 5LP > 5LK > Spiral Arrow (L)",
@@ -6775,7 +8886,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.16
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 27,
+    "min": 26,
+    "max": 29,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (M) > 5LP > 2LP > Spiral Arrow (L)",
@@ -6793,7 +8911,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (M) > 5LP > Spiral Arrow (L)",
@@ -6811,7 +8936,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (M) > 5LP > Spiral Arrow (L)",
@@ -6819,35 +8951,24 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 6,
+     "n": 7,
      "best": 1710,
      "median": 1590
     }
    },
    "best": 1710,
-   "max_dist": 1.38
-  },
-  {
-   "route": "Cannon Strike (dive kick) (M) > 5LP > 5LK > Spiral Arrow (L)",
-   "starter": "Cannon Strike (dive kick) (M)",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "seen": 12,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 12,
-     "best": 1710,
-     "median": 1710
-    }
-   },
-   "best": 1710,
-   "max_dist": 1.76
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 7,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (M) > 2LP > 5LP > Spiral Arrow (L)",
@@ -6865,7 +8986,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 2MP > Spiral Arrow (H)",
@@ -6883,7 +9011,14 @@
     }
    },
    "best": 2140,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 5LP > 5LK > Spiral Arrow (L)",
@@ -6901,7 +9036,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 27,
+    "min": 26,
+    "max": 29,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 5LP > 5LK > Spiral Arrow (L)",
@@ -6919,7 +9061,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 28,
+    "min": 26,
+    "max": 29,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 5LP > Spiral Arrow (L)",
@@ -6937,7 +9086,14 @@
     }
    },
    "best": 1950,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 5LP > Spiral Arrow (L)",
@@ -6955,7 +9111,14 @@
     }
    },
    "best": 1950,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 12,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 2LP > 5LK > Spiral Arrow (L)",
@@ -6973,7 +9136,14 @@
     }
    },
    "best": 1950,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 2LP > 5LP > Spiral Arrow (L)",
@@ -6991,7 +9161,14 @@
     }
    },
    "best": 1950,
-   "max_dist": 1.82
+   "max_dist": 1.82,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 49,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > Hooligan > Reverse Edge > 5HP > DRC (burnout) > 2HP > 5HP",
@@ -7009,7 +9186,8 @@
     }
    },
    "best": 2910,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": null
   },
   {
    "route": "Drive Impact > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -7027,7 +9205,14 @@
     }
    },
    "best": 1990,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 23,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Drive Impact > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -7045,7 +9230,14 @@
     }
    },
    "best": 1780,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 20,
+    "min": 20,
+    "max": 21,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > Hooligan > Fatal Leg Twister",
@@ -7063,7 +9255,8 @@
     }
    },
    "best": 1750,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": null
   },
   {
    "route": "Drive Impact > 5HP > Spiral Arrow (L)",
@@ -7081,7 +9274,14 @@
     }
    },
    "best": 1740,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 38,
+    "min": 30,
+    "max": 38,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > 5HP",
@@ -7099,7 +9299,8 @@
     }
    },
    "best": 1600,
-   "max_dist": 0.72
+   "max_dist": 0.72,
+   "oki": null
   },
   {
    "route": "Drive Impact > 2HP > 2MP > Spiral Arrow (H)",
@@ -7117,7 +9318,14 @@
     }
    },
    "best": 1580,
-   "max_dist": 0.92
+   "max_dist": 0.92,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Drive Impact > 2HP > 2MP > Spiral Arrow (H)",
@@ -7135,7 +9343,14 @@
     }
    },
    "best": 1580,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > 5HP > Target combo (5HP~HK)",
@@ -7153,7 +9368,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > 4MP > Lift Combination (4MP~HK)",
@@ -7171,7 +9393,14 @@
     }
    },
    "best": 820,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 74,
+    "min": 74,
+    "max": 74,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Hooligan > Fatal Leg Twister",
@@ -7189,7 +9418,14 @@
     }
    },
    "best": 2070,
-   "max_dist": 0.05
+   "max_dist": 0.05,
+   "oki": {
+    "adv": 18,
+    "min": 18,
+    "max": 28,
+    "n": 12,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Hooligan > Fatal Leg Twister",
@@ -7207,7 +9443,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.05
+   "max_dist": 0.05,
+   "oki": {
+    "adv": 18,
+    "min": 18,
+    "max": 28,
+    "n": 7,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Hooligan > Fatal Leg Twister (OD) > SA3 Delta Red Assault",
@@ -7225,7 +9468,14 @@
     }
    },
    "best": 3800,
-   "max_dist": 0.16
+   "max_dist": 0.16,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Hooligan > Fatal Leg Twister (OD) > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -7243,7 +9493,8 @@
     }
    },
    "best": 3580,
-   "max_dist": 0.16
+   "max_dist": 0.16,
+   "oki": null
   },
   {
    "route": "Hooligan > Razor's Edge Slicer > Cannon Spike",
@@ -7261,7 +9512,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Hooligan > Razor's Edge Slicer",
@@ -7279,7 +9537,14 @@
     }
    },
    "best": 1000,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -7297,7 +9562,8 @@
     }
    },
    "best": 4450,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "Hooligan > Reverse Edge > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike",
@@ -7315,7 +9581,14 @@
     }
    },
    "best": 2500,
-   "max_dist": 0.65
+   "max_dist": 0.65,
+   "oki": {
+    "adv": 23,
+    "min": 22,
+    "max": 24,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
@@ -7323,17 +9596,24 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 2400,
      "median": 2400
     }
    },
    "best": 2400,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK) > Spiral Arrow (L)",
@@ -7351,7 +9631,14 @@
     }
    },
    "best": 2200,
-   "max_dist": 0.6
+   "max_dist": 0.6,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 39,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Hooligan > Reverse Edge > 2LP > 5LP > 5LK > Spiral Arrow (L)",
@@ -7369,7 +9656,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 0.6
+   "max_dist": 0.6,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 28,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > DRC > 2HP",
@@ -7387,7 +9681,8 @@
     }
    },
    "best": 1872,
-   "max_dist": 0.6
+   "max_dist": 0.6,
+   "oki": null
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP",
@@ -7405,7 +9700,8 @@
     }
    },
    "best": 1492,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "Hooligan > Reverse Edge",
@@ -7423,7 +9719,14 @@
     }
    },
    "best": 960,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 8,
+    "min": 8,
+    "max": 8,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Hooligan > Reverse Edge",
@@ -7441,7 +9744,14 @@
     }
    },
    "best": 960,
-   "max_dist": 0.65
+   "max_dist": 0.65,
+   "oki": {
+    "adv": -37,
+    "min": -39,
+    "max": -35,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Quick Spin Knuckle > 2MP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -7464,7 +9774,8 @@
     }
    },
    "best": 2979,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": null
   },
   {
    "route": "Quick Spin Knuckle > 2MP > Spiral Arrow (H)",
@@ -7487,7 +9798,14 @@
     }
    },
    "best": 2140,
-   "max_dist": 0.87
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 39,
+    "n": 15,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Quick Spin Knuckle > 2MP > Spiral Arrow (H)",
@@ -7505,7 +9823,14 @@
     }
    },
    "best": 2140,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Quick Spin Knuckle > 2LP > Spiral Arrow (L)",
@@ -7513,17 +9838,24 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 10,
+   "seen": 12,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 12,
      "best": 1980,
      "median": 1830
     }
    },
    "best": 1980,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 49,
+    "n": 12,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Quick Spin Knuckle > 5LP > 5LK > Spiral Arrow (L)",
@@ -7541,7 +9873,14 @@
     }
    },
    "best": 1950,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Quick Spin Knuckle > 5LK > Spiral Arrow (L)",
@@ -7559,7 +9898,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Quick Spin Knuckle > 5LP > Spiral Arrow (L)",
@@ -7567,17 +9913,24 @@
    "position": "midscreen",
    "drive": 0,
    "super": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 1670,
      "median": 1670
     }
    },
    "best": 1670,
-   "max_dist": 0.71
+   "max_dist": 0.71,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HK > 2HP > 2MP > Spiral Arrow (H)",
@@ -7595,7 +9948,14 @@
     }
    },
    "best": 2840,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 52,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HK > 5HP > Spiral Arrow (H)",
@@ -7613,7 +9973,14 @@
     }
    },
    "best": 2560,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.HP > 2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA2 Killer Bee Spin",
@@ -7631,7 +9998,14 @@
     }
    },
    "best": 4727,
-   "max_dist": 0.59
+   "max_dist": 0.59,
+   "oki": {
+    "adv": 12,
+    "min": 12,
+    "max": 12,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.HP > 5HP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike",
@@ -7649,7 +10023,14 @@
     }
    },
    "best": 3637,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.HP > 2HP > 2MP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike",
@@ -7667,7 +10048,14 @@
     }
    },
    "best": 3626,
-   "max_dist": 0.37
+   "max_dist": 0.37,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 2HP > 2MP > DRC > 4HK > Spiral Arrow (H)",
@@ -7690,7 +10078,14 @@
     }
    },
    "best": 3314,
-   "max_dist": 0.3
+   "max_dist": 0.3,
+   "oki": {
+    "adv": 69,
+    "min": 41,
+    "max": 98,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 2HP > 2MP > Spiral Arrow (H)",
@@ -7713,7 +10108,14 @@
     }
    },
    "best": 2840,
-   "max_dist": 0.69
+   "max_dist": 0.69,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 2HP > 2MP > Spiral Arrow (H)",
@@ -7721,17 +10123,24 @@
    "position": "corner",
    "drive": 0,
    "super": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 2840,
      "median": 2840
     }
    },
    "best": 2840,
-   "max_dist": 0.94
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 2LP > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (H)",
@@ -7754,7 +10163,14 @@
     }
    },
    "best": 2140,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.LK > 2LP > 4MP > Lift Combination (4MP~HK) > j.MP > Cannon Strike (dive kick) (H)",
@@ -7772,7 +10188,14 @@
     }
    },
    "best": 2140,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 5LP > Cannon Spike",
@@ -7790,7 +10213,14 @@
     }
    },
    "best": 1830,
-   "max_dist": 0.68
+   "max_dist": 0.68,
+   "oki": {
+    "adv": 32,
+    "min": 22,
+    "max": 32,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 2LP > Spiral Arrow (L)",
@@ -7808,7 +10238,14 @@
     }
    },
    "best": 1650,
-   "max_dist": 0.52
+   "max_dist": 0.52,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 5LP > Spiral Arrow (L)",
@@ -7836,7 +10273,14 @@
     }
    },
    "best": 1650,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 2LP > Spiral Arrow (L)",
@@ -7864,7 +10308,14 @@
     }
    },
    "best": 1650,
-   "max_dist": 0.76
+   "max_dist": 0.76,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 2LP > 5LP > Spiral Arrow (L)",
@@ -7882,7 +10333,14 @@
     }
    },
    "best": 1650,
-   "max_dist": 0.68
+   "max_dist": 0.68,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 2LK > 2LP > 5LP > Spiral Arrow (L)",
@@ -7900,7 +10358,14 @@
     }
    },
    "best": 1490,
-   "max_dist": 0.38
+   "max_dist": 0.38,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   }
  ],
  "hand": []

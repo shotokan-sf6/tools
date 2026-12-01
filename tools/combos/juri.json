@@ -1,7 +1,7 @@
 {
  "character": "Juri",
  "built_from": "sf6.db combo_routes (2067 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Fuha (stock release) > Tensenrin",
@@ -19,7 +19,14 @@
     }
    },
    "best": 1968,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LK > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -37,7 +44,14 @@
     }
    },
    "best": 1820,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 50,
+    "min": 37,
+    "max": 64,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 5MP > 2MP > Fuha (stock release)",
@@ -60,7 +74,14 @@
     }
    },
    "best": 1500,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LK > 2LP > Fuha (stock release)",
@@ -83,7 +104,14 @@
     }
    },
    "best": 1050,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LP > Fuha (stock release)",
@@ -106,7 +134,14 @@
     }
    },
    "best": 1050,
-   "max_dist": 0.76
+   "max_dist": 0.76,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -129,7 +164,14 @@
     }
    },
    "best": 2220,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5MP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -152,7 +194,14 @@
     }
    },
    "best": 2220,
-   "max_dist": 0.72
+   "max_dist": 0.72,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -175,7 +224,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 39,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -193,7 +249,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Tensenrin",
@@ -211,7 +274,14 @@
     }
    },
    "best": 1530,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 33,
+    "min": 28,
+    "max": 38,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Fuha (stock release)",
@@ -244,7 +314,14 @@
     }
    },
    "best": 1344,
-   "max_dist": 0.97
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 12,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Fuha (stock release)",
@@ -267,7 +344,14 @@
     }
    },
    "best": 1260,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Fuha (stock release)",
@@ -290,7 +374,14 @@
     }
    },
    "best": 1260,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Fuha (stock release)",
@@ -323,7 +414,14 @@
     }
    },
    "best": 1170,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Fuha (stock release) > Critical Art",
@@ -341,7 +439,14 @@
     }
    },
    "best": 3680,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 20,
+    "min": 20,
+    "max": 20,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Fuha (stock release) > SA3",
@@ -364,7 +469,14 @@
     }
    },
    "best": 3480,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Fuha (stock release) > SA3",
@@ -382,7 +494,14 @@
     }
    },
    "best": 3380,
-   "max_dist": 1.44
+   "max_dist": 1.44,
+   "oki": {
+    "adv": 33,
+    "min": 22,
+    "max": 45,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5MP > 5MP_TC1 > 5MP_TC2 > 5MP_TC2_SA1",
@@ -405,7 +524,14 @@
     }
    },
    "best": 2685,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 44,
+    "min": 40,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -423,7 +549,14 @@
     }
    },
    "best": 2580,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -451,7 +584,14 @@
     }
    },
    "best": 2376,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -474,7 +614,14 @@
     }
    },
    "best": 2376,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5MP > 2MP > Tensenrin",
@@ -497,7 +644,14 @@
     }
    },
    "best": 2250,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 37,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Fuhajin (stock) (H) > Fuhajin (stock) (L) > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -520,7 +674,14 @@
     }
    },
    "best": 2180,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 42,
+    "min": 37,
+    "max": 47,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5MP > 2MP > Fuha (stock release)",
@@ -548,7 +709,14 @@
     }
    },
    "best": 2124,
-   "max_dist": 1.58
+   "max_dist": 1.58,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 60,
+    "n": 27,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 5MP > 2MP > Fuha (stock release)",
@@ -576,7 +744,14 @@
     }
    },
    "best": 2124,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -599,7 +774,14 @@
     }
    },
    "best": 1980,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -622,7 +804,14 @@
     }
    },
    "best": 1980,
-   "max_dist": 1.5
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Fuha (stock release) > Tensenrin",
@@ -645,7 +834,14 @@
     }
    },
    "best": 1630,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 37,
+    "min": 27,
+    "max": 45,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Fuha (stock release) > Tensenrin",
@@ -668,7 +864,14 @@
     }
    },
    "best": 1630,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Fuha (stock release)",
@@ -701,7 +904,14 @@
     }
    },
    "best": 1580,
-   "max_dist": 1.62
+   "max_dist": 1.62,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 37,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP",
@@ -724,7 +934,14 @@
     }
    },
    "best": 1167,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 7,
+    "min": 7,
+    "max": 7,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > Fuha (stock release)",
@@ -752,7 +969,14 @@
     }
    },
    "best": 1080,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 62,
+    "n": 85,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Fuhajin (stock) (L)",
@@ -770,7 +994,14 @@
     }
    },
    "best": 980,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 4,
+    "min": 1,
+    "max": 6,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5MP > 2MP > DRC (burnout) > 2HP > 5MP > 2MP > Fuhajin (stock) (H) > SA3",
@@ -793,7 +1024,8 @@
     }
    },
    "best": 5230,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": null
   },
   {
    "route": "2MP > DRC > 2HP > 5MP > 2MP > DRC (burnout) > 2HP > Fuhajin (stock) (H) > SA3",
@@ -816,7 +1048,8 @@
     }
    },
    "best": 4421,
-   "max_dist": 1.65
+   "max_dist": 1.65,
+   "oki": null
   },
   {
    "route": "2MP > 6MP > Fuha (stock release) (OD) > 4HK > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -839,7 +1072,14 @@
     }
    },
    "best": 3120,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > 6MP > Fuha (stock release) (OD) > 4HK > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -857,7 +1097,14 @@
     }
    },
    "best": 3120,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 6MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -875,7 +1122,14 @@
     }
    },
    "best": 3000,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 56,
+    "min": 45,
+    "max": 67,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 6MP > Fuha (stock release) (OD) > 4HK > Fuhajin (stock) (H)",
@@ -898,7 +1152,14 @@
     }
    },
    "best": 2880,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > 6MP > Fuha (stock release) (OD) > 4HK > Tensenrin",
@@ -921,7 +1182,14 @@
     }
    },
    "best": 2880,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5MP > 2MP > Tensenrin",
@@ -944,7 +1212,14 @@
     }
    },
    "best": 2859,
-   "max_dist": 1.98
+   "max_dist": 1.98,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5MP > 2MP > Tensenrin",
@@ -967,7 +1242,14 @@
     }
    },
    "best": 2706,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Fuhajin (stock) (H) > Fuhajin (stock) (L) > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -990,7 +1272,14 @@
     }
    },
    "best": 2680,
-   "max_dist": 1.78
+   "max_dist": 1.78,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5MP > 2MP > Fuha (stock release)",
@@ -1018,7 +1307,14 @@
     }
    },
    "best": 2553,
-   "max_dist": 2.04
+   "max_dist": 2.04,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 60,
+    "n": 12,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 5MP > 2MP > Fuha (stock release)",
@@ -1036,7 +1332,14 @@
     }
    },
    "best": 2553,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -1059,7 +1362,14 @@
     }
    },
    "best": 2400,
-   "max_dist": 1.76
+   "max_dist": 1.76,
+   "oki": {
+    "adv": 48,
+    "min": 43,
+    "max": 53,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Fuhajin (stock) (OD) > Tensenrin",
@@ -1082,7 +1392,14 @@
     }
    },
    "best": 2360,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 50,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC (burnout) > 2HP > 5MP",
@@ -1100,7 +1417,8 @@
     }
    },
    "best": 1880,
-   "max_dist": 1.58
+   "max_dist": 1.58,
+   "oki": null
   },
   {
    "route": "2MP > Fuha (stock release)",
@@ -1123,7 +1441,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 7,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Fuha (stock release)",
@@ -1141,7 +1466,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > 5MP",
@@ -1164,7 +1496,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 10,
+    "min": 7,
+    "max": 14,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "4HK > Tensenrin",
@@ -1182,7 +1521,14 @@
     }
    },
    "best": 2000,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 28,
+    "min": 27,
+    "max": 28,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "4HK > Fuha (stock release)",
@@ -1205,7 +1551,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 0.96
+   "max_dist": 0.96,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 46,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4HK > Fuha (stock release) (OD)",
@@ -1228,7 +1581,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 45,
+    "min": 45,
+    "max": 45,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Tensenrin",
@@ -1251,7 +1611,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 0.81
+   "max_dist": 0.81,
+   "oki": {
+    "adv": 38,
+    "min": 26,
+    "max": 39,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Tensenrin",
@@ -1274,7 +1641,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 31,
+    "min": 26,
+    "max": 37,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H) > SA3",
@@ -1297,7 +1671,14 @@
     }
    },
    "best": 5099,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -1320,7 +1701,14 @@
     }
    },
    "best": 3351,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -1343,7 +1731,14 @@
     }
    },
    "best": 3351,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > DRC (burnout) > 2HP > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -1361,7 +1756,8 @@
     }
    },
    "best": 3296,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": null
   },
   {
    "route": "5HP > DRC (burnout) > 2HP > 5MP > 5MP_TC1 > 5MP_TC2 > 5MP_TC2_SA1",
@@ -1384,7 +1780,8 @@
     }
    },
    "best": 3227,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": null
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -1407,7 +1804,14 @@
     }
    },
    "best": 3099,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Tensenrin",
@@ -1425,7 +1829,14 @@
     }
    },
    "best": 3099,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Tensenrin",
@@ -1443,7 +1854,14 @@
     }
    },
    "best": 2946,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -1466,7 +1884,14 @@
     }
    },
    "best": 2939,
-   "max_dist": 1.77
+   "max_dist": 1.77,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Fuha (stock release)",
@@ -1494,7 +1919,14 @@
     }
    },
    "best": 2793,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 18,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 5MP > 2MP > Fuha (stock release)",
@@ -1512,7 +1944,14 @@
     }
    },
    "best": 2793,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -1535,7 +1974,14 @@
     }
    },
    "best": 2700,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 39,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Fuha (stock release) > Tensenrin",
@@ -1563,7 +2009,14 @@
     }
    },
    "best": 2180,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 31,
+    "min": 26,
+    "max": 45,
+    "n": 6,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Fuha (stock release) > Tensenrin",
@@ -1591,7 +2044,14 @@
     }
    },
    "best": 2180,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 36,
+    "min": 27,
+    "max": 45,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Fuhajin (stock) (OD)",
@@ -1614,7 +2074,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Fuha (stock release)",
@@ -1642,7 +2109,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 60,
+    "n": 15,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Fuha (stock release)",
@@ -1670,7 +2144,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 60,
+    "n": 16,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Fuhajin (stock) (L)",
@@ -1693,7 +2174,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 10,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LK > Fuha (stock release)",
@@ -1716,7 +2204,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.55
+   "max_dist": 1.55,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 12,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -1734,7 +2229,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 43,
+    "min": 38,
+    "max": 49,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -1752,7 +2254,14 @@
     }
    },
    "best": 1980,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5MP > 2MP > Fuha (stock release)",
@@ -1770,7 +2279,14 @@
     }
    },
    "best": 1620,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 48,
+    "min": 37,
+    "max": 60,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2LP > Tensenrin",
@@ -1793,7 +2309,14 @@
     }
    },
    "best": 1530,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5LK > Tensenrin",
@@ -1816,7 +2339,14 @@
     }
    },
    "best": 1440,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 47,
+    "min": 36,
+    "max": 47,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5LK > Tensenrin",
@@ -1844,7 +2374,14 @@
     }
    },
    "best": 1290,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > Fuha (stock release)",
@@ -1862,7 +2399,14 @@
     }
    },
    "best": 1260,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2LP > Fuha (stock release)",
@@ -1880,7 +2424,14 @@
     }
    },
    "best": 1170,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2MP",
@@ -1898,7 +2449,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP",
@@ -1921,7 +2479,14 @@
     }
    },
    "best": 810,
-   "max_dist": 0.78
+   "max_dist": 0.78,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 8,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MK > 5MP > 2MP > Fuha (stock release)",
@@ -1944,7 +2509,14 @@
     }
    },
    "best": 2340,
-   "max_dist": 0.9
+   "max_dist": 0.9,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MK > 2MK > Fuha (stock release)",
@@ -1962,7 +2534,14 @@
     }
    },
    "best": 1680,
-   "max_dist": 1.6
+   "max_dist": 1.6,
+   "oki": {
+    "adv": 42,
+    "min": 37,
+    "max": 47,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > Fuha (stock release)",
@@ -1985,7 +2564,14 @@
     }
    },
    "best": 1080,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > DRC > 2HP > 5MP > 2MP > DRC (burnout) > 2HP > 5MP > 5MP_TC1 > 5MP_TC2 > 5MP_TC2_SA1 > SA1 Sakkai Fuhazan",
@@ -2008,7 +2594,8 @@
     }
    },
    "best": 3790,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5MP > 5HP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -2026,7 +2613,14 @@
     }
    },
    "best": 3200,
-   "max_dist": 0.78
+   "max_dist": 0.78,
+   "oki": {
+    "adv": 45,
+    "min": 45,
+    "max": 45,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > Fuhajin (stock) (OD) > 6MP > Fuhajin (stock) (L) > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -2044,7 +2638,14 @@
     }
    },
    "best": 3120,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > Fuha (stock release) (OD) > 4HK > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -2067,7 +2668,14 @@
     }
    },
    "best": 3120,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5HP > Fuha (stock release) (OD) > 4HK > Fuhajin (stock) (H)",
@@ -2090,7 +2698,14 @@
     }
    },
    "best": 3080,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -2113,7 +2728,14 @@
     }
    },
    "best": 3000,
-   "max_dist": 0.91
+   "max_dist": 0.91,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 39,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Fuha (stock release) (OD) > 4HK > Tensenrin",
@@ -2136,7 +2758,14 @@
     }
    },
    "best": 2880,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -2154,7 +2783,14 @@
     }
    },
    "best": 2880,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 45,
+    "min": 45,
+    "max": 45,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > DRC > 2HP > 5MP > 2MP > DRC (burnout) > 2HP",
@@ -2177,7 +2813,8 @@
     }
    },
    "best": 2780,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5MP > 5HP > Fuhajin (stock) (M) > 5LK > Tensenrin",
@@ -2205,7 +2842,14 @@
     }
    },
    "best": 2780,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 36,
+    "min": 26,
+    "max": 47,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Fuha (stock release) (OD) > 6MP > Tensenrin",
@@ -2228,7 +2872,14 @@
     }
    },
    "best": 2760,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 28,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5HP > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -2251,7 +2902,14 @@
     }
    },
    "best": 2660,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 6,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > Fuhajin (stock) (H)",
@@ -2274,7 +2932,14 @@
     }
    },
    "best": 2660,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 74,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5HP > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -2297,7 +2962,14 @@
     }
    },
    "best": 2660,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Fuhajin (stock) (H)",
@@ -2320,7 +2992,14 @@
     }
    },
    "best": 2640,
-   "max_dist": 0.83
+   "max_dist": 0.83,
+   "oki": {
+    "adv": 37,
+    "min": 23,
+    "max": 37,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Tensenrin",
@@ -2343,7 +3022,14 @@
     }
    },
    "best": 2640,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -2361,7 +3047,14 @@
     }
    },
    "best": 2580,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > Fuha (stock release) > Tensenrin",
@@ -2384,7 +3077,14 @@
     }
    },
    "best": 2550,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 45,
+    "min": 36,
+    "max": 45,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MK > Fuhajin (stock) (L) > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -2402,7 +3102,14 @@
     }
    },
    "best": 2360,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > DRC (burnout) > 2HP > 5MP > 2MP",
@@ -2425,7 +3132,8 @@
     }
    },
    "best": 2310,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5MP > 2MP > Fuha (stock release)",
@@ -2448,7 +3156,14 @@
     }
    },
    "best": 2220,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Fuha (stock release)",
@@ -2476,7 +3191,14 @@
     }
    },
    "best": 2220,
-   "max_dist": 0.87
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 62,
+    "n": 16,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > Fuha (stock release) (OD)",
@@ -2494,7 +3216,14 @@
     }
    },
    "best": 2000,
-   "max_dist": 0.89
+   "max_dist": 0.89,
+   "oki": {
+    "adv": 45,
+    "min": 45,
+    "max": 45,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 2MP > DRC (burnout) > 2HP",
@@ -2517,7 +3246,14 @@
     }
    },
    "best": 1812,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 7,
+    "min": 7,
+    "max": 7,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 6MP > Fuha (stock release)",
@@ -2540,7 +3276,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.83
+   "max_dist": 0.83,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP",
@@ -2558,7 +3301,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 5HP",
@@ -2576,7 +3326,8 @@
     }
    },
    "best": 1168,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5MP > 5HP > Fuha (stock release)",
@@ -2594,7 +3345,14 @@
     }
    },
    "best": 960,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 46,
+    "min": 46,
+    "max": 46,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6HP > Fuha (stock release) (OD) > 4HK > Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -2617,7 +3375,14 @@
     }
    },
    "best": 3380,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6HP > DRC > 2HP > 5MP > 2MP > Fuha (stock release)",
@@ -2645,7 +3410,14 @@
     }
    },
    "best": 3033,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 7,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6HP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -2668,7 +3440,14 @@
     }
    },
    "best": 2940,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 49,
+    "min": 49,
+    "max": 49,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6HP > 2HP > DRC > 2HP",
@@ -2691,7 +3470,8 @@
     }
    },
    "best": 2460,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": null
   },
   {
    "route": "6HP > Drive Impact",
@@ -2714,7 +3494,14 @@
     }
    },
    "best": 2000,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 40,
+    "min": 35,
+    "max": 45,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6HP > Fuha (stock release)",
@@ -2737,7 +3524,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6HP > Fuha (stock release)",
@@ -2760,7 +3554,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.79
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6HP > Fuha (stock release) > Tensenrin",
@@ -2778,7 +3579,14 @@
     }
    },
    "best": 1170,
-   "max_dist": 0.73
+   "max_dist": 0.73,
+   "oki": {
+    "adv": 45,
+    "min": 45,
+    "max": 45,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6HP > 2MP > Fuha (stock release)",
@@ -2796,7 +3604,14 @@
     }
    },
    "best": 1140,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 42,
+    "min": 37,
+    "max": 47,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6MK > 5MP > 2MP > Fuhajin (stock) (H)",
@@ -2814,7 +3629,14 @@
     }
    },
    "best": 2520,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6MK > 5MP > 2MP > Fuha (stock release)",
@@ -2832,7 +3654,14 @@
     }
    },
    "best": 2100,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6MP > 5MP > 2MP > Fuha (stock release) (OD) > 6MP > Fuhajin (stock) (H)",
@@ -2850,7 +3679,14 @@
     }
    },
    "best": 3000,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 39,
+    "min": 38,
+    "max": 39,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6MP > 2MP > Fuha (stock release)",
@@ -2868,7 +3704,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.95
+   "max_dist": 0.95,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6MP > Fuha (stock release)",
@@ -2891,7 +3734,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 0.97
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 47,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "9HK > 2HP > DRC > 2HP > 5MP > 2MP > DRC (burnout) > 2HP",
@@ -2909,7 +3759,14 @@
     }
    },
    "best": 3510,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 7,
+    "min": 7,
+    "max": 7,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "9HK > 2HP > Fuha (stock release) (OD) > 4HK > Fuhajin (stock) (H)",
@@ -2927,7 +3784,14 @@
     }
    },
    "best": 3420,
-   "max_dist": 0.72
+   "max_dist": 0.72,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "9HK > 2HP > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -2945,7 +3809,14 @@
     }
    },
    "best": 3000,
-   "max_dist": 0.45
+   "max_dist": 0.45,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Drive Impact > 2HP > Fuha (stock release) > Tensenrin",
@@ -2963,7 +3834,14 @@
     }
    },
    "best": 1610,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Fuhajin (stock) (H) > Fuhajin (stock) (L) > Fuhajin (stock) (M) > 6MP > Fuha (stock release)",
@@ -2981,7 +3859,14 @@
     }
    },
    "best": 2260,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Fuhajin (stock) (H) > Fuhajin (stock) (M)",
@@ -2999,7 +3884,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 50,
+    "min": 43,
+    "max": 57,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Fuhajin (stock) (H) > Fuhajin (stock) (L)",
@@ -3017,7 +3909,14 @@
     }
    },
    "best": 1440,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 5,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "j.MK > 5MP > 2MP",
@@ -3035,7 +3934,14 @@
     }
    },
    "best": 1680,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "j.MP > Shiku-sen (dive kick)",
@@ -3053,7 +3959,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 0.63
+   "max_dist": 0.63,
+   "oki": {
+    "adv": 33,
+    "min": 32,
+    "max": 39,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

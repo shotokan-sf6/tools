@@ -1,7 +1,7 @@
 {
  "character": "Sagat",
  "built_from": "sf6.db combo_routes (720 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -19,7 +19,14 @@
     }
    },
    "best": 1390,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 53,
+    "min": 48,
+    "max": 58,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1390,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
@@ -65,7 +79,14 @@
     }
    },
    "best": 2320,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5LP > Tiger Uppercut (M)",
@@ -83,7 +104,14 @@
     }
    },
    "best": 1580,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 32,
+    "min": 28,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -106,7 +134,14 @@
     }
    },
    "best": 1550,
-   "max_dist": 1.16
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 48,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
@@ -124,7 +159,14 @@
     }
    },
    "best": 2902,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
@@ -142,7 +184,14 @@
     }
    },
    "best": 2793,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
@@ -165,7 +214,14 @@
     }
    },
    "best": 2720,
-   "max_dist": 1.98
+   "max_dist": 1.98,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 44,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 6HK",
@@ -188,7 +244,14 @@
     }
    },
    "best": 2615,
-   "max_dist": 1.89
+   "max_dist": 1.89,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Tiger Nexus (L) > Tiger Nexus",
@@ -206,7 +269,14 @@
     }
    },
    "best": 1895,
-   "max_dist": 1.62
+   "max_dist": 1.62,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Tiger Nexus (L) > Tiger Nexus",
@@ -229,7 +299,14 @@
     }
    },
    "best": 1895,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > Low Tiger Shot",
@@ -252,7 +329,14 @@
     }
    },
    "best": 1110,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": -3,
+    "min": -3,
+    "max": -3,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "4HP > Tiger Uppercut (H)",
@@ -270,7 +354,14 @@
     }
    },
    "best": 2656,
-   "max_dist": 0.89
+   "max_dist": 0.89,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Tiger Sting (5HP~HK)",
@@ -293,7 +384,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 49,
+    "min": 39,
+    "max": 49,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Tiger Sting (5HP~HK)",
@@ -316,7 +414,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 49,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > DRC > 5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
@@ -334,7 +439,14 @@
     }
    },
    "best": 2365,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 39,
+    "min": 34,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > DRC > 5MP > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK",
@@ -352,7 +464,14 @@
     }
    },
    "best": 1938,
-   "max_dist": 1.6
+   "max_dist": 1.6,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -375,7 +494,14 @@
     }
    },
    "best": 1400,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > 5MK~MK target combo",
@@ -398,7 +524,14 @@
     }
    },
    "best": 1640,
-   "max_dist": 1.9
+   "max_dist": 1.9,
+   "oki": {
+    "adv": 48,
+    "min": 38,
+    "max": 48,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > 5MK~MK target combo",
@@ -416,7 +549,14 @@
     }
    },
    "best": 1640,
-   "max_dist": 1.53
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 43,
+    "min": 38,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M)",
@@ -434,7 +574,14 @@
     }
    },
    "best": 3480,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
@@ -452,7 +599,14 @@
     }
    },
    "best": 3379,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
@@ -475,7 +629,14 @@
     }
    },
    "best": 3330,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 44,
+    "min": 34,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -498,7 +659,14 @@
     }
    },
    "best": 2510,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 48,
+    "min": 3,
+    "max": 48,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -516,7 +684,14 @@
     }
    },
    "best": 2510,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 48,
+    "min": 3,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5LP > Tiger Uppercut (M)",
@@ -539,7 +714,14 @@
     }
    },
    "best": 2020,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 28,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6LK > 2LP > 5LP > Tiger Uppercut (M)",
@@ -557,7 +739,14 @@
     }
    },
    "best": 1930,
-   "max_dist": 0.96
+   "max_dist": 0.96,
+   "oki": {
+    "adv": 33,
+    "min": 28,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6LK > 5LP > Tiger Uppercut (M)",
@@ -575,7 +764,14 @@
     }
    },
    "best": 1890,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 38,
+    "min": 37,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6LK > 2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -593,7 +789,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 48,
+    "min": 3,
+    "max": 48,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -611,7 +814,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 53,
+    "min": 48,
+    "max": 58,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
@@ -629,7 +839,14 @@
     }
    },
    "best": 1850,
-   "max_dist": 1.16
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
@@ -647,7 +864,14 @@
     }
    },
    "best": 2390,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
@@ -665,7 +889,14 @@
     }
    },
    "best": 2390,
-   "max_dist": 0.79
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
@@ -683,7 +914,14 @@
     }
    },
    "best": 3619,
-   "max_dist": 0.35
+   "max_dist": 0.35,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.HP > 4HP",
@@ -701,7 +939,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.07
+   "max_dist": 1.07,
+   "oki": {
+    "adv": 63,
+    "min": 63,
+    "max": 63,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.MK > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
@@ -719,7 +964,14 @@
     }
    },
    "best": 3499,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

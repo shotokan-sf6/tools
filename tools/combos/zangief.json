@@ -1,7 +1,7 @@
 {
  "character": "Zangief",
  "built_from": "sf6.db combo_routes (303 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 2LP",
@@ -24,7 +24,14 @@
     }
    },
    "best": 1206,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 6,
+    "min": 6,
+    "max": 8,
+    "n": 7,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LK > 2LP",
@@ -47,7 +54,14 @@
     }
    },
    "best": 710,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 6,
+    "min": 6,
+    "max": 6,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LK > DRC > 2MP > 3MP > Double Lariat",
@@ -70,7 +84,14 @@
     }
    },
    "best": 2142,
-   "max_dist": 1.79
+   "max_dist": 1.79,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > DRC > 2LP > 3MP > Double Lariat",
@@ -88,7 +109,14 @@
     }
    },
    "best": 1870,
-   "max_dist": 1.8
+   "max_dist": 1.8,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > DRC > 2LP",
@@ -111,7 +139,14 @@
     }
    },
    "best": 1014,
-   "max_dist": 1.58
+   "max_dist": 1.58,
+   "oki": {
+    "adv": 10,
+    "min": 6,
+    "max": 10,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 5MP_TC > 5MP_END",
@@ -134,7 +169,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 1.74
+   "max_dist": 1.74,
+   "oki": {
+    "adv": 37,
+    "min": 27,
+    "max": 50,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "6HK > 3MP > SA1 Aerial Russian Slam",
@@ -152,7 +194,14 @@
     }
    },
    "best": 4460,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 39,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6HK > 3MP > Double Lariat",
@@ -170,7 +219,14 @@
     }
    },
    "best": 3480,
-   "max_dist": 1.03
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.MK > 2LP",
@@ -193,7 +249,14 @@
     }
    },
    "best": 900,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 6,
+    "min": 6,
+    "max": 6,
+    "n": 2,
+    "knockdown": "none"
+   }
   }
  ],
  "hand": []

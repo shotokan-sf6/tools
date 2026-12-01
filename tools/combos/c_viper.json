@@ -1,7 +1,7 @@
 {
  "character": "C.Viper",
  "built_from": "sf6.db combo_routes (541 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
@@ -29,7 +29,14 @@
     }
    },
    "best": 3790,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > 2MP > Burn Kick",
@@ -47,7 +54,14 @@
     }
    },
    "best": 2680,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 5LP > Thunder Knuckle (H)",
@@ -65,7 +79,14 @@
     }
    },
    "best": 1370,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > Thunder Knuckle (L)",
@@ -88,7 +109,14 @@
     }
    },
    "best": 1830,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 60,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LK > Thunder Knuckle (M)",
@@ -121,7 +149,14 @@
     }
    },
    "best": 1650,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 9,
+    "min": 1,
+    "max": 18,
+    "n": 10,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 5LK > Thunder Knuckle (M)",
@@ -149,7 +184,14 @@
     }
    },
    "best": 1650,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 18,
+    "n": 11,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 5LK > Thunder Knuckle (H)",
@@ -172,7 +214,14 @@
     }
    },
    "best": 1530,
-   "max_dist": 1.23
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > Thunder Knuckle (L)",
@@ -190,7 +239,14 @@
     }
    },
    "best": 1470,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > Thunder Knuckle (L)",
@@ -213,7 +269,14 @@
     }
    },
    "best": 2190,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 5LK > Thunder Knuckle (M)",
@@ -236,7 +299,14 @@
     }
    },
    "best": 1950,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 18,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > Thunder Knuckle (L)",
@@ -264,7 +334,14 @@
     }
    },
    "best": 1860,
-   "max_dist": 1.72
+   "max_dist": 1.72,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Thunder Knuckle (M)",
@@ -287,7 +364,14 @@
     }
    },
    "best": 1860,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 18,
+    "n": 6,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > 5LK > Thunder Knuckle (H)",
@@ -305,7 +389,14 @@
     }
    },
    "best": 1770,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 5HK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
@@ -323,7 +414,14 @@
     }
    },
    "best": 4010,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Thunder Knuckle (M)",
@@ -346,7 +444,14 @@
     }
    },
    "best": 1500,
-   "max_dist": 1.81
+   "max_dist": 1.81,
+   "oki": {
+    "adv": 18,
+    "min": 1,
+    "max": 18,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Thunder Knuckle (M)",
@@ -364,7 +469,14 @@
     }
    },
    "best": 1500,
-   "max_dist": 1.11
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 9,
+    "min": 1,
+    "max": 18,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
@@ -387,7 +499,14 @@
     }
    },
    "best": 1746,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
@@ -410,7 +529,14 @@
     }
    },
    "best": 1600,
-   "max_dist": 0.98
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 26,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (H)",
@@ -433,7 +559,14 @@
     }
    },
    "best": 3190,
-   "max_dist": 1.72
+   "max_dist": 1.72,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MK > Seismic Hammer (M) > Burn Kick > 5HK",
@@ -451,7 +584,14 @@
     }
    },
    "best": 2890,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 22,
+    "min": 10,
+    "max": 35,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick > SA1",
@@ -469,7 +609,14 @@
     }
    },
    "best": 3422,
-   "max_dist": 2.38
+   "max_dist": 2.38,
+   "oki": {
+    "adv": 23,
+    "min": 22,
+    "max": 24,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick > Thunder Knuckle (H)",
@@ -487,7 +634,14 @@
     }
    },
    "best": 2490,
-   "max_dist": 1.96
+   "max_dist": 1.96,
+   "oki": {
+    "adv": 26,
+    "min": 24,
+    "max": 28,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick",
@@ -505,7 +659,14 @@
     }
    },
    "best": 1578,
-   "max_dist": 2.89
+   "max_dist": 2.89,
+   "oki": {
+    "adv": 65,
+    "min": 59,
+    "max": 77,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.MK > 5MP > 2MP > Burn Kick",
@@ -523,7 +684,14 @@
     }
    },
    "best": 3076,
-   "max_dist": 0.37
+   "max_dist": 0.37,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

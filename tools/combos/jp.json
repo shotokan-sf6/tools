@@ -1,7 +1,7 @@
 {
  "character": "JP",
  "built_from": "sf6.db combo_routes (324 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LP > 5MK > Stribog",
@@ -19,7 +19,14 @@
     }
    },
    "best": 1680,
-   "max_dist": 0.9
+   "max_dist": 0.9,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5LP > Stribog",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1410,
-   "max_dist": 0.98
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 48,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Stribog",
@@ -60,7 +74,14 @@
     }
    },
    "best": 1300,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Stribog",
@@ -83,7 +104,14 @@
     }
    },
    "best": 1300,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > 2MP > Stribog",
@@ -106,7 +134,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > 5LK > Stribog",
@@ -124,7 +159,14 @@
     }
    },
    "best": 1780,
-   "max_dist": 0.81
+   "max_dist": 0.81,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 5HP > Stribog > Torbalan > Triglav",
@@ -142,7 +184,14 @@
     }
    },
    "best": 2942,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Torbalan",
@@ -160,7 +209,14 @@
     }
    },
    "best": 1600,
-   "max_dist": 1.63
+   "max_dist": 1.63,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Torbalan",
@@ -178,7 +234,14 @@
     }
    },
    "best": 1600,
-   "max_dist": 1.88
+   "max_dist": 1.88,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > DRC > 2HP > Stribog > Torbalan > Triglav",
@@ -196,7 +259,14 @@
     }
    },
    "best": 2942,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 44,
+    "min": 41,
+    "max": 44,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MK > Stribog",
@@ -219,7 +289,14 @@
     }
    },
    "best": 1920,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 40,
+    "min": 38,
+    "max": 42,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.LK > 2LP > Stribog",
@@ -242,7 +319,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 0.26
+   "max_dist": 0.26,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.LK > 2LK > 2LP > 5LP > Stribog",
@@ -260,7 +344,14 @@
     }
    },
    "best": 1610,
-   "max_dist": 0.19
+   "max_dist": 0.19,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

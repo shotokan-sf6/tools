@@ -1,7 +1,7 @@
 {
  "character": "M Bison",
  "built_from": "sf6.db combo_routes (557 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Scissor Kicks (OD) > Psycho Crusher Attack",
@@ -24,7 +24,14 @@
     }
    },
    "best": 3070,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LK > 2LP > 5LP > Scissor Kicks",
@@ -47,7 +54,14 @@
     }
    },
    "best": 1170,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 25,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
@@ -70,7 +84,14 @@
     }
    },
    "best": 1850,
-   "max_dist": 1.0
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 41,
+    "min": 31,
+    "max": 41,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Psycho Crusher Attack",
@@ -93,7 +114,14 @@
     }
    },
    "best": 1530,
-   "max_dist": 1.03
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Psycho Crusher Attack",
@@ -111,7 +139,14 @@
     }
    },
    "best": 1440,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > Scissor Kicks",
@@ -134,7 +169,14 @@
     }
    },
    "best": 1400,
-   "max_dist": 1.16
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 1,
+    "knockdown": "knockdown"
+   }
   },
   {
    "route": "2LP > 5LP > Scissor Kicks",
@@ -157,7 +199,14 @@
     }
    },
    "best": 1290,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 25,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 5LP > Scissor Kicks",
@@ -175,7 +224,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 1.18
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 5MP > 2HP > Backfist Combo (H)",
@@ -198,7 +254,14 @@
     }
    },
    "best": 2340,
-   "max_dist": 1.41
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 41,
+    "min": 31,
+    "max": 41,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5MP > 2HP > Backfist Combo (H)",
@@ -221,7 +284,14 @@
     }
    },
    "best": 1998,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Scissor Kicks",
@@ -244,7 +314,14 @@
     }
    },
    "best": 1240,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > Scissor Kicks",
@@ -267,7 +344,14 @@
     }
    },
    "best": 1240,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > DRC > 5HK > 4HK > Backfist Combo (H)",
@@ -290,7 +374,14 @@
     }
    },
    "best": 2560,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 41,
+    "min": 31,
+    "max": 41,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 5MP > 2HP > Backfist Combo (H)",
@@ -313,7 +404,14 @@
     }
    },
    "best": 2373,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 41,
+    "min": 31,
+    "max": 41,
+    "n": 5,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Scissor Kicks",
@@ -336,7 +434,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > Backfist Combo (L)",
@@ -354,7 +459,14 @@
     }
    },
    "best": 710,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 26,
+    "min": 21,
+    "max": 31,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "4HK > 2MP > Backfist Combo (M)",
@@ -372,7 +484,14 @@
     }
    },
    "best": 2200,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 20,
+    "min": 20,
+    "max": 20,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > 2HP > Backfist Combo (H)",
@@ -395,7 +514,14 @@
     }
    },
    "best": 2700,
-   "max_dist": 1.09
+   "max_dist": 1.09,
+   "oki": {
+    "adv": 41,
+    "min": 31,
+    "max": 41,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > 2HP > Backfist Combo (H)",
@@ -413,7 +539,14 @@
     }
    },
    "best": 2700,
-   "max_dist": 1.68
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 31,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > 2HP > Scissor Kicks (OD)",
@@ -431,7 +564,14 @@
     }
    },
    "best": 2620,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 60,
+    "min": 60,
+    "max": 60,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
@@ -454,7 +594,14 @@
     }
    },
    "best": 2690,
-   "max_dist": 0.97
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 41,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 2MP > Backfist Combo (M)",
@@ -477,7 +624,14 @@
     }
    },
    "best": 2240,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 20,
+    "min": 20,
+    "max": 20,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
@@ -495,7 +649,14 @@
     }
    },
    "best": 2500,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 36,
+    "min": 31,
+    "max": 41,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5MP > K target combo",
@@ -518,7 +679,14 @@
     }
    },
    "best": 1420,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 5MP > K target combo",
@@ -536,7 +704,14 @@
     }
    },
    "best": 1420,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > 2MP",
@@ -554,7 +729,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > K target combo",
@@ -572,7 +754,14 @@
     }
    },
    "best": 700,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > P target combo",
@@ -590,7 +779,14 @@
     }
    },
    "best": 1300,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 6,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > P target combo",
@@ -608,7 +804,14 @@
     }
    },
    "best": 800,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 8,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Drive Impact > 2HP",
@@ -626,7 +829,8 @@
     }
    },
    "best": 1330,
-   "max_dist": 0.71
+   "max_dist": 0.71,
+   "oki": null
   },
   {
    "route": "Scissor Kicks > 2MP > Scissor Kicks (OD) > Backfist Combo (H)",
@@ -644,7 +848,14 @@
     }
    },
    "best": 2640,
-   "max_dist": 1.75
+   "max_dist": 1.75,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 41,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Scissor Kicks > 2LP > Backfist Combo (L)",
@@ -662,7 +873,14 @@
     }
    },
    "best": 1700,
-   "max_dist": 1.0
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 31,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.MP > Backfist Combo (H)",
@@ -685,7 +903,14 @@
     }
    },
    "best": 2260,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 31,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

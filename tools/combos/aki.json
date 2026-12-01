@@ -1,7 +1,7 @@
 {
  "character": "AKI",
  "built_from": "sf6.db combo_routes (1556 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HK > SA3 Claws of Ya Zi",
@@ -29,7 +29,14 @@
     }
    },
    "best": 5208,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 40,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HK > DR > 5LK > Serpent Lash (H)",
@@ -52,7 +59,14 @@
     }
    },
    "best": 1879,
-   "max_dist": 1.63
+   "max_dist": 1.63,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HK > DR > 5LK > Serpent Lash (H)",
@@ -75,7 +89,14 @@
     }
    },
    "best": 1879,
-   "max_dist": 1.69
+   "max_dist": 1.69,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LK > Serpent Lash (M) > DR > 5MP > Heel Strike (Sinister Slide) > Serpent Lash (L)",
@@ -98,7 +119,14 @@
     }
    },
    "best": 1918,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5MP > Nightshade Pulse > Nightshade Chaser",
@@ -116,7 +144,14 @@
     }
    },
    "best": 1696,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5MP > Nightshade Pulse > Nightshade Chaser",
@@ -139,7 +174,14 @@
     }
    },
    "best": 1696,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5MP > Serpent Lash (M)",
@@ -157,7 +199,14 @@
     }
    },
    "best": 1317,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -180,7 +229,14 @@
     }
    },
    "best": 1297,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -198,7 +254,14 @@
     }
    },
    "best": 1297,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LK > Serpent Lash (H)",
@@ -216,7 +279,14 @@
     }
    },
    "best": 1297,
-   "max_dist": 0.95
+   "max_dist": 0.95,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5LK > Serpent Lash (H)",
@@ -244,7 +314,14 @@
     }
    },
    "best": 1297,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Serpent Lash (H)",
@@ -272,7 +349,14 @@
     }
    },
    "best": 1297,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 54,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5LK > Serpent Lash (M)",
@@ -295,7 +379,14 @@
     }
    },
    "best": 1227,
-   "max_dist": 1.18
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 49,
+    "min": 44,
+    "max": 54,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > 5LPTC > Serpent Lash (M)",
@@ -318,7 +409,14 @@
     }
    },
    "best": 1227,
-   "max_dist": 1.11
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5LK > Serpent Lash (M)",
@@ -341,7 +439,14 @@
     }
    },
    "best": 1227,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2LK",
@@ -359,7 +464,14 @@
     }
    },
    "best": 569,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2LK",
@@ -382,7 +494,14 @@
     }
    },
    "best": 564,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 11,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (M) > DR > 5MP > Cruel Fate > 2LP",
@@ -400,7 +519,14 @@
     }
    },
    "best": 2695,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > 5HK > Serpent Lash (OD) > 5LK > Serpent Lash (M) > 5MP > Serpent Lash (H)",
@@ -423,7 +549,14 @@
     }
    },
    "best": 2650,
-   "max_dist": 1.43
+   "max_dist": 1.43,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 5HK > Serpent Lash (M) > DR > 5MP > Serpent Lash (H)",
@@ -446,7 +579,14 @@
     }
    },
    "best": 2583,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -469,7 +609,14 @@
     }
    },
    "best": 2507,
-   "max_dist": 0.81
+   "max_dist": 0.81,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (M)",
@@ -492,7 +639,14 @@
     }
    },
    "best": 2467,
-   "max_dist": 0.97
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -510,7 +664,14 @@
     }
    },
    "best": 2387,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 5HK > Serpent Lash (M)",
@@ -533,7 +694,14 @@
     }
    },
    "best": 1837,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Heel Strike (Sinister Slide) > 5LK > Serpent Lash (H)",
@@ -551,7 +719,14 @@
     }
    },
    "best": 2117,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 49,
+    "min": 44,
+    "max": 54,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Nightshade Pulse > Nightshade Chaser",
@@ -569,7 +744,14 @@
     }
    },
    "best": 1882,
-   "max_dist": 1.23
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Nightshade Pulse (OD)",
@@ -592,7 +774,14 @@
     }
    },
    "best": 1493,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 55,
+    "min": 48,
+    "max": 63,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "3MP > 5LK > Serpent Lash (H) > Toxic Wreath > DR > 5HK > DRC (burnout) > 5HK > Venomous Fang (Sinister Slide) > SA1 Deadly Implication",
@@ -610,7 +799,8 @@
     }
    },
    "best": 3390,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "3MP > 5MP > DRC (burnout) > 5MK > 5HK > Heel Strike (Sinister Slide)",
@@ -628,7 +818,14 @@
     }
    },
    "best": 2647,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > Venomous Fang (Sinister Slide) > 5HK > DRC > 5HK > Serpent Lash (M) > Serpent Lash (L) > SA3 Claws of Ya Zi",
@@ -651,7 +848,8 @@
     }
    },
    "best": 5572,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5HK > Venomous Fang (Sinister Slide) > 5HP > 5HP_TC > 2HP",
@@ -669,7 +867,14 @@
     }
    },
    "best": 3672,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Venomous Fang (Sinister Slide) > 5HK > Heel Strike (Sinister Slide) > Serpent Lash (L)",
@@ -687,7 +892,14 @@
     }
    },
    "best": 3519,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Cruel Fate > 2LP > 5LP > 5LPTC > Serpent Lash (M)",
@@ -715,7 +927,14 @@
     }
    },
    "best": 3497,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (M) > DR > 5MP > Cruel Fate > 2LP",
@@ -733,7 +952,14 @@
     }
    },
    "best": 3143,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > Cruel Fate > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -761,7 +987,14 @@
     }
    },
    "best": 3087,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 9,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > Cruel Fate > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -784,7 +1017,14 @@
     }
    },
    "best": 3087,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Serpent Lash (OD) > 5LK > Serpent Lash (M) > 5MP > Serpent Lash (H)",
@@ -802,7 +1042,14 @@
     }
    },
    "best": 2890,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -825,7 +1072,14 @@
     }
    },
    "best": 2607,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 48,
+    "min": 44,
+    "max": 53,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Venomous Fang (Sinister Slide)",
@@ -843,7 +1097,14 @@
     }
    },
    "best": 2269,
-   "max_dist": 1.18
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 1,
+    "knockdown": "normal recovery"
+   }
   },
   {
    "route": "5HK > Toxic Wreath > DR > 5HK > Venomous Fang (Sinister Slide)",
@@ -861,7 +1122,14 @@
     }
    },
    "best": 2112,
-   "max_dist": 0.91
+   "max_dist": 0.91,
+   "oki": {
+    "adv": 84,
+    "min": 84,
+    "max": 84,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > Cruel Fate",
@@ -879,7 +1147,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 13,
+    "min": 2,
+    "max": 25,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > Drive Impact",
@@ -902,7 +1177,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 35,
+    "min": 35,
+    "max": 35,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Serpent Lash (L)",
@@ -930,7 +1212,14 @@
     }
    },
    "best": 1497,
-   "max_dist": 1.47
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 2,
+    "n": 5,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > Cruel Fate",
@@ -948,7 +1237,8 @@
     }
    },
    "best": 1227,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": null
   },
   {
    "route": "5HP > 5HP_TC",
@@ -976,7 +1266,14 @@
     }
    },
    "best": 1415,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 54,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 5HP_TC",
@@ -994,7 +1291,14 @@
     }
    },
    "best": 1255,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 49,
+    "min": 44,
+    "max": 54,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5LPTC > Toxic Wreath",
@@ -1017,7 +1321,14 @@
     }
    },
    "best": 1145,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 40,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LPTC > Toxic Wreath",
@@ -1035,7 +1346,14 @@
     }
    },
    "best": 1126,
-   "max_dist": 1.03
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 50,
+    "min": 50,
+    "max": 50,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > 5MP > Serpent Lash (H)",
@@ -1053,7 +1371,14 @@
     }
    },
    "best": 2067,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > Drive Impact",
@@ -1071,7 +1396,8 @@
     }
    },
    "best": 1310,
-   "max_dist": 1.87
+   "max_dist": 1.87,
+   "oki": null
   },
   {
    "route": "5MP > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (M)",
@@ -1094,7 +1420,14 @@
     }
    },
    "best": 2837,
-   "max_dist": 1.11
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -1112,7 +1445,14 @@
     }
    },
    "best": 2367,
-   "max_dist": 1.16
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 54,
+    "min": 44,
+    "max": 67,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > Serpent Lash (H)",
@@ -1140,7 +1480,14 @@
     }
    },
    "best": 1947,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > Nightshade Pulse > Nightshade Chaser",
@@ -1163,7 +1510,14 @@
     }
    },
    "best": 1917,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > Nightshade Pulse > Nightshade Chaser",
@@ -1186,7 +1540,14 @@
     }
    },
    "best": 1885,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Drive Impact > j.HK > 5MK > 5MP > Serpent Lash (M)",
@@ -1204,7 +1565,8 @@
     }
    },
    "best": 2632,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "Drive Impact > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -1222,7 +1584,14 @@
     }
    },
    "best": 1787,
-   "max_dist": 0.91
+   "max_dist": 0.91,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 5,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Drive Impact > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -1240,7 +1609,14 @@
     }
    },
    "best": 1787,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > 5HK > Drive Impact",
@@ -1258,7 +1634,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 40,
+    "min": 35,
+    "max": 45,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > Throw",
@@ -1276,7 +1659,14 @@
     }
    },
    "best": 720,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 20,
+    "min": 20,
+    "max": 20,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Heel Strike (Sinister Slide) > 2LP > Serpent Lash (H)",
@@ -1294,7 +1684,14 @@
     }
    },
    "best": 1647,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Heel Strike (Sinister Slide) > 2LP",
@@ -1312,7 +1709,14 @@
     }
    },
    "best": 998,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Nightshade Pulse > Nightshade Chaser",
@@ -1330,7 +1734,14 @@
     }
    },
    "best": 1426,
-   "max_dist": 1.97
+   "max_dist": 1.97,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Nightshade Pulse (OD) > DR > 5MP > Serpent Lash (M) > DR > 5HK > Venomous Fang (Sinister Slide)",
@@ -1348,7 +1759,14 @@
     }
    },
    "best": 2649,
-   "max_dist": 2.03
+   "max_dist": 2.03,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 22,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Serpent Lash (H) > DR > 5HK > Venomous Fang (Sinister Slide)",
@@ -1366,7 +1784,14 @@
     }
    },
    "best": 2209,
-   "max_dist": 0.58
+   "max_dist": 0.58,
+   "oki": {
+    "adv": 23,
+    "min": 21,
+    "max": 26,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Serpent Lash (H) > Serpent Lash (M)",
@@ -1384,7 +1809,14 @@
     }
    },
    "best": 1843,
-   "max_dist": 0.87
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 52,
+    "min": 49,
+    "max": 55,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Serpent Lash (H) > Serpent Lash (M)",
@@ -1402,7 +1834,14 @@
     }
    },
    "best": 1501,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 29,
+    "min": 10,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Serpent Lash (M) > DR > 5HK > Venomous Fang (Sinister Slide)",
@@ -1420,7 +1859,14 @@
     }
    },
    "best": 2321,
-   "max_dist": 1.97
+   "max_dist": 1.97,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 23,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Venomous Fang (Sinister Slide) > 5HK > Toxic Wreath > DR > 5HK > Venomous Fang (Sinister Slide)",
@@ -1438,7 +1884,14 @@
     }
    },
    "best": 3540,
-   "max_dist": 1.44
+   "max_dist": 1.44,
+   "oki": {
+    "adv": 84,
+    "min": 84,
+    "max": 84,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Venomous Fang (Sinister Slide) > 5HK > Toxic Wreath > DR > 2HP",
@@ -1456,7 +1909,14 @@
     }
    },
    "best": 3173,
-   "max_dist": 1.73
+   "max_dist": 1.73,
+   "oki": {
+    "adv": 42,
+    "min": 32,
+    "max": 42,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.2HP (Gong Fu) > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -1474,7 +1934,14 @@
     }
    },
    "best": 2747,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.2HP (Gong Fu) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -1492,7 +1959,14 @@
     }
    },
    "best": 2007,
-   "max_dist": 0.94
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.2HP (Gong Fu) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -1510,7 +1984,14 @@
     }
    },
    "best": 1927,
-   "max_dist": 0.62
+   "max_dist": 0.62,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.2HP (Gong Fu) > 2LP > 5LK > Serpent Lash (H)",
@@ -1528,7 +2009,14 @@
     }
    },
    "best": 1897,
-   "max_dist": 0.81
+   "max_dist": 0.81,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 5MP > DRC > 5MK > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
@@ -1551,7 +2039,14 @@
     }
    },
    "best": 3303,
-   "max_dist": 1.28
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 5MP > Serpent Lash (H)",
@@ -1569,7 +2064,14 @@
     }
    },
    "best": 2187,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 2LP > 5LK > Serpent Lash (H)",
@@ -1597,7 +2099,14 @@
     }
    },
    "best": 2057,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

@@ -1,7 +1,7 @@
 {
  "character": "Ingrid",
  "built_from": "sf6.db combo_routes (511 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > DRC > 2HP > Sun Rise (H) > Solar Burst (M)",
@@ -19,7 +19,14 @@
     }
    },
    "best": 2983,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 26,
+    "min": 2,
+    "max": 50,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2HP > DRC > 2HP > Sun Rise (H)",
@@ -42,7 +49,14 @@
     }
    },
    "best": 2524,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 26,
+    "min": 25,
+    "max": 28,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2HP > Sun Flare (M)",
@@ -65,7 +79,14 @@
     }
    },
    "best": 1860,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LP > Sun Rise (M)",
@@ -88,7 +109,14 @@
     }
    },
    "best": 1410,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LP > Sun Rise (M)",
@@ -111,7 +139,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 38,
+    "min": -10,
+    "max": 48,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Sun Rise (M)",
@@ -134,7 +169,14 @@
     }
    },
    "best": 1530,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Sun Rise (M)",
@@ -157,7 +199,14 @@
     }
    },
    "best": 1530,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 43,
+    "min": 38,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Critical Art (Cosmic Ray)",
@@ -180,7 +229,14 @@
     }
    },
    "best": 4100,
-   "max_dist": 1.67
+   "max_dist": 1.67,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
@@ -198,7 +254,14 @@
     }
    },
    "best": 2263,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 14,
+    "min": -10,
+    "max": 38,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
@@ -216,7 +279,14 @@
     }
    },
    "best": 2163,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Sun Flare (H, 1 stock)",
@@ -239,7 +309,14 @@
     }
    },
    "best": 1480,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 68,
+    "min": 20,
+    "max": 68,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MK > Glowing Touch 2 (4MK~HP)",
@@ -257,7 +334,14 @@
     }
    },
    "best": 1640,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 20,
+    "min": -4,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > 5MK > DRC > 5HK > 5MK > DRC (burnout) > 5HK > 5MK > Sun Rise (M)",
@@ -275,7 +359,8 @@
     }
    },
    "best": 3460,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
@@ -298,7 +383,14 @@
     }
    },
    "best": 2840,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 43,
+    "min": 38,
+    "max": 48,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Flare (M)",
@@ -316,7 +408,14 @@
     }
    },
    "best": 2660,
-   "max_dist": 1.58
+   "max_dist": 1.58,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > 5MP > Pretty Heel Kick (5MP~MK) > Sun Flare (L)",
@@ -334,7 +433,14 @@
     }
    },
    "best": 2566,
-   "max_dist": 0.98
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > 5MP",
@@ -352,7 +458,8 @@
     }
    },
    "best": 1387,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": null
   },
   {
    "route": "5LP > 5LK > Sun Rise (M)",
@@ -375,7 +482,14 @@
     }
    },
    "best": 1470,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > Sun Flare (M)",
@@ -393,7 +507,14 @@
     }
    },
    "best": 1740,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 23,
+    "min": -1,
+    "max": 57,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > Pretty Heel Kick (5MP~MK) > DRC > 2MP > Sun Rise (OD)",
@@ -411,7 +532,14 @@
     }
    },
    "best": 2470,
-   "max_dist": 1.26
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > Pretty Heel Kick (5MP~MK) > Sun Rise (M)",
@@ -434,7 +562,14 @@
     }
    },
    "best": 2260,
-   "max_dist": 0.87
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 43,
+    "min": 38,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Sun Flare (H, 2 stock) > Vanishing Sun",
@@ -452,7 +587,14 @@
     }
    },
    "best": 2050,
-   "max_dist": 3.85
+   "max_dist": 3.85,
+   "oki": {
+    "adv": 47,
+    "min": 47,
+    "max": 47,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Sun Flare (OD) > Vanishing Sun",
@@ -470,7 +612,14 @@
     }
    },
    "best": 2320,
-   "max_dist": 3.84
+   "max_dist": 3.84,
+   "oki": {
+    "adv": 47,
+    "min": 47,
+    "max": 47,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Sun Shot (M) > DR > 6HP",
@@ -488,7 +637,14 @@
     }
    },
    "best": 1452,
-   "max_dist": 1.69
+   "max_dist": 1.69,
+   "oki": {
+    "adv": 10,
+    "min": 10,
+    "max": 11,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.LK > 5LP > 5LK > Sun Rise (M)",
@@ -511,7 +667,14 @@
     }
    },
    "best": 1740,
-   "max_dist": 0.54
+   "max_dist": 0.54,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

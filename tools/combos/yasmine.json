@@ -1,7 +1,7 @@
 {
  "character": "Yasmine",
  "built_from": "sf6.db combo_routes (217 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -24,7 +24,14 @@
     }
    },
    "best": 1450,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 42,
+    "n": 5,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1410,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 42,
+    "min": 1,
+    "max": 42,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -60,7 +74,14 @@
     }
    },
    "best": 1510,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 42,
+    "min": 1,
+    "max": 42,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2MP > 2HP > Talim ng Hangin (M) > Talim ng Hangin",
@@ -83,7 +104,14 @@
     }
    },
    "best": 2041,
-   "max_dist": 0.89
+   "max_dist": 0.89,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > Talim ng Hangin (OD) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -106,7 +134,14 @@
     }
    },
    "best": 3240,
-   "max_dist": 1.72
+   "max_dist": 1.72,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
@@ -124,7 +159,14 @@
     }
    },
    "best": 3136,
-   "max_dist": 1.32
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 52,
+    "min": 51,
+    "max": 52,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Talim ng Hangin (OD) > 5HP",
@@ -147,7 +189,14 @@
     }
    },
    "best": 1840,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
@@ -170,7 +219,14 @@
     }
    },
    "best": 3316,
-   "max_dist": 0.97
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 52,
+    "min": 52,
+    "max": 52,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP",
@@ -193,7 +249,14 @@
     }
    },
    "best": 2480,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > ATK_SPA_236P_01_L > ATK_SPA_236P_02 > ATK_SPA_236P_03_L",
@@ -211,7 +274,14 @@
     }
    },
    "best": 1310,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 21,
+    "min": 1,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -229,7 +299,14 @@
     }
    },
    "best": 1310,
-   "max_dist": 1.45
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 42,
+    "n": 5,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -247,7 +324,14 @@
     }
    },
    "best": 1310,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
@@ -265,7 +349,14 @@
     }
    },
    "best": 1500,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "623K_START_OD > 623K > 623K_HIT",
@@ -288,7 +379,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 31,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Lipad ng Agila (OD) > Lipad ng Agila",
@@ -306,7 +404,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 31,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

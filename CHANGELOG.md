@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-11-30 (route oki, TODO)
+- combo_library.py: each route carries `oki` (median frame advantage it leaves when it doesn't kill, range, count, usual knockdown, from `hits.kd_adv`); libraries rebuilt.
+- lethal_check.py: `lethal_chances.lethal_route_oki` (added to existing databases on the next run).
+- TODO: 8x-speed replay capture; Mai's flame stocks aren't captured.
+
 ## 2026-11-30 (TODO: first-action window)
 - TODO: revisit the 30-frame window behind "first action after blocking / on wake-up".
 

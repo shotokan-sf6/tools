@@ -1,7 +1,7 @@
 {
  "character": "E Honda",
  "built_from": "sf6.db combo_routes (243 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > 2LP > Sumo Headbutt (M)",
@@ -19,7 +19,14 @@
     }
    },
    "best": 2380,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 50,
+    "min": 50,
+    "max": 50,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Sumo Headbutt (M)",
@@ -47,7 +54,14 @@
     }
    },
    "best": 1580,
-   "max_dist": 1.63
+   "max_dist": 1.63,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 50,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Sumo Headbutt (M)",
@@ -70,7 +84,14 @@
     }
    },
    "best": 1520,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 45,
+    "min": 40,
+    "max": 50,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2LP",
@@ -88,7 +109,14 @@
     }
    },
    "best": 1000,
-   "max_dist": 1.04
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Teppo Triple Slap 1 > Teppo Triple Slap 2",
@@ -106,7 +134,14 @@
     }
    },
    "best": 1400,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 23,
+    "min": 22,
+    "max": 25,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

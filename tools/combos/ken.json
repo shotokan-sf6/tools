@@ -1,7 +1,7 @@
 {
  "character": "Ken",
  "built_from": "sf6.db combo_routes (833 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > 2MP",
@@ -19,7 +19,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 0.71
+   "max_dist": 0.71,
+   "oki": {
+    "adv": 13,
+    "min": 5,
+    "max": 21,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2MK > Jinrai Kick > Senka Snap Kick",
@@ -37,7 +44,14 @@
     }
    },
    "best": 1660,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Shoryuken",
@@ -60,7 +74,14 @@
     }
    },
    "best": 1650,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 30,
+    "min": 25,
+    "max": 35,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
@@ -78,7 +99,14 @@
     }
    },
    "best": 760,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 2MP > 5MP > Tatsumaki",
@@ -96,7 +124,14 @@
     }
    },
    "best": 2224,
-   "max_dist": 1.75
+   "max_dist": 1.75,
+   "oki": {
+    "adv": 22,
+    "min": 9,
+    "max": 36,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP > 2MP > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
@@ -124,7 +159,14 @@
     }
    },
    "best": 2172,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Shoryuken",
@@ -147,7 +189,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 1.73
+   "max_dist": 1.73,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Shoryuken",
@@ -165,7 +214,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
@@ -188,7 +244,14 @@
     }
    },
    "best": 1838,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Jinrai Kick > Senka Snap Kick",
@@ -221,7 +284,14 @@
     }
    },
    "best": 1640,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 43,
+    "min": 33,
+    "max": 43,
+    "n": 11,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Jinrai Kick > Senka Snap Kick",
@@ -249,7 +319,14 @@
     }
    },
    "best": 1640,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 33,
+    "min": 6,
+    "max": 43,
+    "n": 17,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Jinrai Kick > Kazekama Shin Kick",
@@ -272,7 +349,14 @@
     }
    },
    "best": 1500,
-   "max_dist": 1.72
+   "max_dist": 1.72,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > Jinrai Kick > Kazekama Shin Kick",
@@ -300,7 +384,14 @@
     }
    },
    "best": 1500,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 6,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > DRC > 2HP > 2MP > 5MP > Chin Buster (5MP~HP) > Dragonlash Kick (OD)",
@@ -318,7 +409,14 @@
     }
    },
    "best": 2711,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > 2MK > Shoryuken",
@@ -336,7 +434,14 @@
     }
    },
    "best": 2580,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 5LK > Shoryuken",
@@ -359,7 +464,14 @@
     }
    },
    "best": 2140,
-   "max_dist": 1.18
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 5LK > Shoryuken",
@@ -377,7 +489,14 @@
     }
    },
    "best": 2020,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 30,
+    "min": 25,
+    "max": 35,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Jinrai Kick > Kazekama Shin Kick",
@@ -400,7 +519,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.23
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > Shoryuken",
@@ -418,7 +544,14 @@
     }
    },
    "best": 2150,
-   "max_dist": 1.74
+   "max_dist": 1.74,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 29,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > DR > 5HP > Tatsumaki",
@@ -436,7 +569,14 @@
     }
    },
    "best": 1840,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > DRC > 2HP > 2MP > 5MP > Shoryuken",
@@ -454,7 +594,14 @@
     }
    },
    "best": 3267,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Jinrai Kick > Senka Snap Kick > Shoryuken",
@@ -477,7 +624,14 @@
     }
    },
    "best": 3070,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 2MP > Shoryuken",
@@ -500,7 +654,14 @@
     }
    },
    "best": 2920,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Shoryuken",
@@ -523,7 +684,14 @@
     }
    },
    "best": 2880,
-   "max_dist": 0.94
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 25,
+    "min": -1,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 2MK > Shoryuken",
@@ -541,7 +709,14 @@
     }
    },
    "best": 2820,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 35,
+    "min": 25,
+    "max": 35,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 5LP > Shoryuken",
@@ -564,7 +739,14 @@
     }
    },
    "best": 2380,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 5LK > Shoryuken",
@@ -582,7 +764,14 @@
     }
    },
    "best": 2380,
-   "max_dist": 0.95
+   "max_dist": 0.95,
+   "oki": {
+    "adv": 35,
+    "min": 35,
+    "max": 35,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > Jinrai Kick > Senka Snap Kick",
@@ -600,7 +789,14 @@
     }
    },
    "best": 2300,
-   "max_dist": 1.43
+   "max_dist": 1.43,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 48,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > Jinrai Kick > Senka Snap Kick",
@@ -623,7 +819,14 @@
     }
    },
    "best": 2200,
-   "max_dist": 1.23
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 36,
+    "min": 33,
+    "max": 39,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > DRC > 5MP > 2HP > Shoryuken",
@@ -641,7 +844,14 @@
     }
    },
    "best": 2105,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > DRC > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
@@ -659,7 +869,14 @@
     }
    },
    "best": 1598,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 54,
+    "min": 43,
+    "max": 66,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LK > Jinrai Kick > Senka Snap Kick",
@@ -682,7 +899,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 1.23
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 43,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MP > DRC > 5HP > 2MP > Shoryuken",
@@ -700,7 +924,14 @@
     }
    },
    "best": 2332,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5MP > Chin Buster (5MP~HP) > Shoryuken",
@@ -718,7 +949,14 @@
     }
    },
    "best": 1970,
-   "max_dist": 0.71
+   "max_dist": 0.71,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2MK > Jinrai Kick > Senka Snap Kick",
@@ -736,7 +974,14 @@
     }
    },
    "best": 1660,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > Shoryuken",
@@ -759,7 +1004,14 @@
     }
    },
    "best": 1590,
-   "max_dist": 0.98
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 26,
+    "min": 25,
+    "max": 38,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5LK > Shoryuken",
@@ -777,7 +1029,14 @@
     }
    },
    "best": 1580,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 30,
+    "min": 25,
+    "max": 35,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > 5MP > Chin Buster (5MP~HP) > Tatsumaki",
@@ -795,7 +1054,14 @@
     }
    },
    "best": 1520,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > Jinrai Kick > Kazekama Shin Kick",
@@ -813,7 +1079,14 @@
     }
    },
    "best": 1410,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP",
@@ -831,7 +1104,14 @@
     }
    },
    "best": 600,
-   "max_dist": 0.97
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MK > Triple Flash Kick (5MK~MK) > Triple Flash Kick (5MK~MK~HK)",
@@ -849,7 +1129,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > Chin Buster (5MP~HP) > Quick Dash > Forward Step Kick",
@@ -867,7 +1154,14 @@
     }
    },
    "best": 1560,
-   "max_dist": 0.95
+   "max_dist": 0.95,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > 2HP > Drive Impact",
@@ -885,7 +1179,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 35,
+    "min": 35,
+    "max": 35,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Jinrai Kick > Kazekama Shin Kick",
@@ -903,7 +1204,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Jinrai Kick > Kazekama Shin Kick",
@@ -921,7 +1229,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 0.83
+   "max_dist": 0.83,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Quick Dash > Forward Step Kick",
@@ -939,7 +1254,14 @@
     }
    },
    "best": 960,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 38,
+    "n": 7,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Quick Dash > Thunder Kick > 2LP > 5MP > DRC > 5HP > Dragonlash Kick (M) > Tatsumaki > Shoryuken",
@@ -957,7 +1279,14 @@
     }
    },
    "best": 3209,
-   "max_dist": 0.8
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Quick Dash > Thunder Kick",
@@ -975,7 +1304,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 1.03
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 5,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Quick Dash > Thunder Kick",
@@ -993,7 +1329,14 @@
     }
    },
    "best": 1000,
-   "max_dist": 1.63
+   "max_dist": 1.63,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 9,
+    "knockdown": "none"
+   }
   },
   {
    "route": "j.HP > 2HP > Jinrai Kick > Senka Snap Kick > Shoryuken",
@@ -1016,7 +1359,14 @@
     }
    },
    "best": 3540,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

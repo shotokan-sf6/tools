@@ -1,7 +1,7 @@
 {
  "character": "Jamie",
  "built_from": "sf6.db combo_routes (344 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HK > 2HK_HK",
@@ -19,7 +19,14 @@
     }
    },
    "best": 1387,
-   "max_dist": 1.56
+   "max_dist": 1.56,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 87,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MK > Freeflow Strikes (OD)",
@@ -37,7 +44,14 @@
     }
    },
    "best": 2976,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2HP > Bakkai (L)",
@@ -55,7 +69,14 @@
     }
    },
    "best": 2198,
-   "max_dist": 0.96
+   "max_dist": 0.96,
+   "oki": {
+    "adv": 47,
+    "min": 42,
+    "max": 52,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MK > Freeflow Strikes (OD)",
@@ -78,7 +99,14 @@
     }
    },
    "best": 1452,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": -12,
+    "min": -22,
+    "max": -2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > Freeflow Strikes",
@@ -101,7 +129,14 @@
     }
    },
    "best": 1230,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Freeflow Strikes",
@@ -129,7 +164,14 @@
     }
    },
    "best": 1820,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 24,
+    "min": -1,
+    "max": 34,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Freeflow Strikes",
@@ -152,7 +194,14 @@
     }
    },
    "best": 1665,
-   "max_dist": 1.5
+   "max_dist": 1.5,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": 41,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 5HP > 2HK > 2HK_HK",
@@ -170,7 +219,14 @@
     }
    },
    "best": 2097,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > 2HP > Swagger Step > 2HK > 2HK_HK",
@@ -193,7 +249,14 @@
     }
    },
    "best": 3600,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > DRC > 4MK > j.HK > 5HP > 2HK > 2HK_HK",
@@ -211,7 +274,14 @@
     }
    },
    "best": 2936,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > DR > 4MK > j.HK > 5HP > 2HK > 2HK_HK",
@@ -229,7 +299,14 @@
     }
    },
    "best": 2936,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > Swagger Step",
@@ -252,7 +329,14 @@
     }
    },
    "best": 2052,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > Freeflow Strikes",
@@ -270,7 +354,14 @@
     }
    },
    "best": 1778,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Freeflow Strikes",
@@ -293,7 +384,14 @@
     }
    },
    "best": 2330,
-   "max_dist": 1.13
+   "max_dist": 1.13,
+   "oki": {
+    "adv": 15,
+    "min": -1,
+    "max": 31,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 2LP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Freeflow Strikes",
@@ -311,7 +409,14 @@
     }
    },
    "best": 2273,
-   "max_dist": 1.07
+   "max_dist": 1.07,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Arrow Kick (L)",
@@ -329,7 +434,14 @@
     }
    },
    "best": 1508,
-   "max_dist": 1.5
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MK > Freeflow Strikes",
@@ -352,7 +464,14 @@
     }
    },
    "best": 2370,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 31,
+    "min": 22,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 2MP > Freeflow Strikes",
@@ -370,7 +489,14 @@
     }
    },
    "best": 2263,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 15,
+    "min": -1,
+    "max": 31,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.HK > 2HK > 2HK_HK",
@@ -393,7 +519,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 65,
+    "min": 64,
+    "max": 89,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.MK > 2MK > Freeflow Strikes",
@@ -411,7 +544,14 @@
     }
    },
    "best": 1737,
-   "max_dist": 1.49
+   "max_dist": 1.49,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

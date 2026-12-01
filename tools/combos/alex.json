@@ -1,7 +1,7 @@
 {
  "character": "Alex",
  "built_from": "sf6.db combo_routes (294 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LK > 5LK > Air Knee Smash (H) > Air Knee Smash",
@@ -24,7 +24,14 @@
     }
    },
    "best": 1530,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 39,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LK_HK",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1040,
-   "max_dist": 1.61
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Flash Axe (L)",
@@ -70,7 +84,14 @@
     }
    },
    "best": 1328,
-   "max_dist": 1.59
+   "max_dist": 1.59,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LK > Flash Axe (L)",
@@ -93,7 +114,14 @@
     }
    },
    "best": 1000,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 5MP > Flash Axe (M)",
@@ -116,7 +144,14 @@
     }
    },
    "best": 1540,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 49,
+    "min": 49,
+    "max": 49,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LP > Flash Axe (L)",
@@ -134,7 +169,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 1.44
+   "max_dist": 1.44,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP",
@@ -157,7 +199,14 @@
     }
    },
    "best": 600,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5[HP] (hold) > Flash Chop (OD) > 4MK_HAIMEN_NGA",
@@ -175,7 +224,14 @@
     }
    },
    "best": 3388,
-   "max_dist": 1.66
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 43,
+    "min": 33,
+    "max": 43,
+    "n": 5,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5[HP] (hold) > Flash Chop (OD)",
@@ -193,7 +249,14 @@
     }
    },
    "best": 2080,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Prowler > Air Stampede",
@@ -211,7 +274,14 @@
     }
    },
    "best": 1464,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 62,
+    "min": 5,
+    "max": 63,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Prowler > Air Stampede",
@@ -229,7 +299,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 0.72
+   "max_dist": 0.72,
+   "oki": {
+    "adv": 5,
+    "min": -17,
+    "max": 28,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Prowler > Heavy Lariat (hold) > Air Knee Smash (H) > Air Knee Smash",
@@ -247,7 +324,14 @@
     }
    },
    "best": 2640,
-   "max_dist": 1.65
+   "max_dist": 1.65,
+   "oki": {
+    "adv": 39,
+    "min": 29,
+    "max": 39,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Prowler > Heavy Lariat (hold)",
@@ -265,7 +349,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 48,
+    "min": 46,
+    "max": 49,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Prowler > Palm Jab",
@@ -283,7 +374,14 @@
     }
    },
    "best": 360,
-   "max_dist": 1.89
+   "max_dist": 1.89,
+   "oki": {
+    "adv": 16,
+    "min": 8,
+    "max": 19,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Prowler > Shoulder Launcher",
@@ -301,7 +399,14 @@
     }
    },
    "best": 2680,
-   "max_dist": 0.98
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Prowler > Slashing Elbow > Air Knee Smash",
@@ -319,7 +424,14 @@
     }
    },
    "best": 2592,
-   "max_dist": 1.07
+   "max_dist": 1.07,
+   "oki": {
+    "adv": 39,
+    "min": 29,
+    "max": 39,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Prowler > Slashing Elbow > DR > 5LP > Air Knee Smash (H) > Air Knee Smash",
@@ -337,7 +449,14 @@
     }
    },
    "best": 2289,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 34,
+    "min": 29,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Prowler > Slashing Elbow > DR > 5LP > Flash Axe (M)",
@@ -355,7 +474,14 @@
     }
    },
    "best": 1994,
-   "max_dist": 0.75
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 67,
+    "min": 67,
+    "max": 67,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Prowler > Slashing Elbow",
@@ -373,7 +499,14 @@
     }
    },
    "best": 1200,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 56,
+    "min": 3,
+    "max": 59,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 5LP > Air Knee Smash (H) > Air Knee Smash",
@@ -391,7 +524,14 @@
     }
    },
    "best": 2010,
-   "max_dist": 0.86
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "j.LK > 5LP > 2LP > Flash Axe (L)",
@@ -409,7 +549,14 @@
     }
    },
    "best": 1460,
-   "max_dist": 0.57
+   "max_dist": 0.57,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   }
  ],
  "hand": []

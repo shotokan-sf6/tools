@@ -1,7 +1,7 @@
 {
  "character": "Dhalsim",
  "built_from": "sf6.db combo_routes (376 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "1HP > Yoga Flame",
@@ -24,7 +24,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 1.77
+   "max_dist": 1.77,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 45,
+    "n": 5,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Yoga Fire",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1438,
-   "max_dist": 0.96
+   "max_dist": 0.96,
+   "oki": {
+    "adv": -2,
+    "min": -2,
+    "max": -2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > Yoga Fire (OD)",
@@ -65,7 +79,14 @@
     }
    },
    "best": 1300,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 50,
+    "min": 49,
+    "max": 53,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 4MK > Yoga Blast",
@@ -88,7 +109,14 @@
     }
    },
    "best": 2346,
-   "max_dist": 1.97
+   "max_dist": 1.97,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4HP > Yoga Flame",
@@ -106,7 +134,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 38,
+    "min": 33,
+    "max": 43,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MK > Yoga Blast > SA1 Yoga Inferno",
@@ -124,7 +159,14 @@
     }
    },
    "best": 3504,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 34,
+    "min": 29,
+    "max": 39,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MK > DRC > 1HP > 4MK > Yoga Blast",
@@ -147,7 +189,14 @@
     }
    },
    "best": 2516,
-   "max_dist": 1.59
+   "max_dist": 1.59,
+   "oki": {
+    "adv": 47,
+    "min": 47,
+    "max": 47,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MK > Yoga Flame",
@@ -165,7 +214,14 @@
     }
    },
    "best": 2040,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 34,
+    "min": 33,
+    "max": 36,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "4MK > Yoga Flame",
@@ -183,7 +239,14 @@
     }
    },
    "best": 1620,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2LP > Yoga Fire (OD)",
@@ -206,7 +269,14 @@
     }
    },
    "best": 1300,
-   "max_dist": 0.85
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 49,
+    "min": 49,
+    "max": 49,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5LP > 2LP",
@@ -224,7 +294,14 @@
     }
    },
    "best": 810,
-   "max_dist": 0.76
+   "max_dist": 0.76,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "Yoga Arch (OD) > DR > 4MP > Yoga Blast > 3HK",
@@ -242,7 +319,14 @@
     }
    },
    "best": 2643,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 34,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

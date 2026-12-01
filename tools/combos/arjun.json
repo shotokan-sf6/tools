@@ -1,7 +1,7 @@
 {
  "character": "Arjun",
  "built_from": "sf6.db combo_routes (516 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP > Divine Pillar",
@@ -24,7 +24,14 @@
     }
    },
    "best": 2442,
-   "max_dist": 0.76
+   "max_dist": 0.76,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 2LP > Arm of Justice (L)",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1655,
-   "max_dist": 1.1
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LK > 2LP > DRC > 2LP > 5MK > Cruel Shoulder (L)",
@@ -65,7 +79,14 @@
     }
    },
    "best": 1554,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 60,
+    "min": 60,
+    "max": 60,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5MK > Cruel Shoulder (L)",
@@ -88,7 +109,14 @@
     }
    },
    "best": 3271,
-   "max_dist": 0.82
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 65,
+    "min": 60,
+    "max": 70,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Arm of Justice (L)",
@@ -116,7 +144,14 @@
     }
    },
    "best": 2960,
-   "max_dist": 1.78
+   "max_dist": 1.78,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 19,
+    "n": 12,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > Arm of Justice (L)",
@@ -144,7 +179,14 @@
     }
    },
    "best": 2902,
-   "max_dist": 1.58
+   "max_dist": 1.58,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 19,
+    "n": 11,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > Arm of Justice (L) > Arm of Justice follow-up > Divine Pillar",
@@ -167,7 +209,14 @@
     }
    },
    "best": 1712,
-   "max_dist": 1.76
+   "max_dist": 1.76,
+   "oki": {
+    "adv": 19,
+    "min": 19,
+    "max": 19,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > 2LP > DRC > 2LP > 5MK > Cruel Shoulder (L)",
@@ -190,7 +239,8 @@
     }
    },
    "best": 1794,
-   "max_dist": 0.9
+   "max_dist": 0.9,
+   "oki": null
   },
   {
    "route": "5HK > 5HK_TC",
@@ -213,7 +263,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 1.0
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > 5HK_TC > Divine Pillar",
@@ -231,7 +288,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 27,
+    "min": 21,
+    "max": 33,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Arm of Justice (L)",
@@ -254,7 +318,14 @@
     }
    },
    "best": 1120,
-   "max_dist": 1.55
+   "max_dist": 1.55,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LK > Arm of Justice (L)",
@@ -277,7 +348,14 @@
     }
    },
    "best": 1120,
-   "max_dist": 1.5
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 19,
+    "min": 2,
+    "max": 19,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP > Arm of Justice (L)",
@@ -305,7 +383,14 @@
     }
    },
    "best": 1290,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 5,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP > Arm of Justice (L)",
@@ -328,7 +413,14 @@
     }
    },
    "best": 1290,
-   "max_dist": 1.36
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MP > DRC > 2HP > Arm of Justice (H) > Arm of Justice follow-up > Divine Pillar",
@@ -346,7 +438,14 @@
     }
    },
    "best": 2672,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 23,
+    "min": 19,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > DRC > 2HP > Arm of Justice (H) > Arm of Justice follow-up > Divine Pillar",
@@ -369,7 +468,14 @@
     }
    },
    "best": 2672,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 19,
+    "min": 19,
+    "max": 19,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > Divine Pillar",
@@ -392,7 +498,14 @@
     }
    },
    "best": 2600,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > DRC > 2HP > Arm of Justice (H) > Arm of Justice follow-up",
@@ -410,7 +523,14 @@
     }
    },
    "best": 2532,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 71,
+    "min": 71,
+    "max": 71,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Arm of Justice (L) > Arm of Justice follow-up > Divine Pillar",
@@ -428,7 +548,14 @@
     }
    },
    "best": 3298,
-   "max_dist": 1.78
+   "max_dist": 1.78,
+   "oki": {
+    "adv": 22,
+    "min": 18,
+    "max": 32,
+    "n": 21,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Arm of Justice (L) > Arm of Justice follow-up > Divine Pillar",
@@ -446,7 +573,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 21,
+    "min": 18,
+    "max": 29,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Arm of Justice (L) > Arm of Justice follow-up",
@@ -464,7 +598,14 @@
     }
    },
    "best": 1760,
-   "max_dist": 1.48
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 71,
+    "min": 71,
+    "max": 71,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Arm of Justice (M) > Arm of Justice follow-up > Divine Pillar",
@@ -482,7 +623,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 1.74
+   "max_dist": 1.74,
+   "oki": {
+    "adv": 26,
+    "min": 21,
+    "max": 31,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Arm of Justice follow-up > Divine Pillar",
@@ -500,7 +648,14 @@
     }
    },
    "best": 1800,
-   "max_dist": 0.79
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 19,
+    "min": 19,
+    "max": 41,
+    "n": 9,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Cruel Shoulder (L) > Justice Beyond (pillar strike) > Moral Breakdown",
@@ -518,7 +673,14 @@
     }
    },
    "best": 5400,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Divine Pillar > Justice Beyond (pillar strike) > Moral Breakdown",
@@ -541,7 +703,14 @@
     }
    },
    "best": 3940,
-   "max_dist": 2.25
+   "max_dist": 2.25,
+   "oki": {
+    "adv": 55,
+    "min": 54,
+    "max": 56,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Divine Pillar > Cruel Shoulder (L) > Justice Beyond (pillar strike) > Moral Breakdown",
@@ -559,7 +728,14 @@
     }
    },
    "best": 3794,
-   "max_dist": 1.34
+   "max_dist": 1.34,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Drive Impact > 2HP > Divine Pillar",
@@ -577,7 +753,14 @@
     }
    },
    "best": 2000,
-   "max_dist": 0.79
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 43,
+    "min": 42,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "Justice Beyond (pillar strike) > Moral Breakdown",
@@ -595,7 +778,8 @@
     }
    },
    "best": 5220,
-   "max_dist": 1.82
+   "max_dist": 1.82,
+   "oki": null
   },
   {
    "route": "Justice Beyond (pillar strike) > Moral Breakdown",
@@ -613,7 +797,14 @@
     }
    },
    "best": 4590,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 60,
+    "min": 55,
+    "max": 66,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HP > 2HP > Divine Pillar",
@@ -631,7 +822,14 @@
     }
    },
    "best": 2400,
-   "max_dist": 0.64
+   "max_dist": 0.64,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

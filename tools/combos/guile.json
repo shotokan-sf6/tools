@@ -1,7 +1,7 @@
 {
  "character": "Guile",
  "built_from": "sf6.db combo_routes (510 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2LP > 2MP > Flash Kick",
@@ -24,7 +24,14 @@
     }
    },
    "best": 1820,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 54,
+    "min": 54,
+    "max": 54,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > Flash Kick",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1820,
-   "max_dist": 1.12
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 58,
+    "min": 54,
+    "max": 63,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > 2MP_TC > Flash Kick",
@@ -60,7 +74,14 @@
     }
    },
    "best": 1780,
-   "max_dist": 0.77
+   "max_dist": 0.77,
+   "oki": {
+    "adv": 56,
+    "min": 56,
+    "max": 56,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Sonic Boom",
@@ -78,7 +99,14 @@
     }
    },
    "best": 840,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > 6MP > Flash Kick",
@@ -96,7 +124,14 @@
     }
    },
    "best": 2208,
-   "max_dist": 1.09
+   "max_dist": 1.09,
+   "oki": {
+    "adv": 62,
+    "min": 62,
+    "max": 63,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 2MP > Flash Kick",
@@ -114,7 +149,14 @@
     }
    },
    "best": 2060,
-   "max_dist": 1.08
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 54,
+    "min": 54,
+    "max": 54,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 2LP > Flash Kick",
@@ -137,7 +179,14 @@
     }
    },
    "best": 1820,
-   "max_dist": 0.79
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 54,
+    "min": 54,
+    "max": 62,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > Flash Kick",
@@ -160,7 +209,14 @@
     }
    },
    "best": 1720,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 55,
+    "min": 54,
+    "max": 65,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 6MP",
@@ -188,7 +244,14 @@
     }
    },
    "best": 1368,
-   "max_dist": 0.94
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 46,
+    "min": 1,
+    "max": 46,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Flash Kick",
@@ -206,7 +269,14 @@
     }
    },
    "best": 2440,
-   "max_dist": 1.87
+   "max_dist": 1.87,
+   "oki": {
+    "adv": 58,
+    "min": 54,
+    "max": 62,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 2MP_TC > Flash Kick",
@@ -229,7 +299,14 @@
     }
    },
    "best": 2060,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 65,
+    "min": 56,
+    "max": 67,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 2MP_TC > Flash Kick",
@@ -257,7 +334,14 @@
     }
    },
    "best": 1990,
-   "max_dist": 1.42
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 65,
+    "min": 56,
+    "max": 66,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Sonic Boom",
@@ -275,7 +359,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 1.67
+   "max_dist": 1.67,
+   "oki": {
+    "adv": 7,
+    "min": 4,
+    "max": 11,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > Sonic Boom",
@@ -293,7 +384,14 @@
     }
    },
    "best": 1320,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 11,
+    "min": 3,
+    "max": 19,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "4LK > 2LP > Flash Kick",
@@ -311,7 +409,14 @@
     }
    },
    "best": 2120,
-   "max_dist": 0.66
+   "max_dist": 0.66,
+   "oki": {
+    "adv": 58,
+    "min": 54,
+    "max": 62,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > SA1 Sonic Hurricane",
@@ -334,7 +439,14 @@
     }
    },
    "best": 2560,
-   "max_dist": 1.67
+   "max_dist": 1.67,
+   "oki": {
+    "adv": 55,
+    "min": 41,
+    "max": 70,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 4HK > Flash Kick",
@@ -357,7 +469,14 @@
     }
    },
    "best": 2720,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 52,
+    "min": 51,
+    "max": 54,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6MP > 2MP > Flash Kick",
@@ -375,7 +494,14 @@
     }
    },
    "best": 2520,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 54,
+    "min": 54,
+    "max": 54,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HK > 2MK",
@@ -398,7 +524,14 @@
     }
    },
    "best": 1460,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "j.LK > 2LP > 5LK > DRC > 2LP > 5MP > 5MP_TC > Flash Kick",
@@ -416,7 +549,14 @@
     }
    },
    "best": 2111,
-   "max_dist": 0.6
+   "max_dist": 0.6,
+   "oki": {
+    "adv": 56,
+    "min": 56,
+    "max": 56,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 2LP > Flash Kick",
@@ -434,7 +574,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 0.48
+   "max_dist": 0.48,
+   "oki": {
+    "adv": 54,
+    "min": 54,
+    "max": 64,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.LK > 2LK > 2LP > Flash Kick",
@@ -457,7 +604,14 @@
     }
    },
    "best": 1710,
-   "max_dist": 0.14
+   "max_dist": 0.14,
+   "oki": {
+    "adv": 62,
+    "min": 62,
+    "max": 62,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   }
  ],
  "hand": []

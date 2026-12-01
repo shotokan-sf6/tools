@@ -1,7 +1,7 @@
 {
  "character": "Terry",
  "built_from": "sf6.db combo_routes (1218 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range). A route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
    "route": "2HP_HIT > Burning Knuckle",
@@ -19,7 +19,14 @@
     }
    },
    "best": 880,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 63,
+    "min": 62,
+    "max": 66,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LK > 2MP > 5LK > Quick Burn > 2LP > Power Charge (M)",
@@ -42,7 +49,14 @@
     }
    },
    "best": 1770,
-   "max_dist": 0.79
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 40,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 5LP > Rising Tackle",
@@ -65,7 +79,14 @@
     }
    },
    "best": 1470,
-   "max_dist": 0.83
+   "max_dist": 0.83,
+   "oki": {
+    "adv": 27,
+    "min": 25,
+    "max": 27,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LK > 2LP > 5LP > Rising Tackle",
@@ -83,7 +104,14 @@
     }
    },
    "best": 1430,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 31,
+    "min": 27,
+    "max": 35,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LK > 5LP > Rising Tackle",
@@ -106,7 +134,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 1.14
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LK > 5LP > Power Charge (OD)",
@@ -129,7 +164,14 @@
     }
    },
    "best": 1230,
-   "max_dist": 1.03
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LK > 2LP > Power Charge (OD)",
@@ -152,7 +194,14 @@
     }
    },
    "best": 1190,
-   "max_dist": 0.99
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LK > 2LP > Power Charge (M)",
@@ -170,7 +219,14 @@
     }
    },
    "best": 1140,
-   "max_dist": 0.87
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > DRC > 2HP_HIT > Burning Knuckle > Crack Shoot > Power Charge (OD)",
@@ -193,7 +249,14 @@
     }
    },
    "best": 2323,
-   "max_dist": 1.01
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 22,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > DRC > 2HP_HIT > Burning Knuckle > Power Charge (H)",
@@ -211,7 +274,14 @@
     }
    },
    "best": 2224,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 40,
+    "min": 36,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2HP_HIT > Power Charge (H)",
@@ -229,7 +299,14 @@
     }
    },
    "best": 1840,
-   "max_dist": 0.74
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LK > Quick Burn > 2LP > 5LP > Rising Tackle",
@@ -247,7 +324,14 @@
     }
    },
    "best": 1750,
-   "max_dist": 1.22
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 26,
+    "min": 25,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > Power Charge (OD)",
@@ -265,7 +349,14 @@
     }
    },
    "best": 1640,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 5LP > Rising Tackle",
@@ -288,7 +379,14 @@
     }
    },
    "best": 1590,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 26,
+    "min": 25,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > 2MP > Power Charge (M)",
@@ -311,7 +409,14 @@
     }
    },
    "best": 1540,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 40,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Power Charge (M)",
@@ -334,7 +439,14 @@
     }
    },
    "best": 1540,
-   "max_dist": 1.05
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 40,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2LP > 2MP > Quick Burn",
@@ -352,7 +464,14 @@
     }
    },
    "best": 1400,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 22,
+    "min": 3,
+    "max": 42,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2LP > 2LK > 2LP > Power Charge (M)",
@@ -370,7 +489,14 @@
     }
    },
    "best": 1330,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2LP > Power Charge (OD)",
@@ -393,7 +519,14 @@
     }
    },
    "best": 1230,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2HP_HIT > Burning Knuckle > Round Wave > DR > 2MP > Quick Burn > SA2",
@@ -416,7 +549,8 @@
     }
    },
    "best": 4709,
-   "max_dist": 1.33
+   "max_dist": 1.33,
+   "oki": null
   },
   {
    "route": "2MK > DRC > 2HP_HIT > Burning Knuckle > Crack Shoot > Rising Tackle",
@@ -439,7 +573,14 @@
     }
    },
    "best": 2517,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 28,
+    "min": 27,
+    "max": 29,
+    "n": 7,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP_HIT > Burning Knuckle > Round Wave > Burning Knuckle > Crack Shoot",
@@ -462,7 +603,14 @@
     }
    },
    "best": 2442,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 51,
+    "min": 51,
+    "max": 51,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP_HIT > Burning Knuckle > Crack Shoot > Power Charge (OD)",
@@ -485,7 +633,14 @@
     }
    },
    "best": 2381,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP_HIT > Burning Knuckle > Power Charge (H)",
@@ -503,7 +658,14 @@
     }
    },
    "best": 2300,
-   "max_dist": 1.72
+   "max_dist": 1.72,
+   "oki": {
+    "adv": 54,
+    "min": 54,
+    "max": 54,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2HP_HIT > Burning Knuckle > Power Charge (H)",
@@ -526,7 +688,14 @@
     }
    },
    "best": 2228,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 32,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 2MK_TC > Burning Knuckle > Rising Tackle",
@@ -554,7 +723,14 @@
     }
    },
    "best": 2130,
-   "max_dist": 1.4
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 27,
+    "min": 13,
+    "max": 37,
+    "n": 16,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 2MK_TC > Burning Knuckle > Rising Tackle",
@@ -582,7 +758,14 @@
     }
    },
    "best": 2130,
-   "max_dist": 1.27
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 37,
+    "n": 9,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2MP > 2HP_HIT > Power Charge (H)",
@@ -605,7 +788,14 @@
     }
    },
    "best": 2092,
-   "max_dist": 1.25
+   "max_dist": 1.25,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 28,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > 2MK_TC > Power Charge (H)",
@@ -633,7 +823,14 @@
     }
    },
    "best": 1720,
-   "max_dist": 1.5
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 40,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MK > DRC > 2MP > 5HP > Burning Knuckle",
@@ -656,7 +853,14 @@
     }
    },
    "best": 1652,
-   "max_dist": 1.3
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 65,
+    "min": 65,
+    "max": 65,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > DRC > 2HP_HIT > Burning Knuckle",
@@ -679,7 +883,14 @@
     }
    },
    "best": 1616,
-   "max_dist": 1.29
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 66,
+    "min": 66,
+    "max": 67,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > 2MK_TC > Crack Shoot",
@@ -702,7 +913,14 @@
     }
    },
    "best": 1440,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MK > Crack Shoot",
@@ -725,7 +943,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 1.19
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 1,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > Power Wave",
@@ -748,7 +973,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 0.84
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 11,
+    "min": 0,
+    "max": 23,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > Power Wave",
@@ -766,7 +998,14 @@
     }
    },
    "best": 1160,
-   "max_dist": 1.07
+   "max_dist": 1.07,
+   "oki": {
+    "adv": 0,
+    "min": 0,
+    "max": 0,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2HP_HIT",
@@ -789,7 +1028,14 @@
     }
    },
    "best": 1044,
-   "max_dist": 1.31
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2MP",
@@ -812,7 +1058,14 @@
     }
    },
    "best": 908,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 9,
+    "min": 9,
+    "max": 9,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > Burning Knuckle (OD) > Crack Shoot > Rising Tackle",
@@ -830,7 +1083,14 @@
     }
    },
    "best": 3150,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > DRC > 5HP > 5HP_HIT > Burning Knuckle > Crack Shoot > Rising Tackle",
@@ -848,7 +1108,14 @@
     }
    },
    "best": 3021,
-   "max_dist": 1.47
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 33,
+    "min": 29,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 5HP > 5HP_HIT > Burning Knuckle > Crack Shoot > Rising Tackle",
@@ -866,7 +1133,14 @@
     }
    },
    "best": 3021,
-   "max_dist": 1.71
+   "max_dist": 1.71,
+   "oki": {
+    "adv": 33,
+    "min": 27,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2MP > 5HP > Burning Knuckle > Round Wave > Quick Burn > Rising Tackle (L)",
@@ -884,7 +1158,14 @@
     }
    },
    "best": 3019,
-   "max_dist": 1.38
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 2HP_HIT > Burning Knuckle > Crack Shoot > Power Charge (OD)",
@@ -907,7 +1188,14 @@
     }
    },
    "best": 2853,
-   "max_dist": 1.21
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 22,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > DRC > 5HP > 5HP_HIT > Burning Knuckle > Power Charge (H)",
@@ -925,7 +1213,14 @@
     }
    },
    "best": 2652,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 5LK > Quick Burn > 2LP > Power Charge (M)",
@@ -943,7 +1238,14 @@
     }
    },
    "best": 2620,
-   "max_dist": 1.2
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Power Charge (M)",
@@ -966,7 +1268,14 @@
     }
    },
    "best": 2120,
-   "max_dist": 0.71
+   "max_dist": 0.71,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > Quick Burn",
@@ -989,7 +1298,14 @@
     }
    },
    "best": 1960,
-   "max_dist": 1.35
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 42,
+    "min": 3,
+    "max": 42,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "2MP > Power Wave",
@@ -1007,7 +1323,14 @@
     }
    },
    "best": 1880,
-   "max_dist": 1.24
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 0,
+    "min": 0,
+    "max": 1,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > Power Wave",
@@ -1030,7 +1353,14 @@
     }
    },
    "best": 1420,
-   "max_dist": 1.37
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 4,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > 2MK",
@@ -1053,7 +1383,14 @@
     }
    },
    "best": 1220,
-   "max_dist": 1.17
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 19,
+    "min": 19,
+    "max": 19,
+    "n": 1,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HK > 5MP > 5MP_TC_HK > 5MP_TC_HK_HK",
@@ -1071,7 +1408,14 @@
     }
    },
    "best": 3040,
-   "max_dist": 1.02
+   "max_dist": 1.02,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HK > DR > 5MP > 5MP_TC_HK > 5MP_TC_HK_HK",
@@ -1089,7 +1433,14 @@
     }
    },
    "best": 2848,
-   "max_dist": 1.99
+   "max_dist": 1.99,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 25,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HK > DR > 5MP > 5MP_TC_MK > 5MP_TC_MK_MP_Front",
@@ -1107,7 +1458,14 @@
     }
    },
    "best": 2537,
-   "max_dist": 1.64
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5HP > 5HP_HIT > 2MP > Power Charge (M)",
@@ -1125,7 +1483,14 @@
     }
    },
    "best": 2360,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 5HP_HIT > 5LP > Rising Tackle",
@@ -1143,7 +1508,14 @@
     }
    },
    "best": 2300,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 32,
+    "min": 27,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5HP > 5HP_HIT",
@@ -1166,7 +1538,14 @@
     }
    },
    "best": 960,
-   "max_dist": 1.02
+   "max_dist": 1.02,
+   "oki": {
+    "adv": 3,
+    "min": 2,
+    "max": 22,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5HP > 5HP_HIT",
@@ -1189,7 +1568,14 @@
     }
    },
    "best": 960,
-   "max_dist": 0.88
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 2,
+    "min": -44,
+    "max": 8,
+    "n": 4,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LK > Quick Burn > 2LP > 5LP > Rising Tackle",
@@ -1207,7 +1593,14 @@
     }
    },
    "best": 1770,
-   "max_dist": 1.57
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 37,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Quick Burn > 2LP > 5LP > Rising Tackle",
@@ -1225,7 +1618,14 @@
     }
    },
    "best": 1770,
-   "max_dist": 1.54
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 37,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5LK > Quick Burn > 2LP",
@@ -1243,7 +1643,14 @@
     }
    },
    "best": 1100,
-   "max_dist": 1.77
+   "max_dist": 1.77,
+   "oki": {
+    "adv": 8,
+    "min": 8,
+    "max": 8,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LP > Power Charge (OD)",
@@ -1261,7 +1668,14 @@
     }
    },
    "best": 1350,
-   "max_dist": 0.87
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LK > 5LP > Power Charge (OD)",
@@ -1279,7 +1693,14 @@
     }
    },
    "best": 1270,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2MP",
@@ -1307,7 +1728,14 @@
     }
    },
    "best": 1005,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 21,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5LP > 2LK",
@@ -1330,7 +1758,14 @@
     }
    },
    "best": 520,
-   "max_dist": 1.15
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "5MK > SA1 Buster Wolf",
@@ -1348,7 +1783,14 @@
     }
    },
    "best": 2840,
-   "max_dist": 1.46
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 22,
+    "min": 22,
+    "max": 22,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > DRC > 2HP_HIT > Burning Knuckle > Power Charge (H)",
@@ -1371,7 +1813,14 @@
     }
    },
    "best": 2772,
-   "max_dist": 1.39
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 41,
+    "min": 39,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5MP_TC_HK > 5MP_TC_HK_HK",
@@ -1394,7 +1843,14 @@
     }
    },
    "best": 2490,
-   "max_dist": 1.96
+   "max_dist": 1.96,
+   "oki": {
+    "adv": 28,
+    "min": 24,
+    "max": 33,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "5MP > 5MP_TC_HK > 5MP_TC_HK_HK",
@@ -1412,7 +1868,14 @@
     }
    },
    "best": 2490,
-   "max_dist": 1.51
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 23,
+    "min": 22,
+    "max": 24,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5MP_TC_MP",
@@ -1440,7 +1903,14 @@
     }
    },
    "best": 1610,
-   "max_dist": 1.67
+   "max_dist": 1.67,
+   "oki": {
+    "adv": 39,
+    "min": 29,
+    "max": 39,
+    "n": 17,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5MP_TC_MP",
@@ -1468,7 +1938,14 @@
     }
    },
    "best": 1610,
-   "max_dist": 1.52
+   "max_dist": 1.52,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 39,
+    "n": 9,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "6MP > 2MP > Power Charge (M)",
@@ -1486,7 +1963,14 @@
     }
    },
    "best": 2200,
-   "max_dist": 0.7
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "j.HK > 2MK",
@@ -1504,7 +1988,14 @@
     }
    },
    "best": 1460,
-   "max_dist": 1.06
+   "max_dist": 1.06,
+   "oki": {
+    "adv": -2,
+    "min": -2,
+    "max": -2,
+    "n": 2,
+    "knockdown": "none"
+   }
   },
   {
    "route": "j.MK > 2LK > 2LP > Power Charge (OD)",
@@ -1527,7 +2018,14 @@
     }
    },
    "best": 2160,
-   "max_dist": 0.83
+   "max_dist": 0.83,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 33,
+    "n": 4,
+    "knockdown": "none"
+   }
   }
  ],
  "hand": []
