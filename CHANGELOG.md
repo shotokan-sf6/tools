@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-01 (Mai flame stocks: fixes)
+- mai_stocks.py: an OD fan not straight after another fan now costs a stock (956 no longer resets the move). Added the missing powered IDs: Ryuuenjin 1058 / 1060 (powered starts mirror the plain 1047-1051) and Shinobi Bachi 1018 / 1019 / 1021. 1056 > 1058 / 1060 is a plain Ryuuenjin. New `is_powered(a, prev)`. 826 powered uses on 338 Mai sides, 2 at 0 stocks (unexplained).
+- shared_core_analyze.py: "(Homura)" tags use `is_powered`; `stocks_before` is read before an opening special, so a combo that starts with a powered special counts its own stock.
+- combos/mai.json rebuilt.
+
 ## 2026-12-01 (Mai flame stocks)
 - mai_stocks.py (new): Mai's flame stocks (Homura) per frame from action IDs. SA1 sets 5 on hit or whiff (not on block or when punished), each powered special costs 1, stocks reset each round. Checked on 333 Mai captures (no powered special at 0 stocks).
 - shared_core_analyze.py: powered specials are tagged "(Homura)" in combo routes; each combo stores `stocks_before` for Mai.
