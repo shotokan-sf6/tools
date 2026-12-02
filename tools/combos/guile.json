@@ -1,6 +1,6 @@
 {
  "character": "Guile",
- "built_from": "sf6.db combo_routes (510 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (601 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
@@ -93,6 +93,63 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1020,
+     "median": 840
+    }
+   },
+   "best": 1020,
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 5,
+    "min": 4,
+    "max": 5,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > Sonic Boom",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 800,
+     "median": 800
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1020,
+     "median": 930
+    }
+   },
+   "best": 1020,
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 7,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 2MP",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -103,11 +160,11 @@
     }
    },
    "best": 840,
-   "max_dist": 1.14,
+   "max_dist": 1.42,
    "oki": {
-    "adv": 5,
-    "min": 5,
-    "max": 5,
+    "adv": -6,
+    "min": -16,
+    "max": 4,
     "n": 2,
     "knockdown": "none"
    }
@@ -202,7 +259,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -211,18 +268,18 @@
      "median": 1620
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1720,
-     "median": 1720
+     "median": 1680
     }
    },
    "best": 1720,
    "max_dist": 1.52,
    "oki": {
-    "adv": 55,
+    "adv": 59,
     "min": 54,
     "max": 65,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -471,13 +528,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 1430,
-     "median": 1430
+     "median": 1360
     },
     "counter hit": {
      "n": 1,
@@ -486,12 +543,12 @@
     }
    },
    "best": 2720,
-   "max_dist": 0.7,
+   "max_dist": 0.77,
    "oki": {
-    "adv": 52,
+    "adv": 54,
     "min": 51,
-    "max": 54,
-    "n": 2,
+    "max": 61,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },

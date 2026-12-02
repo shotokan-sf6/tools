@@ -1,6 +1,6 @@
 {
  "character": "AKI",
- "built_from": "sf6.db combo_routes (1602 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1601 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
@@ -253,13 +253,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 1237,
-     "median": 1237
+     "median": 959
     },
     "counter hit": {
      "n": 2,
@@ -268,12 +268,12 @@
     }
    },
    "best": 1297,
-   "max_dist": 0.88,
+   "max_dist": 0.93,
    "oki": {
     "adv": 44,
     "min": 44,
     "max": 44,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -1209,13 +1209,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
-   "killed": 1,
+   "seen": 3,
+   "killed": 2,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2269,
-     "median": 2084
+     "median": 1967
     }
    },
    "best": 2269,
@@ -1493,23 +1493,54 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2067,
      "median": 2067
     }
    },
    "best": 2067,
-   "max_dist": 1.15,
+   "max_dist": 1.18,
    "oki": {
     "adv": 44,
     "min": 44,
     "max": 44,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MK > 2HP",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1740,
+     "median": 1740
+    }
+   },
+   "best": 1740,
+   "max_dist": 1.78,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1531,6 +1562,32 @@
    "best": 1310,
    "max_dist": 1.87,
    "oki": null
+  },
+  {
+   "route": "5MP > DRC > 5MK > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3063,
+     "median": 2949
+    }
+   },
+   "best": 3063,
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HK > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (M)",
@@ -1586,6 +1643,37 @@
     "min": 44,
     "max": 67,
     "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > Heel Strike (Sinister Slide) > 2LP > 5LP > 5LPTC > Serpent Lash (H)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2367,
+     "median": 2367
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2367,
+     "median": 2367
+    }
+   },
+   "best": 2367,
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -1690,6 +1778,37 @@
     "max": 38,
     "n": 3,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5MP > 5LP > 5LPTC > Serpent Lash (H)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1697,
+     "median": 1697
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1817,
+     "median": 1817
+    }
+   },
+   "best": 1817,
+   "max_dist": 0.83,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {

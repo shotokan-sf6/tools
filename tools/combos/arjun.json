@@ -1,8 +1,34 @@
 {
  "character": "Arjun",
- "built_from": "sf6.db combo_routes (540 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (750 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
+  {
+   "route": "2HK > Divine Pillar",
+   "starter": "2HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 1640,
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
   {
    "route": "2HP > Divine Pillar",
    "starter": "2HP",
@@ -10,22 +36,48 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 3,
      "best": 2442,
-     "median": 2442
+     "median": 1277
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1760,
      "median": 1760
     }
    },
    "best": 2442,
-   "max_dist": 0.76,
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Divine Pillar",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2160,
+     "median": 1880
+    }
+   },
+   "best": 2160,
+   "max_dist": 0.75,
    "oki": {
     "adv": 42,
     "min": 42,
@@ -41,13 +93,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 2322,
-     "median": 1655
+     "median": 1377
     }
    },
    "best": 2322,
@@ -56,7 +108,7 @@
     "adv": 2,
     "min": 2,
     "max": 2,
-    "n": 3,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -129,23 +181,28 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 13,
-   "killed": 0,
+   "seen": 28,
+   "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 5,
      "best": 1740,
      "median": 1230
     },
     "counter hit": {
-     "n": 9,
-     "best": 1620,
+     "n": 15,
+     "best": 2160,
      "median": 1160
     },
     "punish counter": {
-     "n": 1,
+     "n": 7,
      "best": 2960,
-     "median": 2960
+     "median": 1290
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
     }
    },
    "best": 2960,
@@ -154,7 +211,7 @@
     "adv": 2,
     "min": 2,
     "max": 19,
-    "n": 13,
+    "n": 27,
     "knockdown": "none"
    }
   },
@@ -165,16 +222,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
-   "killed": 0,
+   "seen": 17,
+   "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 2902,
-     "median": 1872
+     "median": 1486
     },
     "counter hit": {
-     "n": 7,
+     "n": 12,
      "best": 1790,
      "median": 1160
     },
@@ -185,13 +242,44 @@
     }
    },
    "best": 2902,
-   "max_dist": 1.58,
+   "max_dist": 1.67,
    "oki": {
     "adv": 2,
     "min": 2,
     "max": 19,
-    "n": 11,
+    "n": 16,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > Arm of Justice (L) > Arm of Justice follow-up",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2120,
+     "median": 2120
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2460,
+     "median": 2460
+    }
+   },
+   "best": 2460,
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 71,
+    "min": 71,
+    "max": 71,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -310,6 +398,37 @@
   {
    "route": "5LK > Arm of Justice (L)",
    "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1608,
+     "median": 1364
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1120,
+     "median": 1120
+    }
+   },
+   "best": 1608,
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 19,
+    "min": 2,
+    "max": 19,
+    "n": 4,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5LK > Arm of Justice (L)",
+   "starter": "5LK",
    "position": "corner",
    "drive": 0,
    "super": 0,
@@ -335,37 +454,6 @@
     "min": 2,
     "max": 2,
     "n": 2,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "5LK > Arm of Justice (L)",
-   "starter": "5LK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 1120,
-     "median": 1120
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 1120,
-     "median": 1120
-    }
-   },
-   "best": 1120,
-   "max_dist": 1.5,
-   "oki": {
-    "adv": 19,
-    "min": 2,
-    "max": 19,
-    "n": 3,
     "knockdown": "none"
    }
   },
@@ -412,13 +500,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1290,
-     "median": 1225
+     "median": 1160
     },
     "punish counter": {
      "n": 1,
@@ -432,7 +520,7 @@
     "adv": 2,
     "min": 2,
     "max": 3,
-    "n": 3,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -443,22 +531,22 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 2672,
+     "n": 3,
+     "best": 2888,
      "median": 2672
     }
    },
-   "best": 2672,
-   "max_dist": 1.08,
+   "best": 2888,
+   "max_dist": 1.49,
    "oki": {
-    "adv": 23,
+    "adv": 19,
     "min": 19,
     "max": 27,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -551,29 +639,173 @@
    }
   },
   {
+   "route": "5MP > DRC > 2HP > Breathing Ring > Breathing Shockwave (forward)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2196,
+     "median": 2196
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2336,
+     "median": 2336
+    }
+   },
+   "best": 2336,
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > DRC > 2HP > Divine Pillar",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2064,
+     "median": 2064
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2064,
+     "median": 2064
+    }
+   },
+   "best": 2064,
+   "max_dist": 1.93,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > Arm of Justice (M)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1428,
+     "median": 1149
+    }
+   },
+   "best": 1428,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 19,
+    "min": 19,
+    "max": 19,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "Arm of Justice (L) > Arm of Justice follow-up > SA3 Yaksha's Order",
+   "starter": "Arm of Justice (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3540,
+     "median": 3125
+    }
+   },
+   "best": 3540,
+   "max_dist": 1.52,
+   "oki": null
+  },
+  {
    "route": "Arm of Justice (L) > Arm of Justice follow-up > Divine Pillar",
    "starter": "Arm of Justice (L)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 21,
+   "seen": 24,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 21,
+     "n": 22,
      "best": 3298,
      "median": 1760
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1854,
+     "median": 1807
     }
    },
    "best": 3298,
    "max_dist": 1.78,
    "oki": {
-    "adv": 22,
+    "adv": 21,
     "min": 18,
     "max": 32,
-    "n": 21,
+    "n": 24,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Arm of Justice (L) > Arm of Justice follow-up",
+   "starter": "Arm of Justice (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2300,
+     "median": 1760
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1016,
+     "median": 1016
+    }
+   },
+   "best": 2300,
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 71,
+    "min": 71,
+    "max": 71,
+    "n": 3,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -599,32 +831,6 @@
     "min": 18,
     "max": 29,
     "n": 5,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Arm of Justice (L) > Arm of Justice follow-up",
-   "starter": "Arm of Justice (L)",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 1760,
-     "median": 1760
-    }
-   },
-   "best": 1760,
-   "max_dist": 1.48,
-   "oki": {
-    "adv": 71,
-    "min": 71,
-    "max": 71,
-    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -661,11 +867,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 11,
      "best": 1800,
      "median": 1460
     }
@@ -676,7 +882,7 @@
     "adv": 19,
     "min": 17,
     "max": 41,
-    "n": 10,
+    "n": 11,
     "knockdown": "hard knockdown"
    }
   },
@@ -687,21 +893,47 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 5400,
+     "median": 4385
+    }
+   },
+   "best": 5400,
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 56,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Divine Pillar > Justice Beyond (pillar strike) > Moral Breakdown",
+   "starter": "Divine Pillar",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 5400,
-     "median": 4892
+     "best": 5294,
+     "median": 4829
     }
    },
-   "best": 5400,
-   "max_dist": 1.27,
+   "best": 5294,
+   "max_dist": 1.28,
    "oki": {
     "adv": 55,
     "min": 55,
-    "max": 55,
+    "max": 56,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -796,13 +1028,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
-   "killed": 3,
+   "seen": 4,
+   "killed": 4,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 5220,
-     "median": 2800
+     "median": 3620
     }
    },
    "best": 5220,
@@ -816,22 +1048,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 4590,
-     "median": 4295
+     "median": 4345
     }
    },
    "best": 4590,
    "max_dist": 1.33,
    "oki": {
-    "adv": 60,
-    "min": 55,
+    "adv": 55,
+    "min": 54,
     "max": 66,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },

@@ -1,6 +1,6 @@
 {
  "character": "Marisa",
- "built_from": "sf6.db combo_routes (436 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (468 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
@@ -35,8 +35,8 @@
    }
   },
   {
-   "route": "2LP > Dimachaerus",
-   "starter": "2LP",
+   "route": "2LK > 2LP > Dimachaerus",
+   "starter": "2LK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -45,18 +45,49 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
+     "best": 1380,
+     "median": 1380
+    },
+    "reversal": {
+     "n": 1,
      "best": 1470,
-     "median": 1425
+     "median": 1470
     }
    },
    "best": 1470,
-   "max_dist": 0.84,
+   "max_dist": 1.0,
    "oki": {
     "adv": 36,
     "min": 31,
     "max": 41,
     "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > Dimachaerus",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1470,
+     "median": 1470
+    }
+   },
+   "best": 1470,
+   "max_dist": 0.84,
+   "oki": {
+    "adv": 41,
+    "min": 31,
+    "max": 41,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -424,7 +455,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -433,7 +464,7 @@
      "median": 2280
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 2420,
      "median": 2420
     },
@@ -444,12 +475,12 @@
     }
    },
    "best": 2420,
-   "max_dist": 1.25,
+   "max_dist": 1.68,
    "oki": {
     "adv": 46,
     "min": 36,
     "max": 46,
-    "n": 4,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -506,6 +537,32 @@
    }
   },
   {
+   "route": "Scutum > K",
+   "starter": "Scutum > K",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1200,
+     "median": 1200
+    }
+   },
+   "best": 1200,
+   "max_dist": 1.44,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "Scutum > P (OD)",
    "starter": "Scutum > P",
    "position": "midscreen",
@@ -538,11 +595,11 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 15,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 14,
+     "n": 15,
      "best": 1332,
      "median": 840
     }
@@ -550,10 +607,10 @@
    "best": 1332,
    "max_dist": 1.06,
    "oki": {
-    "adv": 2,
+    "adv": 1,
     "min": -1,
     "max": 50,
-    "n": 14,
+    "n": 15,
     "knockdown": "none"
    }
   },
@@ -564,11 +621,11 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 7,
+     "n": 8,
      "best": 920,
      "median": 840
     }
@@ -576,10 +633,10 @@
    "best": 920,
    "max_dist": 0.8,
    "oki": {
-    "adv": 2,
+    "adv": 1,
     "min": 1,
     "max": 24,
-    "n": 5,
+    "n": 6,
     "knockdown": "none"
    }
   },

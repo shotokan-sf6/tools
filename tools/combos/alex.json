@@ -1,6 +1,6 @@
 {
  "character": "Alex",
- "built_from": "sf6.db combo_routes (294 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (297 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
  "seen": [
   {
@@ -103,7 +103,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -112,7 +112,7 @@
      "median": 940
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1000,
      "median": 1000
     }
@@ -122,8 +122,8 @@
    "oki": {
     "adv": 3,
     "min": 3,
-    "max": 3,
-    "n": 2,
+    "max": 26,
+    "n": 3,
     "knockdown": "none"
    }
   },
@@ -154,6 +154,32 @@
     "adv": 49,
     "min": 49,
     "max": 49,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LP > 5MP",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320,
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 36,
+    "min": 31,
+    "max": 41,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -213,6 +239,32 @@
     "max": 5,
     "n": 3,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "5[HP] (hold) > Flash Chop (OD) > SP2_OD_NGA_4",
+   "starter": "5[HP] (hold)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3840,
+     "median": 3785
+    }
+   },
+   "best": 3840,
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 1,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -374,15 +426,41 @@
   {
    "route": "Prowler > Palm Jab",
    "starter": "Prowler > Palm Jab",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 360,
+     "median": 330
+    }
+   },
+   "best": 360,
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 6,
+    "min": 5,
+    "max": 7,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "Prowler > Palm Jab",
+   "starter": "Prowler > Palm Jab",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 360,
      "median": 360
     }
@@ -390,10 +468,10 @@
    "best": 360,
    "max_dist": 1.89,
    "oki": {
-    "adv": 16,
-    "min": 8,
+    "adv": 12,
+    "min": 4,
     "max": 19,
-    "n": 3,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -420,6 +498,32 @@
     "min": 22,
     "max": 22,
     "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Prowler > Shoulder Launcher",
+   "starter": "Prowler > Shoulder Launcher",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2680,
+     "median": 2680
+    }
+   },
+   "best": 2680,
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 27,
+    "min": 22,
+    "max": 32,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },

@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-02 (combo libraries rebuilt)
+- combos/*.json: rebuilt from sf6.db after 42 more reviewed sets (Enzo's Luke, Sagat and Arjun among them); 29 of 32 libraries changed.
+
 ## 2026-12-02 (combo link check from wiki frame data)
 - frame_data/<char>.json: new `hit` table for all 32 characters (wiki startup, hit advantage, knockdown, cancel for ground normals; pulled 2026-12-01).
 - combo_efficiency.py: `link_need` checks each route's first link: hit advantage at least the next button's startup is natural, 1-2 frames short needs a counter hit, 3-4 a punish counter or Drive Rush. Chains, target combos and special / super cancels count as natural. REQUIRES still holds hand overrides.
