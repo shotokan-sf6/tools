@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-02 (character combo sheets)
+- character_combos.py (new): per-character combo sheets for the site's Characters section, written to sf6.db `character_combos`: the most efficient route per common starter by position and start condition (clean hit, counter hit, punish counter / Drive Rush), side-switch utility routes, and lethal routes by Drive budget with and without super; starters that share a route are grouped.
+
 ## 2026-12-02 (combo libraries rebuilt)
 - combos/*.json: rebuilt from sf6.db after 42 more reviewed sets (Enzo's Luke, Sagat and Arjun among them); 29 of 32 libraries changed.
 
