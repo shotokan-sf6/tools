@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-03 (REFramework link)
+- batch/README: step 1 links REFramework for SF6 on Nexus Mods (https://www.nexusmods.com/streetfighter6/mods/73).
+
 ## 2026-12-02 (stuns and wall splats at the wall)
 - character_combos.py: stun and wall-splat Drive Impact combos are one list (`at_wall`), with no midscreen / corner split: a stun needs a wall splat with no Drive left.
 
