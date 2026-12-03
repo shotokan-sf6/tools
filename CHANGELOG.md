@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-03 (story defaults)
+- shared_core_db.py: story rows missing `scope`, `rank` or `confidence` get `set`, their written order and `Medium` at ingest, so the site's Top highs / lows can't come up empty (5 sets from 2026-12-02 had them blank; fixed in the data too).
+
 ## 2026-12-03 (capture extras)
 - capture_extras.py (new): per-press outcomes (press_outcomes) and fireball Drive Rushes (fireball_rushes) stored in sf6.db from the captures, incremental (capture_extras_done), so the site and its MCP server can use them without the captures. Runs for the set at every ingest (shared_core_db.py); --all backfills.
 
