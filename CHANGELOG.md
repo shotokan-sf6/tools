@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-03 (spectra v2)
+- Spectra v2 (Phase 2 of archetypes v2): four new spectra, Neutral (Grounded / Airborne, jumps), Offense mix (Strikes / Throws), Defense method (Blocks / Parries) and Button economy (Patient / Busy, decision presses); every spectrum except the set-only ones is scored against the player's character (spectra_calibrate.py stores character means in settings spectra_char_means); Variety now measures spread within a kind of choice (which button after blocking, which non-risky wake-up option); Composure, Adaptability and Variety are set-only. spectra_backfill.py always refreshes the computed spectra in hand-written reads.
+- Set styles keep the name Fundamentalist (the player archetype is Footsies Enjoyer); quick_review_reads.py and archetype_calibrate.py.
+- shared-core-player-spectra.md: the new spectra, character baselines, set-only axes, override keys and set-style naming.
+
 ## 2026-12-03 (story defaults)
 - shared_core_db.py: story rows missing `scope`, `rank` or `confidence` get `set`, their written order and `Medium` at ingest, so the site's Top highs / lows can't come up empty (5 sets from 2026-12-02 had them blank; fixed in the data too).
 
