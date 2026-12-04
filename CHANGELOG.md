@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-04 (counter hits and punish counters from the game)
+- shared_core_analyze.py: counter hits and punish counters come from the capture when it has them (capture_replay v3.6 `victim_counter`: `dm` = counter hit, `fw` = punish counter, found with a REFramework probe on 2026-12-04). Such hits carry `first_hit_type: "capture"` and skip the estimate; older captures keep the estimate (first hit at 1.15x+ base damage, punish counters from a +2 hitstun difference). On the test game (9RJHF4QJQ) the read flags found 5 punish counters the estimate called counter or clean hits, and counter hits on specials and dive kicks the estimate missed.
+
 ## 2026-12-04 (2MK Drive Rush cancel efficiency, Buckler tabs)
 - 2MK Drive Rush cancel combo rate (2026-12-04): the analyzer's Drive efficiency section prints each player's 2MK Drive Rush cancels (combo / pressure / whiff), the share that became a combo, and the character's break-even rate from the new tools/drc_breakeven.json (15 characters with a cancellable 2MK; break-even at the damage a Drive bar buys for that character, and with a 1.5x Drive margin). sf6-drive-efficiency and quick-review-report read it.
 - buckler_replays.py: --type custom_room and --type battle_hub read Buckler's Custom Room and Battle Hub tabs (each keeps its own last 100), like --type ranked.
