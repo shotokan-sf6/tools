@@ -153,7 +153,7 @@ Replay reviews for Street Fighter 6. Claude reads each game's REFramework captur
 
 ## 3. What I look for in player profiles
 
-### Archetype (from E.X. Dojo)
+### Archetype
 - **Aggressive**:
   - lots of neutral Drive Rush, Drive Impact and jumping;
   - presses after blocking or on wake-up, mashes throw tech, reversals often;
