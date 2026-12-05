@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-04 (display names, 2MK Drive Rush numbers updated)
+- shared_core_db.py: `rename DB "NAME|CFN" NEWNAME [--remove]` sets a display name that ingests keep (stored as a `display_name` player flag); the in-game names are still recorded in player_names.
+- drc_breakeven.json: rerun on 3,273 2MK Drive Rush cancels (393 more, mostly Chun-Li); Chun-Li's break-even is now 64% / 100%, Cammy's 13% / 35%.
+
 ## 2026-12-04 (counter hits and punish counters from the game)
 - shared_core_analyze.py: counter hits and punish counters come from the capture when it has them (capture_replay v3.6 `victim_counter`: `dm` = counter hit, `fw` = punish counter, found with a REFramework probe on 2026-12-04). Such hits carry `first_hit_type: "capture"` and skip the estimate; older captures keep the estimate (first hit at 1.15x+ base damage, punish counters from a +2 hitstun difference). On the test game (9RJHF4QJQ) the read flags found 5 punish counters the estimate called counter or clean hits, and counter hits on specials and dive kicks the estimate missed.
 
