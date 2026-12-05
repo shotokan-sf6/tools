@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-04 (walking-direction damage lenses)
+- Damage lens "Walked in" split by the victim's movement just before the hit: Walked in (forward only), Hit walking back, Hit standing still, Thrown walking forward (likely a mistimed shimmy or walk-up), Thrown walking back, Thrown standing still. For throws the analyzer looks back to the frame before the grab.
+- lens_backfill.py: new `--from LENS` option (with `--overwrite`, only replaces hits whose stored lens is LENS).
+- Habit wording and labels for the new lenses in quick_review_reads.py, ranked_build.py, profiles_from_db.py and overview_from_db.py.
+
 ## 2026-12-04 (display names, 2MK Drive Rush numbers updated)
 - shared_core_db.py: `rename DB "NAME|CFN" NEWNAME [--remove]` sets a display name that ingests keep (stored as a `display_name` player flag); the in-game names are still recorded in player_names.
 - drc_breakeven.json: rerun on 3,273 2MK Drive Rush cancels (393 more, mostly Chun-Li); Chun-Li's break-even is now 64% / 100%, Cammy's 13% / 35%.
