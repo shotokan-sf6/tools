@@ -58,7 +58,7 @@ mkdir -p skills-personal && cp -r skills/. skills-personal/ && find skills-perso
 `sf6-coach-doctaafrikan` (notes from private coaching sessions) is kept local and gitignored. Without it the review still runs.
 
 ## Coaching lenses (`skills/local/`, not in the repo)
-The review method also loads coaching "lens" skills: paraphrased summaries of E.X. Dojo seminars. They stay out of the public repo for now (`skills/local/` is in `.gitignore`). The list of what each one covers is in `SKILLS.md` (also local only).
+The review method also loads coaching "lens" skills: paraphrased summaries of coaching seminars. They stay out of the public repo for now (`skills/local/` is in `.gitignore`). The list of what each one covers is in `SKILLS.md` (also local only).
 
 If you have them, put each in `skills/local/<name>/SKILL.md`. Without them the core skills still run; findings just won't be tagged with those lenses.
 
