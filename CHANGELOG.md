@@ -3,6 +3,7 @@
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
 ## 2026-12-08 (style labels, lone fireball / Drive Impact)
+- Combo libraries rebuilt with the 8 Dec BadTango (Marisa) sets.
 - `lethal_check.py`: a lone fireball or a lone Drive Impact is never a missed lethal (it can't be confirmed), like a lone light or 2MK.
 - `spectra.py` style labels renamed to describe rather than judge: Leaky spender → Loose spender, Spammer → Volume presser, Passive → Quiet, Gun-shy → Cautious, Parry-masher → Early parrier, Masher → Early presser, Walks into trouble → Cornered advancer, Pushed → Pushed back. Same in `shared-core-player-spectra.md`.
 

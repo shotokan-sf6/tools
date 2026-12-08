@@ -1,6 +1,6 @@
 {
  "character": "Marisa",
- "built_from": "sf6.db combo_routes (708 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (839 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
@@ -71,6 +71,37 @@
    }
   },
   {
+   "route": "2LK > 2LP > Dimachaerus",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 690,
+     "median": 690
+    }
+   },
+   "best": 1320,
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 31,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2LP > 4HP_HIT > Dimachaerus > DR > 4HP_HIT > Phalanx",
    "starter": "2LP",
    "position": "midscreen",
@@ -97,17 +128,48 @@
    }
   },
   {
+   "route": "2LP > 5MP > Dimachaerus",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2060,
+     "median": 2060
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2060,
+     "median": 2060
+    }
+   },
+   "best": 2060,
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 46,
+    "min": 46,
+    "max": 46,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2LP > Dimachaerus",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 1470,
      "median": 1470
     }
@@ -118,7 +180,7 @@
     "adv": 41,
     "min": 31,
     "max": 41,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -129,9 +191,14 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    },
     "counter hit": {
      "n": 2,
      "best": 1470,
@@ -141,10 +208,10 @@
    "best": 1470,
    "max_dist": 0.75,
    "oki": {
-    "adv": 36,
+    "adv": 41,
     "min": 31,
     "max": 41,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -212,28 +279,33 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 5,
    "killed": 0,
    "damage": {
-    "counter hit": {
+    "clean hit": {
      "n": 1,
+     "best": 3178,
+     "median": 3178
+    },
+    "counter hit": {
+     "n": 2,
      "best": 3568,
      "median": 3568
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 3568,
      "median": 3568
     }
    },
    "best": 3568,
-   "max_dist": 1.75,
+   "max_dist": 2.13,
    "oki": {
     "adv": 42,
     "min": 42,
-    "max": 42,
-    "n": 2,
-    "knockdown": "back recovery"
+    "max": 47,
+    "n": 5,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -243,7 +315,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 1,
    "damage": {
     "counter hit": {
@@ -252,18 +324,18 @@
      "median": 2635
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2910,
      "median": 2910
     }
    },
    "best": 2910,
-   "max_dist": 2.08,
+   "max_dist": 2.11,
    "oki": {
     "adv": 56,
     "min": 56,
     "max": 56,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -274,7 +346,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -288,19 +360,19 @@
      "median": 2240
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2240,
      "median": 2240
     }
    },
    "best": 2240,
-   "max_dist": 1.73,
+   "max_dist": 1.75,
    "oki": {
     "adv": 46,
     "min": 36,
-    "max": 46,
-    "n": 4,
-    "knockdown": "hard knockdown"
+    "max": 47,
+    "n": 5,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -310,11 +382,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 2100,
      "median": 2100
     },
@@ -325,12 +397,12 @@
     }
    },
    "best": 2240,
-   "max_dist": 1.45,
+   "max_dist": 1.78,
    "oki": {
-    "adv": 41,
+    "adv": 38,
     "min": 36,
     "max": 46,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -341,7 +413,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -350,7 +422,7 @@
      "median": 1380
     },
     "punish counter": {
-     "n": 1,
+     "n": 3,
      "best": 1520,
      "median": 1520
     },
@@ -361,12 +433,12 @@
     }
    },
    "best": 1520,
-   "max_dist": 1.82,
+   "max_dist": 2.38,
    "oki": {
     "adv": 8,
     "min": 8,
     "max": 8,
-    "n": 3,
+    "n": 5,
     "knockdown": "none"
    }
   },
@@ -451,6 +523,89 @@
     "max": 42,
     "n": 3,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "4HP_HIT > Gladius",
+   "starter": "4HP_HIT",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2100,
+     "median": 1720
+    }
+   },
+   "best": 2100,
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 36,
+    "min": 36,
+    "max": 36,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HK > DR > 6HK > DR > 5LK > Dimachaerus > DR > 4HP_HIT > Phalanx",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4404,
+     "median": 4189
+    }
+   },
+   "best": 4404,
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HK > DR > 6HK > DR > 5LK > Dimachaerus > 5HP",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4170,
+     "median": 4170
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3930,
+     "median": 3930
+    }
+   },
+   "best": 4170,
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -548,22 +703,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1800,
-     "median": 1770
+     "median": 1800
     }
    },
    "best": 1800,
    "max_dist": 1.32,
    "oki": {
-    "adv": 41,
+    "adv": 36,
     "min": 36,
     "max": 46,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -806,7 +961,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -820,7 +975,7 @@
      "median": 2420
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2420,
      "median": 2420
     }
@@ -831,7 +986,7 @@
     "adv": 46,
     "min": 36,
     "max": 46,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -904,13 +1059,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 2594,
-     "median": 2220
+     "median": 2280
     }
    },
    "best": 2594,
@@ -919,8 +1074,8 @@
     "adv": 31,
     "min": 31,
     "max": 41,
-    "n": 4,
-    "knockdown": "hard knockdown"
+    "n": 5,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -952,11 +1107,42 @@
   {
    "route": "Gladius > Gladius (charged)",
    "starter": "Gladius",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2640,
+     "median": 2376
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3120,
+     "median": 3120
+    }
+   },
+   "best": 3120,
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 50,
+    "min": 50,
+    "max": 50,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Gladius > Gladius (charged)",
+   "starter": "Gladius",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -970,7 +1156,7 @@
      "median": 2640
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2640,
      "median": 2640
     }
@@ -978,36 +1164,10 @@
    "best": 2640,
    "max_dist": 1.9,
    "oki": {
-    "adv": 45,
+    "adv": 50,
     "min": 40,
     "max": 50,
-    "n": 4,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "Gladius > Gladius (charged)",
-   "starter": "Gladius",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2640,
-     "median": 2376
-    }
-   },
-   "best": 2640,
-   "max_dist": 1.11,
-   "oki": {
-    "adv": 50,
-    "min": 50,
-    "max": 50,
-    "n": 1,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -1018,11 +1178,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 1200,
      "median": 1200
     }
@@ -1033,7 +1193,7 @@
     "adv": 32,
     "min": 22,
     "max": 32,
-    "n": 3,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
@@ -1116,7 +1276,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 25,
+   "seen": 26,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1130,7 +1290,7 @@
      "median": 610
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 840,
      "median": 840
     }
@@ -1141,7 +1301,7 @@
     "adv": 3,
     "min": -1,
     "max": 50,
-    "n": 24,
+    "n": 25,
     "knockdown": "none"
    }
   },
@@ -1152,7 +1312,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 13,
+   "seen": 14,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1161,7 +1321,7 @@
      "median": 840
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 840,
      "median": 840
     },
@@ -1174,10 +1334,10 @@
    "best": 920,
    "max_dist": 0.8,
    "oki": {
-    "adv": 1,
+    "adv": 2,
     "min": 1,
     "max": 24,
-    "n": 10,
+    "n": 11,
     "knockdown": "none"
    }
   },

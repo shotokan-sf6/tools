@@ -1,6 +1,6 @@
 {
  "character": "Mai",
- "built_from": "sf6.db combo_routes (6593 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (6698 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
@@ -563,7 +563,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 26,
+   "seen": 27,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -572,7 +572,7 @@
      "median": 1000
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 1170,
      "median": 1170
     }
@@ -583,7 +583,7 @@
     "adv": 27,
     "min": 27,
     "max": 50,
-    "n": 26,
+    "n": 27,
     "knockdown": "back recovery"
    }
   },
@@ -594,7 +594,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -603,7 +603,7 @@
      "median": 1130
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1170,
      "median": 1170
     }
@@ -614,7 +614,7 @@
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 9,
+    "n": 10,
     "knockdown": "hard knockdown"
    }
   },
@@ -1006,6 +1006,47 @@
    }
   },
   {
+   "route": "2LP > Hissatsu Shinobi Bachi (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 33,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1230,
+     "median": 1230
+    },
+    "counter hit": {
+     "n": 21,
+     "best": 1570,
+     "median": 1290
+    },
+    "punish counter": {
+     "n": 7,
+     "best": 1290,
+     "median": 1290
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1290,
+     "median": 1290
+    }
+   },
+   "best": 1570,
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 37,
+    "n": 32,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (H)",
    "starter": "2LP",
    "position": "midscreen",
@@ -1272,52 +1313,11 @@
   {
    "route": "2LP > Hissatsu Shinobi Bachi (L)",
    "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 32,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 1230,
-     "median": 1230
-    },
-    "counter hit": {
-     "n": 20,
-     "best": 1290,
-     "median": 1290
-    },
-    "punish counter": {
-     "n": 7,
-     "best": 1290,
-     "median": 1290
-    },
-    "reversal": {
-     "n": 2,
-     "best": 1290,
-     "median": 1290
-    }
-   },
-   "best": 1290,
-   "max_dist": 1.1,
-   "oki": {
-    "adv": 27,
-    "min": 27,
-    "max": 37,
-    "n": 31,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2LP > Hissatsu Shinobi Bachi (L)",
-   "starter": "2LP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 22,
+   "seen": 23,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1336,7 +1336,7 @@
      "median": 1290
     },
     "reversal": {
-     "n": 2,
+     "n": 3,
      "best": 1290,
      "median": 1290
     }
@@ -1347,7 +1347,7 @@
     "adv": 27,
     "min": 27,
     "max": 50,
-    "n": 21,
+    "n": 22,
     "knockdown": "back recovery"
    }
   },
@@ -1553,11 +1553,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 2,
    "damage": {
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 840,
      "median": 840
     },
@@ -1568,12 +1568,12 @@
     }
    },
    "best": 840,
-   "max_dist": 1.3,
+   "max_dist": 1.34,
    "oki": {
     "adv": 5,
     "min": 5,
     "max": 5,
-    "n": 5,
+    "n": 6,
     "knockdown": "none"
    }
   },
@@ -2215,13 +2215,13 @@
    "drive": 3,
    "super": 0,
    "stocks": 2,
-   "seen": 2,
-   "killed": 2,
+   "seen": 3,
+   "killed": 3,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 2132,
-     "median": 2132
+     "median": 2033
     },
     "counter hit": {
      "n": 1,
@@ -2357,7 +2357,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 79,
+   "seen": 83,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2366,23 +2366,23 @@
      "median": 2078
     },
     "counter hit": {
-     "n": 31,
-     "best": 2178,
+     "n": 34,
+     "best": 2270,
      "median": 2178
     },
     "punish counter": {
-     "n": 12,
+     "n": 13,
      "best": 2178,
      "median": 2178
     }
    },
-   "best": 2178,
-   "max_dist": 1.8,
+   "best": 2270,
+   "max_dist": 2.03,
    "oki": {
     "adv": 30,
     "min": 30,
     "max": 53,
-    "n": 75,
+    "n": 79,
     "knockdown": "back recovery"
    }
   },
@@ -2393,7 +2393,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 15,
+   "seen": 16,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2402,7 +2402,7 @@
      "median": 2078
     },
     "counter hit": {
-     "n": 8,
+     "n": 9,
      "best": 2178,
      "median": 2178
     },
@@ -2418,7 +2418,7 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 15,
+    "n": 16,
     "knockdown": "back recovery"
    }
   },
@@ -2450,6 +2450,37 @@
     "min": 45,
     "max": 45,
     "n": 6,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2078,
+     "median": 2078
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2178,
+     "median": 2047
+    }
+   },
+   "best": 2178,
+   "max_dist": 1.56,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -2600,37 +2631,6 @@
     "min": 30,
     "max": 40,
     "n": 24,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2078,
-     "median": 2078
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1916,
-     "median": 1916
-    }
-   },
-   "best": 2078,
-   "max_dist": 1.56,
-   "oki": {
-    "adv": 30,
-    "min": 30,
-    "max": 30,
-    "n": 1,
     "knockdown": "back recovery"
    }
   },
@@ -4697,11 +4697,16 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
+   "seen": 13,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 11,
+     "n": 12,
+     "best": 2798,
+     "median": 2798
+    },
+    "reversal": {
+     "n": 1,
      "best": 2798,
      "median": 2798
     }
@@ -4712,7 +4717,7 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 11,
+    "n": 13,
     "knockdown": "back recovery"
    }
   },
@@ -4965,7 +4970,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 40,
+   "seen": 41,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4979,7 +4984,7 @@
      "median": 2440
     },
     "punish counter": {
-     "n": 10,
+     "n": 11,
      "best": 2440,
      "median": 2080
     }
@@ -4990,7 +4995,7 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 36,
+    "n": 37,
     "knockdown": "back recovery"
    }
   },
@@ -5206,13 +5211,33 @@
    }
   },
   {
+   "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2212,
+     "median": 2182
+    }
+   },
+   "best": 2212,
+   "max_dist": 0.77,
+   "oki": null
+  },
+  {
    "route": "2MP > Ryuuenbu (M)",
    "starter": "2MP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 9,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5226,9 +5251,9 @@
      "median": 2120
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 2120,
-     "median": 1720
+     "median": 1920
     }
    },
    "best": 2120,
@@ -5237,7 +5262,7 @@
     "adv": 35,
     "min": 35,
     "max": 35,
-    "n": 8,
+    "n": 9,
     "knockdown": "hard knockdown"
    }
   },
@@ -6028,11 +6053,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 2540,
      "median": 2540
     },
@@ -6048,7 +6073,7 @@
     "adv": 44,
     "min": 44,
     "max": 44,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -6059,7 +6084,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 18,
+   "seen": 19,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -6068,7 +6093,7 @@
      "median": 2520
     },
     "counter hit": {
-     "n": 11,
+     "n": 12,
      "best": 2680,
      "median": 2680
     },
@@ -6084,7 +6109,7 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 18,
+    "n": 19,
     "knockdown": "hard knockdown"
    }
   },
@@ -6179,6 +6204,37 @@
     "max": 5,
     "n": 4,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "5HK > DR > 5HP > Ryuuenbu (H) > SA1",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2936,
+     "median": 2936
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2936,
+     "median": 2936
+    }
+   },
+   "best": 2936,
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 31,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -6281,7 +6337,7 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -6290,18 +6346,18 @@
      "median": 2432
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 2432,
      "median": 2432
     }
    },
    "best": 2432,
-   "max_dist": 1.56,
+   "max_dist": 1.81,
    "oki": {
     "adv": 38,
     "min": 38,
     "max": 48,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -6859,7 +6915,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 35,
+   "seen": 36,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -6873,7 +6929,7 @@
      "median": 2320
     },
     "punish counter": {
-     "n": 16,
+     "n": 17,
      "best": 2320,
      "median": 2320
     }
@@ -7168,7 +7224,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -7177,9 +7233,9 @@
      "median": 1600
     },
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2060,
-     "median": 1910
+     "median": 1760
     },
     "punish counter": {
      "n": 3,
@@ -7193,7 +7249,7 @@
     "adv": 3,
     "min": 3,
     "max": 27,
-    "n": 7,
+    "n": 8,
     "knockdown": "none"
    }
   },
@@ -7452,7 +7508,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -7466,7 +7522,7 @@
      "median": 1760
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 1760,
      "median": 1760
     }
@@ -7477,7 +7533,7 @@
     "adv": 3,
     "min": 3,
     "max": 3,
-    "n": 10,
+    "n": 11,
     "knockdown": "none"
    }
   },
@@ -7617,7 +7673,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 87,
+   "seen": 89,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -7626,7 +7682,7 @@
      "median": 1300
     },
     "counter hit": {
-     "n": 52,
+     "n": 54,
      "best": 1460,
      "median": 1460
     },
@@ -7647,7 +7703,7 @@
     "adv": -1,
     "min": -5,
     "max": 22,
-    "n": 87,
+    "n": 89,
     "knockdown": "none"
    }
   },
@@ -7689,11 +7745,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 73,
+   "seen": 74,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 20,
+     "n": 21,
      "best": 1300,
      "median": 1300
     },
@@ -7714,7 +7770,7 @@
     "adv": 0,
     "min": -35,
     "max": 7,
-    "n": 72,
+    "n": 73,
     "knockdown": "none"
    }
   },
@@ -7823,11 +7879,11 @@
    "drive": 3,
    "super": 1,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 2524,
      "median": 2524
     }
@@ -7838,7 +7894,7 @@
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 4,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -8574,7 +8630,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 16,
+   "seen": 17,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -8583,7 +8639,7 @@
      "median": 1230
     },
     "counter hit": {
-     "n": 11,
+     "n": 12,
      "best": 1290,
      "median": 1290
     },
@@ -8599,7 +8655,7 @@
     "adv": 27,
     "min": 27,
     "max": 37,
-    "n": 13,
+    "n": 14,
     "knockdown": "back recovery"
    }
   },
@@ -8651,7 +8707,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 33,
+   "seen": 34,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -8660,7 +8716,7 @@
      "median": 1230
     },
     "counter hit": {
-     "n": 22,
+     "n": 23,
      "best": 1290,
      "median": 1290
     },
@@ -8681,7 +8737,7 @@
     "adv": 27,
     "min": 27,
     "max": 37,
-    "n": 33,
+    "n": 34,
     "knockdown": "back recovery"
    }
   },
@@ -9172,11 +9228,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
+     "best": 2060,
+     "median": 2060
+    },
+    "punish counter": {
+     "n": 1,
      "best": 2060,
      "median": 2060
     }
@@ -9184,10 +9245,10 @@
    "best": 2060,
    "max_dist": 1.13,
    "oki": {
-    "adv": 28,
+    "adv": 23,
     "min": 23,
     "max": 33,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -9229,11 +9290,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 1980,
      "median": 1980
     }
@@ -9244,7 +9305,7 @@
     "adv": 27,
     "min": 27,
     "max": 37,
-    "n": 7,
+    "n": 8,
     "knockdown": "back recovery"
    }
   },
@@ -10350,11 +10411,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1220,
      "median": 1220
     }
@@ -10365,7 +10426,7 @@
     "adv": -1,
     "min": -1,
     "max": 0,
-    "n": 3,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -12030,7 +12091,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -12039,9 +12100,9 @@
      "median": 1590
     },
     "punish counter": {
-     "n": 1,
-     "best": 1460,
-     "median": 1460
+     "n": 2,
+     "best": 1590,
+     "median": 1525
     }
    },
    "best": 1590,
@@ -12050,7 +12111,7 @@
     "adv": 27,
     "min": 27,
     "max": 37,
-    "n": 6,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -12283,8 +12344,8 @@
    "oki": null,
    "composed_from": "2HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -12317,8 +12378,8 @@
    "oki": null,
    "composed_from": "2HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2HP > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -12404,8 +12465,8 @@
    "oki": null,
    "composed_from": "2HP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2HP > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -12433,8 +12494,8 @@
    "oki": null,
    "composed_from": "2HP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2HP > 2MP > SA2",
@@ -12563,8 +12624,8 @@
    "oki": null,
    "composed_from": "2LK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -12587,8 +12648,8 @@
    "oki": null,
    "composed_from": "2LK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LK > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -12606,7 +12667,7 @@
      "median": 3250
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 3420,
      "median": 3420
     }
@@ -12635,7 +12696,7 @@
      "median": 3380
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 3420,
      "median": 3420
     }
@@ -12664,7 +12725,7 @@
      "median": 3000
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 3170,
      "median": 3170
     }
@@ -12674,8 +12735,8 @@
    "oki": null,
    "composed_from": "2LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LK > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -12693,7 +12754,7 @@
      "median": 3130
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 3170,
      "median": 3170
     }
@@ -12703,8 +12764,8 @@
    "oki": null,
    "composed_from": "2LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -12728,7 +12789,7 @@
    "composed_from": "2LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -12752,7 +12813,7 @@
    "composed_from": "2LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -13003,8 +13064,8 @@
    "oki": null,
    "composed_from": "2LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13037,8 +13098,8 @@
    "oki": null,
    "composed_from": "2LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -13063,6 +13124,45 @@
    "super_add": 2250,
    "super_add_n": 5,
    "transition_seen": 24
+  },
+  {
+   "route": "2LP > Hissatsu Shinobi Bachi (L) > SA3",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3230,
+     "median": 3230
+    },
+    "counter hit": {
+     "n": 21,
+     "best": 3570,
+     "median": 3290
+    },
+    "punish counter": {
+     "n": 7,
+     "best": 3290,
+     "median": 3290
+    },
+    "reversal": {
+     "n": 2,
+     "best": 3290,
+     "median": 3290
+    }
+   },
+   "best": 3570,
+   "max_dist": 1.22,
+   "oki": null,
+   "composed_from": "2LP > Hissatsu Shinobi Bachi (L)",
+   "super_add": 2000,
+   "super_add_n": 49,
+   "transition_seen": 87
   },
   {
    "route": "2LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -13190,6 +13290,45 @@
    "transition_seen": 24
   },
   {
+   "route": "2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3064,
+     "median": 3064
+    },
+    "counter hit": {
+     "n": 21,
+     "best": 3404,
+     "median": 3124
+    },
+    "punish counter": {
+     "n": 7,
+     "best": 3124,
+     "median": 3124
+    },
+    "reversal": {
+     "n": 2,
+     "best": 3124,
+     "median": 3124
+    }
+   },
+   "best": 3404,
+   "max_dist": 1.22,
+   "oki": null,
+   "composed_from": "2LP > Hissatsu Shinobi Bachi (L)",
+   "super_add": 1834,
+   "super_add_n": 12,
+   "transition_seen": 24
+  },
+  {
    "route": "2LP > 2MP > Hissatsu Shinobi Bachi (L) > SA3",
    "starter": "2LP",
    "position": "midscreen",
@@ -13210,47 +13349,8 @@
    "oki": null,
    "composed_from": "2LP > 2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
-  },
-  {
-   "route": "2LP > Hissatsu Shinobi Bachi (L) > SA3",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 3230,
-     "median": 3230
-    },
-    "counter hit": {
-     "n": 20,
-     "best": 3290,
-     "median": 3290
-    },
-    "punish counter": {
-     "n": 7,
-     "best": 3290,
-     "median": 3290
-    },
-    "reversal": {
-     "n": 2,
-     "best": 3290,
-     "median": 3290
-    }
-   },
-   "best": 3290,
-   "max_dist": 1.1,
-   "oki": null,
-   "composed_from": "2LP > Hissatsu Shinobi Bachi (L)",
-   "super_add": 2000,
-   "super_add_n": 46,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13278,7 +13378,7 @@
      "median": 3290
     },
     "reversal": {
-     "n": 2,
+     "n": 3,
      "best": 3290,
      "median": 3290
     }
@@ -13288,8 +13388,8 @@
    "oki": null,
    "composed_from": "2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 46,
-   "transition_seen": 83
+   "super_add_n": 49,
+   "transition_seen": 87
   },
   {
    "route": "2LP > 5LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13317,8 +13417,8 @@
    "oki": null,
    "composed_from": "2LP > 5LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LP > 5LP > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13341,8 +13441,8 @@
    "oki": null,
    "composed_from": "2LP > 5LP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13365,47 +13465,8 @@
    "oki": null,
    "composed_from": "2LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
-  },
-  {
-   "route": "2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 3064,
-     "median": 3064
-    },
-    "counter hit": {
-     "n": 20,
-     "best": 3124,
-     "median": 3124
-    },
-    "punish counter": {
-     "n": 7,
-     "best": 3124,
-     "median": 3124
-    },
-    "reversal": {
-     "n": 2,
-     "best": 3124,
-     "median": 3124
-    }
-   },
-   "best": 3124,
-   "max_dist": 1.1,
-   "oki": null,
-   "composed_from": "2LP > Hissatsu Shinobi Bachi (L)",
-   "super_add": 1834,
-   "super_add_n": 12,
-   "transition_seen": 24
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -13433,7 +13494,7 @@
      "median": 3124
     },
     "reversal": {
-     "n": 2,
+     "n": 3,
      "best": 3124,
      "median": 3124
     }
@@ -13457,7 +13518,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 2920,
      "median": 2920
     },
@@ -13468,7 +13529,7 @@
     }
    },
    "best": 2920,
-   "max_dist": 1.3,
+   "max_dist": 1.34,
    "oki": null,
    "composed_from": "2LP > 2MP",
    "super_add": 2080,
@@ -13560,7 +13621,7 @@
    "composed_from": "2LP > 2MP",
    "super_add": 1600,
    "super_add_n": 22,
-   "transition_seen": 137
+   "transition_seen": 138
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Hissatsu Shinobi Bachi (H) > SA3",
@@ -13666,7 +13727,7 @@
    "composed_from": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13694,8 +13755,8 @@
    "oki": null,
    "composed_from": "2MK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MK > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13729,7 +13790,7 @@
    "composed_from": "2MK > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MK > DRC (burnout) > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -13763,7 +13824,7 @@
    "composed_from": "2MK > DRC (burnout) > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MK > DRC > 2MP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -13932,20 +13993,20 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3696,
-     "median": 3696
+     "best": 3718,
+     "median": 3718
     },
     "counter hit": {
      "n": 1,
-     "best": 3940,
-     "median": 3940
+     "best": 3962,
+     "median": 3962
     }
    },
-   "best": 3940,
+   "best": 3962,
    "max_dist": 1.66,
    "oki": null,
    "composed_from": "2MK > DRC > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura) > Ryuuenbu (M) (Homura)",
-   "super_add": 1362,
+   "super_add": 1384,
    "super_add_n": 2,
    "transition_seen": 10
   },
@@ -14043,8 +14104,8 @@
    "oki": null,
    "composed_from": "2MK > DRC > 2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura) > Ryuuenbu (M) (Homura) > SA2",
@@ -14057,21 +14118,21 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 3494,
-     "median": 3494
+     "n": 2,
+     "best": 3516,
+     "median": 3417
     },
     "counter hit": {
      "n": 1,
-     "best": 3742,
-     "median": 3742
+     "best": 3764,
+     "median": 3764
     }
    },
-   "best": 3742,
+   "best": 3764,
    "max_dist": 1.61,
    "oki": null,
    "composed_from": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura) > Ryuuenbu (M) (Homura)",
-   "super_add": 1362,
+   "super_add": 1384,
    "super_add_n": 2,
    "transition_seen": 10
   },
@@ -14101,8 +14162,8 @@
    "oki": null,
    "composed_from": "2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MK > DRC > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -14156,6 +14217,40 @@
    "super_add": 2400,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 36,
+     "best": 3478,
+     "median": 3478
+    },
+    "counter hit": {
+     "n": 34,
+     "best": 3670,
+     "median": 3578
+    },
+    "punish counter": {
+     "n": 13,
+     "best": 3578,
+     "median": 3578
+    }
+   },
+   "best": 3670,
+   "max_dist": 2.03,
+   "oki": null,
+   "composed_from": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
+   "super_add": 1400,
+   "super_add_n": 6,
+   "transition_seen": 24
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H) > Critical Art",
@@ -14271,41 +14366,7 @@
    "composed_from": "2MK > DRC > 5MP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
-  },
-  {
-   "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 36,
-     "best": 3478,
-     "median": 3478
-    },
-    "counter hit": {
-     "n": 31,
-     "best": 3578,
-     "median": 3578
-    },
-    "punish counter": {
-     "n": 12,
-     "best": 3578,
-     "median": 3578
-    }
-   },
-   "best": 3578,
-   "max_dist": 1.8,
-   "oki": null,
-   "composed_from": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
-   "super_add": 1400,
-   "super_add_n": 6,
-   "transition_seen": 24
+   "transition_seen": 87
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -14323,7 +14384,7 @@
      "median": 3478
     },
     "counter hit": {
-     "n": 8,
+     "n": 9,
      "best": 3578,
      "median": 3578
     },
@@ -14337,6 +14398,35 @@
    "max_dist": 1.66,
    "oki": null,
    "composed_from": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
+   "super_add": 1400,
+   "super_add_n": 6,
+   "transition_seen": 24
+  },
+  {
+   "route": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3478,
+     "median": 3478
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3578,
+     "median": 3447
+    }
+   },
+   "best": 3578,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 1400,
    "super_add_n": 6,
    "transition_seen": 24
@@ -14468,35 +14558,6 @@
    "transition_seen": 24
   },
   {
-   "route": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3478,
-     "median": 3478
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3316,
-     "median": 3316
-    }
-   },
-   "best": 3478,
-   "max_dist": 1.56,
-   "oki": null,
-   "composed_from": "2MK > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
-   "super_add": 1400,
-   "super_add_n": 6,
-   "transition_seen": 24
-  },
-  {
    "route": "2MK > DRC > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
    "starter": "2MK",
    "position": "midscreen",
@@ -14517,8 +14578,8 @@
    "oki": null,
    "composed_from": "2MK > DRC > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MK > DRC > 2MP > SA2",
@@ -14545,64 +14606,6 @@
    "transition_seen": 2
   },
   {
-   "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H) > SA1",
-   "starter": "2MK",
-   "position": "corner",
-   "drive": 6,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 3286,
-     "median": 3241
-    }
-   },
-   "best": 3286,
-   "max_dist": 1.0,
-   "oki": null,
-   "composed_from": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H)",
-   "super_add": 986,
-   "super_add_n": 33,
-   "transition_seen": 119
-  },
-  {
-   "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA1",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 6,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3286,
-     "median": 3286
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3286,
-     "median": 3286
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3146,
-     "median": 3146
-    }
-   },
-   "best": 3286,
-   "max_dist": 1.76,
-   "oki": null,
-   "composed_from": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
-   "super_add": 986,
-   "super_add_n": 33,
-   "transition_seen": 119
-  },
-  {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H) > SA2",
    "starter": "2MK",
    "position": "corner",
@@ -14624,7 +14627,7 @@
    "composed_from": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H)",
    "super_add": 985,
    "super_add_n": 17,
-   "transition_seen": 36
+   "transition_seen": 37
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA2",
@@ -14658,7 +14661,65 @@
    "composed_from": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
    "super_add": 985,
    "super_add_n": 17,
-   "transition_seen": 36
+   "transition_seen": 37
+  },
+  {
+   "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H) > SA1",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3254,
+     "median": 3209
+    }
+   },
+   "best": 3254,
+   "max_dist": 1.0,
+   "oki": null,
+   "composed_from": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 5HK > 2MP > Ryuuenbu (H)",
+   "super_add": 954,
+   "super_add_n": 34,
+   "transition_seen": 121
+  },
+  {
+   "route": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA1",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3254,
+     "median": 3254
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3254,
+     "median": 3254
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3114,
+     "median": 3114
+    }
+   },
+   "best": 3254,
+   "max_dist": 1.76,
+   "oki": null,
+   "composed_from": "2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
+   "super_add": 954,
+   "super_add_n": 34,
+   "transition_seen": 121
   },
   {
    "route": "2MK > DRC (burnout) > 2MP > SA2",
@@ -14743,35 +14804,6 @@
    "transition_seen": 24
   },
   {
-   "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2792,
-     "median": 2792
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 2548,
-     "median": 2535
-    }
-   },
-   "best": 2792,
-   "max_dist": 1.52,
-   "oki": null,
-   "composed_from": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H)",
-   "super_add": 986,
-   "super_add_n": 33,
-   "transition_seen": 119
-  },
-  {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > SA2",
    "starter": "2MK",
    "position": "midscreen",
@@ -14798,7 +14830,36 @@
    "composed_from": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H)",
    "super_add": 985,
    "super_add_n": 17,
-   "transition_seen": 36
+   "transition_seen": 37
+  },
+  {
+   "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2760,
+     "median": 2760
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2516,
+     "median": 2503
+    }
+   },
+   "best": 2760,
+   "max_dist": 1.52,
+   "oki": null,
+   "composed_from": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H)",
+   "super_add": 954,
+   "super_add_n": 34,
+   "transition_seen": 121
   },
   {
    "route": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) (Homura) > SA2",
@@ -14827,7 +14888,7 @@
    "composed_from": "2MK > DRC > 4HK > 2MP > Ryuuenbu (H) (Homura)",
    "super_add": 676,
    "super_add_n": 4,
-   "transition_seen": 18
+   "transition_seen": 19
   },
   {
    "route": "2MK > DRC (burnout) > 2MP > SA1",
@@ -14856,7 +14917,7 @@
    "composed_from": "2MK > DRC (burnout) > 2MP",
    "super_add": 1144,
    "super_add_n": 63,
-   "transition_seen": 137
+   "transition_seen": 138
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -14890,7 +14951,7 @@
    "composed_from": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -14914,7 +14975,7 @@
    "composed_from": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -14943,7 +15004,7 @@
    "composed_from": "2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -15030,7 +15091,7 @@
    "composed_from": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -15043,7 +15104,12 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 11,
+     "n": 12,
+     "best": 4798,
+     "median": 4798
+    },
+    "reversal": {
+     "n": 1,
      "best": 4798,
      "median": 4798
     }
@@ -15054,7 +15120,7 @@
    "composed_from": "2MP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (M) > SA3",
@@ -15140,7 +15206,7 @@
      "median": 4690
     },
     "punish counter": {
-     "n": 10,
+     "n": 11,
      "best": 4690,
      "median": 4330
     }
@@ -15218,8 +15284,8 @@
    "oki": null,
    "composed_from": "2MP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -15247,8 +15313,8 @@
    "oki": null,
    "composed_from": "2MP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -15309,6 +15375,30 @@
    "transition_seen": 24
   },
   {
+   "route": "2MP > 5HP > Ryuuenbu (H) (Homura) > Ryuuenbu (M) (Homura) > SA2",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 2,
+   "stocks": 2,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4454,
+     "median": 4454
+    }
+   },
+   "best": 4454,
+   "max_dist": 0.93,
+   "oki": null,
+   "composed_from": "2MP > 5HP > Ryuuenbu (H) (Homura) > Ryuuenbu (M) (Homura)",
+   "super_add": 1444,
+   "super_add_n": 3,
+   "transition_seen": 10
+  },
+  {
    "route": "2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
    "starter": "2MP",
    "position": "midscreen",
@@ -15329,7 +15419,7 @@
      "median": 4440
     },
     "punish counter": {
-     "n": 10,
+     "n": 11,
      "best": 4440,
      "median": 4080
     }
@@ -15339,8 +15429,8 @@
    "oki": null,
    "composed_from": "2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (M) > SA3",
@@ -15420,30 +15510,6 @@
    "transition_seen": 6
   },
   {
-   "route": "2MP > 5HP > Ryuuenbu (H) (Homura) > Ryuuenbu (M) (Homura) > SA2",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 2,
-   "stocks": 2,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 4411,
-     "median": 4411
-    }
-   },
-   "best": 4411,
-   "max_dist": 0.93,
-   "oki": null,
-   "composed_from": "2MP > 5HP > Ryuuenbu (H) (Homura) > Ryuuenbu (M) (Homura)",
-   "super_add": 1401,
-   "super_add_n": 3,
-   "transition_seen": 10
-  },
-  {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Critical Art",
    "starter": "2MP",
    "position": "midscreen",
@@ -15493,8 +15559,8 @@
    "oki": null,
    "composed_from": "2MP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -15522,8 +15588,8 @@
    "oki": null,
    "composed_from": "2MP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (M) > SA3",
@@ -15705,7 +15771,12 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 11,
+     "n": 12,
+     "best": 4198,
+     "median": 4198
+    },
+    "reversal": {
+     "n": 1,
      "best": 4198,
      "median": 4198
     }
@@ -15798,31 +15869,7 @@
    "composed_from": "2MP > 5HP > Ryuuenbu (OD) (Homura) > 5HP > Ryuuenbu (H) (Homura)",
    "super_add": 676,
    "super_add_n": 4,
-   "transition_seen": 18
-  },
-  {
-   "route": "2MP > 2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA1",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 6,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 4006,
-     "median": 3886
-    }
-   },
-   "best": 4006,
-   "max_dist": 0.84,
-   "oki": null,
-   "composed_from": "2MP > 2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
-   "super_add": 986,
-   "super_add_n": 33,
-   "transition_seen": 119
+   "transition_seen": 19
   },
   {
    "route": "2MP > 2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA2",
@@ -15846,7 +15893,31 @@
    "composed_from": "2MP > 2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
    "super_add": 985,
    "super_add_n": 17,
-   "transition_seen": 36
+   "transition_seen": 37
+  },
+  {
+   "route": "2MP > 2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA1",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3974,
+     "median": 3854
+    }
+   },
+   "best": 3974,
+   "max_dist": 0.84,
+   "oki": null,
+   "composed_from": "2MP > 2MK > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
+   "super_add": 954,
+   "super_add_n": 34,
+   "transition_seen": 121
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -15879,8 +15950,8 @@
    "oki": null,
    "composed_from": "2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 46,
-   "transition_seen": 83
+   "super_add_n": 49,
+   "transition_seen": 87
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -15903,8 +15974,8 @@
    "oki": null,
    "composed_from": "2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 46,
-   "transition_seen": 83
+   "super_add_n": 49,
+   "transition_seen": 87
   },
   {
    "route": "2MP > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -15961,8 +16032,8 @@
    "oki": null,
    "composed_from": "2MP > 2MK > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > 2MK > Hissatsu Shinobi Bachi (L) > SA3",
@@ -15985,8 +16056,8 @@
    "oki": null,
    "composed_from": "2MP > 2MK > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura) > SA2",
@@ -16010,7 +16081,7 @@
    "composed_from": "2MP > DRC > 4HK > 2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura)",
    "super_add": 676,
    "super_add_n": 4,
-   "transition_seen": 18
+   "transition_seen": 19
   },
   {
    "route": "2MP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -16149,8 +16220,32 @@
    "oki": null,
    "composed_from": "2MP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
+  },
+  {
+   "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > Critical Art",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3561,
+     "median": 3531
+    }
+   },
+   "best": 3561,
+   "max_dist": 0.77,
+   "oki": null,
+   "composed_from": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
+   "super_add": 1349,
+   "super_add_n": 2,
+   "transition_seen": 3
   },
   {
    "route": "2MP > 5HP > Ryuuenbu (H) > SA2",
@@ -16179,7 +16274,7 @@
    "composed_from": "2MP > 5HP > Ryuuenbu (H)",
    "super_add": 1135,
    "super_add_n": 20,
-   "transition_seen": 36
+   "transition_seen": 37
   },
   {
    "route": "2MP > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -16202,8 +16297,8 @@
    "oki": null,
    "composed_from": "2MP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "2MP > Ryuuenbu (OD) > SA1",
@@ -16259,6 +16354,54 @@
    "transition_seen": 16
   },
   {
+   "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA2",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 2,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3197,
+     "median": 3167
+    }
+   },
+   "best": 3197,
+   "max_dist": 0.77,
+   "oki": null,
+   "composed_from": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
+   "super_add": 985,
+   "super_add_n": 17,
+   "transition_seen": 37
+  },
+  {
+   "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) > SA1",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3166,
+     "median": 3136
+    }
+   },
+   "best": 3166,
+   "max_dist": 0.77,
+   "oki": null,
+   "composed_from": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H)",
+   "super_add": 954,
+   "super_add_n": 34,
+   "transition_seen": 121
+  },
+  {
    "route": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura) > SA2",
    "starter": "2MP",
    "position": "corner",
@@ -16280,7 +16423,7 @@
    "composed_from": "2MP > DRC (burnout) > 4HK > 2MP > Ryuuenbu (H) (Homura)",
    "super_add": 676,
    "super_add_n": 4,
-   "transition_seen": 18
+   "transition_seen": 19
   },
   {
    "route": "4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -16298,7 +16441,7 @@
      "median": 4770
     },
     "counter hit": {
-     "n": 11,
+     "n": 12,
      "best": 4930,
      "median": 4930
     },
@@ -16361,8 +16504,8 @@
    "oki": null,
    "composed_from": "4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "4HK > 2MP > SA2",
@@ -16425,7 +16568,7 @@
    "composed_from": "4HK > 4HK target combo",
    "super_add": 1200,
    "super_add_n": 5,
-   "transition_seen": 35
+   "transition_seen": 36
   },
   {
    "route": "5HK > DR > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (M) > SA3",
@@ -16477,18 +16620,18 @@
      "median": 4432
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 4432,
      "median": 4432
     }
    },
    "best": 4432,
-   "max_dist": 1.56,
+   "max_dist": 1.81,
    "oki": null,
    "composed_from": "5HK > DR > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5HK > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -16535,8 +16678,8 @@
    "oki": null,
    "composed_from": "5HK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5HK > DR > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -16554,13 +16697,13 @@
      "median": 3832
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 3832,
      "median": 3832
     }
    },
    "best": 3832,
-   "max_dist": 1.56,
+   "max_dist": 1.81,
    "oki": null,
    "composed_from": "5HK > DR > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 1400,
@@ -16592,30 +16735,6 @@
    "transition_seen": 3
   },
   {
-   "route": "5HK > DR > 5HP > Ryuuenbu (H) > SA1",
-   "starter": "5HK",
-   "position": "corner",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 3296,
-     "median": 3296
-    }
-   },
-   "best": 3296,
-   "max_dist": 1.23,
-   "oki": null,
-   "composed_from": "5HK > DR > 5HP > Ryuuenbu (H)",
-   "super_add": 1200,
-   "super_add_n": 21,
-   "transition_seen": 119
-  },
-  {
    "route": "5HK > DR > 5HP > Ryuuenbu (H) > SA2",
    "starter": "5HK",
    "position": "corner",
@@ -16637,7 +16756,7 @@
    "composed_from": "5HK > DR > 5HP > Ryuuenbu (H)",
    "super_add": 1135,
    "super_add_n": 20,
-   "transition_seen": 36
+   "transition_seen": 37
   },
   {
    "route": "5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -16660,7 +16779,7 @@
      "median": 4570
     },
     "punish counter": {
-     "n": 16,
+     "n": 17,
      "best": 4570,
      "median": 4570
     }
@@ -16700,7 +16819,7 @@
    "composed_from": "5HP > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -16781,9 +16900,9 @@
      "median": 4000
     },
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 4460,
-     "median": 4310
+     "median": 4160
     },
     "punish counter": {
      "n": 3,
@@ -16831,7 +16950,7 @@
    "composed_from": "5HP > Ryuuenbu (OD) (Homura) > 5HP > Ryuuenbu (H) (Homura)",
    "super_add": 980,
    "super_add_n": 6,
-   "transition_seen": 18
+   "transition_seen": 19
   },
   {
    "route": "5HP > Ryuuenbu (L) > Critical Art",
@@ -16849,9 +16968,9 @@
      "median": 3915
     },
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 4375,
-     "median": 4225
+     "median": 4075
     },
     "punish counter": {
      "n": 3,
@@ -16970,7 +17089,7 @@
      "median": 4160
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 4160,
      "median": 4160
     }
@@ -17033,7 +17152,7 @@
      "median": 4075
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 4075,
      "median": 4075
     }
@@ -17072,8 +17191,8 @@
    "oki": null,
    "composed_from": "5HP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5HP > Ryuuenbu (OD) > SA1",
@@ -17155,7 +17274,7 @@
    "composed_from": "5HP > Ryuuenbu (H)",
    "super_add": 1771,
    "super_add_n": 2,
-   "transition_seen": 36
+   "transition_seen": 37
   },
   {
    "route": "5HP > Ryuuenbu (H) > SA2",
@@ -17189,7 +17308,7 @@
    "composed_from": "5HP > Ryuuenbu (H)",
    "super_add": 1771,
    "super_add_n": 2,
-   "transition_seen": 36
+   "transition_seen": 37
   },
   {
    "route": "5HP > Ryuuenbu (H) > SA1",
@@ -17218,7 +17337,7 @@
    "composed_from": "5HP > Ryuuenbu (H)",
    "super_add": 1553,
    "super_add_n": 30,
-   "transition_seen": 119
+   "transition_seen": 121
   },
   {
    "route": "5HP > Ryuuenbu (H) > Critical Art",
@@ -17310,7 +17429,7 @@
    "composed_from": "5LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -17334,7 +17453,7 @@
    "composed_from": "5LP > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -17363,7 +17482,7 @@
    "composed_from": "5LP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -17387,7 +17506,7 @@
    "composed_from": "5LP > 2MK > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -17531,8 +17650,8 @@
    "oki": null,
    "composed_from": "5LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -17560,8 +17679,8 @@
    "oki": null,
    "composed_from": "5LP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2MK > Hissatsu Shinobi Bachi (M) > SA3",
@@ -17613,8 +17732,8 @@
    "oki": null,
    "composed_from": "5LP > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -17743,7 +17862,7 @@
      "median": 3480
     },
     "counter hit": {
-     "n": 11,
+     "n": 12,
      "best": 3540,
      "median": 3540
     },
@@ -17777,7 +17896,7 @@
      "median": 3480
     },
     "counter hit": {
-     "n": 22,
+     "n": 23,
      "best": 3540,
      "median": 3540
     },
@@ -17903,8 +18022,8 @@
    "oki": null,
    "composed_from": "5LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2MP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -17932,8 +18051,8 @@
    "oki": null,
    "composed_from": "5LP > 2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -17951,7 +18070,7 @@
      "median": 3230
     },
     "counter hit": {
-     "n": 11,
+     "n": 12,
      "best": 3290,
      "median": 3290
     },
@@ -17966,8 +18085,8 @@
    "oki": null,
    "composed_from": "5LP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18005,8 +18124,8 @@
    "oki": null,
    "composed_from": "5LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 46,
-   "transition_seen": 83
+   "super_add_n": 49,
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18024,7 +18143,7 @@
      "median": 3230
     },
     "counter hit": {
-     "n": 22,
+     "n": 23,
      "best": 3290,
      "median": 3290
     },
@@ -18044,8 +18163,8 @@
    "oki": null,
    "composed_from": "5LP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18073,8 +18192,8 @@
    "oki": null,
    "composed_from": "5LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 46,
-   "transition_seen": 83
+   "super_add_n": 49,
+   "transition_seen": 87
   },
   {
    "route": "5LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18097,8 +18216,8 @@
    "oki": null,
    "composed_from": "5LP > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -18237,8 +18356,8 @@
    "oki": null,
    "composed_from": "5LP > 2MP > Ryuuenbu (H)",
    "super_add": 1200,
-   "super_add_n": 21,
-   "transition_seen": 119
+   "super_add_n": 22,
+   "transition_seen": 121
   },
   {
    "route": "5LP > 2MP > Ryuuenbu (H) > SA2",
@@ -18262,7 +18381,7 @@
    "composed_from": "5LP > 2MP > Ryuuenbu (H)",
    "super_add": 1135,
    "super_add_n": 20,
-   "transition_seen": 36
+   "transition_seen": 37
   },
   {
    "route": "5LP > 2MP > SA1",
@@ -18286,7 +18405,7 @@
    "composed_from": "5LP > 2MP",
    "super_add": 1600,
    "super_add_n": 22,
-   "transition_seen": 137
+   "transition_seen": 138
   },
   {
    "route": "5MK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -18343,8 +18462,8 @@
    "oki": null,
    "composed_from": "5MK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5MK > 2MK > Hissatsu Shinobi Bachi (H) > SA3",
@@ -18382,6 +18501,11 @@
    "damage": {
     "counter hit": {
      "n": 2,
+     "best": 4460,
+     "median": 4460
+    },
+    "punish counter": {
+     "n": 1,
      "best": 4460,
      "median": 4460
     }
@@ -18434,7 +18558,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 4230,
      "median": 4230
     }
@@ -18482,7 +18606,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 3980,
      "median": 3980
     }
@@ -18492,8 +18616,8 @@
    "oki": null,
    "composed_from": "5MK > 2MK > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5MK > 2MK > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18516,8 +18640,8 @@
    "oki": null,
    "composed_from": "5MK > 2MK > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5MP > Hissatsu Shinobi Bachi (H) > SA3",
@@ -18575,7 +18699,7 @@
    "composed_from": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18604,7 +18728,7 @@
    "composed_from": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5MP > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18633,7 +18757,7 @@
    "composed_from": "5MP > DRC > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "5MP > DRC > 2MP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -18783,7 +18907,7 @@
    "composed_from": "5MP > Ryuuenbu (OD) (Homura) > 5HP > Ryuuenbu (H) (Homura)",
    "super_add": 980,
    "super_add_n": 6,
-   "transition_seen": 18
+   "transition_seen": 19
   },
   {
    "route": "5MP > DRC > 2MP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18811,8 +18935,8 @@
    "oki": null,
    "composed_from": "5MP > DRC > 2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18840,8 +18964,8 @@
    "oki": null,
    "composed_from": "5MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -18869,8 +18993,8 @@
    "oki": null,
    "composed_from": "5MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "5MP > Hissatsu Shinobi Bachi (M) > SA3",
@@ -19100,35 +19224,6 @@
    "transition_seen": 2
   },
   {
-   "route": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
-   "starter": "5MP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3266,
-     "median": 3266
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3266,
-     "median": 3266
-    }
-   },
-   "best": 3266,
-   "max_dist": 1.42,
-   "oki": null,
-   "composed_from": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H)",
-   "super_add": 986,
-   "super_add_n": 33,
-   "transition_seen": 119
-  },
-  {
    "route": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > SA2",
    "starter": "5MP",
    "position": "midscreen",
@@ -19155,7 +19250,36 @@
    "composed_from": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H)",
    "super_add": 985,
    "super_add_n": 17,
-   "transition_seen": 36
+   "transition_seen": 37
+  },
+  {
+   "route": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H) > SA1",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3234,
+     "median": 3234
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3234,
+     "median": 3234
+    }
+   },
+   "best": 3234,
+   "max_dist": 1.42,
+   "oki": null,
+   "composed_from": "5MP > DRC > 4HK > 2MP > Ryuuenbu (H)",
+   "super_add": 954,
+   "super_add_n": 34,
+   "transition_seen": 121
   },
   {
    "route": "5MP > 2MP > SA1",
@@ -19179,7 +19303,7 @@
    "composed_from": "5MP > 2MP",
    "super_add": 1600,
    "super_add_n": 22,
-   "transition_seen": 137
+   "transition_seen": 138
   },
   {
    "route": "6MP > 2MP > Hissatsu Shinobi Bachi (H) > SA3",
@@ -19332,8 +19456,8 @@
    "oki": null,
    "composed_from": "6MP > 2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "6MP > 2MP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -19356,8 +19480,8 @@
    "oki": null,
    "composed_from": "6MP > 2MP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "6MP > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -19404,8 +19528,8 @@
    "oki": null,
    "composed_from": "6MP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "6MP > 2MP > SA2",
@@ -19463,7 +19587,7 @@
    "composed_from": "6MP > 2MP",
    "super_add": 1600,
    "super_add_n": 22,
-   "transition_seen": 137
+   "transition_seen": 138
   },
   {
    "route": "Drive Impact > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (M) > SA3",
@@ -19558,8 +19682,8 @@
    "oki": null,
    "composed_from": "Drive Impact > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "Drive Impact > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -19582,8 +19706,8 @@
    "oki": null,
    "composed_from": "Drive Impact > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "Drive Impact > 5HP > DRC (burnout) > 4HK > 2MP > SA2",
@@ -19679,7 +19803,7 @@
    "composed_from": "Drive Impact > 5HP > Ryuuenbu (H)",
    "super_add": 1135,
    "super_add_n": 20,
-   "transition_seen": 36
+   "transition_seen": 37
   },
   {
    "route": "Drive Impact > 5HP > DRC (burnout) > 4HK > 2MP > SA1",
@@ -19693,17 +19817,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2095,
-     "median": 2086
+     "best": 2207,
+     "median": 2198
     }
    },
-   "best": 2095,
+   "best": 2207,
    "max_dist": 0.74,
    "oki": null,
    "composed_from": "Drive Impact > 5HP > DRC (burnout) > 4HK > 2MP",
-   "super_add": 905,
-   "super_add_n": 8,
-   "transition_seen": 137
+   "super_add": 1017,
+   "super_add_n": 9,
+   "transition_seen": 138
   },
   {
    "route": "Kachousen (fireball) (OD) > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -19761,7 +19885,7 @@
    "composed_from": "Kachousen (fireball) (OD) > 2LP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "Kachousen (fireball) (OD) > DR > 2MK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -19785,7 +19909,7 @@
    "composed_from": "Kachousen (fireball) (OD) > DR > 2MK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "Kachousen (fireball) (OD) > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -19813,8 +19937,8 @@
    "oki": null,
    "composed_from": "Kachousen (fireball) (OD) > 2MK > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "Kachousen (fireball) (OD) > 2LP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -19891,7 +20015,7 @@
    "composed_from": "Kachousen (fireball) (OD) > DR > 2LP > 5LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "Kachousen (fireball) (OD) > DR > 2LP > 5LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -19963,7 +20087,7 @@
    "composed_from": "j.HK > 5HP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "j.HK > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -19987,7 +20111,7 @@
    "composed_from": "j.HK > 2MP > DRC > 4HK > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
    "super_add_n": 22,
-   "transition_seen": 83
+   "transition_seen": 87
   },
   {
    "route": "j.HK > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -20151,7 +20275,7 @@
    "composed_from": "j.HK > 2MP",
    "super_add": 1600,
    "super_add_n": 22,
-   "transition_seen": 137
+   "transition_seen": 138
   },
   {
    "route": "j.HK > 2MP > SA1",
@@ -20180,7 +20304,7 @@
    "composed_from": "j.HK > 2MP",
    "super_add": 1600,
    "super_add_n": 22,
-   "transition_seen": 137
+   "transition_seen": 138
   },
   {
    "route": "j.HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -20290,8 +20414,8 @@
    "oki": null,
    "composed_from": "j.HP > 2MP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.HP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -20319,8 +20443,8 @@
    "oki": null,
    "composed_from": "j.HP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.HP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L) > SA3",
@@ -20343,8 +20467,8 @@
    "oki": null,
    "composed_from": "j.HP > 5HP > Ryuuenbu (H) > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.LK > 5LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -20401,8 +20525,8 @@
    "oki": null,
    "composed_from": "j.LK > 5LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.LK > 2LP > Hissatsu Shinobi Bachi (L) > Critical Art",
@@ -20449,9 +20573,9 @@
      "median": 3840
     },
     "punish counter": {
-     "n": 1,
-     "best": 3710,
-     "median": 3710
+     "n": 2,
+     "best": 3840,
+     "median": 3775
     }
    },
    "best": 3840,
@@ -20565,8 +20689,8 @@
    "oki": null,
    "composed_from": "j.LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.LK > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -20584,9 +20708,9 @@
      "median": 3590
     },
     "punish counter": {
-     "n": 1,
-     "best": 3460,
-     "median": 3460
+     "n": 2,
+     "best": 3590,
+     "median": 3525
     }
    },
    "best": 3590,
@@ -20594,8 +20718,8 @@
    "oki": null,
    "composed_from": "j.LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.LK > 5LP > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -20618,8 +20742,8 @@
    "oki": null,
    "composed_from": "j.LK > 5LP > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.LK > 5LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -20647,8 +20771,8 @@
    "oki": null,
    "composed_from": "j.LK > 5LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   },
   {
    "route": "j.LK > 2LK > 2LP > Hissatsu Shinobi Bachi (L) > SA3",
@@ -20671,8 +20795,8 @@
    "oki": null,
    "composed_from": "j.LK > 2LK > 2LP > Hissatsu Shinobi Bachi (L)",
    "super_add": 2000,
-   "super_add_n": 24,
-   "transition_seen": 83
+   "super_add_n": 27,
+   "transition_seen": 87
   }
  ],
  "hand": []
