@@ -261,3 +261,9 @@ The player in focus (you) is set once, not in code. `tools/paths.py` reads `SHOT
 `player_name` is your in-game name; `other_names` lists names you've used before (full_review_decision_presses.py counts them as you); `cfn_id` is your Buckler short ID. The Claude plugin's setup skill writes this file. Tools that need a player (`shared_core_db.py history`, `profiles_from_db.py`, `quick_review_reads.py`, `overview_from_db.py`, `ranked_build.py`, `spectra_backfill.py`, `full_review_decision_presses.py`) use it when you don't pass one, and stop with a clear message when neither is set. `batch/buckler_replays.py` uses `cfn_id` when no CFN ID is given. Reviewing someone else: pass their name (`--player`, `--me`) as before.
 
 Captures are found by replay ID or file name in those folders, as `.json` or `.json.gz`, so a capture path stored in the database on another machine still resolves. The batch recorder reads the same `SHOTOKAN_HOME` / `SHOTOKAN_REPLAYS` from `batch/.env` (`REPLAYS_DIR` still works). Paths in the docs and skills, like `D:\SF6-Claude-Coaching`, are examples.
+
+## Thanks
+A note from .shog, who made SHOTOKAN:
+- My training partners in the AZFGC (Arizona FGC).
+- The Newbie Fight Club players, for helping beta test SHOTOKAN.
+- E.X. Dojo, for data gathering, discussion and training.

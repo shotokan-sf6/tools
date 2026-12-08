@@ -1,6 +1,6 @@
 {
  "character": "Elena",
- "built_from": "sf6.db combo_routes (1283 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1382 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
@@ -497,12 +497,12 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 1080,
+     "n": 3,
+     "best": 1230,
      "median": 1080
     },
     "punish counter": {
@@ -519,10 +519,41 @@
    "best": 1350,
    "max_dist": 1.32,
    "oki": {
-    "adv": 39,
+    "adv": 44,
     "min": 34,
     "max": 44,
-    "n": 4,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > Spinning Scythe",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1020,
+     "median": 1020
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1350,
+     "median": 1350
+    }
+   },
+   "best": 1350,
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 34,
+    "min": 25,
+    "max": 44,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -657,13 +688,18 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 3,
      "best": 2220,
      "median": 2220
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2340,
+     "median": 2340
     },
     "punish counter": {
      "n": 2,
@@ -677,7 +713,7 @@
     "adv": 37,
     "min": 37,
     "max": 37,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -805,6 +841,37 @@
    "oki": null
   },
   {
+   "route": "2MP > DRC > 5MK > 2HP > DRC (burnout) > 5MK > 2HP > Spinning Scythe > SA2 Revival Dance",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 6,
+   "super": 2,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4016,
+     "median": 4016
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4016,
+     "median": 4016
+    }
+   },
+   "best": 4016,
+   "max_dist": 1.43,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "2MP > Spinning Scythe > DR > 2MP > Rhino Horn > Scratch Wheel",
    "starter": "2MP",
    "position": "midscreen",
@@ -868,7 +935,7 @@
    "drive": 3,
    "super": 2,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -877,18 +944,18 @@
      "median": 3216
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3216,
      "median": 3216
     }
    },
    "best": 3216,
-   "max_dist": 1.29,
+   "max_dist": 1.45,
    "oki": {
     "adv": 1,
     "min": 1,
     "max": 24,
-    "n": 3,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
@@ -930,9 +997,14 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2989,
+     "median": 2989
+    },
     "punish counter": {
      "n": 2,
      "best": 3109,
@@ -945,7 +1017,7 @@
     "adv": 36,
     "min": 36,
     "max": 36,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -956,7 +1028,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 13,
+   "seen": 14,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -970,7 +1042,7 @@
      "median": 2901
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 2901,
      "median": 2901
     }
@@ -981,7 +1053,7 @@
     "adv": 37,
     "min": 37,
     "max": 38,
-    "n": 13,
+    "n": 14,
     "knockdown": "back recovery"
    }
   },
@@ -1054,11 +1126,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 2000,
      "median": 2000
     }
@@ -1068,8 +1140,8 @@
    "oki": {
     "adv": 39,
     "min": 39,
-    "max": 39,
-    "n": 3,
+    "max": 49,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -1132,7 +1204,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1146,7 +1218,7 @@
      "median": 2280
     },
     "punish counter": {
-     "n": 4,
+     "n": 5,
      "best": 2280,
      "median": 2280
     }
@@ -1157,7 +1229,7 @@
     "adv": 50,
     "min": 47,
     "max": 57,
-    "n": 10,
+    "n": 11,
     "knockdown": "hard knockdown"
    }
   },
@@ -1184,6 +1256,32 @@
     "min": 50,
     "max": 50,
     "n": 1,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HK > 2LP > Spinning Scythe",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2100,
+     "median": 2100
+    }
+   },
+   "best": 2100,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -1375,7 +1473,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1387,15 +1485,20 @@
      "n": 2,
      "best": 1760,
      "median": 1560
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1760,
+     "median": 1760
     }
    },
    "best": 1760,
    "max_dist": 1.98,
    "oki": {
-    "adv": 45,
+    "adv": 54,
     "min": 45,
-    "max": 63,
-    "n": 3,
+    "max": 65,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -1459,6 +1562,37 @@
     "max": 37,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LP > 2LP > Spinning Scythe",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1020,
+     "median": 1020
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1230,
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 34,
+    "min": 25,
+    "max": 44,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -1902,6 +2036,32 @@
    }
   },
   {
+   "route": "5MP > 2LP > DRC > 2LP > 2HP > Spinning Scythe > Rhino Horn",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2716,
+     "median": 2716
+    }
+   },
+   "best": 2716,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5MP > 5LK > DRC > 2LP > 2HP > Spinning Scythe > Rhino Horn",
    "starter": "5MP",
    "position": "midscreen",
@@ -1965,7 +2125,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 11,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1979,9 +2139,9 @@
      "median": 2640
     },
     "punish counter": {
-     "n": 2,
+     "n": 5,
      "best": 2640,
-     "median": 1980
+     "median": 2640
     }
    },
    "best": 2640,
@@ -1989,9 +2149,9 @@
    "oki": {
     "adv": 37,
     "min": 37,
-    "max": 37,
-    "n": 6,
-    "knockdown": "hard knockdown"
+    "max": 47,
+    "n": 9,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -2001,7 +2161,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -2010,9 +2170,9 @@
      "median": 2640
     },
     "punish counter": {
-     "n": 1,
+     "n": 3,
      "best": 2640,
-     "median": 2640
+     "median": 1320
     }
    },
    "best": 2640,
@@ -2021,7 +2181,7 @@
     "adv": 37,
     "min": 37,
     "max": 37,
-    "n": 2,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -2130,17 +2290,53 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 1920,
      "median": 1920
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1920,
+     "median": 1920
     }
    },
    "best": 1920,
-   "max_dist": 0.7,
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 47,
+    "min": 42,
+    "max": 52,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5MP > 5MP_MP > Spinning Scythe",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1920,
+     "median": 1920
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1920,
+     "median": 1920
+    }
+   },
+   "best": 1920,
+   "max_dist": 0.91,
    "oki": {
     "adv": 42,
     "min": 42,
@@ -2326,22 +2522,27 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 11,
    "killed": 1,
    "damage": {
     "clean hit": {
      "n": 10,
      "best": 1200,
      "median": 1200
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
     }
    },
-   "best": 1200,
+   "best": 1320,
    "max_dist": 1.51,
    "oki": {
     "adv": 29,
     "min": 29,
     "max": 39,
-    "n": 9,
+    "n": 10,
     "knockdown": "back recovery"
    }
   },
@@ -2461,7 +2662,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -2470,7 +2671,7 @@
      "median": 1200
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1200,
      "median": 1200
     }
@@ -2478,10 +2679,10 @@
    "best": 1320,
    "max_dist": 1.66,
    "oki": {
-    "adv": 46,
-    "min": 45,
+    "adv": 45,
+    "min": 35,
     "max": 48,
-    "n": 4,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -2921,8 +3122,8 @@
    "oki": null,
    "composed_from": "2LP > 2MP > DRC > 5MK > 2HP > Spinning Scythe",
    "super_add": 956,
-   "super_add_n": 5,
-   "transition_seen": 8
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "2LP > 5LK > DRC > 2LP > 2HP > Spinning Scythe > SA2 Revival Dance",
@@ -2950,8 +3151,8 @@
    "oki": null,
    "composed_from": "2LP > 5LK > DRC > 2LP > 2HP > Spinning Scythe",
    "super_add": 956,
-   "super_add_n": 5,
-   "transition_seen": 8
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "2LP > Spinning Scythe > SA2 Revival Dance",
@@ -2964,8 +3165,8 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 2036,
+     "n": 3,
+     "best": 2186,
      "median": 2036
     },
     "punish counter": {
@@ -2984,8 +3185,37 @@
    "oki": null,
    "composed_from": "2LP > Spinning Scythe",
    "super_add": 956,
-   "super_add_n": 5,
-   "transition_seen": 8
+   "super_add_n": 8,
+   "transition_seen": 10
+  },
+  {
+   "route": "2LP > Spinning Scythe > SA2 Revival Dance",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 2,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1976,
+     "median": 1976
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2306,
+     "median": 2306
+    }
+   },
+   "best": 2306,
+   "max_dist": 1.0,
+   "oki": null,
+   "composed_from": "2LP > Spinning Scythe",
+   "super_add": 956,
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "2MK > 2MP > DRC > 5MK > 2HP > Spinning Scythe > Rhino Horn > SA3 Song of the Grasslands",
@@ -3059,6 +3289,11 @@
      "n": 3,
      "best": 4220,
      "median": 4220
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4340,
+     "median": 4340
     },
     "punish counter": {
      "n": 2,
@@ -3163,7 +3398,7 @@
      "median": 4760
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 4760,
      "median": 4760
     }
@@ -3221,8 +3456,32 @@
    "oki": null,
    "composed_from": "5HK > 2LP > DRC > 2LP > 2HP > Spinning Scythe",
    "super_add": 956,
-   "super_add_n": 5,
-   "transition_seen": 8
+   "super_add_n": 8,
+   "transition_seen": 10
+  },
+  {
+   "route": "5HK > 2LP > Spinning Scythe > SA2 Revival Dance",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 2,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3056,
+     "median": 3056
+    }
+   },
+   "best": 3056,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "5HK > 2LP > Spinning Scythe",
+   "super_add": 956,
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "5HP > 5HP_6HP > DR > 2MP > Spinning Scythe > Lynx Song > Harvest Circle > Rhino Horn > SA3 Song of the Grasslands",
@@ -3310,6 +3569,35 @@
    "super_add": 1859,
    "super_add_n": 4,
    "transition_seen": 22
+  },
+  {
+   "route": "5LP > 2LP > Spinning Scythe > SA2 Revival Dance",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 2,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1976,
+     "median": 1976
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2186,
+     "median": 2186
+    }
+   },
+   "best": 2186,
+   "max_dist": 0.97,
+   "oki": null,
+   "composed_from": "5LP > 2LP > Spinning Scythe",
+   "super_add": 956,
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "5MK > 5MK_HP > Spinning Scythe (OD) > Lynx Song > Harvest Circle > Rhino Horn > SA3 Song of the Grasslands",
@@ -3520,8 +3808,8 @@
    "oki": null,
    "composed_from": "5MK > 5MK_HP > Spinning Scythe",
    "super_add": 956,
-   "super_add_n": 5,
-   "transition_seen": 8
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "5MP > 5MP_MP > Spinning Scythe (OD) > Rhino Horn > SA3 Song of the Grasslands",
@@ -3544,9 +3832,9 @@
      "median": 4640
     },
     "punish counter": {
-     "n": 2,
+     "n": 5,
      "best": 4640,
-     "median": 3980
+     "median": 4640
     }
    },
    "best": 4640,
@@ -3573,9 +3861,9 @@
      "median": 4640
     },
     "punish counter": {
-     "n": 1,
+     "n": 3,
      "best": 4640,
-     "median": 4640
+     "median": 3320
     }
    },
    "best": 4640,
@@ -3584,6 +3872,30 @@
    "composed_from": "5MP > 5MP_MP > Spinning Scythe (OD) > Rhino Horn",
    "super_add": 2000,
    "super_add_n": 7,
+   "transition_seen": 22
+  },
+  {
+   "route": "5MP > 2LP > DRC > 2LP > 2HP > Spinning Scythe > Rhino Horn > SA3 Song of the Grasslands",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4575,
+     "median": 4575
+    }
+   },
+   "best": 4575,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "5MP > 2LP > DRC > 2LP > 2HP > Spinning Scythe > Rhino Horn",
+   "super_add": 1859,
+   "super_add_n": 4,
    "transition_seen": 22
   },
   {
@@ -3721,15 +4033,49 @@
      "n": 2,
      "best": 2876,
      "median": 2876
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2876,
+     "median": 2876
     }
    },
    "best": 2876,
-   "max_dist": 0.7,
+   "max_dist": 1.51,
    "oki": null,
    "composed_from": "5MP > 5MP_MP > Spinning Scythe",
    "super_add": 956,
-   "super_add_n": 5,
-   "transition_seen": 8
+   "super_add_n": 8,
+   "transition_seen": 10
+  },
+  {
+   "route": "5MP > 5MP_MP > Spinning Scythe > SA2 Revival Dance",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 2,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2876,
+     "median": 2876
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2876,
+     "median": 2876
+    }
+   },
+   "best": 2876,
+   "max_dist": 0.91,
+   "oki": null,
+   "composed_from": "5MP > 5MP_MP > Spinning Scythe",
+   "super_add": 956,
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "6MK > 5MK > 5MK_HP > Spinning Scythe (OD) > Lynx Song > Harvest Circle > Rhino Horn > SA3 Song of the Grasslands",
@@ -3853,8 +4199,8 @@
    "oki": null,
    "composed_from": "Lynx Song > Mallet Smash > 2LP > Spinning Scythe",
    "super_add": 956,
-   "super_add_n": 5,
-   "transition_seen": 8
+   "super_add_n": 8,
+   "transition_seen": 10
   },
   {
    "route": "j.HP > 5MP > 5MP_MP > Rhino Horn > SA3 Song of the Grasslands",

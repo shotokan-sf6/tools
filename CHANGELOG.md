@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-08 (thanks, libraries)
+- README: a thank-you note from .shog (AZFGC training partners, Newbie Fight Club beta testers, E.X. Dojo).
+- Combo libraries rebuilt with two new reviewed sets.
+
 ## 2026-12-08 (lethal check: super routes, missed confirms)
 - Lethal check offers super routes: super-ending routes rarely repeat exactly, so `combo_library.py` adds a `composed` section: each seen route without a super plus a super the character has gone into from its last move 2+ times, its damage the route's median plus the super's measured added damage (from the same combos with and without it, by combo length). `lethal_check.py` reads it.
 - Super levels read for every analyzer label (`super_level()`): SA1-3, Critical Art / CA_HIT / CAA, Super Lv1 / Super 01 / Super 2_KATAYOKU / Super LV3 and "(level 2 super)". Before, the odd labels counted as needing no super, and CA_HIT / CAA skipped the 25%-life Critical Art rule (shared `CA_RE`).

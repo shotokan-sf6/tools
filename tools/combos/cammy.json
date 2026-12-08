@@ -1,6 +1,6 @@
 {
  "character": "Cammy",
- "built_from": "sf6.db combo_routes (11435 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (11502 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
@@ -229,7 +229,7 @@
    "drive": 0,
    "super": 1,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -238,7 +238,7 @@
      "median": 3680
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3680,
      "median": 3680
     }
@@ -249,7 +249,7 @@
     "adv": 11,
     "min": 11,
     "max": 11,
-    "n": 4,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -291,13 +291,13 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 3327,
-     "median": 3327
+     "n": 2,
+     "best": 3411,
+     "median": 3369
     },
     "counter hit": {
      "n": 2,
@@ -311,7 +311,7 @@
     "adv": 22,
     "min": 21,
     "max": 22,
-    "n": 3,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
@@ -661,13 +661,13 @@
    "drive": 6,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
-   "killed": 2,
+   "seen": 4,
+   "killed": 3,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 3081,
-     "median": 2950
+     "median": 2880
     }
    },
    "best": 3081,
@@ -2008,7 +2008,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 21,
+   "seen": 22,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -2017,7 +2017,7 @@
      "median": 1540
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 1540,
      "median": 1540
     }
@@ -2028,7 +2028,7 @@
     "adv": 29,
     "min": 29,
     "max": 52,
-    "n": 21,
+    "n": 22,
     "knockdown": "back recovery"
    }
   },
@@ -3579,11 +3579,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 283,
+   "seen": 287,
    "killed": 3,
    "damage": {
     "clean hit": {
-     "n": 140,
+     "n": 142,
      "best": 2258,
      "median": 1958
     },
@@ -3593,7 +3593,7 @@
      "median": 2058
     },
     "punish counter": {
-     "n": 40,
+     "n": 42,
      "best": 2058,
      "median": 2058
     }
@@ -3604,7 +3604,7 @@
     "adv": 29,
     "min": 29,
     "max": 54,
-    "n": 270,
+    "n": 273,
     "knockdown": "back recovery"
    }
   },
@@ -4124,11 +4124,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 16,
+   "seen": 17,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 11,
      "best": 1820,
      "median": 1820
     },
@@ -4149,7 +4149,7 @@
     "adv": 48,
     "min": 48,
     "max": 48,
-    "n": 15,
+    "n": 16,
     "knockdown": "hard knockdown"
    }
   },
@@ -5675,7 +5675,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 75,
+   "seen": 78,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5684,12 +5684,12 @@
      "median": 2329
     },
     "counter hit": {
-     "n": 51,
+     "n": 52,
      "best": 2778,
      "median": 2449
     },
     "punish counter": {
-     "n": 12,
+     "n": 14,
      "best": 2449,
      "median": 2449
     }
@@ -5700,7 +5700,7 @@
     "adv": 29,
     "min": 29,
     "max": 52,
-    "n": 71,
+    "n": 74,
     "knockdown": "back recovery"
    }
   },
@@ -6669,11 +6669,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1620,
      "median": 1620
     }
@@ -6721,22 +6721,27 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
      "best": 1300,
      "median": 1255
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1400,
+     "median": 1400
     }
    },
-   "best": 1300,
+   "best": 1400,
    "max_dist": 0.78,
    "oki": {
     "adv": 35,
     "min": 35,
     "max": 35,
-    "n": 1,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -8834,7 +8839,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 15,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -8843,7 +8848,7 @@
      "median": 1718
     },
     "counter hit": {
-     "n": 12,
+     "n": 13,
      "best": 1778,
      "median": 1778
     }
@@ -8854,7 +8859,7 @@
     "adv": 21,
     "min": 21,
     "max": 21,
-    "n": 14,
+    "n": 15,
     "knockdown": "back recovery"
    }
   },
@@ -8927,7 +8932,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 16,
+   "seen": 17,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -8936,7 +8941,7 @@
      "median": 1486
     },
     "counter hit": {
-     "n": 10,
+     "n": 11,
      "best": 1546,
      "median": 1546
     },
@@ -8952,7 +8957,7 @@
     "adv": 29,
     "min": 29,
     "max": 29,
-    "n": 15,
+    "n": 16,
     "knockdown": "back recovery"
    }
   },
@@ -9913,11 +9918,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 12,
+   "seen": 13,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 9,
+     "n": 10,
      "best": 2081,
      "median": 2081
     },
@@ -9933,7 +9938,7 @@
     "adv": 29,
     "min": 29,
     "max": 54,
-    "n": 12,
+    "n": 13,
     "knockdown": "back recovery"
    }
   },
@@ -10674,7 +10679,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 46,
+   "seen": 47,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -10683,7 +10688,7 @@
      "median": 1480
     },
     "counter hit": {
-     "n": 34,
+     "n": 35,
      "best": 1540,
      "median": 1540
     },
@@ -11842,6 +11847,37 @@
    }
   },
   {
+   "route": "5MP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 6,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5415,
+     "median": 5415
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5535,
+     "median": 5535
+    }
+   },
+   "best": 5535,
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 17,
+    "min": 17,
+    "max": 17,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5MP > 2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Cannon Spike > SA3 Delta Red Assault",
    "starter": "5MP",
    "position": "corner",
@@ -11910,6 +11946,32 @@
    "best": 3787,
    "max_dist": 1.17,
    "oki": null
+  },
+  {
+   "route": "5MP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3767,
+     "median": 3603
+    }
+   },
+   "best": 3767,
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 11,
+    "min": 11,
+    "max": 11,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > Cannon Spike",
@@ -12211,22 +12273,27 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 2910,
      "median": 2910
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2910,
+     "median": 2910
     }
    },
    "best": 2910,
-   "max_dist": 1.26,
+   "max_dist": 1.46,
    "oki": {
     "adv": 21,
     "min": 21,
     "max": 21,
-    "n": 1,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -14234,7 +14301,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 18,
+   "seen": 19,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -14248,8 +14315,8 @@
      "median": 1710
     },
     "punish counter": {
-     "n": 2,
-     "best": 1710,
+     "n": 3,
+     "best": 1800,
      "median": 1710
     }
    },
@@ -14259,7 +14326,7 @@
     "adv": 27,
     "min": 26,
     "max": 50,
-    "n": 17,
+    "n": 18,
     "knockdown": "back recovery"
    }
   },
@@ -14327,7 +14394,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -14341,7 +14408,7 @@
      "median": 1590
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 1710,
      "median": 1710
     }
@@ -14352,7 +14419,7 @@
     "adv": 26,
     "min": 26,
     "max": 26,
-    "n": 4,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -14477,6 +14544,37 @@
     "min": 26,
     "max": 26,
     "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Cannon Strike (dive kick) (M) > 2LP > Spiral Arrow (L)",
+   "starter": "Cannon Strike (dive kick) (M)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1590,
+     "median": 1590
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1590,
+     "median": 1590
+    }
+   },
+   "best": 1590,
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -16594,7 +16692,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 15,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -16608,9 +16706,9 @@
      "median": 1650
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 1650,
-     "median": 1530
+     "median": 1590
     }
    },
    "best": 1650,
@@ -16852,9 +16950,9 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 6052,
-     "median": 5921
+     "median": 5851
     }
    },
    "best": 6052,
@@ -16905,9 +17003,9 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 5485,
-     "median": 5485
+     "n": 2,
+     "best": 5569,
+     "median": 5527
     },
     "counter hit": {
      "n": 2,
@@ -16979,7 +17077,7 @@
    "composed_from": "2HP > 5HP > DRC > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 4HK > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -17008,7 +17106,7 @@
    "composed_from": "2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 4HK > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -17032,7 +17130,7 @@
    "composed_from": "2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -17074,9 +17172,9 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 5276,
-     "median": 5276
+     "n": 2,
+     "best": 5360,
+     "median": 5318
     },
     "counter hit": {
      "n": 2,
@@ -17090,7 +17188,7 @@
    "composed_from": "2HP > 5HP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -17206,7 +17304,7 @@
    "composed_from": "2HP > 4HK > Quick Spin Knuckle > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 4HK > Quick Spin Knuckle > Cannon Spike > SA3 Delta Red Assault",
@@ -17230,7 +17328,7 @@
    "composed_from": "2HP > 4HK > Quick Spin Knuckle > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 4HK > Quick Spin Knuckle > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -17312,7 +17410,7 @@
    "composed_from": "2HP > 5HP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -17341,7 +17439,7 @@
    "composed_from": "2HP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -17404,7 +17502,7 @@
    "composed_from": "2HP > 5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -17496,7 +17594,7 @@
    "composed_from": "2HP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 5HP > Critical Art (Delta Red Assault)",
@@ -17564,7 +17662,7 @@
    "composed_from": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -17593,7 +17691,7 @@
    "composed_from": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2HP > 5HP > Critical Art (Delta Red Assault)",
@@ -17688,6 +17786,30 @@
    "transition_seen": 11
   },
   {
+   "route": "2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA3 Delta Red Assault",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 6,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 4542,
+     "median": 4341
+    }
+   },
+   "best": 4542,
+   "max_dist": 1.08,
+   "oki": null,
+   "composed_from": "2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
+   "super_add": 1461,
+   "super_add_n": 2,
+   "transition_seen": 11
+  },
+  {
    "route": "2HP > 2MP > Critical Art (Delta Red Assault)",
    "starter": "2HP",
    "position": "corner",
@@ -17717,30 +17839,6 @@
    "transition_seen": 5
   },
   {
-   "route": "2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA3 Delta Red Assault",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 6,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 4507,
-     "median": 4376
-    }
-   },
-   "best": 4507,
-   "max_dist": 1.08,
-   "oki": null,
-   "composed_from": "2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
-   "super_add": 1426,
-   "super_add_n": 2,
-   "transition_seen": 11
-  },
-  {
    "route": "2HP > 2MP > SA3 Delta Red Assault",
    "starter": "2HP",
    "position": "corner",
@@ -17768,6 +17866,30 @@
    "super_add": 3167,
    "super_add_n": 6,
    "transition_seen": 7
+  },
+  {
+   "route": "2HP > 5HP > DRC > 2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4450,
+     "median": 4420
+    }
+   },
+   "best": 4450,
+   "max_dist": 0.98,
+   "oki": null,
+   "composed_from": "2HP > 5HP > DRC > 2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
   },
   {
    "route": "2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -17804,6 +17926,35 @@
    "transition_seen": 8
   },
   {
+   "route": "2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3532,
+     "median": 3532
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4012,
+     "median": 4012
+    }
+   },
+   "best": 4012,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "2HP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
+  },
+  {
    "route": "2HP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA1 Spin Drive Smasher",
    "starter": "2HP",
    "position": "corner",
@@ -17814,9 +17965,9 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 3904,
-     "median": 3773
+     "median": 3703
     }
    },
    "best": 3904,
@@ -18012,6 +18163,35 @@
    "transition_seen": 22
   },
   {
+   "route": "2HP > 2MP > DRC > 2HP > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3178,
+     "median": 3178
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3169,
+     "median": 3169
+    }
+   },
+   "best": 3178,
+   "max_dist": 0.82,
+   "oki": null,
+   "composed_from": "2HP > 2MP > DRC > 2HP > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
+  },
+  {
    "route": "2HP > 2MP > Spiral Arrow (H) > SA1 Spin Drive Smasher",
    "starter": "2HP",
    "position": "midscreen",
@@ -18138,6 +18318,35 @@
    "transition_seen": 58
   },
   {
+   "route": "2HP > 5HP > DRC > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2765,
+     "median": 2765
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2850,
+     "median": 2850
+    }
+   },
+   "best": 2850,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "2HP > 5HP > DRC > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
+  },
+  {
    "route": "2HP > 2MP > SA1 Spin Drive Smasher",
    "starter": "2HP",
    "position": "corner",
@@ -18194,6 +18403,35 @@
    "super_add": 1082,
    "super_add_n": 31,
    "transition_seen": 58
+  },
+  {
+   "route": "2HP > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1750,
+     "median": 1750
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2412,
+     "median": 2412
+    }
+   },
+   "best": 2412,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "2HP > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
   },
   {
    "route": "2HP > 5LP > 5LK > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -18265,7 +18503,7 @@
    "composed_from": "2LK > 2LP > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2LK > 2LP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -18661,7 +18899,7 @@
    "composed_from": "2LP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2LP > 2MP > Spiral Arrow (OD) > Cannon Spike > SA3 Delta Red Assault",
@@ -18690,7 +18928,7 @@
    "composed_from": "2LP > 2MP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -18772,7 +19010,7 @@
    "composed_from": "2LP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -18796,7 +19034,7 @@
    "composed_from": "2LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2LP > DRC > 5LP > 5HP > SA3 Delta Red Assault",
@@ -19095,22 +19333,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3356,
-     "median": 3356
+     "best": 3347,
+     "median": 3347
     },
     "reversal": {
      "n": 1,
-     "best": 3356,
-     "median": 3356
+     "best": 3347,
+     "median": 3347
     }
    },
-   "best": 3356,
+   "best": 3347,
    "max_dist": 1.11,
    "oki": null,
    "composed_from": "2LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "2LP > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -19599,15 +19837,15 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 2550,
-     "median": 2545
+     "best": 2585,
+     "median": 2580
     }
    },
-   "best": 2550,
+   "best": 2585,
    "max_dist": 1.22,
    "oki": null,
    "composed_from": "2LP > 5LP > DRC > 5LP > 5HP",
-   "super_add": 1426,
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -19671,8 +19909,8 @@
    "oki": null,
    "composed_from": "2LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "2LP > DRC > 5LP > 5HP > SA2 Killer Bee Spin",
@@ -19719,7 +19957,7 @@
      "median": 2456
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 2456,
      "median": 2456
     }
@@ -20292,7 +20530,7 @@
    "composed_from": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 4HK > 6HK > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -20548,7 +20786,7 @@
    "composed_from": "2MK > DRC > 4HK > 6HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 2HP > 4HK > Quick Spin Knuckle > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -20606,7 +20844,7 @@
    "composed_from": "2MK > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -20635,7 +20873,7 @@
    "composed_from": "2MK > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC (burnout) > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -20659,7 +20897,7 @@
    "composed_from": "2MK > DRC (burnout) > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -20756,7 +20994,7 @@
    "composed_from": "2MK > DRC > 2HP > 4HK > Quick Spin Knuckle > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike > SA3 Delta Red Assault",
@@ -20780,7 +21018,7 @@
    "composed_from": "2MK > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 4HK > Spiral Arrow (H) > Cannon Spike > SA3 Delta Red Assault",
@@ -20809,7 +21047,7 @@
    "composed_from": "2MK > DRC > 4HK > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 2HP > 4HK > Quick Spin Knuckle > Cannon Spike > SA3 Delta Red Assault",
@@ -20833,7 +21071,7 @@
    "composed_from": "2MK > DRC > 2HP > 4HK > Quick Spin Knuckle > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > SA3 Delta Red Assault",
@@ -20896,7 +21134,7 @@
    "composed_from": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -20930,7 +21168,7 @@
    "composed_from": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > SA3 Delta Red Assault",
@@ -21244,25 +21482,25 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3433,
-     "median": 3406
+     "best": 3468,
+     "median": 3441
     },
     "counter hit": {
      "n": 1,
-     "best": 3606,
-     "median": 3606
+     "best": 3641,
+     "median": 3641
     },
     "punish counter": {
      "n": 1,
-     "best": 3646,
-     "median": 3646
+     "best": 3681,
+     "median": 3681
     }
    },
-   "best": 3646,
+   "best": 3681,
    "max_dist": 1.46,
    "oki": null,
    "composed_from": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
-   "super_add": 1426,
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -21278,25 +21516,25 @@
    "damage": {
     "clean hit": {
      "n": 4,
-     "best": 3566,
-     "median": 3396
+     "best": 3601,
+     "median": 3431
     },
     "counter hit": {
      "n": 2,
-     "best": 3476,
-     "median": 3447
+     "best": 3511,
+     "median": 3482
     },
     "punish counter": {
      "n": 1,
-     "best": 3406,
-     "median": 3406
+     "best": 3441,
+     "median": 3441
     }
    },
-   "best": 3566,
+   "best": 3601,
    "max_dist": 1.64,
    "oki": null,
    "composed_from": "2MK > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
-   "super_add": 1426,
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -21365,22 +21603,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3211,
-     "median": 3211
+     "best": 3202,
+     "median": 3202
     },
     "counter hit": {
      "n": 4,
-     "best": 3311,
-     "median": 3311
+     "best": 3302,
+     "median": 3302
     }
    },
-   "best": 3311,
+   "best": 3302,
    "max_dist": 1.32,
    "oki": null,
    "composed_from": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -21394,22 +21632,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3211,
-     "median": 3211
+     "best": 3202,
+     "median": 3202
     },
     "counter hit": {
      "n": 1,
-     "best": 3311,
-     "median": 3311
+     "best": 3302,
+     "median": 3302
     }
    },
-   "best": 3311,
+   "best": 3302,
    "max_dist": 1.28,
    "oki": null,
    "composed_from": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -21423,22 +21661,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3211,
-     "median": 3211
+     "best": 3202,
+     "median": 3202
     },
     "counter hit": {
      "n": 1,
-     "best": 3311,
-     "median": 3311
+     "best": 3302,
+     "median": 3302
     }
    },
-   "best": 3311,
+   "best": 3302,
    "max_dist": 1.38,
    "oki": null,
    "composed_from": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Critical Art (Delta Red Assault)",
@@ -21509,7 +21747,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 11,
      "best": 3093,
      "median": 3093
     },
@@ -21572,7 +21810,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 140,
+     "n": 142,
      "best": 3174,
      "median": 2874
     },
@@ -21582,7 +21820,7 @@
      "median": 2974
     },
     "punish counter": {
-     "n": 40,
+     "n": 42,
      "best": 2974,
      "median": 2974
     }
@@ -22333,8 +22571,8 @@
    "oki": null,
    "composed_from": "2MK > DRC > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -22362,8 +22600,37 @@
    "oki": null,
    "composed_from": "2MK > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
+  },
+  {
+   "route": "2MK > DRC > 2HP > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 6,
+     "best": 2378,
+     "median": 2378
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2478,
+     "median": 2478
+    }
+   },
+   "best": 2478,
+   "max_dist": 1.52,
+   "oki": null,
+   "composed_from": "2MK > DRC > 2HP > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
   },
   {
    "route": "2MK > DRC > 2HP > 4HK > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -22541,8 +22808,8 @@
    "oki": null,
    "composed_from": "2MK > Quick Spin Knuckle",
    "super_add": 840,
-   "super_add_n": 11,
-   "transition_seen": 24
+   "super_add_n": 12,
+   "transition_seen": 25
   },
   {
    "route": "2MK > Quick Spin Knuckle > SA1 Spin Drive Smasher",
@@ -22570,8 +22837,8 @@
    "oki": null,
    "composed_from": "2MK > Quick Spin Knuckle",
    "super_add": 840,
-   "super_add_n": 11,
-   "transition_seen": 24
+   "super_add_n": 12,
+   "transition_seen": 25
   },
   {
    "route": "2MK > DRC > 5LP > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -22832,7 +23099,7 @@
    "composed_from": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 5HP > Critical Art (Delta Red Assault)",
@@ -22890,7 +23157,7 @@
    "composed_from": "2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -22977,7 +23244,7 @@
    "composed_from": "2MP > Quick Spin Knuckle (OD) > 2MP > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -23035,7 +23302,7 @@
    "composed_from": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -23064,7 +23331,7 @@
    "composed_from": "2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > Quick Spin Knuckle (OD) > 2MP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -23127,7 +23394,7 @@
    "composed_from": "2MP > Spiral Arrow (H) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -23156,7 +23423,7 @@
    "composed_from": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > Spiral Arrow (H) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -23219,7 +23486,7 @@
    "composed_from": "2MP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > Spiral Arrow (OD) > Cannon Spike > SA3 Delta Red Assault",
@@ -23243,7 +23510,7 @@
    "composed_from": "2MP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "2MP > Spiral Arrow (OD) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -23416,20 +23683,20 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 4238,
-     "median": 4238
+     "best": 4273,
+     "median": 4273
     },
     "punish counter": {
      "n": 1,
-     "best": 4106,
-     "median": 4106
+     "best": 4141,
+     "median": 4141
     }
    },
-   "best": 4238,
+   "best": 4273,
    "max_dist": 1.44,
    "oki": null,
    "composed_from": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
-   "super_add": 1426,
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -23479,15 +23746,15 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 3706,
-     "median": 3581
+     "best": 3741,
+     "median": 3616
     }
    },
-   "best": 3706,
+   "best": 3741,
    "max_dist": 1.26,
    "oki": null,
    "composed_from": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 5HP",
-   "super_add": 1426,
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -23507,12 +23774,12 @@
      "median": 3245
     },
     "counter hit": {
-     "n": 51,
+     "n": 52,
      "best": 3694,
      "median": 3365
     },
     "punish counter": {
-     "n": 12,
+     "n": 14,
      "best": 3365,
      "median": 3365
     }
@@ -23537,27 +23804,27 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3570,
-     "median": 3570
+     "best": 3561,
+     "median": 3561
     },
     "counter hit": {
      "n": 3,
-     "best": 3690,
-     "median": 3690
+     "best": 3681,
+     "median": 3681
     },
     "punish counter": {
      "n": 1,
-     "best": 3690,
-     "median": 3690
+     "best": 3681,
+     "median": 3681
     }
    },
-   "best": 3690,
+   "best": 3681,
    "max_dist": 1.65,
    "oki": null,
    "composed_from": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -23571,22 +23838,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3313,
-     "median": 3313
+     "best": 3304,
+     "median": 3304
     },
     "counter hit": {
      "n": 2,
-     "best": 3690,
-     "median": 3690
+     "best": 3681,
+     "median": 3681
     }
    },
-   "best": 3690,
+   "best": 3681,
    "max_dist": 1.51,
    "oki": null,
    "composed_from": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "2MP > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -23780,6 +24047,30 @@
    "super_add": 1020,
    "super_add_n": 7,
    "transition_seen": 10
+  },
+  {
+   "route": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3458,
+     "median": 3340
+    }
+   },
+   "best": 3458,
+   "max_dist": 1.42,
+   "oki": null,
+   "composed_from": "2MP > DRC > 2HP > 5HP > DRC (burnout) > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
   },
   {
    "route": "2MP > Quick Spin Knuckle (OD) > 2MP > Spiral Arrow (H) > SA1 Spin Drive Smasher",
@@ -24150,8 +24441,8 @@
    "oki": null,
    "composed_from": "2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "2MP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -24174,8 +24465,37 @@
    "oki": null,
    "composed_from": "2MP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
+  },
+  {
+   "route": "2MP > DRC > 2HP > 4HK > SA1 Spin Drive Smasher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2669,
+     "median": 2669
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 2789,
+     "median": 2789
+    }
+   },
+   "best": 2789,
+   "max_dist": 1.31,
+   "oki": null,
+   "composed_from": "2MP > DRC > 2HP > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
   },
   {
    "route": "2MP > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -24281,7 +24601,7 @@
    "composed_from": "4MP > 5LP > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "4MP > 5LP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -24439,7 +24759,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 3229,
      "median": 3229
     }
@@ -24709,7 +25029,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2115,
      "median": 2115
     }
@@ -24802,7 +25122,7 @@
    "composed_from": "5HK > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 53,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > 2HP > 2MP > DRC > 2HP > 5HP > Critical Art (Delta Red Assault)",
@@ -24879,7 +25199,7 @@
    "composed_from": "5HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > 4HK > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -24971,7 +25291,7 @@
    "composed_from": "5HP > Quick Spin Knuckle > 5LK > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LK > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -25063,7 +25383,7 @@
    "composed_from": "5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -25126,7 +25446,7 @@
    "composed_from": "5HP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -25189,7 +25509,7 @@
    "composed_from": "5HP > Quick Spin Knuckle > 5LK > DRC > 5LP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -25218,7 +25538,7 @@
    "composed_from": "5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LP > Cannon Spike > SA3 Delta Red Assault",
@@ -25242,7 +25562,7 @@
    "composed_from": "5HP > Quick Spin Knuckle > 5LP > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -25343,7 +25663,7 @@
    "composed_from": "5HP > 5LP > DRC > 5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > SA3 Delta Red Assault",
@@ -25372,6 +25692,30 @@
    "composed_from": "5HP > DRC > 2HP > 5HP",
    "super_add": 2815,
    "super_add_n": 9,
+   "transition_seen": 11
+  },
+  {
+   "route": "5HP > 2HP > 2MP > DRC > 2HP > 5HP > SA3 Delta Red Assault",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4622,
+     "median": 4432
+    }
+   },
+   "best": 4622,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "5HP > 2HP > 2MP > DRC > 2HP > 5HP",
+   "super_add": 1461,
+   "super_add_n": 2,
    "transition_seen": 11
   },
   {
@@ -25404,30 +25748,6 @@
    "transition_seen": 7
   },
   {
-   "route": "5HP > 2HP > 2MP > DRC > 2HP > 5HP > SA3 Delta Red Assault",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4587,
-     "median": 4397
-    }
-   },
-   "best": 4587,
-   "max_dist": 0.8,
-   "oki": null,
-   "composed_from": "5HP > 2HP > 2MP > DRC > 2HP > 5HP",
-   "super_add": 1426,
-   "super_add_n": 2,
-   "transition_seen": 11
-  },
-  {
    "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
    "starter": "5HP",
    "position": "midscreen",
@@ -25439,22 +25759,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 4533,
-     "median": 4533
+     "best": 4524,
+     "median": 4524
     },
     "punish counter": {
      "n": 2,
-     "best": 4501,
-     "median": 4466
+     "best": 4492,
+     "median": 4457
     }
    },
-   "best": 4533,
+   "best": 4524,
    "max_dist": 1.47,
    "oki": null,
    "composed_from": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > Critical Art (Delta Red Assault)",
@@ -25647,7 +25967,7 @@
    "composed_from": "5HP > Spiral Arrow (L) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Quick Spin Knuckle > SA3 Delta Red Assault",
@@ -25708,6 +26028,30 @@
    "transition_seen": 19
   },
   {
+   "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA3 Delta Red Assault",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 6,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4321,
+     "median": 4280
+    }
+   },
+   "best": 4321,
+   "max_dist": 1.13,
+   "oki": null,
+   "composed_from": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
+   "super_add": 1461,
+   "super_add_n": 2,
+   "transition_seen": 11
+  },
+  {
    "route": "5HP > DRC (burnout) > 5HP > SA3 Delta Red Assault",
    "starter": "5HP",
    "position": "corner",
@@ -25734,30 +26078,6 @@
    "composed_from": "5HP > DRC (burnout) > 5HP",
    "super_add": 2815,
    "super_add_n": 9,
-   "transition_seen": 11
-  },
-  {
-   "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA3 Delta Red Assault",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 6,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4286,
-     "median": 4245
-    }
-   },
-   "best": 4286,
-   "max_dist": 1.13,
-   "oki": null,
-   "composed_from": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
-   "super_add": 1426,
-   "super_add_n": 2,
    "transition_seen": 11
   },
   {
@@ -26024,7 +26344,7 @@
    "composed_from": "5HP > Spiral Arrow (H) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Spiral Arrow (H) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -26120,17 +26440,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3930,
-     "median": 3717
+     "best": 3921,
+     "median": 3708
     }
    },
-   "best": 3930,
+   "best": 3921,
    "max_dist": 0.8,
    "oki": null,
    "composed_from": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
@@ -26144,17 +26464,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3930,
-     "median": 3799
+     "best": 3921,
+     "median": 3790
     }
    },
-   "best": 3930,
+   "best": 3921,
    "max_dist": 1.04,
    "oki": null,
    "composed_from": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > Critical Art (Delta Red Assault)",
@@ -26346,8 +26666,8 @@
    "oki": null,
    "composed_from": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -26376,7 +26696,7 @@
    "composed_from": "5HP > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 53,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Quick Spin Knuckle (OD) > 2MP > Spiral Arrow (H) > SA1 Spin Drive Smasher",
@@ -26453,7 +26773,7 @@
    "composed_from": "5HP > Spiral Arrow (H) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Spiral Arrow (H) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -26533,6 +26853,35 @@
    "transition_seen": 17
   },
   {
+   "route": "5HP > 2HP > 2MP > DRC > 4HK > SA1 Spin Drive Smasher",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3542,
+     "median": 3542
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3600,
+     "median": 3600
+    }
+   },
+   "best": 3600,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "5HP > 2HP > 2MP > DRC > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
+  },
+  {
    "route": "5HP > 5LP > Spiral Arrow (L) > SA3 Delta Red Assault",
    "starter": "5HP",
    "position": "corner",
@@ -26565,6 +26914,35 @@
    "super_add": 1609,
    "super_add_n": 2,
    "transition_seen": 8
+  },
+  {
+   "route": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > SA1 Spin Drive Smasher",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3549,
+     "median": 3549
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3505,
+     "median": 3505
+    }
+   },
+   "best": 3549,
+   "max_dist": 1.15,
+   "oki": null,
+   "composed_from": "5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
   },
   {
    "route": "5HP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -26820,7 +27198,7 @@
    "composed_from": "5HP > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 53,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LP > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -26877,8 +27255,8 @@
    "oki": null,
    "composed_from": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -26901,8 +27279,8 @@
    "oki": null,
    "composed_from": "5HP > DRC (burnout) > 2HP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "5HP > Quick Spin Knuckle > 5LP > 5LK > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -26969,17 +27347,17 @@
    "damage": {
     "punish counter": {
      "n": 3,
-     "best": 3071,
-     "median": 3071
+     "best": 3062,
+     "median": 3062
     }
    },
-   "best": 3071,
+   "best": 3062,
    "max_dist": 0.9,
    "oki": null,
    "composed_from": "5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 34,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 35,
+   "transition_seen": 82
   },
   {
    "route": "5HP > DRC (burnout) > 5HP > SA1 Spin Drive Smasher",
@@ -27230,8 +27608,8 @@
    "oki": null,
    "composed_from": "5HP > Quick Spin Knuckle",
    "super_add": 840,
-   "super_add_n": 11,
-   "transition_seen": 24
+   "super_add_n": 12,
+   "transition_seen": 25
   },
   {
    "route": "5HP > DRC (burnout) > 5HP > SA2 Killer Bee Spin",
@@ -27380,8 +27758,8 @@
    "oki": null,
    "composed_from": "5HP > Quick Spin Knuckle",
    "super_add": 840,
-   "super_add_n": 11,
-   "transition_seen": 24
+   "super_add_n": 12,
+   "transition_seen": 25
   },
   {
    "route": "5HP > 5LP > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -27462,8 +27840,8 @@
    "oki": null,
    "composed_from": "5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 80,
-   "transition_seen": 133
+   "super_add_n": 81,
+   "transition_seen": 136
   },
   {
    "route": "5HP > Spiral Arrow (H) > SA1 Spin Drive Smasher",
@@ -27511,7 +27889,7 @@
    "composed_from": "5LK > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LK > Spiral Arrow (OD) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -27553,7 +27931,7 @@
      "median": 3876
     },
     "counter hit": {
-     "n": 12,
+     "n": 13,
      "best": 3936,
      "median": 3936
     }
@@ -27582,7 +27960,7 @@
      "median": 3667
     },
     "counter hit": {
-     "n": 12,
+     "n": 13,
      "best": 3727,
      "median": 3727
     }
@@ -27593,7 +27971,7 @@
    "composed_from": "5LK > DRC > 5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LK > DRC > 5MP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -27757,17 +28135,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2739,
-     "median": 2739
+     "best": 2730,
+     "median": 2730
     }
    },
-   "best": 2739,
+   "best": 2730,
    "max_dist": 1.5,
    "oki": null,
    "composed_from": "5LK > DRC > 5LP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "5LK > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -27896,7 +28274,7 @@
      "median": 2402
     },
     "counter hit": {
-     "n": 10,
+     "n": 11,
      "best": 2462,
      "median": 2462
     },
@@ -28143,8 +28521,8 @@
    "oki": null,
    "composed_from": "5LK > DRC > 5LP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "5LK > 2LP > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -28400,7 +28778,7 @@
    "composed_from": "5LP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2MP > Spiral Arrow (OD) > Cannon Spike > SA3 Delta Red Assault",
@@ -28429,7 +28807,7 @@
    "composed_from": "5LP > 2MP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -28627,7 +29005,7 @@
    "composed_from": "5LP > 2LP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > Spiral Arrow (OD) > Cannon Spike > SA3 Delta Red Assault",
@@ -28656,7 +29034,7 @@
    "composed_from": "5LP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -28680,7 +29058,7 @@
    "composed_from": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -28704,7 +29082,7 @@
    "composed_from": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2LP > Spiral Arrow (OD) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -28791,7 +29169,7 @@
    "composed_from": "5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2MP > Critical Art (Delta Red Assault)",
@@ -29057,7 +29435,7 @@
    "composed_from": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA3 Delta Red Assault",
@@ -29071,20 +29449,20 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3420,
-     "median": 3420
+     "best": 3455,
+     "median": 3455
     },
     "punish counter": {
      "n": 1,
-     "best": 3605,
-     "median": 3605
+     "best": 3640,
+     "median": 3640
     }
    },
-   "best": 3605,
+   "best": 3640,
    "max_dist": 1.09,
    "oki": null,
    "composed_from": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP",
-   "super_add": 1426,
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -29186,6 +29564,35 @@
    "transition_seen": 8
   },
   {
+   "route": "5LP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > SA1 Spin Drive Smasher",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 6,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2770,
+     "median": 2770
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3359,
+     "median": 3359
+    }
+   },
+   "best": 3359,
+   "max_dist": 0.91,
+   "oki": null,
+   "composed_from": "5LP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
+  },
+  {
    "route": "5LP > Cannon Spike > Critical Art (Delta Red Assault)",
    "starter": "5LP",
    "position": "midscreen",
@@ -29226,27 +29633,51 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3356,
-     "median": 3356
+     "best": 3347,
+     "median": 3347
     },
     "punish counter": {
      "n": 1,
-     "best": 3356,
-     "median": 3356
+     "best": 3347,
+     "median": 3347
     },
     "reversal": {
      "n": 1,
-     "best": 3356,
-     "median": 3356
+     "best": 3347,
+     "median": 3347
     }
    },
-   "best": 3356,
+   "best": 3347,
    "max_dist": 1.31,
    "oki": null,
    "composed_from": "5LP > 2MP > DRC > 2HP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
+  },
+  {
+   "route": "5LP > 5HP > DRC > 2HP > 5HP > SA3 Delta Red Assault",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3271,
+     "median": 3126
+    }
+   },
+   "best": 3271,
+   "max_dist": 1.15,
+   "oki": null,
+   "composed_from": "5LP > 5HP > DRC > 2HP > 5HP",
+   "super_add": 1461,
+   "super_add_n": 2,
+   "transition_seen": 11
   },
   {
    "route": "5LP > DRC > 5LP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -29312,26 +29743,31 @@
    "transition_seen": 17
   },
   {
-   "route": "5LP > 5HP > DRC > 2HP > 5HP > SA3 Delta Red Assault",
+   "route": "5LP > DRC > 5LP > 5HP > DRC (burnout) > 5HP > SA3 Delta Red Assault",
    "starter": "5LP",
    "position": "corner",
-   "drive": 3,
+   "drive": 6,
    "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 3236,
-     "median": 3091
+    "clean hit": {
+     "n": 1,
+     "best": 2972,
+     "median": 2972
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3221,
+     "median": 3221
     }
    },
-   "best": 3236,
-   "max_dist": 1.15,
+   "best": 3221,
+   "max_dist": 0.77,
    "oki": null,
-   "composed_from": "5LP > 5HP > DRC > 2HP > 5HP",
-   "super_add": 1426,
+   "composed_from": "5LP > DRC > 5LP > 5HP > DRC (burnout) > 5HP",
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -29397,35 +29833,6 @@
    "super_add": 1609,
    "super_add_n": 2,
    "transition_seen": 8
-  },
-  {
-   "route": "5LP > DRC > 5LP > 5HP > DRC (burnout) > 5HP > SA3 Delta Red Assault",
-   "starter": "5LP",
-   "position": "corner",
-   "drive": 6,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2937,
-     "median": 2937
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3186,
-     "median": 3186
-    }
-   },
-   "best": 3186,
-   "max_dist": 0.77,
-   "oki": null,
-   "composed_from": "5LP > DRC > 5LP > 5HP > DRC (burnout) > 5HP",
-   "super_add": 1426,
-   "super_add_n": 2,
-   "transition_seen": 11
   },
   {
    "route": "5LP > 4MP > 5LP > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -29560,7 +29967,7 @@
    "composed_from": "5LP > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 53,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5LP > 2MP > DRC > 2HP > 5HP > DRC (burnout) > 2HP > 5HP > SA1 Spin Drive Smasher",
@@ -29602,7 +30009,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 9,
+     "n": 10,
      "best": 2997,
      "median": 2997
     },
@@ -29893,6 +30300,35 @@
    "transition_seen": 8
   },
   {
+   "route": "5LP > 2MP > DRC > 2HP > 5HP > SA3 Delta Red Assault",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2921,
+     "median": 2921
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2750,
+     "median": 2750
+    }
+   },
+   "best": 2921,
+   "max_dist": 1.42,
+   "oki": null,
+   "composed_from": "5LP > 2MP > DRC > 2HP > 5HP",
+   "super_add": 1461,
+   "super_add_n": 2,
+   "transition_seen": 11
+  },
+  {
    "route": "5LP > 2MK > DRC > 2HP > 5HP > Spiral Arrow (H) > SA1 Spin Drive Smasher",
    "starter": "5LP",
    "position": "midscreen",
@@ -29920,88 +30356,6 @@
    "super_add": 916,
    "super_add_n": 7,
    "transition_seen": 17
-  },
-  {
-   "route": "5LP > 2MP > DRC > 2HP > 5HP > SA3 Delta Red Assault",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 2886,
-     "median": 2886
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2715,
-     "median": 2715
-    }
-   },
-   "best": 2886,
-   "max_dist": 1.42,
-   "oki": null,
-   "composed_from": "5LP > 2MP > DRC > 2HP > 5HP",
-   "super_add": 1426,
-   "super_add_n": 2,
-   "transition_seen": 11
-  },
-  {
-   "route": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
-   "starter": "5LP",
-   "position": "corner",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 2880,
-     "median": 2880
-    }
-   },
-   "best": 2880,
-   "max_dist": 1.35,
-   "oki": null,
-   "composed_from": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
-  },
-  {
-   "route": "5LP > 2LP > DRC > 5LP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2633,
-     "median": 2633
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 2880,
-     "median": 2880
-    }
-   },
-   "best": 2880,
-   "max_dist": 1.01,
-   "oki": null,
-   "composed_from": "5LP > 2LP > DRC > 5LP > 5HP > Target combo (5HP~HK)",
-   "super_add": 1391,
-   "super_add_n": 32,
-   "transition_seen": 80
   },
   {
    "route": "5LP > 2LK > 2LP > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -30084,6 +30438,59 @@
    "super_add": 1062,
    "super_add_n": 28,
    "transition_seen": 58
+  },
+  {
+   "route": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2871,
+     "median": 2871
+    }
+   },
+   "best": 2871,
+   "max_dist": 1.35,
+   "oki": null,
+   "composed_from": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK)",
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
+  },
+  {
+   "route": "5LP > 2LP > DRC > 5LP > 5HP > Target combo (5HP~HK) > SA3 Delta Red Assault",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2624,
+     "median": 2624
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2871,
+     "median": 2871
+    }
+   },
+   "best": 2871,
+   "max_dist": 1.01,
+   "oki": null,
+   "composed_from": "5LP > 2LP > DRC > 5LP > 5HP > Target combo (5HP~HK)",
+   "super_add": 1382,
+   "super_add_n": 33,
+   "transition_seen": 82
   },
   {
    "route": "5LP > 2MP > DRC > 5HP > 4MP > Lift Combination (4MP~HK) > SA3 Delta Red Assault",
@@ -30526,7 +30933,7 @@
      "median": 2396
     },
     "counter hit": {
-     "n": 34,
+     "n": 35,
      "best": 2456,
      "median": 2456
     },
@@ -30991,8 +31398,8 @@
    "oki": null,
    "composed_from": "5LP > 5LK > DRC > 5LP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "5LP > 2LP > DRC > 5LP > 5HP > Target combo (5HP~HK) > SA1 Spin Drive Smasher",
@@ -31020,8 +31427,8 @@
    "oki": null,
    "composed_from": "5LP > 2LP > DRC > 5LP > 5HP > Target combo (5HP~HK)",
    "super_add": 570,
-   "super_add_n": 71,
-   "transition_seen": 133
+   "super_add_n": 72,
+   "transition_seen": 136
   },
   {
    "route": "5LP > 5HP > SA2 Killer Bee Spin",
@@ -31602,7 +32009,7 @@
    "composed_from": "5MP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -31660,7 +32067,7 @@
    "composed_from": "5MP > 5HP > DRC > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 5HP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -31742,7 +32149,7 @@
    "composed_from": "5MP > 5HP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 5HP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -31819,7 +32226,7 @@
    "composed_from": "5MP > 5HP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -31843,7 +32250,7 @@
    "composed_from": "5MP > 2MP > DRC > 2HP > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 5HP > Cannon Spike > SA3 Delta Red Assault",
@@ -31867,7 +32274,7 @@
    "composed_from": "5MP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 5HP > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -31891,7 +32298,7 @@
    "composed_from": "5MP > 5HP > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 5HP > DRC > 2HP > 5HP > DRC (burnout) > 4HK > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -31965,10 +32372,15 @@
      "n": 2,
      "best": 5068,
      "median": 5068
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5068,
+     "median": 5068
     }
    },
    "best": 5068,
-   "max_dist": 1.26,
+   "max_dist": 1.46,
    "oki": null,
    "composed_from": "5MP > 2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 2158,
@@ -32007,7 +32419,7 @@
    "composed_from": "5MP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -32023,15 +32435,20 @@
      "n": 2,
      "best": 4859,
      "median": 4859
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4859,
+     "median": 4859
     }
    },
    "best": 4859,
-   "max_dist": 1.26,
+   "max_dist": 1.46,
    "oki": null,
    "composed_from": "5MP > 2MK > DRC > 2HP > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 5HP > Critical Art (Delta Red Assault)",
@@ -32089,7 +32506,7 @@
    "composed_from": "5MP > 2MK > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "5MP > 2MP > Critical Art (Delta Red Assault)",
@@ -32239,7 +32656,7 @@
    "composed_from": "5MP > 5HP > Target combo (5HP~HK)",
    "super_add": 2124,
    "super_add_n": 2,
-   "transition_seen": 80
+   "transition_seen": 82
   },
   {
    "route": "5MP > 5HP > Critical Art (Delta Red Assault)",
@@ -32974,7 +33391,7 @@
    "composed_from": "6HK > Quick Spin Knuckle > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "6HK > Quick Spin Knuckle > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -33153,7 +33570,7 @@
    "composed_from": "Cannon Strike (dive kick) (H) > 5LP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > Spiral Arrow (OD) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -33211,7 +33628,7 @@
    "composed_from": "Cannon Strike (dive kick) (H) > 5LP > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > 5LK > Cannon Spike > SA3 Delta Red Assault",
@@ -33245,7 +33662,7 @@
    "composed_from": "Cannon Strike (dive kick) (H) > 5LP > 5LK > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (H) > 5LP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -34139,7 +34556,7 @@
    "composed_from": "Cannon Strike (dive kick) (L) > 4MP > Lift Combination (4MP~HK) > Cannon Strike (dive kick) (OD) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > Spiral Arrow (OD) > Cannon Spike > SA3 Delta Red Assault",
@@ -34163,7 +34580,7 @@
    "composed_from": "Cannon Strike (dive kick) (L) > 5LP > Spiral Arrow (OD) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike > SA3 Delta Red Assault",
@@ -34187,7 +34604,7 @@
    "composed_from": "Cannon Strike (dive kick) (L) > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > Spiral Arrow (OD) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -34240,7 +34657,7 @@
    "composed_from": "Cannon Strike (dive kick) (L) > 5LP > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (L) > 5LP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -34828,8 +35245,8 @@
      "median": 3319
     },
     "punish counter": {
-     "n": 2,
-     "best": 3319,
+     "n": 3,
+     "best": 3409,
      "median": 3319
     }
    },
@@ -34915,7 +35332,7 @@
      "median": 3199
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 3319,
      "median": 3319
     }
@@ -35045,6 +35462,35 @@
    "transition_seen": 8
   },
   {
+   "route": "Cannon Strike (dive kick) (M) > 2LP > Spiral Arrow (L) > SA3 Delta Red Assault",
+   "starter": "Cannon Strike (dive kick) (M)",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3199,
+     "median": 3199
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3199,
+     "median": 3199
+    }
+   },
+   "best": 3199,
+   "max_dist": 1.4,
+   "oki": null,
+   "composed_from": "Cannon Strike (dive kick) (M) > 2LP > Spiral Arrow (L)",
+   "super_add": 1609,
+   "super_add_n": 2,
+   "transition_seen": 8
+  },
+  {
    "route": "Cannon Strike (dive kick) (M) > 2LP > 5LK > Spiral Arrow (L) > SA3 Delta Red Assault",
    "starter": "Cannon Strike (dive kick) (M)",
    "position": "midscreen",
@@ -35137,8 +35583,8 @@
      "median": 2205
     },
     "punish counter": {
-     "n": 2,
-     "best": 2205,
+     "n": 3,
+     "best": 2295,
      "median": 2205
     }
    },
@@ -35224,7 +35670,7 @@
      "median": 2085
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2205,
      "median": 2205
     }
@@ -35354,6 +35800,35 @@
    "transition_seen": 22
   },
   {
+   "route": "Cannon Strike (dive kick) (M) > 2LP > Spiral Arrow (L) > SA1 Spin Drive Smasher",
+   "starter": "Cannon Strike (dive kick) (M)",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2085,
+     "median": 2085
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2085,
+     "median": 2085
+    }
+   },
+   "best": 2085,
+   "max_dist": 1.4,
+   "oki": null,
+   "composed_from": "Cannon Strike (dive kick) (M) > 2LP > Spiral Arrow (L)",
+   "super_add": 495,
+   "super_add_n": 8,
+   "transition_seen": 22
+  },
+  {
    "route": "Cannon Strike (dive kick) (M) > 2LP > 5LK > Spiral Arrow (L) > SA1 Spin Drive Smasher",
    "starter": "Cannon Strike (dive kick) (M)",
    "position": "midscreen",
@@ -35409,7 +35884,7 @@
    "composed_from": "Cannon Strike (dive kick) (OD) > 5LP > 5LK > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Cannon Strike (dive kick) (OD) > 5LP > 5LK > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -36032,15 +36507,15 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4336,
-     "median": 4321
+     "best": 4371,
+     "median": 4356
     }
    },
-   "best": 4336,
+   "best": 4371,
    "max_dist": 0.8,
    "oki": null,
    "composed_from": "Drive Impact > Hooligan > Reverse Edge > 5HP > DRC (burnout) > 2HP > 5HP",
-   "super_add": 1426,
+   "super_add": 1461,
    "super_add_n": 2,
    "transition_seen": 11
   },
@@ -36066,7 +36541,7 @@
    "composed_from": "Drive Impact > 4HK > Spiral Arrow (L) > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Drive Impact > 4HK > Spiral Arrow (L) > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -36215,7 +36690,7 @@
    "composed_from": "Drive Impact > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Drive Impact > Hooligan > Reverse Edge > 5HP > SA2 Killer Bee Spin",
@@ -36292,7 +36767,7 @@
    "composed_from": "Drive Impact > 5HP > Target combo (5HP~HK)",
    "super_add": 2124,
    "super_add_n": 2,
-   "transition_seen": 80
+   "transition_seen": 82
   },
   {
    "route": "Drive Impact > 5HP > SA1 Spin Drive Smasher",
@@ -36425,6 +36900,30 @@
    "transition_seen": 17
   },
   {
+   "route": "Drive Impact > 5HP > DRC (burnout) > 4HK > SA1 Spin Drive Smasher",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2390,
+     "median": 2145
+    }
+   },
+   "best": 2390,
+   "max_dist": 0.74,
+   "oki": null,
+   "composed_from": "Drive Impact > 5HP > DRC (burnout) > 4HK",
+   "super_add": 930,
+   "super_add_n": 3,
+   "transition_seen": 6
+  },
+  {
    "route": "Drive Impact > 5HP > Spiral Arrow (L) > SA1 Spin Drive Smasher",
    "starter": "Drive Impact",
    "position": "midscreen",
@@ -36470,7 +36969,7 @@
    "composed_from": "Drive Impact > 5HP > Target combo (5HP~HK)",
    "super_add": 950,
    "super_add_n": 8,
-   "transition_seen": 133
+   "transition_seen": 136
   },
   {
    "route": "Drive Impact > 4MP > Lift Combination (4MP~HK) > SA3 Delta Red Assault",
@@ -36542,7 +37041,7 @@
    "composed_from": "Hooligan > Razor's Edge Slicer > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Hooligan > Razor's Edge Slicer > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -36638,7 +37137,7 @@
    "composed_from": "Hooligan > Reverse Edge > 4MP > Lift Combination (4MP~HK) > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike > SA3 Delta Red Assault",
@@ -36662,7 +37161,7 @@
    "composed_from": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > SA3 Delta Red Assault",
@@ -36734,7 +37233,7 @@
    "composed_from": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK)",
    "super_add": 2124,
    "super_add_n": 2,
-   "transition_seen": 80
+   "transition_seen": 82
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -36883,7 +37382,7 @@
    "composed_from": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK)",
    "super_add": 950,
    "super_add_n": 8,
-   "transition_seen": 133
+   "transition_seen": 136
   },
   {
    "route": "Hooligan > Reverse Edge > 5HP > Target combo (5HP~HK) > Spiral Arrow (L) > SA1 Spin Drive Smasher",
@@ -37598,7 +38097,7 @@
    "composed_from": "Spiral Arrow (OD) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 53,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "j.HK > 5HP > Critical Art (Delta Red Assault)",
@@ -37937,7 +38436,7 @@
    "composed_from": "j.HP > 5HP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "j.HP > 2HP > 2MP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike > SA3 Delta Red Assault",
@@ -37966,7 +38465,7 @@
    "composed_from": "j.HP > 2HP > 2MP > DRC > 4HK > Spiral Arrow (H) > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 51,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "j.HP > 5HP > Critical Art (Delta Red Assault)",
@@ -38260,7 +38759,7 @@
    "composed_from": "j.LK > 5LP > Cannon Spike",
    "super_add": 2320,
    "super_add_n": 2,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "j.LK > 5LP > Cannon Spike > Critical Art (Delta Red Assault)",
@@ -38332,7 +38831,7 @@
    "composed_from": "j.LK > Cannon Spike",
    "super_add": 1949,
    "super_add_n": 53,
-   "transition_seen": 121
+   "transition_seen": 122
   },
   {
    "route": "j.LK > 2LP > Spiral Arrow (L) > SA3 Delta Red Assault",
@@ -38389,9 +38888,9 @@
      "median": 3259
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 3259,
-     "median": 3139
+     "median": 3199
     }
    },
    "best": 3259,
@@ -38563,9 +39062,9 @@
      "median": 2145
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 2145,
-     "median": 2025
+     "median": 2085
     }
    },
    "best": 2145,
