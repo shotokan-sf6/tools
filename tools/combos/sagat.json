@@ -1,7 +1,7 @@
 {
  "character": "Sagat",
- "built_from": "sf6.db combo_routes (1069 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.",
+ "built_from": "sf6.db combo_routes (2356 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
    "route": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
@@ -10,26 +10,223 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 3254,
      "median": 3254
     },
     "counter hit": {
-     "n": 1,
+     "n": 3,
      "best": 3414,
      "median": 3414
     }
    },
    "best": 3414,
-   "max_dist": 1.55,
+   "max_dist": 2.08,
    "oki": {
     "adv": 32,
     "min": 32,
     "max": 32,
+    "n": 5,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3294,
+     "median": 3294
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3294,
+     "median": 3294
+    }
+   },
+   "best": 3294,
+   "max_dist": 1.62,
+   "oki": {
+    "adv": 32,
+    "min": 27,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3294,
+     "median": 3294
+    }
+   },
+   "best": 3294,
+   "max_dist": 1.87,
+   "oki": {
+    "adv": 32,
+    "min": 27,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Tiger Nexus (H) > Tiger Nexus > Tiger Uppercut (H)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1530,
+     "median": 1530
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3060,
+     "median": 3060
+    }
+   },
+   "best": 3060,
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 33,
+    "min": 28,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Tiger Nexus (M) > Tiger Nexus",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2100,
+     "median": 2100
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    }
+   },
+   "best": 2260,
+   "max_dist": 1.63,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2HP > Tiger Nexus (M) > Tiger Nexus",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2260,
+     "median": 2180
+    }
+   },
+   "best": 2260,
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 1,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2HP > Tiger Knee Crush",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760,
+   "max_dist": 1.73,
+   "oki": {
+    "adv": 46,
+    "min": 43,
+    "max": 56,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1830,
+     "median": 1765
+    }
+   },
+   "best": 1830,
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 38,
+    "min": 33,
+    "max": 43,
     "n": 2,
     "knockdown": "hard knockdown"
    }
@@ -41,11 +238,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 5,
      "best": 1420,
      "median": 1420
     },
@@ -56,12 +253,12 @@
     }
    },
    "best": 1460,
-   "max_dist": 1.18,
+   "max_dist": 1.27,
    "oki": {
     "adv": 33,
     "min": 28,
-    "max": 38,
-    "n": 2,
+    "max": 39,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -103,22 +300,27 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 8,
      "best": 1390,
      "median": 1390
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1430,
+     "median": 1370
     }
    },
-   "best": 1390,
+   "best": 1430,
    "max_dist": 1.22,
    "oki": {
-    "adv": 53,
-    "min": 48,
+    "adv": 48,
+    "min": 3,
     "max": 58,
-    "n": 4,
+    "n": 9,
     "knockdown": "back recovery"
    }
   },
@@ -129,16 +331,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 3,
      "best": 1390,
      "median": 1390
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1310,
      "median": 1310
     }
@@ -146,11 +348,89 @@
    "best": 1390,
    "max_dist": 1.26,
    "oki": {
-    "adv": 25,
+    "adv": 48,
     "min": 3,
     "max": 48,
+    "n": 5,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LK > 5LP",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 440,
+     "median": 440
+    }
+   },
+   "best": 440,
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 10,
+    "min": 4,
+    "max": 17,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LK > 2LP",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 2,
+     "best": 440,
+     "median": 440
+    }
+   },
+   "best": 440,
+   "max_dist": 1.17,
+   "oki": {
+    "adv": 10,
+    "min": 5,
+    "max": 16,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2440,
+     "median": 2440
+    }
+   },
+   "best": 2440,
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -185,17 +465,37 @@
    }
   },
   {
+   "route": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2240,
+     "median": 1938
+    }
+   },
+   "best": 2240,
+   "max_dist": 0.8,
+   "oki": null
+  },
+  {
    "route": "2LP > 2MP > Tiger Uppercut (H)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 1,
+     "n": 3,
      "best": 1960,
      "median": 1960
     },
@@ -206,13 +506,49 @@
     }
    },
    "best": 1960,
-   "max_dist": 1.09,
+   "max_dist": 1.2,
    "oki": {
-    "adv": 32,
+    "adv": 37,
     "min": 27,
     "max": 37,
-    "n": 2,
+    "n": 4,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1790,
+     "median": 1790
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1790,
+     "median": 1790
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1790,
+     "median": 1790
+    }
+   },
+   "best": 1790,
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 48,
+    "min": 3,
+    "max": 58,
+    "n": 5,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -222,7 +558,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -231,23 +567,111 @@
      "median": 895
     },
     "counter hit": {
+     "n": 2,
+     "best": 1790,
+     "median": 1730
+    },
+    "punish counter": {
      "n": 1,
      "best": 1670,
      "median": 1670
     }
    },
-   "best": 1670,
+   "best": 1790,
    "max_dist": 1.14,
    "oki": {
-    "adv": 30,
+    "adv": 25,
     "min": 3,
     "max": 58,
-    "n": 2,
+    "n": 4,
     "knockdown": "none"
    }
   },
   {
-   "route": "2LP > 5LP > Tiger Uppercut (M)",
+   "route": "2LP > 5LK > Tiger Uppercut (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1660,
+     "median": 1660
+    }
+   },
+   "best": 1660,
+   "max_dist": 1.51,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 5LK > Tiger Uppercut (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1660,
+     "median": 1660
+    }
+   },
+   "best": 1660,
+   "max_dist": 1.45,
+   "oki": {
+    "adv": 38,
+    "min": 38,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > Tiger Uppercut (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1650,
+     "median": 1650
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1650,
+     "median": 1615
+    }
+   },
+   "best": 1650,
+   "max_dist": 0.91,
+   "oki": {
+    "adv": 29,
+    "min": 27,
+    "max": 39,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > Tiger Uppercut (M)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
@@ -258,17 +682,48 @@
    "damage": {
     "counter hit": {
      "n": 2,
+     "best": 1650,
+     "median": 1650
+    }
+   },
+   "best": 1650,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 5LP > Tiger Uppercut (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1590,
+     "median": 1590
+    },
+    "counter hit": {
+     "n": 2,
      "best": 1580,
      "median": 1580
     }
    },
-   "best": 1580,
+   "best": 1590,
    "max_dist": 1.22,
    "oki": {
-    "adv": 32,
+    "adv": 37,
     "min": 28,
-    "max": 37,
-    "n": 2,
+    "max": 39,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -279,7 +734,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -291,15 +746,20 @@
      "n": 3,
      "best": 1550,
      "median": 1550
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1430,
+     "median": 1430
     }
    },
    "best": 1550,
    "max_dist": 1.16,
    "oki": {
-    "adv": 25,
+    "adv": 3,
     "min": 3,
     "max": 58,
-    "n": 4,
+    "n": 5,
     "knockdown": "none"
    }
   },
@@ -330,8 +790,96 @@
    }
   },
   {
-   "route": "2MK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
-   "starter": "2MK",
+   "route": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1370,
+     "median": 1370
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1430,
+     "median": 1430
+    }
+   },
+   "best": 1430,
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 2MP",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 840,
+     "median": 840
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 840,
+     "median": 840
+    }
+   },
+   "best": 840,
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 16,
+    "min": 16,
+    "max": 22,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > Low Tiger Shot",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 840,
+     "median": 840
+    }
+   },
+   "best": 840,
+   "max_dist": 1.64,
+   "oki": {
+    "adv": -2,
+    "min": -3,
+    "max": -2,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 5LK",
+   "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -339,18 +887,111 @@
    "seen": 2,
    "killed": 0,
    "damage": {
-    "clean hit": {
+    "counter hit": {
      "n": 2,
-     "best": 2382,
-     "median": 2382
+     "best": 680,
+     "median": 680
     }
    },
-   "best": 2382,
+   "best": 680,
+   "max_dist": 1.31,
+   "oki": {
+    "adv": 8,
+    "min": 0,
+    "max": 16,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2MK > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2900,
+     "median": 2900
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3020,
+     "median": 3020
+    }
+   },
+   "best": 3020,
+   "max_dist": 1.04,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 28,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 2810,
+     "median": 2382
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2930,
+     "median": 2930
+    }
+   },
+   "best": 2930,
    "max_dist": 0.83,
    "oki": {
     "adv": 34,
     "min": 34,
-    "max": 34,
+    "max": 44,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2670,
+     "median": 2670
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2790,
+     "median": 2790
+    }
+   },
+   "best": 2790,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -362,11 +1003,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
-   "killed": 0,
+   "seen": 6,
+   "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 4,
+     "n": 6,
      "best": 2020,
      "median": 2020
     }
@@ -375,9 +1016,35 @@
    "max_dist": 1.45,
    "oki": {
     "adv": 38,
-    "min": 37,
+    "min": 28,
     "max": 39,
-    "n": 4,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > 5LK > Tiger Uppercut (M)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2020,
+     "median": 2020
+    }
+   },
+   "best": 2020,
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 28,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -388,13 +1055,13 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 3590,
-     "median": 3590
+     "median": 3525
     },
     "punish counter": {
      "n": 2,
@@ -403,13 +1070,122 @@
     }
    },
    "best": 3590,
-   "max_dist": 1.29,
+   "max_dist": 1.86,
    "oki": {
     "adv": 23,
     "min": 23,
     "max": 23,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 3415,
+     "median": 3415
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3415,
+     "median": 3280
+    }
+   },
+   "best": 3415,
+   "max_dist": 1.75,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 6,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3140,
+     "median": 2699
+    }
+   },
+   "best": 3140,
+   "max_dist": 1.56,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 6HK > Tiger Uppercut (M)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3035,
+     "median": 3035
+    }
+   },
+   "best": 3035,
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 28,
+    "min": 27,
+    "max": 29,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > Tiger Uppercut (H)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2930,
+     "median": 2930
+    }
+   },
+   "best": 2930,
+   "max_dist": 1.56,
+   "oki": {
+    "adv": 33,
+    "min": 28,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -419,22 +1195,22 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2930,
      "median": 2930
     }
    },
    "best": 2930,
-   "max_dist": 1.64,
+   "max_dist": 1.75,
    "oki": {
-    "adv": 28,
+    "adv": 33,
     "min": 28,
-    "max": 28,
-    "n": 1,
+    "max": 38,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -445,7 +1221,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 9,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -454,7 +1230,7 @@
      "median": 2782
     },
     "counter hit": {
-     "n": 4,
+     "n": 7,
      "best": 2902,
      "median": 2902
     }
@@ -465,8 +1241,8 @@
     "adv": 32,
     "min": 32,
     "max": 32,
-    "n": 6,
-    "knockdown": "hard knockdown"
+    "n": 9,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -476,28 +1252,28 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 5,
      "best": 2835,
      "median": 2835
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2835,
      "median": 2835
     }
    },
    "best": 2835,
-   "max_dist": 1.51,
+   "max_dist": 1.56,
    "oki": {
     "adv": 33,
     "min": 33,
     "max": 33,
-    "n": 3,
-    "knockdown": "hard knockdown"
+    "n": 7,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -507,11 +1283,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 2793,
      "median": 2793
     }
@@ -521,8 +1297,39 @@
    "oki": {
     "adv": 27,
     "min": 27,
-    "max": 27,
-    "n": 4,
+    "max": 37,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2673,
+     "median": 2673
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2793,
+     "median": 2793
+    }
+   },
+   "best": 2793,
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 37,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -564,7 +1371,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -573,7 +1380,7 @@
      "median": 2615
     },
     "punish counter": {
-     "n": 1,
+     "n": 4,
      "best": 2615,
      "median": 2615
     }
@@ -584,12 +1391,162 @@
     "adv": 48,
     "min": 48,
     "max": 48,
+    "n": 5,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Uppercut (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2515,
+     "median": 2515
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2515,
+     "median": 2515
+    }
+   },
+   "best": 2515,
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 37,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2340,
+     "median": 2275
+    }
+   },
+   "best": 2340,
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 61,
+    "min": 50,
+    "max": 72,
     "n": 2,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1159,
+     "median": 1159
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2340,
+     "median": 2340
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2340,
+     "median": 2340
+    }
+   },
+   "best": 2340,
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 48,
+    "min": 48,
+    "max": 48,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Tiger Nexus (M) > Tiger Nexus",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1895,
+     "median": 1895
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 2125,
+     "median": 1895
+    }
+   },
+   "best": 2125,
+   "max_dist": 1.57,
+   "oki": {
+    "adv": 48,
+    "min": 3,
+    "max": 58,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > Tiger Nexus (M) > Tiger Nexus",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 2020,
+     "median": 1745
+    }
+   },
+   "best": 2020,
+   "max_dist": 1.74,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 58,
+    "n": 5,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2MP > Tiger Knee Crush",
    "starter": "2MP",
    "position": "corner",
    "drive": 0,
@@ -599,19 +1556,50 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
+     "best": 1400,
+     "median": 1400
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1910,
+     "median": 1910
+    }
+   },
+   "best": 1910,
+   "max_dist": 1.86,
+   "oki": {
+    "adv": 46,
+    "min": 46,
+    "max": 46,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
      "best": 1895,
-     "median": 1820
+     "median": 1745
     }
    },
    "best": 1895,
-   "max_dist": 1.62,
+   "max_dist": 1.7,
    "oki": {
-    "adv": 25,
+    "adv": 3,
     "min": 3,
     "max": 48,
-    "n": 2,
-    "knockdown": "back recovery"
+    "n": 3,
+    "knockdown": "none"
    }
   },
   {
@@ -646,6 +1634,37 @@
    }
   },
   {
+   "route": "2MP > Tiger Uppercut (H)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1880,
+     "median": 1880
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1032,
+     "median": 1032
+    }
+   },
+   "best": 1880,
+   "max_dist": 1.89,
+   "oki": {
+    "adv": 32,
+    "min": 27,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD)",
    "starter": "2MP",
    "position": "midscreen",
@@ -669,6 +1688,37 @@
    "best": 1610,
    "max_dist": 1.88,
    "oki": null
+  },
+  {
+   "route": "2MP > Low Tiger Shot",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1110,
+     "median": 1110
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1230,
+   "max_dist": 1.61,
+   "oki": {
+    "adv": -3,
+    "min": -3,
+    "max": -2,
+    "n": 3,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MP > Low Tiger Shot",
@@ -704,26 +1754,31 @@
   {
    "route": "4HP > Tiger Uppercut (H)",
    "starter": "4HP",
-   "position": "midscreen",
+   "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
-   "killed": 0,
+   "seen": 4,
+   "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 1740,
-     "median": 1740
+     "n": 2,
+     "best": 2656,
+     "median": 1790
     },
     "counter hit": {
      "n": 1,
-     "best": 3240,
-     "median": 3240
+     "best": 3480,
+     "median": 3480
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1310,
+     "median": 1310
     }
    },
-   "best": 3240,
-   "max_dist": 0.95,
+   "best": 3480,
+   "max_dist": 0.89,
    "oki": {
     "adv": 33,
     "min": 33,
@@ -735,26 +1790,62 @@
   {
    "route": "4HP > Tiger Uppercut (H)",
    "starter": "4HP",
-   "position": "corner",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3240,
+     "median": 3240
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1200,
+     "median": 1200
+    }
+   },
+   "best": 3240,
+   "max_dist": 0.95,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 41,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HK > Tiger Nexus (H) > Tiger Nexus > 6HK",
+   "starter": "5HK",
+   "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 1,
+   "killed": 0,
    "damage": {
-    "clean hit": {
+    "punish counter": {
      "n": 2,
-     "best": 2656,
-     "median": 1790
+     "best": 2130,
+     "median": 1687
     }
    },
-   "best": 2656,
-   "max_dist": 0.89,
+   "best": 2130,
+   "max_dist": 1.11,
    "oki": {
-    "adv": 33,
-    "min": 33,
-    "max": 33,
-    "n": 1,
+    "adv": 47,
+    "min": 47,
+    "max": 48,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -765,27 +1856,32 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 20,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 4,
      "best": 2000,
      "median": 2000
     },
     "counter hit": {
-     "n": 6,
+     "n": 13,
+     "best": 2160,
+     "median": 2160
+    },
+    "punish counter": {
+     "n": 3,
      "best": 2160,
      "median": 2160
     }
    },
    "best": 2160,
-   "max_dist": 1.46,
+   "max_dist": 1.69,
    "oki": {
     "adv": 49,
     "min": 39,
     "max": 49,
-    "n": 7,
+    "n": 19,
     "knockdown": "back recovery"
    }
   },
@@ -796,7 +1892,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 10,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -805,7 +1901,7 @@
      "median": 1560
     },
     "counter hit": {
-     "n": 6,
+     "n": 8,
      "best": 2160,
      "median": 2160
     }
@@ -816,8 +1912,96 @@
     "adv": 39,
     "min": 39,
     "max": 49,
-    "n": 7,
+    "n": 9,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LK > Tiger Uppercut (H)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1760,
+     "median": 1760
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760,
+   "max_dist": 1.75,
+   "oki": {
+    "adv": 37,
+    "min": 27,
+    "max": 37,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LK > Tiger Uppercut (M)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1520,
+     "median": 1520
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1600,
+     "median": 1600
+    }
+   },
+   "best": 1600,
+   "max_dist": 1.68,
+   "oki": {
+    "adv": 33,
+    "min": 28,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LK > Low Tiger Shot",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 960,
+     "median": 960
+    }
+   },
+   "best": 960,
+   "max_dist": 1.49,
+   "oki": {
+    "adv": -3,
+    "min": -3,
+    "max": -3,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -827,22 +2011,22 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 4,
      "best": 2365,
      "median": 2365
     }
    },
    "best": 2365,
-   "max_dist": 1.46,
+   "max_dist": 1.56,
    "oki": {
     "adv": 39,
     "min": 34,
     "max": 44,
-    "n": 2,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -879,7 +2063,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -888,19 +2072,45 @@
      "median": 1400
     },
     "counter hit": {
-     "n": 3,
+     "n": 7,
      "best": 1460,
      "median": 1320
     }
    },
    "best": 1460,
-   "max_dist": 1.62,
+   "max_dist": 1.64,
    "oki": {
-    "adv": 48,
+    "adv": 25,
     "min": 3,
     "max": 58,
+    "n": 8,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5LP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 1460,
+     "median": 1320
+    }
+   },
+   "best": 1460,
+   "max_dist": 1.59,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 48,
     "n": 4,
-    "knockdown": "back recovery"
+    "knockdown": "none"
    }
   },
   {
@@ -910,22 +2120,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 4,
      "best": 600,
      "median": 600
     }
    },
    "best": 600,
-   "max_dist": 0.97,
+   "max_dist": 1.23,
    "oki": {
     "adv": 5,
     "min": 5,
-    "max": 5,
-    "n": 2,
+    "max": 9,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -936,21 +2146,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 12,
+   "seen": 26,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 1500,
      "median": 1500
     },
     "counter hit": {
-     "n": 9,
+     "n": 18,
      "best": 1996,
      "median": 1640
     },
     "punish counter": {
-     "n": 2,
+     "n": 6,
      "best": 1640,
      "median": 1640
     }
@@ -961,7 +2171,7 @@
     "adv": 48,
     "min": 38,
     "max": 48,
-    "n": 11,
+    "n": 24,
     "knockdown": "back recovery"
    }
   },
@@ -972,11 +2182,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 13,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 9,
+     "n": 12,
+     "best": 1640,
+     "median": 1640
+    },
+    "punish counter": {
+     "n": 1,
      "best": 1640,
      "median": 1640
     }
@@ -987,8 +2202,59 @@
     "adv": 48,
     "min": 38,
     "max": 48,
-    "n": 9,
+    "n": 13,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 2MP > DRC (burnout) > 4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5110,
+     "median": 4356
+    }
+   },
+   "best": 5110,
+   "max_dist": 0.81,
+   "oki": null
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 4HP > Tiger Uppercut (H)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3980,
+     "median": 3980
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2959,
+     "median": 2959
+    }
+   },
+   "best": 3980,
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 1,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1018,17 +2284,67 @@
    }
   },
   {
+   "route": "5MP > 2MP > DRC > 4HP > DRC (burnout) > 5HK > 4HP > Tiger Uppercut (H)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 6,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 4,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3172,
+     "median": 3090
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3660,
+     "median": 3660
+    }
+   },
+   "best": 3660,
+   "max_dist": 1.2,
+   "oki": null
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 2MP > DRC > 4HP > Tiger Uppercut (H)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3490,
+     "median": 3190
+    }
+   },
+   "best": 3490,
+   "max_dist": 0.8,
+   "oki": null
+  },
+  {
    "route": "5MP > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M)",
    "starter": "5MP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 7,
    "killed": 0,
    "damage": {
-    "counter hit": {
+    "clean hit": {
      "n": 2,
+     "best": 3360,
+     "median": 3360
+    },
+    "counter hit": {
+     "n": 5,
      "best": 3480,
      "median": 3480
     }
@@ -1038,8 +2354,8 @@
    "oki": {
     "adv": 27,
     "min": 27,
-    "max": 27,
-    "n": 2,
+    "max": 28,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -1050,9 +2366,14 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3343,
+     "median": 3343
+    },
     "counter hit": {
      "n": 2,
      "best": 3463,
@@ -1062,11 +2383,11 @@
    "best": 3463,
    "max_dist": 0.8,
    "oki": {
-    "adv": 33,
+    "adv": 38,
     "min": 28,
     "max": 38,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "n": 3,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1076,21 +2397,47 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 3379,
+     "median": 3211
+    }
+   },
+   "best": 3379,
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 52,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3379,
-     "median": 3295
+     "best": 3334,
+     "median": 3334
     }
    },
-   "best": 3379,
-   "max_dist": 0.75,
+   "best": 3334,
+   "max_dist": 1.36,
    "oki": {
-    "adv": 42,
-    "min": 42,
-    "max": 42,
+    "adv": 27,
+    "min": 27,
+    "max": 27,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -1102,16 +2449,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 14,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1665,
+     "median": 1665
+    },
     "counter hit": {
-     "n": 6,
+     "n": 9,
      "best": 3330,
      "median": 3330
     },
     "punish counter": {
-     "n": 2,
+     "n": 4,
      "best": 3330,
      "median": 3330
     }
@@ -1122,8 +2474,60 @@
     "adv": 44,
     "min": 34,
     "max": 44,
-    "n": 8,
+    "n": 13,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3330,
+     "median": 3330
+    }
+   },
+   "best": 3330,
+   "max_dist": 0.98,
+   "oki": {
+    "adv": 39,
+    "min": 34,
+    "max": 44,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3318,
+     "median": 3318
+    }
+   },
+   "best": 3318,
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1158,19 +2562,71 @@
    }
   },
   {
+   "route": "5MP > 2MP > Tiger Uppercut (H)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2600,
+     "median": 2600
+    }
+   },
+   "best": 2600,
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 37,
+    "min": 27,
+    "max": 37,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 2550,
+     "median": 2550
+    }
+   },
+   "best": 2550,
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5MP > 5LP > Tiger Uppercut (M)",
    "starter": "5MP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 1,
-     "best": 2140,
-     "median": 2140
+     "n": 2,
+     "best": 2540,
+     "median": 2340
     },
     "punish counter": {
      "n": 1,
@@ -1181,10 +2637,10 @@
    "best": 2540,
    "max_dist": 1.17,
    "oki": {
-    "adv": 28,
+    "adv": 29,
     "min": 28,
     "max": 29,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -1195,11 +2651,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 3,
      "best": 2000,
      "median": 2000
     },
@@ -1215,7 +2671,7 @@
     "adv": 48,
     "min": 3,
     "max": 48,
-    "n": 3,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -1252,13 +2708,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 2020,
-     "median": 2020
+     "n": 2,
+     "best": 2420,
+     "median": 2220
     },
     "counter hit": {
      "n": 1,
@@ -1266,18 +2722,116 @@
      "median": 1966
     }
    },
-   "best": 2020,
+   "best": 2420,
    "max_dist": 0.99,
    "oki": {
     "adv": 28,
     "min": 28,
-    "max": 28,
-    "n": 1,
+    "max": 29,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
   {
+   "route": "5MP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1140,
+     "median": 1140
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2420,
+     "median": 2420
+    }
+   },
+   "best": 2420,
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 4,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1960,
+     "median": 1960
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2068,
+     "median": 2068
+    }
+   },
+   "best": 2068,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 61,
+    "min": 61,
+    "max": 61,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5MP > 2MP",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1200,
+     "median": 1200
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1152
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1320,
+     "median": 1320
+    }
+   },
+   "best": 1320,
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 16,
+    "min": 4,
+    "max": 22,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5MP > 2LP",
    "starter": "5MP",
    "position": "corner",
    "drive": 0,
@@ -1288,23 +2842,80 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 1200,
-     "median": 1200
+     "best": 900,
+     "median": 900
     },
     "counter hit": {
      "n": 1,
-     "best": 1320,
-     "median": 1320
+     "best": 1020,
+     "median": 1020
     }
    },
-   "best": 1320,
-   "max_dist": 0.75,
+   "best": 1020,
+   "max_dist": 1.04,
    "oki": {
-    "adv": 13,
-    "min": 4,
-    "max": 22,
+    "adv": 16,
+    "min": 16,
+    "max": 16,
     "n": 2,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "5MP > 5LP",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 900,
+     "median": 900
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1020,
+     "median": 1020
+    }
+   },
+   "best": 1020,
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 12,
+    "min": 9,
+    "max": 16,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "6HK > 4HP > High Tiger Shot > DR > 5HK > DRC > 5HK > Tiger Uppercut (H)",
+   "starter": "6HK",
+   "position": "corner",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4526,
+     "median": 3978
+    }
+   },
+   "best": 4526,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 1,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1314,11 +2925,16 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
+     "best": 4230,
+     "median": 4230
+    },
+    "punish counter": {
+     "n": 1,
      "best": 4230,
      "median": 4230
     }
@@ -1328,9 +2944,138 @@
    "oki": {
     "adv": 27,
     "min": 27,
-    "max": 27,
+    "max": 37,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > DR > 4HP > Tiger Uppercut (H)",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1934,
+     "median": 1934
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3868,
+     "median": 3868
+    }
+   },
+   "best": 3868,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 28,
+    "min": 23,
+    "max": 33,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1805,
+     "median": 1805
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 3610,
+     "median": 3610
+    }
+   },
+   "best": 3610,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Knee Crush",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1703,
+     "median": 1703
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3420,
+     "median": 3420
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1655,
+     "median": 1655
+    }
+   },
+   "best": 3420,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 52,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > Tiger Uppercut (H)",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1690,
+     "median": 1690
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3380,
+     "median": 3380
+    }
+   },
+   "best": 3380,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 33,
+    "min": 28,
+    "max": 38,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1340,11 +3085,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 1515,
      "median": 1515
     },
@@ -1360,7 +3105,95 @@
     "adv": 48,
     "min": 48,
     "max": 48,
-    "n": 3,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "6HK > 2MP > Tiger Nexus (L) > Tiger Nexus",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2400,
+     "median": 2400
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2720,
+     "median": 2720
+    }
+   },
+   "best": 2720,
+   "max_dist": 0.93,
+   "oki": {
+    "adv": 25,
+    "min": 3,
+    "max": 48,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "6HK > 5HK > Drive Impact",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1130,
+     "median": 1130
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    }
+   },
+   "best": 2260,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 35,
+    "min": 35,
+    "max": 35,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "6HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1805,
+     "median": 1805
+    }
+   },
+   "best": 1805,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
+    "n": 1,
     "knockdown": "back recovery"
    }
   },
@@ -1391,6 +3224,32 @@
    }
   },
   {
+   "route": "6LK > 5LP > Tiger Uppercut (M)",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 11,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 11,
+     "best": 2390,
+     "median": 1890
+    }
+   },
+   "best": 2390,
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 37,
+    "min": 27,
+    "max": 39,
+    "n": 11,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L)",
    "starter": "6LK",
    "position": "corner",
@@ -1413,6 +3272,37 @@
     "min": 33,
     "max": 43,
     "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "6LK > 2MP > Tiger Uppercut (H)",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2220,
+     "median": 2220
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 2220,
+     "median": 2220
+    }
+   },
+   "best": 2220,
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 32,
+    "min": 27,
+    "max": 37,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -1454,9 +3344,14 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1790,
+     "median": 1790
+    },
     "counter hit": {
      "n": 2,
      "best": 1930,
@@ -1466,36 +3361,10 @@
    "best": 1930,
    "max_dist": 0.96,
    "oki": {
-    "adv": 33,
-    "min": 28,
+    "adv": 28,
+    "min": 27,
     "max": 38,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "6LK > 5LP > Tiger Uppercut (M)",
-   "starter": "6LK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 1890,
-     "median": 1890
-    }
-   },
-   "best": 1890,
-   "max_dist": 1.46,
-   "oki": {
-    "adv": 38,
-    "min": 37,
-    "max": 39,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -1532,11 +3401,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 8,
      "best": 1880,
      "median": 1850
     }
@@ -1546,8 +3415,8 @@
    "oki": {
     "adv": 58,
     "min": 48,
-    "max": 58,
-    "n": 3,
+    "max": 73,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -1558,22 +3427,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 1850,
-     "median": 1825
+     "n": 3,
+     "best": 1880,
+     "median": 1850
     }
    },
-   "best": 1850,
+   "best": 1880,
    "max_dist": 1.16,
    "oki": {
-    "adv": 25,
+    "adv": 48,
     "min": 3,
-    "max": 48,
-    "n": 2,
+    "max": 58,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -1615,6 +3484,37 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2580,
+     "median": 2580
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2720,
+     "median": 2720
+    }
+   },
+   "best": 2720,
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "6MP > 2MP > Tiger Uppercut (H)",
+   "starter": "6MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
@@ -1627,12 +3527,32 @@
    "best": 2580,
    "max_dist": 0.75,
    "oki": {
-    "adv": 37,
-    "min": 37,
-    "max": 37,
+    "adv": 27,
+    "min": 27,
+    "max": 27,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
+  },
+  {
+   "route": "Drive Impact > 4HP > Tiger Uppercut (H)",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2600,
+     "median": 2540
+    }
+   },
+   "best": 2600,
+   "max_dist": 0.84,
+   "oki": null
   },
   {
    "route": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
@@ -1641,11 +3561,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 4,
      "best": 2390,
      "median": 2390
     }
@@ -1656,7 +3576,7 @@
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 2,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -1684,6 +3604,177 @@
     "max": 27,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Low Tiger Shot (OD) > SA1 Tiger Cannon",
+   "starter": "Low Tiger Shot (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 1,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1960,
+     "median": 1960
+    },
+    "reversal": {
+     "n": 1,
+     "best": 2720,
+     "median": 2720
+    }
+   },
+   "best": 2720,
+   "max_dist": 3.35,
+   "oki": {
+    "adv": 33,
+    "min": 33,
+    "max": 33,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Low Tiger Shot (OD) > SA1 Tiger Cannon",
+   "starter": "Low Tiger Shot (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 1,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2720,
+     "median": 2720
+    },
+    "reversal": {
+     "n": 1,
+     "best": 2720,
+     "median": 2720
+    }
+   },
+   "best": 2720,
+   "max_dist": 3.59,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 35,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "SA2 Savage Tiger > 6HK > SA1 Tiger Cannon",
+   "starter": "SA2 Savage Tiger",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 2,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2920,
+     "median": 2920
+    }
+   },
+   "best": 2920,
+   "max_dist": 0.5,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (M)",
+   "starter": "Tiger Nexus (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2220,
+     "median": 2220
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2220,
+     "median": 2220
+    }
+   },
+   "best": 2220,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 32,
+    "min": 27,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Tiger Nexus (L) > Tiger Nexus",
+   "starter": "Tiger Nexus (L)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1140,
+     "median": 1140
+    }
+   },
+   "best": 1140,
+   "max_dist": 1.13,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "Tiger Uppercut (L)",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3500,
+     "median": 3455
+    }
+   },
+   "best": 3500,
+   "max_dist": 0.93,
+   "oki": {
+    "adv": 15,
+    "min": 15,
+    "max": 15,
+    "n": 1,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1719,21 +3810,47 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 3619,
      "median": 3619
     }
    },
    "best": 3619,
-   "max_dist": 0.35,
+   "max_dist": 0.88,
    "oki": {
     "adv": 42,
     "min": 42,
     "max": 42,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "j.HP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3570,
+     "median": 3570
+    }
+   },
+   "best": 3570,
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 44,
     "n": 2,
     "knockdown": "hard knockdown"
    }
@@ -1809,6 +3926,3962 @@
     "n": 1,
     "knockdown": "back recovery"
    }
+  }
+ ],
+ "composed": [
+  {
+   "route": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4912,
+     "median": 4912
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 5072,
+     "median": 5072
+    }
+   },
+   "best": 5072,
+   "max_dist": 2.08,
+   "oki": null,
+   "composed_from": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4809,
+     "median": 4809
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 4969,
+     "median": 4969
+    }
+   },
+   "best": 4969,
+   "max_dist": 2.08,
+   "oki": null,
+   "composed_from": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2HP > Tiger Nexus (H) > Tiger Nexus > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3390,
+     "median": 3390
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4920,
+     "median": 4920
+    }
+   },
+   "best": 4920,
+   "max_dist": 1.66,
+   "oki": null,
+   "composed_from": "2HP > Tiger Nexus (H) > Tiger Nexus > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4724,
+     "median": 4724
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4724,
+     "median": 4724
+    }
+   },
+   "best": 4724,
+   "max_dist": 1.62,
+   "oki": null,
+   "composed_from": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4724,
+     "median": 4724
+    }
+   },
+   "best": 4724,
+   "max_dist": 1.87,
+   "oki": null,
+   "composed_from": "2HP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2HP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4225,
+     "median": 4225
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4385,
+     "median": 4385
+    }
+   },
+   "best": 4385,
+   "max_dist": 1.63,
+   "oki": null,
+   "composed_from": "2HP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2HP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4385,
+     "median": 4305
+    }
+   },
+   "best": 4385,
+   "max_dist": 1.57,
+   "oki": null,
+   "composed_from": "2HP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2HP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3420,
+     "median": 3420
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3580,
+     "median": 3580
+    }
+   },
+   "best": 3580,
+   "max_dist": 1.63,
+   "oki": null,
+   "composed_from": "2HP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2HP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3580,
+     "median": 3500
+    }
+   },
+   "best": 3580,
+   "max_dist": 1.57,
+   "oki": null,
+   "composed_from": "2HP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 8,
+     "best": 3515,
+     "median": 3515
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3555,
+     "median": 3495
+    }
+   },
+   "best": 3555,
+   "max_dist": 1.22,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3515,
+     "median": 3515
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3435,
+     "median": 3435
+    }
+   },
+   "best": 3515,
+   "max_dist": 1.26,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3488,
+     "median": 3423
+    }
+   },
+   "best": 3488,
+   "max_dist": 1.05,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3385,
+     "median": 3320
+    }
+   },
+   "best": 3385,
+   "max_dist": 1.05,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LK > 5LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 3276,
+     "median": 3276
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3316,
+     "median": 3316
+    }
+   },
+   "best": 3316,
+   "max_dist": 1.27,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LK > 5LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3276,
+     "median": 3276
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3316,
+     "median": 3316
+    }
+   },
+   "best": 3316,
+   "max_dist": 1.33,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 8,
+     "best": 2710,
+     "median": 2710
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2750,
+     "median": 2690
+    }
+   },
+   "best": 2750,
+   "max_dist": 1.22,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2710,
+     "median": 2710
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2630,
+     "median": 2630
+    }
+   },
+   "best": 2710,
+   "max_dist": 1.26,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2LK > 5LP > SA1 Tiger Cannon",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1227,
+     "median": 1227
+    }
+   },
+   "best": 1227,
+   "max_dist": 1.17,
+   "oki": null,
+   "composed_from": "2LK > 5LP",
+   "super_add": 787,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4098,
+     "median": 4098
+    }
+   },
+   "best": 4098,
+   "max_dist": 1.45,
+   "oki": null,
+   "composed_from": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3995,
+     "median": 3995
+    }
+   },
+   "best": 3995,
+   "max_dist": 1.45,
+   "oki": null,
+   "composed_from": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3915,
+     "median": 3915
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3915,
+     "median": 3915
+    },
+    "reversal": {
+     "n": 1,
+     "best": 3915,
+     "median": 3915
+    }
+   },
+   "best": 3915,
+   "max_dist": 1.46,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3020,
+     "median": 3020
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3915,
+     "median": 3855
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3795,
+     "median": 3795
+    }
+   },
+   "best": 3915,
+   "max_dist": 1.14,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2LP > 2MP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3820,
+     "median": 3820
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3820,
+     "median": 3820
+    }
+   },
+   "best": 3820,
+   "max_dist": 1.2,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3750,
+     "median": 3750
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3750,
+     "median": 3750
+    }
+   },
+   "best": 3750,
+   "max_dist": 1.3,
+   "oki": null,
+   "composed_from": "2LP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3495,
+     "median": 3495
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 3675,
+     "median": 3675
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3555,
+     "median": 3555
+    }
+   },
+   "best": 3675,
+   "max_dist": 1.16,
+   "oki": null,
+   "composed_from": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2LP > 2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3655,
+     "median": 3605
+    }
+   },
+   "best": 3655,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "2LP > 2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3650,
+     "median": 3650
+    },
+    "reversal": {
+     "n": 2,
+     "best": 3650,
+     "median": 3615
+    }
+   },
+   "best": 3650,
+   "max_dist": 0.91,
+   "oki": null,
+   "composed_from": "2LP > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 5,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3650,
+     "median": 3650
+    }
+   },
+   "best": 3650,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "2LP > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 5,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3495,
+     "median": 3495
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3555,
+     "median": 3555
+    }
+   },
+   "best": 3555,
+   "max_dist": 1.16,
+   "oki": null,
+   "composed_from": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2LP > 5LK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3516,
+     "median": 3516
+    }
+   },
+   "best": 3516,
+   "max_dist": 1.51,
+   "oki": null,
+   "composed_from": "2LP > 5LK > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LP > 5LK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3516,
+     "median": 3516
+    }
+   },
+   "best": 3516,
+   "max_dist": 1.45,
+   "oki": null,
+   "composed_from": "2LP > 5LK > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LP > 5LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3446,
+     "median": 3446
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3436,
+     "median": 3436
+    }
+   },
+   "best": 3446,
+   "max_dist": 1.22,
+   "oki": null,
+   "composed_from": "2LP > 5LP > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3110,
+     "median": 3110
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3110,
+     "median": 3110
+    },
+    "reversal": {
+     "n": 1,
+     "best": 3110,
+     "median": 3110
+    }
+   },
+   "best": 3110,
+   "max_dist": 1.46,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2215,
+     "median": 2215
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3110,
+     "median": 3050
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2990,
+     "median": 2990
+    }
+   },
+   "best": 3110,
+   "max_dist": 1.14,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2690,
+     "median": 2690
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2870,
+     "median": 2870
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2750,
+     "median": 2750
+    }
+   },
+   "best": 2870,
+   "max_dist": 1.16,
+   "oki": null,
+   "composed_from": "2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2LP > 2LK > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2850,
+     "median": 2800
+    }
+   },
+   "best": 2850,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "2LP > 2LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2MK > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4900,
+     "median": 4900
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 5020,
+     "median": 5020
+    }
+   },
+   "best": 5020,
+   "max_dist": 1.04,
+   "oki": null,
+   "composed_from": "2MK > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MK > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 4795,
+     "median": 4367
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4915,
+     "median": 4915
+    }
+   },
+   "best": 4915,
+   "max_dist": 0.83,
+   "oki": null,
+   "composed_from": "2MK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1985,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MK > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 3763,
+     "median": 3335
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3883,
+     "median": 3883
+    }
+   },
+   "best": 3883,
+   "max_dist": 0.83,
+   "oki": null,
+   "composed_from": "2MK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 953,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MK > 5LK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 6,
+     "best": 3876,
+     "median": 3876
+    }
+   },
+   "best": 3876,
+   "max_dist": 1.45,
+   "oki": null,
+   "composed_from": "2MK > 5LK > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MK > 5LK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3876,
+     "median": 3876
+    }
+   },
+   "best": 3876,
+   "max_dist": 1.38,
+   "oki": null,
+   "composed_from": "2MK > 5LK > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 5415,
+     "median": 5415
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5415,
+     "median": 5280
+    }
+   },
+   "best": 5415,
+   "max_dist": 1.75,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 6HK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 5035,
+     "median": 5035
+    }
+   },
+   "best": 5035,
+   "max_dist": 1.36,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 6HK > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5020,
+     "median": 4955
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5020,
+     "median": 4479
+    }
+   },
+   "best": 5020,
+   "max_dist": 1.86,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 4HP > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4798,
+     "median": 4357
+    }
+   },
+   "best": 4798,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4695,
+     "median": 4254
+    }
+   },
+   "best": 4695,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4440,
+     "median": 4440
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 4560,
+     "median": 4560
+    }
+   },
+   "best": 4560,
+   "max_dist": 2.49,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 4493,
+     "median": 4493
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4493,
+     "median": 4493
+    }
+   },
+   "best": 4493,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4465,
+     "median": 4400
+    }
+   },
+   "best": 4465,
+   "max_dist": 1.37,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3284,
+     "median": 3284
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4465,
+     "median": 4465
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4465,
+     "median": 4465
+    }
+   },
+   "best": 4465,
+   "max_dist": 1.68,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4337,
+     "median": 4337
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 4457,
+     "median": 4457
+    }
+   },
+   "best": 4457,
+   "max_dist": 2.49,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 4390,
+     "median": 4390
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4390,
+     "median": 4390
+    }
+   },
+   "best": 4390,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4130,
+     "median": 4130
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4378,
+     "median": 4378
+    }
+   },
+   "best": 4378,
+   "max_dist": 1.98,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4375,
+     "median": 4375
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4375,
+     "median": 4375
+    }
+   },
+   "best": 4375,
+   "max_dist": 1.49,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4360,
+     "median": 4360
+    }
+   },
+   "best": 4360,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4360,
+     "median": 4360
+    }
+   },
+   "best": 4360,
+   "max_dist": 1.75,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4027,
+     "median": 4027
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4275,
+     "median": 4275
+    }
+   },
+   "best": 4275,
+   "max_dist": 1.98,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4020,
+     "median": 4020
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 4250,
+     "median": 4020
+    }
+   },
+   "best": 4250,
+   "max_dist": 1.57,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 4223,
+     "median": 4223
+    }
+   },
+   "best": 4223,
+   "max_dist": 1.7,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4103,
+     "median": 4103
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4223,
+     "median": 4223
+    }
+   },
+   "best": 4223,
+   "max_dist": 1.66,
+   "oki": null,
+   "composed_from": "2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 6HK > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "2MP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 4145,
+     "median": 3870
+    }
+   },
+   "best": 4145,
+   "max_dist": 1.74,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2MP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4020,
+     "median": 3870
+    }
+   },
+   "best": 4020,
+   "max_dist": 1.7,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2MP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4020,
+     "median": 4020
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3870,
+     "median": 3870
+    }
+   },
+   "best": 4020,
+   "max_dist": 1.52,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3660,
+     "median": 3595
+    }
+   },
+   "best": 3660,
+   "max_dist": 1.37,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2479,
+     "median": 2479
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3660,
+     "median": 3660
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3660,
+     "median": 3660
+    }
+   },
+   "best": 3660,
+   "max_dist": 1.68,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2MP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3600,
+     "median": 3600
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2752,
+     "median": 2752
+    }
+   },
+   "best": 3600,
+   "max_dist": 1.89,
+   "oki": null,
+   "composed_from": "2MP > Tiger Uppercut (H)",
+   "super_add": 1720,
+   "super_add_n": 9,
+   "transition_seen": 20
+  },
+  {
+   "route": "2MP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3215,
+     "median": 3215
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3445,
+     "median": 3215
+    }
+   },
+   "best": 3445,
+   "max_dist": 1.57,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2MP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 3340,
+     "median": 3065
+    }
+   },
+   "best": 3340,
+   "max_dist": 1.74,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2MP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3215,
+     "median": 3065
+    }
+   },
+   "best": 3215,
+   "max_dist": 1.7,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2MP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3215,
+     "median": 3215
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3065,
+     "median": 3065
+    }
+   },
+   "best": 3215,
+   "max_dist": 1.52,
+   "oki": null,
+   "composed_from": "2MP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 6HK > SA1 Tiger Cannon",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3177,
+     "median": 3177
+    },
+    "punish counter": {
+     "n": 4,
+     "best": 3177,
+     "median": 3177
+    }
+   },
+   "best": 3177,
+   "max_dist": 1.89,
+   "oki": null,
+   "composed_from": "2MP > Tiger Slash (2MP~HP) > Tiger Nexus (OD) > Tiger Nexus > 6HK",
+   "super_add": 562,
+   "super_add_n": 2,
+   "transition_seen": 8
+  },
+  {
+   "route": "4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "4HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4376,
+     "median": 3510
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 5200,
+     "median": 5200
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3030,
+     "median": 3030
+    }
+   },
+   "best": 5200,
+   "max_dist": 0.89,
+   "oki": null,
+   "composed_from": "4HP > Tiger Uppercut (H)",
+   "super_add": 1720,
+   "super_add_n": 9,
+   "transition_seen": 20
+  },
+  {
+   "route": "4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "4HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3460,
+     "median": 3460
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4960,
+     "median": 4960
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2920,
+     "median": 2920
+    }
+   },
+   "best": 4960,
+   "max_dist": 0.95,
+   "oki": null,
+   "composed_from": "4HP > Tiger Uppercut (H)",
+   "super_add": 1720,
+   "super_add_n": 9,
+   "transition_seen": 20
+  },
+  {
+   "route": "5HK > Tiger Nexus (H) > Tiger Nexus > 6HK > SA1 Tiger Cannon",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2692,
+     "median": 2249
+    }
+   },
+   "best": 2692,
+   "max_dist": 1.11,
+   "oki": null,
+   "composed_from": "5HK > Tiger Nexus (H) > Tiger Nexus > 6HK",
+   "super_add": 562,
+   "super_add_n": 2,
+   "transition_seen": 8
+  },
+  {
+   "route": "5LK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3520,
+     "median": 3520
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3600,
+     "median": 3600
+    }
+   },
+   "best": 3600,
+   "max_dist": 1.68,
+   "oki": null,
+   "composed_from": "5LK > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 5,
+   "transition_seen": 16
+  },
+  {
+   "route": "5LK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3480,
+     "median": 3480
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3480,
+     "median": 3480
+    }
+   },
+   "best": 3480,
+   "max_dist": 1.75,
+   "oki": null,
+   "composed_from": "5LK > Tiger Uppercut (H)",
+   "super_add": 1720,
+   "super_add_n": 9,
+   "transition_seen": 20
+  },
+  {
+   "route": "5LP > DRC > 5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 4023,
+     "median": 4023
+    }
+   },
+   "best": 4023,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "5LP > DRC > 5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "5LP > DRC > 5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 3920,
+     "median": 3920
+    }
+   },
+   "best": 3920,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "5LP > DRC > 5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3525,
+     "median": 3525
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 3585,
+     "median": 3445
+    }
+   },
+   "best": 3585,
+   "max_dist": 1.64,
+   "oki": null,
+   "composed_from": "5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 3585,
+     "median": 3445
+    }
+   },
+   "best": 3585,
+   "max_dist": 1.59,
+   "oki": null,
+   "composed_from": "5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2720,
+     "median": 2720
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 2780,
+     "median": 2640
+    }
+   },
+   "best": 2780,
+   "max_dist": 1.64,
+   "oki": null,
+   "composed_from": "5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 2780,
+     "median": 2640
+    }
+   },
+   "best": 2780,
+   "max_dist": 1.59,
+   "oki": null,
+   "composed_from": "5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "5LP > DRC > 5MP > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK > SA1 Tiger Cannon",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2500,
+     "median": 2500
+    }
+   },
+   "best": 2500,
+   "max_dist": 1.6,
+   "oki": null,
+   "composed_from": "5LP > DRC > 5MP > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK",
+   "super_add": 562,
+   "super_add_n": 2,
+   "transition_seen": 8
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 4HP > Tiger Knee Crush > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 1,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5803,
+     "median": 5803
+    }
+   },
+   "best": 5803,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "5MP > 4HP > High Tiger Shot > DR > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 5360,
+     "median": 5360
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 5480,
+     "median": 5480
+    }
+   },
+   "best": 5480,
+   "max_dist": 0.82,
+   "oki": null,
+   "composed_from": "5MP > 4HP > High Tiger Shot > 6HK > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 1,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 5410,
+     "median": 5410
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4389,
+     "median": 4389
+    }
+   },
+   "best": 5410,
+   "max_dist": 0.79,
+   "oki": null,
+   "composed_from": "5MP > 4HP > High Tiger Shot > DR > 4HP > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5334,
+     "median": 5334
+    }
+   },
+   "best": 5334,
+   "max_dist": 1.36,
+   "oki": null,
+   "composed_from": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3650,
+     "median": 3650
+    },
+    "counter hit": {
+     "n": 9,
+     "best": 5315,
+     "median": 5315
+    },
+    "punish counter": {
+     "n": 4,
+     "best": 5315,
+     "median": 5315
+    }
+   },
+   "best": 5315,
+   "max_dist": 1.26,
+   "oki": null,
+   "composed_from": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1985,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5315,
+     "median": 5315
+    }
+   },
+   "best": 5315,
+   "max_dist": 0.98,
+   "oki": null,
+   "composed_from": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1985,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 2MP > DRC > 4HP > DRC (burnout) > 5HK > 4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 6,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4602,
+     "median": 4520
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5090,
+     "median": 5090
+    }
+   },
+   "best": 5090,
+   "max_dist": 1.2,
+   "oki": null,
+   "composed_from": "5MP > 2MP > DRC > 4HP > DRC (burnout) > 5HK > 4HP > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4976,
+     "median": 4976
+    }
+   },
+   "best": 4976,
+   "max_dist": 0.97,
+   "oki": null,
+   "composed_from": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 2MP > DRC > 4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4920,
+     "median": 4620
+    }
+   },
+   "best": 4920,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "5MP > 4HP > High Tiger Shot > DR > 2MP > DRC > 4HP > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "5MP > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4773,
+     "median": 4773
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4893,
+     "median": 4893
+    }
+   },
+   "best": 4893,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "5MP > 4HP > High Tiger Shot > DR > 2MP > Tiger Slash (2MP~HP) > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4873,
+     "median": 4873
+    }
+   },
+   "best": 4873,
+   "max_dist": 0.97,
+   "oki": null,
+   "composed_from": "5MP > 2MP > DRC > 4HP > Tiger Nexus (M) > Tiger Nexus > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 4125,
+     "median": 4125
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4635,
+     "median": 4575
+    }
+   },
+   "best": 4635,
+   "max_dist": 1.01,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4635,
+     "median": 4635
+    }
+   },
+   "best": 4635,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "5MP > 2MP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3265,
+     "median": 3265
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 4545,
+     "median": 4545
+    }
+   },
+   "best": 4545,
+   "max_dist": 1.2,
+   "oki": null,
+   "composed_from": "5MP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "5MP > 2MP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4460,
+     "median": 4460
+    }
+   },
+   "best": 4460,
+   "max_dist": 1.48,
+   "oki": null,
+   "composed_from": "5MP > 2MP > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "5MP > 5LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4396,
+     "median": 4196
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4396,
+     "median": 4396
+    }
+   },
+   "best": 4396,
+   "max_dist": 1.17,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2618,
+     "median": 2618
+    },
+    "counter hit": {
+     "n": 9,
+     "best": 4283,
+     "median": 4283
+    },
+    "punish counter": {
+     "n": 4,
+     "best": 4283,
+     "median": 4283
+    }
+   },
+   "best": 4283,
+   "max_dist": 1.26,
+   "oki": null,
+   "composed_from": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 953,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4283,
+     "median": 4283
+    }
+   },
+   "best": 4283,
+   "max_dist": 0.98,
+   "oki": null,
+   "composed_from": "5MP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 953,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "5MP > 5LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4276,
+     "median": 4076
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3822,
+     "median": 3822
+    }
+   },
+   "best": 4276,
+   "max_dist": 0.99,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 4208,
+     "median": 4208
+    }
+   },
+   "best": 4208,
+   "max_dist": 1.03,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 4105,
+     "median": 4105
+    }
+   },
+   "best": 4105,
+   "max_dist": 1.03,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3320,
+     "median": 3320
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3830,
+     "median": 3770
+    }
+   },
+   "best": 3830,
+   "max_dist": 1.01,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3830,
+     "median": 3830
+    }
+   },
+   "best": 3830,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "5MP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "5MP > 2MP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2460,
+     "median": 2460
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 3740,
+     "median": 3740
+    }
+   },
+   "best": 3740,
+   "max_dist": 1.2,
+   "oki": null,
+   "composed_from": "5MP > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "5MP > 5LP > SA1 Tiger Cannon",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1687,
+     "median": 1687
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1807,
+     "median": 1807
+    }
+   },
+   "best": 1807,
+   "max_dist": 1.01,
+   "oki": null,
+   "composed_from": "5MP > 5LP",
+   "super_add": 787,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (OD) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "corner",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 6230,
+     "median": 6230
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 6230,
+     "median": 6230
+    }
+   },
+   "best": 6230,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "6HK > 5HK > Tiger Nexus (OD) > Tiger Nexus > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "6HK > 4HP > High Tiger Shot > DR > 5HK > DRC > 5HK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "corner",
+   "drive": 4,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5956,
+     "median": 5408
+    }
+   },
+   "best": 5956,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6HK > 4HP > High Tiger Shot > DR > 5HK > DRC > 5HK > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3790,
+     "median": 3790
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 5595,
+     "median": 5595
+    }
+   },
+   "best": 5595,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1985,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > DR > 4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3364,
+     "median": 3364
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 5298,
+     "median": 5298
+    }
+   },
+   "best": 5298,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > DR > 4HP > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "6HK > 2MP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4525,
+     "median": 4525
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4845,
+     "median": 4845
+    }
+   },
+   "best": 4845,
+   "max_dist": 0.93,
+   "oki": null,
+   "composed_from": "6HK > 2MP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3120,
+     "median": 3120
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4810,
+     "median": 4810
+    }
+   },
+   "best": 4810,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2758,
+     "median": 2758
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 4563,
+     "median": 4563
+    }
+   },
+   "best": 4563,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 953,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "6HK > 2MP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3720,
+     "median": 3720
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4040,
+     "median": 4040
+    }
+   },
+   "best": 4040,
+   "max_dist": 0.93,
+   "oki": null,
+   "composed_from": "6HK > 2MP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK > SA1 Tiger Cannon",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2077,
+     "median": 2077
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3892,
+     "median": 3892
+    }
+   },
+   "best": 3892,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK",
+   "super_add": 562,
+   "super_add_n": 2,
+   "transition_seen": 8
+  },
+  {
+   "route": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3790,
+     "median": 3790
+    }
+   },
+   "best": 3790,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1985,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3753,
+     "median": 3753
+    }
+   },
+   "best": 3753,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "6HK > 5HK > Tiger Nexus (H) > Tiger Nexus > 6HK > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "6HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2758,
+     "median": 2758
+    }
+   },
+   "best": 2758,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6HK > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 953,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "6LK > 5LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 11,
+     "best": 4246,
+     "median": 3746
+    }
+   },
+   "best": 4246,
+   "max_dist": 1.46,
+   "oki": null,
+   "composed_from": "6LK > 5LP > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4045,
+     "median": 4045
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4185,
+     "median": 4185
+    }
+   },
+   "best": 4185,
+   "max_dist": 1.26,
+   "oki": null,
+   "composed_from": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "6LK > 2MP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4080,
+     "median": 4080
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 4080,
+     "median": 4080
+    }
+   },
+   "best": 4080,
+   "max_dist": 1.24,
+   "oki": null,
+   "composed_from": "6LK > 2MP > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "6LK > 2LP > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 7,
+     "best": 4005,
+     "median": 4005
+    }
+   },
+   "best": 4005,
+   "max_dist": 0.88,
+   "oki": null,
+   "composed_from": "6LK > 2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 8,
+     "best": 4005,
+     "median": 3975
+    }
+   },
+   "best": 4005,
+   "max_dist": 1.35,
+   "oki": null,
+   "composed_from": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "6LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4005,
+     "median": 3975
+    }
+   },
+   "best": 4005,
+   "max_dist": 1.16,
+   "oki": null,
+   "composed_from": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "6LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3908,
+     "median": 3908
+    }
+   },
+   "best": 3908,
+   "max_dist": 1.08,
+   "oki": null,
+   "composed_from": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1658,
+   "super_add_n": 3,
+   "transition_seen": 5
+  },
+  {
+   "route": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3805,
+     "median": 3805
+    }
+   },
+   "best": 3805,
+   "max_dist": 1.08,
+   "oki": null,
+   "composed_from": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus > Tiger Uppercut (L)",
+   "super_add": 1555,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "6LK > 2LP > 5LP > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3646,
+     "median": 3646
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3786,
+     "median": 3786
+    }
+   },
+   "best": 3786,
+   "max_dist": 0.96,
+   "oki": null,
+   "composed_from": "6LK > 2LP > 5LP > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3240,
+     "median": 3240
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3380,
+     "median": 3380
+    }
+   },
+   "best": 3380,
+   "max_dist": 1.26,
+   "oki": null,
+   "composed_from": "6LK > 2MP > Tiger Nexus (M) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "6LK > 2LP > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 7,
+     "best": 3200,
+     "median": 3200
+    }
+   },
+   "best": 3200,
+   "max_dist": 0.88,
+   "oki": null,
+   "composed_from": "6LK > 2LP > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 8,
+     "best": 3200,
+     "median": 3170
+    }
+   },
+   "best": 3200,
+   "max_dist": 1.35,
+   "oki": null,
+   "composed_from": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "6LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3200,
+     "median": 3170
+    }
+   },
+   "best": 3200,
+   "max_dist": 1.16,
+   "oki": null,
+   "composed_from": "6LK > 5LP > Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "6LK > 5LP > SA1 Tiger Cannon",
+   "starter": "6LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1697,
+     "median": 1697
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2017,
+     "median": 2017
+    }
+   },
+   "best": 2017,
+   "max_dist": 1.2,
+   "oki": null,
+   "composed_from": "6LK > 5LP",
+   "super_add": 787,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "6MP > 2MP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 4440,
+     "median": 4440
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4580,
+     "median": 4580
+    }
+   },
+   "best": 4580,
+   "max_dist": 1.0,
+   "oki": null,
+   "composed_from": "6MP > 2MP > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "6MP > 2MP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "6MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4440,
+     "median": 4440
+    }
+   },
+   "best": 4440,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6MP > 2MP > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "Drive Impact > 4HP > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4460,
+     "median": 4400
+    }
+   },
+   "best": 4460,
+   "max_dist": 0.84,
+   "oki": null,
+   "composed_from": "Drive Impact > 4HP > Tiger Uppercut (H)",
+   "super_add": 1860,
+   "super_add_n": 4,
+   "transition_seen": 20
+  },
+  {
+   "route": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 4246,
+     "median": 4246
+    }
+   },
+   "best": 4246,
+   "max_dist": 0.84,
+   "oki": null,
+   "composed_from": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4246,
+     "median": 4246
+    }
+   },
+   "best": 4246,
+   "max_dist": 0.79,
+   "oki": null,
+   "composed_from": "Drive Impact > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "Tiger Nexus (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4076,
+     "median": 4076
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4076,
+     "median": 4076
+    }
+   },
+   "best": 4076,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "Tiger Nexus (L) > Tiger Nexus > Tiger Uppercut (M)",
+   "super_add": 1856,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "Tiger Nexus (L) > Tiger Nexus > Critical Art (Tiger Vanquisher)",
+   "starter": "Tiger Nexus (L)",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3265,
+     "median": 3265
+    }
+   },
+   "best": 3265,
+   "max_dist": 1.13,
+   "oki": null,
+   "composed_from": "Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 2125,
+   "super_add_n": 2,
+   "transition_seen": 3
+  },
+  {
+   "route": "Tiger Nexus (L) > Tiger Nexus > SA3 Tiger Vanquisher",
+   "starter": "Tiger Nexus (L)",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2460,
+     "median": 2460
+    }
+   },
+   "best": 2460,
+   "max_dist": 1.13,
+   "oki": null,
+   "composed_from": "Tiger Nexus (L) > Tiger Nexus",
+   "super_add": 1320,
+   "super_add_n": 9,
+   "transition_seen": 9
+  },
+  {
+   "route": "j.HP > 4HP > High Tiger Shot > DR > 4HP > Tiger Knee Crush > Tiger Uppercut (M) > SA3 Tiger Vanquisher",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 1,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 6043,
+     "median": 5966
+    }
+   },
+   "best": 6043,
+   "max_dist": 1.01,
+   "oki": null,
+   "composed_from": "j.HP > 4HP > High Tiger Shot > DR > 4HP > Tiger Knee Crush > Tiger Uppercut (M)",
+   "super_add": 2000,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "j.HP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > SA3 Tiger Vanquisher",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 5555,
+     "median": 5555
+    }
+   },
+   "best": 5555,
+   "max_dist": 1.38,
+   "oki": null,
+   "composed_from": "j.HP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 1985,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "j.HP > 4HP > Tiger Knee Crush > Tiger Uppercut (L) > Critical Art (Tiger Vanquisher)",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4523,
+     "median": 4523
+    }
+   },
+   "best": 4523,
+   "max_dist": 1.38,
+   "oki": null,
+   "composed_from": "j.HP > 4HP > Tiger Knee Crush > Tiger Uppercut (L)",
+   "super_add": 953,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "j.HP > 4HP > High Tiger Shot > DR > 5HK > DRC (burnout) > 5HK > Tiger Uppercut (H) > SA3 Tiger Vanquisher",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 4,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4335,
+     "median": 4280
+    }
+   },
+   "best": 4335,
+   "max_dist": 0.6,
+   "oki": null,
+   "composed_from": "j.HP > 4HP > High Tiger Shot > DR > 5HK > DRC (burnout) > 5HK > Tiger Uppercut (H)",
+   "super_add": 1430,
+   "super_add_n": 4,
+   "transition_seen": 20
   }
  ],
  "hand": []
