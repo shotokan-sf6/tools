@@ -1,63 +1,32 @@
 {
  "character": "Yasmine",
- "built_from": "sf6.db combo_routes (1885 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1934 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
-   "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
    "starter": "2HP",
    "position": "midscreen",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 3054,
-     "median": 3054
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3516,
-     "median": 3516
-    }
-   },
-   "best": 3516,
-   "max_dist": 1.07,
-   "oki": {
-    "adv": 52,
-    "min": 50,
-    "max": 52,
-    "n": 3,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "starter": "2HP",
-   "position": "corner",
    "drive": 1,
    "super": 0,
    "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
-    "clean hit": {
+    "counter hit": {
      "n": 2,
-     "best": 2961,
-     "median": 2961
+     "best": 3054,
+     "median": 3054
     }
    },
-   "best": 2961,
-   "max_dist": 0.7,
+   "best": 3054,
+   "max_dist": 1.07,
    "oki": {
-    "adv": 52,
-    "min": 52,
+    "adv": 51,
+    "min": 50,
     "max": 52,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -92,17 +61,17 @@
    }
   },
   {
-   "route": "2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "route": "2HP > Talim ng Hangin (M) > 5HP",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 3,
      "best": 1776,
      "median": 1776
     }
@@ -113,7 +82,7 @@
     "adv": 52,
     "min": 51,
     "max": 52,
-    "n": 4,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -140,94 +109,6 @@
     "min": 35,
     "max": 35,
     "n": 1,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2LK > 5LP > 5LP_LP > Lipad ng Agila",
-   "starter": "2LK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1500,
-     "median": 1500
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1540,
-     "median": 1540
-    }
-   },
-   "best": 1540,
-   "max_dist": 1.07,
-   "oki": {
-    "adv": 21,
-    "min": 21,
-    "max": 21,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2LK > 2MP > Talim ng Hangin (M) > Talim ng Hangin",
-   "starter": "2LK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1450,
-     "median": 1450
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1490,
-     "median": 1490
-    }
-   },
-   "best": 1490,
-   "max_dist": 1.46,
-   "oki": {
-    "adv": 2,
-    "min": 2,
-    "max": 2,
-    "n": 2,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "2LK > Lipad ng Agila",
-   "starter": "2LK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 1470,
-     "median": 1420
-    }
-   },
-   "best": 1470,
-   "max_dist": 1.1,
-   "oki": {
-    "adv": 19,
-    "min": 18,
-    "max": 20,
-    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -341,6 +222,32 @@
    }
   },
   {
+   "route": "2LK > 2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1140,
+     "median": 1140
+    }
+   },
+   "best": 1140,
+   "max_dist": 0.92,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 1,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2LK > 2LP",
    "starter": "2LK",
    "position": "midscreen",
@@ -434,37 +341,6 @@
    }
   },
   {
-   "route": "2LP > 5LP > 5LP_LP > Daloy ng Tubig (M) > Alon > Alon (M) > Lipad ng Agila",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1770,
-     "median": 1770
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1830,
-     "median": 1830
-    }
-   },
-   "best": 1830,
-   "max_dist": 0.99,
-   "oki": {
-    "adv": 19,
-    "min": 19,
-    "max": 19,
-    "n": 1,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "2LP > 2MP > Talim ng Hangin (OD) > 5HP",
    "starter": "2LP",
    "position": "corner",
@@ -518,11 +394,42 @@
     "min": 53,
     "max": 55,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "2LP > 2MP > Talim ng Hangin (M) > Talim ng Hangin",
+   "route": "2LP > 2MP > Talim ng Hangin (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1610,
+     "median": 1230
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1610,
+     "median": 1610
+    }
+   },
+   "best": 1610,
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 2MP > Talim ng Hangin (M)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
@@ -549,37 +456,6 @@
     "min": 2,
     "max": 2,
     "n": 4,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "2LP > 2MP > Talim ng Hangin (M) > Talim ng Hangin",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 1,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 1610,
-     "median": 1610
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1610,
-     "median": 1610
-    }
-   },
-   "best": 1610,
-   "max_dist": 1.33,
-   "oki": {
-    "adv": 2,
-    "min": 2,
-    "max": 2,
-    "n": 3,
     "knockdown": "none"
    }
   },
@@ -709,7 +585,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -718,18 +594,18 @@
      "median": 1480
     },
     "punish counter": {
-     "n": 4,
+     "n": 5,
      "best": 1480,
      "median": 1480
     }
    },
    "best": 1480,
-   "max_dist": 1.16,
+   "max_dist": 1.24,
    "oki": {
     "adv": 44,
     "min": 44,
     "max": 44,
-    "n": 7,
+    "n": 8,
     "knockdown": "back recovery"
    }
   },
@@ -858,7 +734,7 @@
    }
   },
   {
-   "route": "2MK > DRC > 2MP > 2HP > Talim ng Hangin (H) > Talim ng Hangin",
+   "route": "2MK > DRC > 2MP > 2HP > Talim ng Hangin (H)",
    "starter": "2MK",
    "position": "midscreen",
    "drive": 3,
@@ -889,13 +765,44 @@
    }
   },
   {
+   "route": "2MK > DRC > 2MP > 2HP > Talim ng Hangin (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2041,
+     "median": 2041
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2041,
+     "median": 2041
+    }
+   },
+   "best": 2041,
+   "max_dist": 0.89,
+   "oki": {
+    "adv": 2,
+    "min": 2,
+    "max": 2,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2MK > DRC > 2MP > 2HP > Talim ng Hangin (M) > Talim ng Hangin",
    "starter": "2MK",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -904,11 +811,6 @@
      "median": 1941
     },
     "counter hit": {
-     "n": 2,
-     "best": 2041,
-     "median": 2041
-    },
-    "punish counter": {
      "n": 1,
      "best": 2041,
      "median": 2041
@@ -920,34 +822,8 @@
     "adv": 2,
     "min": 2,
     "max": 2,
-    "n": 4,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "2MK > Daloy ng Tubig (M) > Alon > Alon (M) > Lipad ng Agila",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 2010,
-     "median": 2010
-    }
-   },
-   "best": 2010,
-   "max_dist": 1.28,
-   "oki": {
-    "adv": 24,
-    "min": 19,
-    "max": 29,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "none"
    }
   },
   {
@@ -1117,11 +993,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 5,
      "best": 1310,
      "median": 1310
     },
@@ -1132,12 +1008,12 @@
     }
    },
    "best": 1550,
-   "max_dist": 1.41,
+   "max_dist": 1.45,
    "oki": {
-    "adv": 12,
+    "adv": 1,
     "min": 1,
     "max": 42,
-    "n": 6,
+    "n": 7,
     "knockdown": "none"
    }
   },
@@ -1210,7 +1086,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1218,19 +1094,24 @@
      "best": 1240,
      "median": 1240
     },
+    "counter hit": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    },
     "punish counter": {
      "n": 2,
      "best": 1340,
      "median": 1163
     }
    },
-   "best": 1340,
+   "best": 1410,
    "max_dist": 1.56,
    "oki": {
-    "adv": 35,
+    "adv": 40,
     "min": 30,
-    "max": 40,
-    "n": 2,
+    "max": 42,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -1261,29 +1142,9 @@
    }
   },
   {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > Daloy ng Tubig (L) > Alon (OD) > SA3 Pamumukadkad ng Sampaguita",
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > Lipad ng Agila (H)",
    "starter": "2MP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 2,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 4520,
-     "median": 4385
-    }
-   },
-   "best": 4520,
-   "max_dist": 1.52,
-   "oki": null
-  },
-  {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > Lipad ng Agila",
-   "starter": "2MP",
-   "position": "midscreen",
+   "position": "corner",
    "drive": 1,
    "super": 0,
    "stocks": 0,
@@ -1297,43 +1158,12 @@
     }
    },
    "best": 3459,
-   "max_dist": 1.23,
-   "oki": {
-    "adv": 19,
-    "min": 19,
-    "max": 19,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > Lipad ng Agila",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 3459,
-     "median": 3322
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3322,
-     "median": 3322
-    }
-   },
-   "best": 3459,
    "max_dist": 1.71,
    "oki": {
     "adv": 19,
     "min": 19,
     "max": 19,
-    "n": 4,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -1375,11 +1205,11 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 6,
+     "n": 4,
      "best": 3136,
      "median": 2881
     },
@@ -1395,8 +1225,8 @@
     "adv": 52,
     "min": 51,
     "max": 52,
-    "n": 7,
-    "knockdown": "hard knockdown"
+    "n": 5,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1406,16 +1236,16 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 12,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 7,
+     "n": 4,
      "best": 3136,
-     "median": 2881
+     "median": 3008
     },
     "punish counter": {
-     "n": 5,
+     "n": 3,
      "best": 3136,
      "median": 2881
     }
@@ -1426,22 +1256,48 @@
     "adv": 52,
     "min": 49,
     "max": 52,
-    "n": 12,
+    "n": 7,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "2MP > Talim ng Hangin (OD) > 5HP > Lipad ng Agila",
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3136,
+     "median": 3008
+    }
+   },
+   "best": 3136,
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 52,
+    "min": 52,
+    "max": 52,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > Talim ng Hangin (OD) > 5HP > Lipad ng Agila (H)",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 7,
+     "n": 5,
      "best": 3020,
      "median": 2750
     },
@@ -1455,14 +1311,14 @@
    "max_dist": 2.2,
    "oki": {
     "adv": 31,
-    "min": 19,
+    "min": 30,
     "max": 31,
-    "n": 9,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 1,
@@ -1493,39 +1349,13 @@
    }
   },
   {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 2982,
-     "median": 2898
-    }
-   },
-   "best": 2982,
-   "max_dist": 1.42,
-   "oki": {
-    "adv": 44,
-    "min": 37,
-    "max": 52,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "2MP > Daloy ng Tubig (L) > Alon (OD)",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -1534,23 +1364,54 @@
      "median": 2240
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2900,
-     "median": 2900
+     "median": 2570
     }
    },
    "best": 2900,
-   "max_dist": 1.24,
+   "max_dist": 1.63,
    "oki": {
     "adv": 40,
     "min": 40,
     "max": 40,
-    "n": 2,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2881,
+     "median": 2881
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2881,
+     "median": 2881
+    }
+   },
+   "best": 2881,
+   "max_dist": 1.74,
+   "oki": {
+    "adv": 52,
+    "min": 52,
+    "max": 52,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Lipad ng Agila",
+   "route": "2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Lipad ng Agila (L)",
    "starter": "2MP",
    "position": "corner",
    "drive": 0,
@@ -1572,6 +1433,32 @@
     "min": 18,
     "max": 18,
     "n": 1,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Talim ng Hangin (OD) > 5HP > Lipad ng Agila",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2750,
+     "median": 2750
+    }
+   },
+   "best": 2750,
+   "max_dist": 1.43,
+   "oki": {
+    "adv": 25,
+    "min": 19,
+    "max": 31,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -1607,7 +1494,7 @@
    }
   },
   {
-   "route": "2MP > DRC > 2MP > 2HP > Talim ng Hangin (H) > Talim ng Hangin",
+   "route": "2MP > DRC > 2MP > 2HP > Talim ng Hangin (H)",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 3,
@@ -1633,7 +1520,7 @@
    }
   },
   {
-   "route": "2MP > DRC > 2MP > 2HP > Talim ng Hangin (M) > Talim ng Hangin",
+   "route": "2MP > DRC > 2MP > 2HP > Talim ng Hangin (M)",
    "starter": "2MP",
    "position": "corner",
    "drive": 3,
@@ -1664,7 +1551,7 @@
    }
   },
   {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin",
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H)",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 1,
@@ -1782,43 +1669,7 @@
    }
   },
   {
-   "route": "2MP > Talim ng Hangin (M) > Talim ng Hangin",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 10,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 910,
-     "median": 910
-    },
-    "counter hit": {
-     "n": 8,
-     "best": 2200,
-     "median": 1820
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 910,
-     "median": 910
-    }
-   },
-   "best": 2200,
-   "max_dist": 1.71,
-   "oki": {
-    "adv": 2,
-    "min": 2,
-    "max": 25,
-    "n": 10,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "2MP > Talim ng Hangin (M) > Talim ng Hangin",
+   "route": "2MP > Talim ng Hangin (M)",
    "starter": "2MP",
    "position": "corner",
    "drive": 0,
@@ -1885,6 +1736,42 @@
    }
   },
   {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 800,
+     "median": 800
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2130,
+     "median": 1865
+    },
+    "punish counter": {
+     "n": 5,
+     "best": 2060,
+     "median": 1600
+    }
+   },
+   "best": 2130,
+   "max_dist": 2.08,
+   "oki": {
+    "adv": 44,
+    "min": 44,
+    "max": 52,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP",
    "starter": "2MP",
    "position": "midscreen",
@@ -1912,42 +1799,6 @@
     "min": 55,
     "max": 55,
     "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 7,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 800,
-     "median": 800
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1600,
-     "median": 1600
-    },
-    "punish counter": {
-     "n": 5,
-     "best": 2060,
-     "median": 1600
-    }
-   },
-   "best": 2060,
-   "max_dist": 2.08,
-   "oki": {
-    "adv": 44,
-    "min": 44,
-    "max": 52,
-    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -2102,65 +1953,39 @@
    }
   },
   {
-   "route": "2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "2MP > Talim ng Hangin (M)",
    "starter": "2MP",
    "position": "midscreen",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1633,
-     "median": 1633
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1633,
-     "median": 1633
-    }
-   },
-   "best": 1633,
-   "max_dist": 1.26,
-   "oki": {
-    "adv": 52,
-    "min": 52,
-    "max": 52,
-    "n": 2,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2MP > 2HP > Talim ng Hangin (H) > Talim ng Hangin",
-   "starter": "2MP",
-   "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 1240,
-     "median": 1240
+     "best": 910,
+     "median": 910
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 1820,
+     "median": 1820
     },
     "punish counter": {
      "n": 1,
-     "best": 1240,
-     "median": 1240
+     "best": 910,
+     "median": 910
     }
    },
-   "best": 1240,
-   "max_dist": 0.77,
+   "best": 1820,
+   "max_dist": 1.71,
    "oki": {
-    "adv": 37,
-    "min": 37,
-    "max": 37,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "adv": 2,
+    "min": 2,
+    "max": 25,
+    "n": 8,
+    "knockdown": "none"
    }
   },
   {
@@ -2190,17 +2015,17 @@
    }
   },
   {
-   "route": "5HK > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > Lipad ng Agila",
+   "route": "5HK > DR > 2MP > Talim ng Hangin (H) > 5HP > Lipad ng Agila (H)",
    "starter": "5HK",
    "position": "midscreen",
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 5,
+     "n": 3,
      "best": 2535,
      "median": 2535
     }
@@ -2211,7 +2036,33 @@
     "adv": 19,
     "min": 19,
     "max": 29,
-    "n": 5,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HK > DR > 2MP > Talim ng Hangin (H) > 5HP > Lipad ng Agila",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2535,
+     "median": 2535
+    }
+   },
+   "best": 2535,
+   "max_dist": 1.53,
+   "oki": {
+    "adv": 19,
+    "min": 19,
+    "max": 19,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -2247,7 +2098,7 @@
    }
   },
   {
-   "route": "5HK > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "5HK > DR > 2MP > Talim ng Hangin (H) > 5HP",
    "starter": "5HK",
    "position": "midscreen",
    "drive": 1,
@@ -2278,7 +2129,7 @@
    }
   },
   {
-   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > Lipad ng Agila",
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > Lipad ng Agila (H)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 1,
@@ -2309,17 +2160,17 @@
    }
   },
   {
-   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > Lipad ng Agila",
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP > Lipad ng Agila (H)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 3639,
      "median": 3639
     }
@@ -2330,7 +2181,7 @@
     "adv": 19,
     "min": 19,
     "max": 19,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -2358,32 +2209,6 @@
    "best": 3582,
    "max_dist": 1.54,
    "oki": null
-  },
-  {
-   "route": "5HP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 3576,
-     "median": 3576
-    }
-   },
-   "best": 3576,
-   "max_dist": 0.75,
-   "oki": {
-    "adv": 52,
-    "min": 52,
-    "max": 52,
-    "n": 2,
-    "knockdown": "hard knockdown"
-   }
   },
   {
    "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
@@ -2457,13 +2282,8 @@
    "seen": 3,
    "killed": 0,
    "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3136,
-     "median": 3136
-    },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3376,
      "median": 3376
     }
@@ -2472,36 +2292,10 @@
    "max_dist": 1.68,
    "oki": {
     "adv": 52,
-    "min": 52,
+    "min": 50,
     "max": 52,
     "n": 3,
     "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP > Lipad ng Agila",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 2,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 3360,
-     "median": 3310
-    }
-   },
-   "best": 3360,
-   "max_dist": 1.52,
-   "oki": {
-    "adv": 19,
-    "min": 18,
-    "max": 21,
-    "n": 2,
-    "knockdown": "back recovery"
    }
   },
   {
@@ -2511,32 +2305,27 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 3,
    "killed": 0,
    "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 3260,
-     "median": 3260
-    },
     "punish counter": {
-     "n": 4,
+     "n": 3,
      "best": 3360,
      "median": 3260
     }
    },
    "best": 3360,
-   "max_dist": 1.62,
+   "max_dist": 1.3,
    "oki": {
     "adv": 21,
     "min": 18,
     "max": 21,
-    "n": 6,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 1,
@@ -2567,28 +2356,33 @@
    }
   },
   {
-   "route": "5HP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Lipad ng Agila",
+   "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP > Lipad ng Agila (H)",
    "starter": "5HP",
-   "position": "corner",
-   "drive": 0,
+   "position": "midscreen",
+   "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
-    "punish counter": {
+    "counter hit": {
      "n": 2,
-     "best": 3100,
-     "median": 3100
+     "best": 3260,
+     "median": 3260
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3260,
+     "median": 3260
     }
    },
-   "best": 3100,
-   "max_dist": 0.7,
+   "best": 3260,
+   "max_dist": 1.62,
    "oki": {
-    "adv": 18,
-    "min": 18,
-    "max": 18,
-    "n": 2,
+    "adv": 21,
+    "min": 20,
+    "max": 21,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -2645,7 +2439,7 @@
    }
   },
   {
-   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Lipad ng Agila",
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Lipad ng Agila (L)",
    "starter": "5HP",
    "position": "corner",
    "drive": 0,
@@ -2682,8 +2476,8 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
-   "killed": 1,
+   "seen": 2,
+   "killed": 0,
    "damage": {
     "clean hit": {
      "n": 1,
@@ -2691,9 +2485,9 @@
      "median": 2361
     },
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 2641,
-     "median": 2635
+     "median": 2641
     }
    },
    "best": 2641,
@@ -2733,13 +2527,13 @@
    }
   },
   {
-   "route": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2748,18 +2542,18 @@
      "median": 2294
     },
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 2574,
      "median": 2574
     }
    },
    "best": 2574,
-   "max_dist": 1.23,
+   "max_dist": 0.91,
    "oki": {
     "adv": 52,
     "min": 52,
     "max": 52,
-    "n": 4,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -2800,7 +2594,7 @@
    }
   },
   {
-   "route": "5HP > 2MP > Talim ng Hangin (M) > Talim ng Hangin",
+   "route": "5HP > 2MP > Talim ng Hangin (M)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -2898,7 +2692,38 @@
    }
   },
   {
-   "route": "5HP > DRC > 2MP > 2HP > Talim ng Hangin (H) > Talim ng Hangin",
+   "route": "5HP > 2MP > Daloy ng Tubig (M) > Alon > Alon (M)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2300,
+     "median": 2300
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2300,
+     "median": 2300
+    }
+   },
+   "best": 2300,
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HP > DRC > 2MP > 2HP > Talim ng Hangin (H)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 3,
@@ -2935,7 +2760,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2944,7 +2769,7 @@
      "median": 1903
     },
     "counter hit": {
-     "n": 6,
+     "n": 4,
      "best": 2183,
      "median": 2183
     },
@@ -2960,7 +2785,7 @@
     "adv": 2,
     "min": 2,
     "max": 2,
-    "n": 8,
+    "n": 6,
     "knockdown": "none"
    }
   },
@@ -3109,7 +2934,7 @@
    }
   },
   {
-   "route": "5HP > Talim ng Hangin (M) > Talim ng Hangin",
+   "route": "5HP > Talim ng Hangin (M)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -3140,7 +2965,7 @@
    }
   },
   {
-   "route": "5HP > Talim ng Hangin (M) > Talim ng Hangin",
+   "route": "5HP > Talim ng Hangin (M)",
    "starter": "5HP",
    "position": "corner",
    "drive": 0,
@@ -3163,32 +2988,6 @@
     "max": 2,
     "n": 2,
     "knockdown": "none"
-   }
-  },
-  {
-   "route": "5LK > ATK_SPA_236P_01_L > ATK_SPA_236P_02 > ATK_SPA_236P_03_L",
-   "starter": "5LK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 1310,
-     "median": 1240
-    }
-   },
-   "best": 1310,
-   "max_dist": 1.19,
-   "oki": {
-    "adv": 21,
-    "min": 1,
-    "max": 42,
-    "n": 2,
-    "knockdown": "back recovery"
    }
   },
   {
@@ -3401,42 +3200,6 @@
   {
    "route": "5MK > 5MK_MK > 5MK_MK_HK",
    "starter": "5MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1500,
-     "median": 1500
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 1640,
-     "median": 1640
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1640,
-     "median": 1640
-    }
-   },
-   "best": 1640,
-   "max_dist": 1.42,
-   "oki": {
-    "adv": 38,
-    "min": 33,
-    "max": 43,
-    "n": 4,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "5MK > 5MK_MK > 5MK_MK_HK",
-   "starter": "5MK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -3467,6 +3230,42 @@
     "min": 33,
     "max": 56,
     "n": 21,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MK > 5MK_MK > 5MK_MK_HK",
+   "starter": "5MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1500,
+     "median": 1500
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1640,
+     "median": 1640
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 1640,
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 38,
+    "min": 33,
+    "max": 43,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -3533,59 +3332,28 @@
    }
   },
   {
-   "route": "623K_START_OD > 623K > 623K_HIT",
-   "starter": "623K_START_OD",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1800,
-     "median": 1800
-    },
-    "reversal": {
-     "n": 2,
-     "best": 1800,
-     "median": 1800
-    }
-   },
-   "best": 1800,
-   "max_dist": 0.7,
-   "oki": {
-    "adv": 21,
-    "min": 21,
-    "max": 31,
-    "n": 3,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "route": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP",
    "starter": "6MP",
    "position": "corner",
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 2,
      "best": 3016,
      "median": 3016
     }
    },
    "best": 3016,
-   "max_dist": 1.33,
+   "max_dist": 0.7,
    "oki": {
     "adv": 52,
     "min": 52,
     "max": 52,
-    "n": 3,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -3621,7 +3389,7 @@
    }
   },
   {
-   "route": "Pangil sa Likuran > j.MP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "route": "Pangil sa Likuran > j.MP > Talim ng Hangin (M) > 5HP",
    "starter": "BAS_JUMP_N_AIR",
    "position": "corner",
    "drive": 0,
@@ -3683,7 +3451,7 @@
    }
   },
   {
-   "route": "Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (M) > 5HP",
    "starter": "Daloy ng Tubig (H)",
    "position": "corner",
    "drive": 1,
@@ -3746,23 +3514,23 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 3,
      "best": 2020,
      "median": 2020
     }
    },
    "best": 2020,
-   "max_dist": 0.86,
+   "max_dist": 0.7,
    "oki": {
-    "adv": 24,
+    "adv": 19,
     "min": 19,
     "max": 29,
-    "n": 4,
-    "knockdown": "back recovery"
+    "n": 3,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -3772,22 +3540,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 1280,
      "median": 1280
     }
    },
    "best": 1280,
-   "max_dist": 0.77,
+   "max_dist": 1.2,
    "oki": {
     "adv": 44,
     "min": 44,
     "max": 44,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -3866,7 +3634,7 @@
     "min": 37,
     "max": 54,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -3876,7 +3644,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 52,
+   "seen": 38,
    "killed": 2,
    "damage": {
     "clean hit": {
@@ -3895,7 +3663,7 @@
      "median": 1800
     },
     "reversal": {
-     "n": 43,
+     "n": 29,
      "best": 1800,
      "median": 1800
     }
@@ -3906,7 +3674,7 @@
     "adv": 21,
     "min": 20,
     "max": 33,
-    "n": 49,
+    "n": 35,
     "knockdown": "back recovery"
    }
   },
@@ -3917,18 +3685,18 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 44,
+   "seen": 32,
    "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 7,
-     "best": 1800,
-     "median": 1440
-    },
-    "counter hit": {
-     "n": 2,
+     "n": 4,
      "best": 1800,
      "median": 1620
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1800,
+     "median": 1800
     },
     "punish counter": {
      "n": 3,
@@ -3936,7 +3704,69 @@
      "median": 1800
     },
     "reversal": {
-     "n": 32,
+     "n": 24,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800,
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 44,
+    "n": 30,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Lipad ng Agila (OD) > Lipad ng Agila (M)",
+   "starter": "Lipad ng Agila (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1800,
+     "median": 1440
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1440,
+     "median": 1440
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1800,
+     "median": 1620
+    }
+   },
+   "best": 1800,
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 25,
+    "min": 21,
+    "max": 31,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Lipad ng Agila (OD) > Lipad ng Agila (L)",
+   "starter": "Lipad ng Agila (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 4,
      "best": 1800,
      "median": 1800
     }
@@ -3946,13 +3776,117 @@
    "oki": {
     "adv": 21,
     "min": 21,
-    "max": 44,
-    "n": 42,
+    "max": 21,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Mukha ng Langit > Kulog > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Lipad ng Agila",
+   "route": "Lipad ng Agila (OD) > Lipad ng Agila (L)",
+   "starter": "Lipad ng Agila (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 4,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 26,
+    "min": 21,
+    "max": 31,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Lipad ng Agila (OD) > Lipad ng Agila (H)",
+   "starter": "Lipad ng Agila (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 6,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800,
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 31,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Lipad ng Agila (OD) > Lipad ng Agila (M)",
+   "starter": "Lipad ng Agila (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 6,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 26,
+    "min": 21,
+    "max": 31,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Lipad ng Agila (OD) > Lipad ng Agila (H)",
+   "starter": "Lipad ng Agila (OD)",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 2,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 21,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Mukha ng Langit > Kulog > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Lipad ng Agila (L)",
    "starter": "Mukha ng Langit > Kulog",
    "position": "corner",
    "drive": 0,
@@ -3978,13 +3912,13 @@
    }
   },
   {
-   "route": "Mukha ng Langit > Kulog > 2HP > Talim ng Hangin (H) > Talim ng Hangin",
+   "route": "Mukha ng Langit > Kulog > 2HP > Talim ng Hangin (H)",
    "starter": "Mukha ng Langit > Kulog",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -3996,25 +3930,20 @@
      "n": 2,
      "best": 2320,
      "median": 2320
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2320,
-     "median": 2320
     }
    },
    "best": 2320,
-   "max_dist": 0.94,
+   "max_dist": 0.6,
    "oki": {
     "adv": 37,
     "min": 37,
     "max": 47,
-    "n": 4,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Mukha ng Langit > Kulog > 2MP > Talim ng Hangin (M) > Talim ng Hangin",
+   "route": "Mukha ng Langit > Kulog > 2MP > Talim ng Hangin (M)",
    "starter": "Mukha ng Langit > Kulog",
    "position": "midscreen",
    "drive": 0,
@@ -4071,7 +4000,7 @@
    }
   },
   {
-   "route": "Mukha ng Langit > Ulan > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
+   "route": "Mukha ng Langit > Ulan > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
    "starter": "Mukha ng Langit > Ulan",
    "position": "midscreen",
    "drive": 1,
@@ -4097,59 +4026,33 @@
    }
   },
   {
-   "route": "Mukha ng Langit > Ulan > 2MP > Talim ng Hangin (M) > Talim ng Hangin",
-   "starter": "Mukha ng Langit > Ulan",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2210,
-     "median": 2210
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2040,
-     "median": 2040
-    }
-   },
-   "best": 2210,
-   "max_dist": 0.97,
-   "oki": {
-    "adv": 2,
-    "min": 2,
-    "max": 2,
-    "n": 1,
-    "knockdown": "none"
-   }
-  },
-  {
    "route": "Mukha ng Langit > Ulan > 2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
    "starter": "Mukha ng Langit > Ulan",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 4,
      "best": 1740,
      "median": 1650
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1760,
+     "median": 1760
     }
    },
-   "best": 1740,
+   "best": 1760,
    "max_dist": 0.59,
    "oki": {
-    "adv": 21,
+    "adv": 1,
     "min": 1,
     "max": 42,
-    "n": 4,
+    "n": 6,
     "knockdown": "none"
    }
   },
@@ -4160,13 +4063,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
-   "killed": 2,
+   "seen": 4,
+   "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 3,
      "best": 1288,
-     "median": 635
+     "median": 800
     },
     "counter hit": {
      "n": 1,
@@ -4182,32 +4085,6 @@
     "max": 40,
     "n": 3,
     "knockdown": "none"
-   }
-  },
-  {
-   "route": "Mukha ng Langit > follow-up > 2HP > Talim ng Hangin (H) > Talim ng Hangin",
-   "starter": "Mukha ng Langit > follow-up",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2320,
-     "median": 2320
-    }
-   },
-   "best": 2320,
-   "max_dist": 0.83,
-   "oki": {
-    "adv": 42,
-    "min": 37,
-    "max": 47,
-    "n": 2,
-    "knockdown": "back recovery"
    }
   },
   {
@@ -4242,7 +4119,7 @@
    }
   },
   {
-   "route": "Pangil sa Likuran > 5HP > Lipad ng Agila",
+   "route": "Pangil sa Likuran > 5HP > Lipad ng Agila (H)",
    "starter": "Pangil sa Likuran",
    "position": "midscreen",
    "drive": 0,
@@ -4273,10 +4150,10 @@
    }
   },
   {
-   "route": "Pangil sa Likuran > DR > 5HP > Lipad ng Agila",
+   "route": "Pangil sa Likuran > 5HP > Lipad ng Agila",
    "starter": "Pangil sa Likuran",
    "position": "corner",
-   "drive": 1,
+   "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
@@ -4284,21 +4161,21 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 1455,
-     "median": 1455
+     "best": 1950,
+     "median": 1950
     },
-    "reversal": {
+    "counter hit": {
      "n": 1,
-     "best": 1756,
-     "median": 1756
+     "best": 1950,
+     "median": 1950
     }
    },
-   "best": 1756,
-   "max_dist": 3.96,
+   "best": 1950,
+   "max_dist": 1.75,
    "oki": {
     "adv": 20,
-    "min": 19,
-    "max": 21,
+    "min": 20,
+    "max": 20,
     "n": 2,
     "knockdown": "hard knockdown"
    }
@@ -4327,73 +4204,6 @@
     "max": 37,
     "n": 1,
     "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Talim ng Hangin (H) > Talim ng Hangin",
-   "starter": "Talim ng Hangin (H)",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 9,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 1440,
-     "median": 1440
-    },
-    "counter hit": {
-     "n": 4,
-     "best": 1440,
-     "median": 1440
-    },
-    "reversal": {
-     "n": 3,
-     "best": 1440,
-     "median": 1440
-    }
-   },
-   "best": 1440,
-   "max_dist": 0.86,
-   "oki": {
-    "adv": 47,
-    "min": 37,
-    "max": 49,
-    "n": 9,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Talim ng Hangin (M) > Talim ng Hangin",
-   "starter": "Talim ng Hangin (M)",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 1100,
-     "median": 1100
-    },
-    "reversal": {
-     "n": 1,
-     "best": 1100,
-     "median": 1100
-    }
-   },
-   "best": 1100,
-   "max_dist": 1.12,
-   "oki": {
-    "adv": 2,
-    "min": 2,
-    "max": 2,
-    "n": 3,
-    "knockdown": "none"
    }
   },
   {
@@ -4481,33 +4291,33 @@
  ],
  "composed": [
   {
-   "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
    "starter": "2HP",
    "position": "midscreen",
-   "drive": 1,
-   "super": 1,
+   "drive": 0,
+   "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 3915,
-     "median": 3915
+     "n": 1,
+     "best": 4375,
+     "median": 4375
     },
     "punish counter": {
      "n": 1,
-     "best": 4377,
-     "median": 4377
+     "best": 3715,
+     "median": 3715
     }
    },
-   "best": 4377,
-   "max_dist": 1.07,
+   "best": 4375,
+   "max_dist": 0.7,
    "oki": null,
-   "composed_from": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
+   "composed_from": "2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
    "super_add_n": 2,
-   "transition_seen": 9
+   "transition_seen": 5
   },
   {
    "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -4521,49 +4331,49 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3928,
-     "median": 3928
+     "best": 3903,
+     "median": 3903
     },
     "punish counter": {
      "n": 1,
-     "best": 3268,
-     "median": 3268
+     "best": 3243,
+     "median": 3243
     }
    },
-   "best": 3928,
+   "best": 3903,
    "max_dist": 0.7,
    "oki": null,
    "composed_from": "2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
-   "super_add": 1428,
+   "super_add": 1403,
    "super_add_n": 4,
    "transition_seen": 9
   },
   {
-   "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "2HP",
-   "position": "corner",
+   "position": "midscreen",
    "drive": 1,
    "super": 1,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
+    "counter hit": {
      "n": 2,
-     "best": 3822,
-     "median": 3822
+     "best": 3654,
+     "median": 3654
     }
    },
-   "best": 3822,
-   "max_dist": 0.7,
+   "best": 3654,
+   "max_dist": 1.07,
    "oki": null,
-   "composed_from": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
-   "route": "2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "2HP > Talim ng Hangin (M) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
@@ -4573,7 +4383,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 3,
      "best": 2976,
      "median": 2976
     }
@@ -4581,10 +4391,10 @@
    "best": 2976,
    "max_dist": 0.75,
    "oki": null,
-   "composed_from": "2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "composed_from": "2HP > Talim ng Hangin (M) > 5HP",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 9
+   "transition_seen": 10
   },
   {
    "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -4598,22 +4408,22 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3380,
-     "median": 3380
+     "best": 3352,
+     "median": 3352
     },
     "counter hit": {
      "n": 2,
-     "best": 3520,
-     "median": 3520
+     "best": 3492,
+     "median": 3492
     }
    },
-   "best": 3520,
+   "best": 3492,
    "max_dist": 0.99,
    "oki": null,
    "composed_from": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -4627,17 +4437,70 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3480,
-     "median": 3380
+     "best": 3452,
+     "median": 3352
     }
    },
-   "best": 3480,
+   "best": 3452,
    "max_dist": 0.99,
    "oki": null,
    "composed_from": "2LK > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LK > 2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3182,
+     "median": 3182
+    }
+   },
+   "best": 3182,
+   "max_dist": 0.92,
+   "oki": null,
+   "composed_from": "2LK > 2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LP > 2MP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3849,
+     "median": 3849
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3849,
+     "median": 3849
+    }
+   },
+   "best": 3849,
+   "max_dist": 1.24,
+   "oki": null,
+   "composed_from": "2LP > 2MP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -4651,56 +4514,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3475,
-     "median": 3475
+     "best": 3310,
+     "median": 3310
     },
     "counter hit": {
      "n": 6,
-     "best": 3735,
-     "median": 3655
+     "best": 3570,
+     "median": 3490
     }
    },
-   "best": 3735,
+   "best": 3570,
    "max_dist": 1.4,
    "oki": null,
    "composed_from": "2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
-  },
-  {
-   "route": "2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3575,
-     "median": 3575
-    },
-    "counter hit": {
-     "n": 4,
-     "best": 3655,
-     "median": 3645
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3655,
-     "median": 3655
-    }
-   },
-   "best": 3655,
-   "max_dist": 1.01,
-   "oki": null,
-   "composed_from": "2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
   },
   {
    "route": "2LP > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -4714,17 +4543,17 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3580,
-     "median": 3580
+     "best": 3552,
+     "median": 3552
     }
    },
-   "best": 3580,
+   "best": 3552,
    "max_dist": 1.01,
    "oki": null,
    "composed_from": "2LP > 5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "2LP > 5LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -4738,22 +4567,109 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3430,
-     "median": 3430
+     "best": 3402,
+     "median": 3402
     },
     "counter hit": {
      "n": 1,
-     "best": 3570,
-     "median": 3570
+     "best": 3542,
+     "median": 3542
     }
    },
-   "best": 3570,
+   "best": 3542,
    "max_dist": 1.08,
    "oki": null,
    "composed_from": "2LP > 5LP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3410,
+     "median": 3410
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 3490,
+     "median": 3480
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3490,
+     "median": 3490
+    }
+   },
+   "best": 3490,
+   "max_dist": 1.01,
+   "oki": null,
+   "composed_from": "2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
    "super_add": 2070,
    "super_add_n": 5,
-   "transition_seen": 7
+   "transition_seen": 8
+  },
+  {
+   "route": "2LP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3355,
+     "median": 3355
+    },
+    "punish counter": {
+     "n": 5,
+     "best": 3355,
+     "median": 3355
+    }
+   },
+   "best": 3355,
+   "max_dist": 1.24,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "2LP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 3355,
+     "median": 3355
+    }
+   },
+   "best": 3355,
+   "max_dist": 1.15,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "2LP > 5LK > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -4767,22 +4683,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3370,
-     "median": 3370
+     "best": 3342,
+     "median": 3342
     },
     "punish counter": {
      "n": 1,
-     "best": 3370,
-     "median": 3370
+     "best": 3342,
+     "median": 3342
     }
    },
-   "best": 3370,
+   "best": 3342,
    "max_dist": 1.24,
    "oki": null,
    "composed_from": "2LP > 5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "2LP > 2MP > Talim ng Hangin (OD) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -4811,7 +4727,7 @@
    "composed_from": "2LP > 2MP > Talim ng Hangin (OD) > 5HP",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 9
+   "transition_seen": 10
   },
   {
    "route": "2LP > 2MP > Talim ng Hangin (OD) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -4835,7 +4751,7 @@
    "composed_from": "2LP > 2MP > Talim ng Hangin (OD) > 5HP",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 9
+   "transition_seen": 10
   },
   {
    "route": "2LP > 2MP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -4882,13 +4798,13 @@
      "median": 2336
     },
     "punish counter": {
-     "n": 4,
+     "n": 5,
      "best": 2336,
      "median": 2336
     }
    },
    "best": 2336,
-   "max_dist": 1.16,
+   "max_dist": 1.24,
    "oki": null,
    "composed_from": "2LP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
    "super_add": 856,
@@ -4920,6 +4836,103 @@
    "transition_seen": 9
   },
   {
+   "route": "2MK > DRC > 5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3729,
+     "median": 3729
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3829,
+     "median": 3829
+    },
+    "punish counter": {
+     "n": 4,
+     "best": 3829,
+     "median": 3829
+    }
+   },
+   "best": 3829,
+   "max_dist": 1.46,
+   "oki": null,
+   "composed_from": "2MK > DRC > 5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MK > DRC > 5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3729,
+     "median": 3729
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3829,
+     "median": 3829
+    }
+   },
+   "best": 3829,
+   "max_dist": 1.66,
+   "oki": null,
+   "composed_from": "2MK > DRC > 5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MK > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3711,
+     "median": 3711
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 3811,
+     "median": 3811
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3811,
+     "median": 3811
+    }
+   },
+   "best": 3811,
+   "max_dist": 1.36,
+   "oki": null,
+   "composed_from": "2MK > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
    "route": "2MK > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
    "starter": "2MK",
    "position": "midscreen",
@@ -4930,52 +4943,23 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
-     "best": 3545,
-     "median": 3545
+     "n": 5,
+     "best": 3380,
+     "median": 3380
     },
     "counter hit": {
      "n": 2,
-     "best": 3785,
-     "median": 3785
+     "best": 3620,
+     "median": 3620
     }
    },
-   "best": 3785,
-   "max_dist": 1.41,
+   "best": 3620,
+   "max_dist": 1.45,
    "oki": null,
    "composed_from": "2MK > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
-  },
-  {
-   "route": "2MK > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
-   "starter": "2MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 3685,
-     "median": 3685
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3645,
-     "median": 3645
-    }
-   },
-   "best": 3685,
-   "max_dist": 1.31,
-   "oki": null,
-   "composed_from": "2MK > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
   },
   {
    "route": "2MK > Daloy ng Tubig (L) > Alon (OD) > SA3 Pamumukadkad ng Sampaguita",
@@ -4989,22 +4973,51 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3395,
-     "median": 3395
+     "best": 3420,
+     "median": 3420
     },
     "counter hit": {
      "n": 1,
-     "best": 3495,
-     "median": 3495
+     "best": 3520,
+     "median": 3520
     }
    },
-   "best": 3495,
+   "best": 3520,
    "max_dist": 1.33,
    "oki": null,
    "composed_from": "2MK > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 1595,
+   "super_add": 1620,
    "super_add_n": 4,
-   "transition_seen": 32
+   "transition_seen": 33
+  },
+  {
+   "route": "2MK > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3520,
+     "median": 3520
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3480,
+     "median": 3480
+    }
+   },
+   "best": 3520,
+   "max_dist": 1.31,
+   "oki": null,
+   "composed_from": "2MK > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
   },
   {
    "route": "2MK > Daloy ng Tubig (L) > Alon (OD) > Critical Art (Pamumukadkad ng Sampaguita)",
@@ -5034,6 +5047,30 @@
    "super_add": 1357,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "2MK > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3215,
+     "median": 3215
+    }
+   },
+   "best": 3215,
+   "max_dist": 1.72,
+   "oki": null,
+   "composed_from": "2MK > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "2MK > DRC > 5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -5144,15 +5181,15 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 2768,
-     "median": 2768
+     "best": 2743,
+     "median": 2743
     }
    },
-   "best": 2768,
+   "best": 2743,
    "max_dist": 1.72,
    "oki": null,
    "composed_from": "2MK > Daloy ng Tubig (H) > Alon > Alon (H)",
-   "super_add": 1428,
+   "super_add": 1403,
    "super_add_n": 4,
    "transition_seen": 9
   },
@@ -5168,22 +5205,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3835,
-     "median": 3835
+     "best": 3860,
+     "median": 3860
     },
     "punish counter": {
-     "n": 1,
-     "best": 4495,
-     "median": 4495
+     "n": 2,
+     "best": 4520,
+     "median": 4190
     }
    },
-   "best": 4495,
-   "max_dist": 1.24,
+   "best": 4520,
+   "max_dist": 1.63,
    "oki": null,
    "composed_from": "2MP > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 1595,
+   "super_add": 1620,
    "super_add_n": 4,
-   "transition_seen": 32
+   "transition_seen": 33
   },
   {
    "route": "2MP > Daloy ng Tubig (L) > Alon (OD) > Critical Art (Pamumukadkad ng Sampaguita)",
@@ -5201,13 +5238,13 @@
      "median": 3597
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 4257,
-     "median": 4257
+     "median": 3927
     }
    },
    "best": 4257,
-   "max_dist": 1.24,
+   "max_dist": 1.63,
    "oki": null,
    "composed_from": "2MP > Daloy ng Tubig (L) > Alon (OD)",
    "super_add": 1357,
@@ -5226,27 +5263,85 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 4215,
-     "median": 4215
+     "best": 4240,
+     "median": 4240
     },
     "punish counter": {
      "n": 1,
-     "best": 3915,
-     "median": 3915
+     "best": 3940,
+     "median": 3940
     }
    },
-   "best": 4215,
+   "best": 4240,
    "max_dist": 1.13,
    "oki": null,
    "composed_from": "2MP > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 1595,
+   "super_add": 1620,
    "super_add_n": 4,
-   "transition_seen": 32
+   "transition_seen": 33
   },
   {
-   "route": "2MP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
+   "route": "2MP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4189,
+     "median": 4189
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4189,
+     "median": 4189
+    }
+   },
+   "best": 4189,
+   "max_dist": 2.1,
+   "oki": null,
+   "composed_from": "2MP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
    "starter": "2MP",
    "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4005,
+     "median": 4005
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3935,
+     "median": 3705
+    }
+   },
+   "best": 4005,
+   "max_dist": 1.39,
+   "oki": null,
+   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "2MP",
+   "position": "midscreen",
    "drive": 0,
    "super": 3,
    "stocks": 0,
@@ -5255,114 +5350,27 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3795,
-     "median": 3795
+     "best": 2675,
+     "median": 2675
     },
-    "counter hit": {
-     "n": 4,
-     "best": 4133,
-     "median": 3995
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 4004,
-     "median": 3691
-    }
-   },
-   "best": 4133,
-   "max_dist": 1.65,
-   "oki": null,
-   "composed_from": "2MP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
-  },
-  {
-   "route": "2MP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
     "counter hit": {
      "n": 2,
-     "best": 4075,
-     "median": 3995
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3915,
-     "median": 3915
-    }
-   },
-   "best": 4075,
-   "max_dist": 1.63,
-   "oki": null,
-   "composed_from": "2MP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
-  },
-  {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 6,
-     "best": 3997,
-     "median": 3742
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3742,
-     "median": 3742
-    }
-   },
-   "best": 3997,
-   "max_dist": 2.0,
-   "oki": null,
-   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
-  },
-  {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 7,
-     "best": 3997,
-     "median": 3742
+     "best": 4005,
+     "median": 3740
     },
     "punish counter": {
      "n": 5,
-     "best": 3997,
-     "median": 3742
+     "best": 3935,
+     "median": 3475
     }
    },
-   "best": 3997,
-   "max_dist": 2.01,
+   "best": 4005,
+   "max_dist": 2.08,
    "oki": null,
-   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
+   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
    "super_add_n": 2,
-   "transition_seen": 9
+   "transition_seen": 5
   },
   {
    "route": "2MP > Daloy ng Tubig (L) > Alon (OD) > Critical Art (Pamumukadkad ng Sampaguita)",
@@ -5394,6 +5402,69 @@
    "transition_seen": 2
   },
   {
+   "route": "2MP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3630,
+     "median": 3630
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 3968,
+     "median": 3830
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3839,
+     "median": 3526
+    }
+   },
+   "best": 3968,
+   "max_dist": 1.65,
+   "oki": null,
+   "composed_from": "2MP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3910,
+     "median": 3830
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3750,
+     "median": 3750
+    }
+   },
+   "best": 3910,
+   "max_dist": 1.63,
+   "oki": null,
+   "composed_from": "2MP > Daloy ng Tubig (L) > Alon > Alon (L)",
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
+  },
+  {
    "route": "2MP > 2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
    "starter": "2MP",
    "position": "corner",
@@ -5405,17 +5476,17 @@
    "damage": {
     "clean hit": {
      "n": 4,
-     "best": 3920,
-     "median": 3920
+     "best": 3892,
+     "median": 3892
     }
    },
-   "best": 3920,
+   "best": 3892,
    "max_dist": 0.74,
    "oki": null,
    "composed_from": "2MP > 2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "2MP > 2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -5429,20 +5500,102 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3920,
-     "median": 3850
+     "best": 3892,
+     "median": 3822
     }
    },
-   "best": 3920,
+   "best": 3892,
    "max_dist": 0.87,
    "oki": null,
    "composed_from": "2MP > 2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 3736,
+     "median": 3481
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3481,
+     "median": 3481
+    }
+   },
+   "best": 3736,
+   "max_dist": 2.0,
+   "oki": null,
+   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 3736,
+     "median": 3608
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3736,
+     "median": 3481
+    }
+   },
+   "best": 3736,
+   "max_dist": 2.01,
+   "oki": null,
+   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3736,
+     "median": 3608
+    }
+   },
+   "best": 3736,
+   "max_dist": 1.46,
+   "oki": null,
+   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 1,
@@ -5453,46 +5606,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3675,
-     "median": 3675
+     "best": 3414,
+     "median": 3414
     },
     "punish counter": {
      "n": 1,
-     "best": 3843,
-     "median": 3843
+     "best": 3582,
+     "median": 3582
     }
    },
-   "best": 3843,
+   "best": 3582,
    "max_dist": 1.45,
    "oki": null,
-   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
-  },
-  {
-   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 3843,
-     "median": 3759
-    }
-   },
-   "best": 3843,
-   "max_dist": 1.42,
-   "oki": null,
-   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -5506,20 +5635,20 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3558,
-     "median": 3558
+     "best": 3533,
+     "median": 3533
     },
     "punish counter": {
      "n": 2,
-     "best": 3488,
-     "median": 3258
+     "best": 3463,
+     "median": 3233
     }
    },
-   "best": 3558,
+   "best": 3533,
    "max_dist": 1.39,
    "oki": null,
    "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
-   "super_add": 1428,
+   "super_add": 1403,
    "super_add_n": 4,
    "transition_seen": 9
   },
@@ -5535,27 +5664,56 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2228,
-     "median": 2228
+     "best": 2203,
+     "median": 2203
     },
     "counter hit": {
-     "n": 1,
-     "best": 3028,
-     "median": 3028
+     "n": 2,
+     "best": 3533,
+     "median": 3268
     },
     "punish counter": {
      "n": 5,
-     "best": 3488,
-     "median": 3028
+     "best": 3463,
+     "median": 3003
     }
    },
-   "best": 3488,
+   "best": 3533,
    "max_dist": 2.08,
    "oki": null,
    "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
-   "super_add": 1428,
+   "super_add": 1403,
    "super_add_n": 4,
    "transition_seen": 9
+  },
+  {
+   "route": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3481,
+     "median": 3481
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3481,
+     "median": 3481
+    }
+   },
+   "best": 3481,
+   "max_dist": 1.74,
+   "oki": null,
+   "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "2MP > Talim ng Hangin (OD) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -5584,7 +5742,7 @@
    "composed_from": "2MP > Talim ng Hangin (OD) > 5HP",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 9
+   "transition_seen": 10
   },
   {
    "route": "2MP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -5627,51 +5785,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 2821,
-     "median": 2821
+     "best": 2560,
+     "median": 2560
     },
     "punish counter": {
      "n": 1,
-     "best": 2977,
-     "median": 2977
+     "best": 2716,
+     "median": 2716
     }
    },
-   "best": 2977,
+   "best": 2716,
    "max_dist": 1.65,
    "oki": null,
    "composed_from": "2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
-  },
-  {
-   "route": "2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2494,
-     "median": 2494
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2494,
-     "median": 2494
-    }
-   },
-   "best": 2494,
-   "max_dist": 1.26,
-   "oki": null,
-   "composed_from": "2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "5HK > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
@@ -5685,25 +5814,25 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3022,
-     "median": 3022
+     "best": 2761,
+     "median": 2761
     },
     "punish counter": {
      "n": 1,
-     "best": 3022,
-     "median": 3022
+     "best": 2761,
+     "median": 2761
     }
    },
-   "best": 3022,
+   "best": 2761,
    "max_dist": 1.74,
    "oki": null,
    "composed_from": "5HK > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
-   "route": "5HK > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "5HK > DR > 2MP > Talim ng Hangin (H) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "5HK",
    "position": "midscreen",
    "drive": 1,
@@ -5714,22 +5843,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 2955,
-     "median": 2955
+     "best": 2694,
+     "median": 2694
     },
     "punish counter": {
      "n": 1,
-     "best": 2955,
-     "median": 2955
+     "best": 2694,
+     "median": 2694
     }
    },
-   "best": 2955,
+   "best": 2694,
    "max_dist": 1.4,
    "oki": null,
-   "composed_from": "5HK > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "5HK > DR > 2MP > Talim ng Hangin (H) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "5HP > 2MP > Talim ng Hangin (OD) > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -5743,17 +5872,17 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 5090,
-     "median": 5090
+     "best": 5062,
+     "median": 5062
     }
    },
-   "best": 5090,
+   "best": 5062,
    "max_dist": 1.56,
    "oki": null,
    "composed_from": "5HP > 2MP > Talim ng Hangin (OD) > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "5HP > 2MP > Daloy ng Tubig (L) > Alon (OD) > SA3 Pamumukadkad ng Sampaguita",
@@ -5767,22 +5896,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3735,
-     "median": 3735
+     "best": 3760,
+     "median": 3760
     },
     "punish counter": {
      "n": 1,
-     "best": 5015,
-     "median": 5015
+     "best": 5040,
+     "median": 5040
     }
    },
-   "best": 5015,
+   "best": 5040,
    "max_dist": 0.98,
    "oki": null,
    "composed_from": "5HP > 2MP > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 1595,
+   "super_add": 1620,
    "super_add_n": 4,
-   "transition_seen": 32
+   "transition_seen": 33
   },
   {
    "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP > Daloy ng Tubig (L) > Alon (OD) > Critical Art (Pamumukadkad ng Sampaguita)",
@@ -5843,30 +5972,6 @@
    "transition_seen": 2
   },
   {
-   "route": "5HP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 4437,
-     "median": 4437
-    }
-   },
-   "best": 4437,
-   "max_dist": 0.75,
-   "oki": null,
-   "composed_from": "5HP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
-  },
-  {
    "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP > Daloy ng Tubig (L) > Alon (OD) > SA3 Pamumukadkad ng Sampaguita",
    "starter": "5HP",
    "position": "corner",
@@ -5878,22 +5983,85 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 4188,
-     "median": 4188
+     "best": 4458,
+     "median": 4458
     },
     "punish counter": {
      "n": 1,
-     "best": 4432,
-     "median": 4432
+     "best": 4702,
+     "median": 4702
     }
    },
-   "best": 4432,
+   "best": 4702,
    "max_dist": 1.54,
    "oki": null,
    "composed_from": "5HP > 2MP > Talim ng Hangin (OD) > 5HP > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 850,
-   "super_add_n": 5,
-   "transition_seen": 32
+   "super_add": 1120,
+   "super_add_n": 3,
+   "transition_seen": 33
+  },
+  {
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4015,
+     "median": 3519
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 4175,
+     "median": 4175
+    },
+    "punish counter": {
+     "n": 10,
+     "best": 4245,
+     "median": 4175
+    }
+   },
+   "best": 4245,
+   "max_dist": 1.36,
+   "oki": null,
+   "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3023,
+     "median": 3023
+    },
+    "punish counter": {
+     "n": 6,
+     "best": 4245,
+     "median": 4175
+    }
+   },
+   "best": 4245,
+   "max_dist": 1.19,
+   "oki": null,
+   "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
@@ -5907,22 +6075,22 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 4373,
-     "median": 4237
+     "best": 4112,
+     "median": 3976
     },
     "punish counter": {
      "n": 2,
-     "best": 4237,
-     "median": 4237
+     "best": 3976,
+     "median": 3976
     }
    },
-   "best": 4373,
+   "best": 4112,
    "max_dist": 1.48,
    "oki": null,
    "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
@@ -5934,27 +6102,80 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3997,
-     "median": 3997
-    },
     "punish counter": {
-     "n": 2,
-     "best": 4237,
-     "median": 4237
+     "n": 3,
+     "best": 3976,
+     "median": 3976
     }
    },
-   "best": 4237,
+   "best": 3976,
    "max_dist": 1.68,
    "oki": null,
    "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
-   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "5HP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 4,
+     "best": 3949,
+     "median": 3949
+    }
+   },
+   "best": 3949,
+   "max_dist": 1.51,
+   "oki": null,
+   "composed_from": "5HP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "5HP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3869,
+     "median": 3869
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 3949,
+     "median": 3949
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3949,
+     "median": 3949
+    }
+   },
+   "best": 3949,
+   "max_dist": 1.38,
+   "oki": null,
+   "composed_from": "5HP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 1,
@@ -5965,22 +6186,22 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 4177,
-     "median": 4177
+     "best": 3916,
+     "median": 3916
     },
     "punish counter": {
      "n": 5,
-     "best": 4177,
-     "median": 4177
+     "best": 3916,
+     "median": 3916
     }
    },
-   "best": 4177,
+   "best": 3916,
    "max_dist": 1.32,
    "oki": null,
-   "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "5HP > 2MP > DRC > 5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -5994,17 +6215,17 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 3953,
-     "median": 3953
+     "best": 3692,
+     "median": 3692
     }
    },
-   "best": 3953,
+   "best": 3692,
    "max_dist": 0.94,
    "oki": null,
    "composed_from": "5HP > 2MP > DRC > 5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "5HP > 2MP > Talim ng Hangin (OD) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -6038,7 +6259,7 @@
    "composed_from": "5HP > 2MP > Talim ng Hangin (OD) > 5HP",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 9
+   "transition_seen": 10
   },
   {
    "route": "5HP > Daloy ng Tubig (L) > Alon (OD) > SA3 Pamumukadkad ng Sampaguita",
@@ -6052,104 +6273,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3595,
-     "median": 3595
+     "best": 3620,
+     "median": 3620
     },
     "punish counter": {
      "n": 1,
-     "best": 3351,
-     "median": 3351
+     "best": 3376,
+     "median": 3376
     }
    },
-   "best": 3595,
+   "best": 3620,
    "max_dist": 1.16,
    "oki": null,
    "composed_from": "5HP > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 1595,
+   "super_add": 1620,
    "super_add_n": 4,
-   "transition_seen": 32
-  },
-  {
-   "route": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3222,
-     "median": 3222
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 3502,
-     "median": 3496
-    }
-   },
-   "best": 3502,
-   "max_dist": 1.18,
-   "oki": null,
-   "composed_from": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
-  },
-  {
-   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 3,
-     "best": 3471,
-     "median": 3471
-    }
-   },
-   "best": 3471,
-   "max_dist": 1.12,
-   "oki": null,
-   "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
-  },
-  {
-   "route": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 1,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3155,
-     "median": 3155
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 3435,
-     "median": 3435
-    }
-   },
-   "best": 3435,
-   "max_dist": 1.23,
-   "oki": null,
-   "composed_from": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "transition_seen": 33
   },
   {
    "route": "5HP > Daloy ng Tubig (L) > Alon (OD) > Critical Art (Pamumukadkad ng Sampaguita)",
@@ -6179,6 +6318,35 @@
    "super_add": 1357,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2961,
+     "median": 2961
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3241,
+     "median": 3241
+    }
+   },
+   "best": 3241,
+   "max_dist": 1.18,
+   "oki": null,
+   "composed_from": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -6242,6 +6410,59 @@
    "super_add": 856,
    "super_add_n": 3,
    "transition_seen": 9
+  },
+  {
+   "route": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 3,
+     "best": 3210,
+     "median": 3210
+    }
+   },
+   "best": 3210,
+   "max_dist": 1.12,
+   "oki": null,
+   "composed_from": "5HP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
+  },
+  {
+   "route": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP > SA1 Hiwa ng Kalangitan",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2894,
+     "median": 2894
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3174,
+     "median": 3174
+    }
+   },
+   "best": 3174,
+   "max_dist": 0.91,
+   "oki": null,
+   "composed_from": "5HP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "5HP > DRC > 2MP > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -6313,27 +6534,27 @@
    "damage": {
     "counter hit": {
      "n": 11,
-     "best": 3545,
-     "median": 3405
+     "best": 3380,
+     "median": 3240
     },
     "punish counter": {
      "n": 2,
-     "best": 3545,
-     "median": 3475
+     "best": 3380,
+     "median": 3310
     },
     "reversal": {
      "n": 1,
-     "best": 3405,
-     "median": 3405
+     "best": 3240,
+     "median": 3240
     }
    },
-   "best": 3545,
+   "best": 3380,
    "max_dist": 1.55,
    "oki": null,
    "composed_from": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
   },
   {
    "route": "5LK > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -6347,27 +6568,27 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3345,
-     "median": 3345
+     "best": 3180,
+     "median": 3180
     },
     "counter hit": {
      "n": 6,
-     "best": 3545,
-     "median": 3405
+     "best": 3380,
+     "median": 3240
     },
     "punish counter": {
      "n": 1,
-     "best": 3405,
-     "median": 3405
+     "best": 3240,
+     "median": 3240
     }
    },
-   "best": 3545,
+   "best": 3380,
    "max_dist": 1.51,
    "oki": null,
    "composed_from": "5LK > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
   },
   {
    "route": "5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -6381,22 +6602,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3390,
-     "median": 3390
+     "best": 3362,
+     "median": 3362
     },
     "counter hit": {
      "n": 2,
-     "best": 3570,
-     "median": 3320
+     "best": 3542,
+     "median": 3292
     }
    },
-   "best": 3570,
+   "best": 3542,
    "max_dist": 1.36,
    "oki": null,
    "composed_from": "5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -6410,17 +6631,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3570,
-     "median": 3555
+     "best": 3542,
+     "median": 3527
     }
    },
-   "best": 3570,
+   "best": 3542,
    "max_dist": 1.36,
    "oki": null,
    "composed_from": "5LP > 5LP_LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "5MP > 5MP_MP > Daloy ng Tubig (M) > Alon > Alon (M) > 5HP > SA1 Hiwa ng Kalangitan",
@@ -6434,25 +6655,54 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2721,
-     "median": 2721
+     "best": 2460,
+     "median": 2460
     },
     "counter hit": {
      "n": 1,
-     "best": 2971,
-     "median": 2971
+     "best": 2710,
+     "median": 2710
     }
    },
-   "best": 2971,
+   "best": 2710,
    "max_dist": 0.96,
    "oki": null,
    "composed_from": "5MP > 5MP_MP > Daloy ng Tubig (M) > Alon > Alon (M) > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
-   "route": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3815,
+     "median": 3815
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3935,
+     "median": 3935
+    }
+   },
+   "best": 3935,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "6MP",
    "position": "corner",
    "drive": 1,
@@ -6462,18 +6712,18 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
-     "best": 3877,
-     "median": 3877
+     "n": 2,
+     "best": 3616,
+     "median": 3616
     }
    },
-   "best": 3877,
-   "max_dist": 1.33,
+   "best": 3616,
+   "max_dist": 0.7,
    "oki": null,
-   "composed_from": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2HP > Talim ng Hangin (M) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "6MP > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -6505,7 +6755,7 @@
    "transition_seen": 9
   },
   {
-   "route": "Pangil sa Likuran > j.MP > Talim ng Hangin (M) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "Pangil sa Likuran > j.MP > Talim ng Hangin (M) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "BAS_JUMP_N_AIR",
    "position": "corner",
    "drive": 0,
@@ -6516,25 +6766,25 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3151,
-     "median": 3151
+     "best": 3490,
+     "median": 3490
     },
     "punish counter": {
      "n": 1,
-     "best": 3151,
-     "median": 3151
+     "best": 3490,
+     "median": 3490
     }
    },
-   "best": 3151,
+   "best": 3490,
    "max_dist": 0.75,
    "oki": null,
-   "composed_from": "Pangil sa Likuran > j.MP > Talim ng Hangin (M) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "Pangil sa Likuran > j.MP > Talim ng Hangin (M) > 5HP",
+   "super_add": 1200,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
-   "route": "Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (M) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "Daloy ng Tubig (H)",
    "position": "corner",
    "drive": 1,
@@ -6545,17 +6795,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2789,
-     "median": 2789
+     "best": 2528,
+     "median": 2528
     }
    },
-   "best": 2789,
+   "best": 2528,
    "max_dist": 0.75,
    "oki": null,
-   "composed_from": "Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (M) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -6569,22 +6819,46 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3955,
-     "median": 3955
+     "best": 3790,
+     "median": 3790
     },
     "counter hit": {
      "n": 1,
-     "best": 3615,
-     "median": 3615
+     "best": 3450,
+     "median": 3450
     }
    },
-   "best": 3955,
+   "best": 3790,
    "max_dist": 0.91,
    "oki": null,
    "composed_from": "Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2235,
-   "super_add_n": 4,
-   "transition_seen": 7
+   "super_add": 2070,
+   "super_add_n": 5,
+   "transition_seen": 8
+  },
+  {
+   "route": "Drive Impact > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > Critical Art (Pamumukadkad ng Sampaguita)",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3155,
+     "median": 3155
+    }
+   },
+   "best": 3155,
+   "max_dist": 1.2,
+   "oki": null,
+   "composed_from": "Drive Impact > 2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
+   "super_add": 1875,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "Drive Impact > 2HP > Daloy ng Tubig (H) > Alon > Alon (H) > SA3 Pamumukadkad ng Sampaguita",
@@ -6597,13 +6871,13 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 2136,
      "median": 2136
     }
    },
    "best": 2136,
-   "max_dist": 0.77,
+   "max_dist": 1.2,
    "oki": null,
    "composed_from": "Drive Impact > 2HP > Daloy ng Tubig (H) > Alon > Alon (H)",
    "super_add": 856,
@@ -6622,17 +6896,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4315,
-     "median": 4195
+     "best": 4340,
+     "median": 4220
     }
    },
-   "best": 4315,
+   "best": 4340,
    "max_dist": 0.84,
    "oki": null,
    "composed_from": "Linya ng Liwanag > 5HP > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 1595,
+   "super_add": 1620,
    "super_add_n": 4,
-   "transition_seen": 32
+   "transition_seen": 33
   },
   {
    "route": "Linya ng Liwanag > 5HP > Daloy ng Tubig (L) > Alon (OD) > Critical Art (Pamumukadkad ng Sampaguita)",
@@ -6670,17 +6944,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2402,
-     "median": 2322
+     "best": 2141,
+     "median": 2061
     }
    },
-   "best": 2402,
+   "best": 2141,
    "max_dist": 0.85,
    "oki": null,
    "composed_from": "Linya ng Liwanag > 5HP",
-   "super_add": 1122,
-   "super_add_n": 5,
-   "transition_seen": 9
+   "super_add": 861,
+   "super_add_n": 6,
+   "transition_seen": 10
   },
   {
    "route": "Mukha ng Langit > Ulan > 2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -6694,20 +6968,25 @@
    "damage": {
     "clean hit": {
      "n": 4,
-     "best": 3810,
-     "median": 3720
+     "best": 3782,
+     "median": 3692
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3802,
+     "median": 3802
     }
    },
-   "best": 3810,
+   "best": 3802,
    "max_dist": 0.59,
    "oki": null,
    "composed_from": "Mukha ng Langit > Ulan > 2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
-   "route": "Mukha ng Langit > Ulan > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP > SA1 Hiwa ng Kalangitan",
+   "route": "Mukha ng Langit > Ulan > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP > SA1 Hiwa ng Kalangitan",
    "starter": "Mukha ng Langit > Ulan",
    "position": "midscreen",
    "drive": 1,
@@ -6718,17 +6997,17 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 3403,
-     "median": 3403
+     "best": 3142,
+     "median": 3142
     }
    },
-   "best": 3403,
+   "best": 3142,
    "max_dist": 0.52,
    "oki": null,
-   "composed_from": "Mukha ng Langit > Ulan > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > Talim ng Hangin > 5HP",
-   "super_add": 861,
-   "super_add_n": 2,
-   "transition_seen": 9
+   "composed_from": "Mukha ng Langit > Ulan > 2MP > Daloy ng Tubig (H) > Alon > Alon (H) > DR > 2MP > Talim ng Hangin (H) > 5HP",
+   "super_add": 600,
+   "super_add_n": 3,
+   "transition_seen": 10
   },
   {
    "route": "Pangil sa Likuran > 5HP > Daloy ng Tubig (L) > Alon (OD) > SA3 Pamumukadkad ng Sampaguita",
@@ -6742,22 +7021,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3755,
-     "median": 3755
+     "best": 3780,
+     "median": 3780
     },
     "punish counter": {
      "n": 1,
-     "best": 3755,
-     "median": 3755
+     "best": 3780,
+     "median": 3780
     }
    },
-   "best": 3755,
+   "best": 3780,
    "max_dist": 1.48,
    "oki": null,
    "composed_from": "Pangil sa Likuran > 5HP > Daloy ng Tubig (L) > Alon (OD)",
-   "super_add": 1595,
+   "super_add": 1620,
    "super_add_n": 4,
-   "transition_seen": 32
+   "transition_seen": 33
   },
   {
    "route": "Pangil sa Likuran > 5HP > Daloy ng Tubig (L) > Alon (OD) > Critical Art (Pamumukadkad ng Sampaguita)",
@@ -6800,17 +7079,17 @@
    "damage": {
     "reversal": {
      "n": 2,
-     "best": 2482,
-     "median": 2314
+     "best": 2221,
+     "median": 2053
     }
    },
-   "best": 2482,
+   "best": 2221,
    "max_dist": 1.56,
    "oki": null,
    "composed_from": "Pangil sa Likuran > 5HP",
-   "super_add": 1122,
-   "super_add_n": 5,
-   "transition_seen": 9
+   "super_add": 861,
+   "super_add_n": 6,
+   "transition_seen": 10
   },
   {
    "route": "j.MK > 2LK > 2LP > Daloy ng Tubig (L) > Alon > Alon (L) > SA3 Pamumukadkad ng Sampaguita",
@@ -6824,22 +7103,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3910,
-     "median": 3910
+     "best": 3882,
+     "median": 3882
     },
     "punish counter": {
      "n": 1,
-     "best": 3910,
-     "median": 3910
+     "best": 3882,
+     "median": 3882
     }
    },
-   "best": 3910,
+   "best": 3882,
    "max_dist": 0.59,
    "oki": null,
    "composed_from": "j.MK > 2LK > 2LP > Daloy ng Tubig (L) > Alon > Alon (L)",
-   "super_add": 2070,
-   "super_add_n": 5,
-   "transition_seen": 7
+   "super_add": 2042,
+   "super_add_n": 6,
+   "transition_seen": 8
   }
  ],
  "hand": []

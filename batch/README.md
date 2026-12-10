@@ -80,3 +80,11 @@ Timing details that matter:
        python batch_record.py --file ids_<CFN ID>.txt
 The IDs file can hold any names (UTF-8); `batch_record.py` reads it as UTF-8, with or without a BOM.
 It waits between pages and stops at a rate limit (405), maintenance (503) or an expired cookie (403) with a message saying which.
+
+## Pull Master rankings from Buckler
+`buckler_ranking.py` reads Buckler's Master rankings with the same cookie: the overall top N and the top N for each character, saved as JSON and TSV (`--slim PATH` writes a small file with rank, CFN ID, name, character and MR only).
+
+       py buckler_ranking.py --top 500 --per-char 20 --out ranking_<date>
+       py buckler_ranking.py --top 0 --per-char 20 --chars luke,jamie     only some characters
+
+It waits 1.5 s between pages (20 players a page) and stops on a rate limit. Character ids are Buckler's slugs (`gouki` for Akuma, `vega` for M. Bison); a row of another character in a per-character page means a wrong slug, and the script reports it.

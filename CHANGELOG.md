@@ -2,6 +2,16 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-09 (special strength from inputs, Blanka rolls)
+- `shared_core_analyze.py`: special strengths now come from the capture's input log, not the animation name. The game reuses one animation for several strengths (every Cammy Cannon Spike plays `SPA_CANNONSPIKE_H`); checked against inputs, Spiral Arrow's name matched the button 90 of 176 times and 76 specials (Hadoken, Sonic Boom, Kikoken, Mai's fans...) had no strength in the name at all. The strength is the last new button press in the 10 frames before the special starts, for specials that come in strengths; it carries through the special's later phases and into the hit list. OD still comes from the 2-bar Drive drop. OD actions, names that carry a button (Arjun `236K_LP`), labels with their own details and unnamed moves are left alone. `SF6_NO_INPUT_STRENGTH=1` turns it off. Block advantage now resolves for specials that used to have no strength (e.g. "Hadoken (H)").
+- `shared_core_analyze.py`: Blanka roll labels. `BST_ROLLING` is the real Backstep Rolling; roll loops and bounces take the name of the roll that started them (mostly Vertical Rolling), where the old labels called them Backstep Rolling.
+- `shared-core-capture-data.md`: input bits rechecked (buttons on normals, directions on walking frames: 4 screen-left, 8 screen-right), special strength rules, and how to count anti-airs by strength without combo juggles.
+- Combo libraries (`combos/*.json`) rebuilt with the strength labels.
+- New `docs/data-collection.md`: a guide for collecting SF6 replay data, from finding replays on Buckler (100-match limit per tab, replays playable until a patch, rate limits) through recording, what a capture holds and the decoding rules and traps (units, inputs, move names and strengths, OD, damage from the recoverable cap, Drive Rush by cost, anti-air juggle filter), to storage and reprocessing, and a list of open challenges (character resources and stocks, Modern controls, unnamed moves, unmapped state, projectiles, hitboxes, data sources, intent). README links it.
+- New `batch/buckler_ranking.py`: pulls Buckler's Master rankings (overall top N and top N per character) to JSON / TSV.
+- `shared_core_db.py`: a player's name only follows the newest set ingested, so re-ingesting an old set no longer brings back a name the player has since changed.
+- `quick_review_reads.py --set` with several sets: each set uses its own focus player (it used the first set's for the whole batch, which wrote reads, habits and spectra under the wrong player or failed the batch), and players' earlier names map to their ids (captures can carry a renamed player's old name).
+
 ## 2026-12-08 (style labels, lone fireball / Drive Impact)
 - Combo libraries rebuilt with the 8 Dec BadTango (Marisa) sets.
 - `lethal_check.py`: a lone fireball or a lone Drive Impact is never a missed lethal (it can't be confirmed), like a lone light or 2MK.

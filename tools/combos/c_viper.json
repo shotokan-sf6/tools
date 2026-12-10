@@ -1,34 +1,8 @@
 {
  "character": "C.Viper",
- "built_from": "sf6.db combo_routes (3509 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (4201 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
-  {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > Burn Kick (OD) > SA3",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 2,
-   "super": 3,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 6240,
-     "median": 6075
-    }
-   },
-   "best": 6240,
-   "max_dist": 1.47,
-   "oki": {
-    "adv": 21,
-    "min": 21,
-    "max": 21,
-    "n": 2,
-    "knockdown": "hard knockdown"
-   }
-  },
   {
    "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > SDN_OD > SA3",
    "starter": "2HP",
@@ -50,29 +24,39 @@
    "oki": null
   },
   {
-   "route": "2HP > Seismic Hammer (OD) > Seismic Hammer (M) > Burn Kick > 5HK > Thunder Knuckle (H)",
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > SA3",
    "starter": "2HP",
-   "position": "corner",
-   "drive": 2,
-   "super": 0,
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4850,
+     "median": 4850
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 5180,
+     "median": 5180
+    },
     "punish counter": {
-     "n": 2,
-     "best": 4320,
-     "median": 4220
+     "n": 1,
+     "best": 5180,
+     "median": 5180
     }
    },
-   "best": 4320,
-   "max_dist": 0.96,
+   "best": 5180,
+   "max_dist": 1.33,
    "oki": {
-    "adv": 19,
-    "min": 19,
-    "max": 19,
-    "n": 1,
-    "knockdown": "back recovery"
+    "adv": 26,
+    "min": 21,
+    "max": 31,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -104,48 +88,17 @@
   {
    "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > Thunder Knuckle (H)",
    "starter": "2HP",
-   "position": "midscreen",
+   "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
    "killed": 0,
    "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 4140,
-     "median": 4140
-    },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 4140,
-     "median": 4140
-    }
-   },
-   "best": 4140,
-   "max_dist": 0.98,
-   "oki": {
-    "adv": 24,
-    "min": 24,
-    "max": 24,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > Thunder Knuckle (H)",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 3,
-     "best": 4140,
-     "median": 3940
+     "median": 4040
     }
    },
    "best": 4140,
@@ -159,29 +112,29 @@
    }
   },
   {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 16,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 2,
      "best": 3210,
      "median": 3210
     },
     "counter hit": {
+     "n": 4,
+     "best": 3790,
+     "median": 3580
+    },
+    "punish counter": {
      "n": 5,
      "best": 3790,
      "median": 3370
-    },
-    "punish counter": {
-     "n": 7,
-     "best": 3790,
-     "median": 3790
     }
    },
    "best": 3790,
@@ -190,18 +143,18 @@
     "adv": 30,
     "min": 30,
     "max": 40,
-    "n": 14,
+    "n": 10,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
+   "route": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -210,14 +163,14 @@
      "median": 3210
     },
     "counter hit": {
-     "n": 3,
+     "n": 1,
      "best": 3790,
      "median": 3790
     },
     "punish counter": {
-     "n": 4,
+     "n": 1,
      "best": 3790,
-     "median": 3580
+     "median": 3790
     }
    },
    "best": 3790,
@@ -226,7 +179,167 @@
     "adv": 30,
     "min": 30,
     "max": 30,
-    "n": 8,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3790,
+     "median": 3400
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3790,
+     "median": 3580
+    }
+   },
+   "best": 3790,
+   "max_dist": 1.61,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 40,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2850,
+     "median": 2850
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3010,
+     "median": 3010
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3790,
+     "median": 3400
+    }
+   },
+   "best": 3790,
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 40,
+    "min": 30,
+    "max": 40,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3370,
+     "median": 3370
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3790,
+     "median": 3580
+    }
+   },
+   "best": 3790,
+   "max_dist": 1.02,
+   "oki": {
+    "adv": 30,
+    "min": 30,
+    "max": 30,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M)",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 3,
+     "best": 3790,
+     "median": 3790
+    }
+   },
+   "best": 3790,
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > SA1",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2810,
+     "median": 2810
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3780,
+     "median": 3780
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3780,
+     "median": 3780
+    }
+   },
+   "best": 3780,
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 24,
+    "min": 24,
+    "max": 24,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -258,6 +371,42 @@
     "min": 57,
     "max": 57,
     "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 8,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2520,
+     "median": 2520
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3310,
+     "median": 3310
+    },
+    "punish counter": {
+     "n": 6,
+     "best": 3740,
+     "median": 3310
+    }
+   },
+   "best": 3740,
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 30,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -299,58 +448,84 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
-     "best": 3740,
-     "median": 3490
+     "n": 2,
+     "best": 3490,
+     "median": 3400
     },
     "punish counter": {
-     "n": 7,
+     "n": 6,
      "best": 3740,
      "median": 3740
     }
    },
    "best": 3740,
-   "max_dist": 1.2,
+   "max_dist": 1.34,
    "oki": {
     "adv": 27,
     "min": 21,
     "max": 27,
-    "n": 8,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK",
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (H) > Thunder Knuckle (H)",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
-   "killed": 1,
+   "seen": 3,
+   "killed": 0,
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3010,
-     "median": 3010
+     "best": 3740,
+     "median": 3740
     },
     "punish counter": {
-     "n": 3,
+     "n": 2,
+     "best": 3740,
+     "median": 3740
+    }
+   },
+   "best": 3740,
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (H) > 5HK",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
      "best": 3490,
      "median": 3490
     }
    },
    "best": 3490,
-   "max_dist": 1.05,
+   "max_dist": 1.04,
    "oki": {
-    "adv": 45,
+    "adv": 31,
     "min": 9,
     "max": 54,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -361,54 +536,64 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 2,
    "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2280,
+     "median": 2280
+    },
     "counter hit": {
      "n": 2,
      "best": 3490,
      "median": 3175
     },
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 3490,
-     "median": 3410
+     "median": 3450
     }
    },
    "best": 3490,
    "max_dist": 1.25,
    "oki": {
     "adv": 35,
-    "min": 35,
+    "min": 34,
     "max": 36,
-    "n": 3,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "2HP > 2MP > Seismic Hammer (OD) > Burn Kick > 5HK",
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
    "starter": "2HP",
    "position": "midscreen",
-   "drive": 2,
+   "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 3450,
-     "median": 3450
+     "n": 3,
+     "best": 3310,
+     "median": 3310
+    },
+    "punish counter": {
+     "n": 5,
+     "best": 3310,
+     "median": 3310
     }
    },
-   "best": 3450,
-   "max_dist": 0.93,
+   "best": 3310,
+   "max_dist": 1.23,
    "oki": {
-    "adv": 73,
-    "min": 35,
-    "max": 111,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "adv": 28,
+    "min": 22,
+    "max": 40,
+    "n": 8,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -418,22 +603,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 3280,
-     "median": 3280
+     "median": 2460
     }
    },
    "best": 3280,
    "max_dist": 1.0,
    "oki": {
-    "adv": 57,
-    "min": 55,
+    "adv": 56,
+    "min": 54,
     "max": 57,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -461,6 +646,37 @@
     "max": 23,
     "n": 4,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3010,
+     "median": 3010
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1650,
+     "median": 1650
+    }
+   },
+   "best": 3010,
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 45,
+    "min": 45,
+    "max": 45,
+    "n": 1,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -578,27 +794,32 @@
    }
   },
   {
-   "route": "2HP > 2MP > Burn Kick",
+   "route": "2HP > Burn Kick (L)",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
+     "n": 1,
+     "best": 2340,
+     "median": 2340
+    },
+    "counter hit": {
      "n": 2,
-     "best": 2680,
-     "median": 2177
+     "best": 2500,
+     "median": 2500
     }
    },
-   "best": 2680,
-   "max_dist": 0.7,
+   "best": 2500,
+   "max_dist": 1.17,
    "oki": {
-    "adv": 23,
+    "adv": 28,
     "min": 23,
-    "max": 23,
+    "max": 33,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -610,16 +831,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 1,
      "best": 2340,
      "median": 2340
     },
     "counter hit": {
-     "n": 5,
+     "n": 3,
      "best": 2500,
      "median": 2500
     },
@@ -635,7 +856,7 @@
     "adv": 23,
     "min": 23,
     "max": 33,
-    "n": 7,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -646,11 +867,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 2500,
      "median": 2500
     }
@@ -661,8 +882,8 @@
     "adv": 23,
     "min": 23,
     "max": 23,
-    "n": 3,
-    "knockdown": "hard knockdown"
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -697,6 +918,42 @@
    }
   },
   {
+   "route": "2HP > Seismic Hammer (M)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1360,
+     "median": 1360
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1660,
+     "median": 1660
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2320,
+     "median": 2320
+    }
+   },
+   "best": 2320,
+   "max_dist": 1.73,
+   "oki": {
+    "adv": 74,
+    "min": 53,
+    "max": 84,
+    "n": 3,
+    "knockdown": "normal recovery"
+   }
+  },
+  {
    "route": "2HP > Seismic Hammer (L)",
    "starter": "2HP",
    "position": "midscreen",
@@ -704,12 +961,12 @@
    "super": 0,
    "stocks": 0,
    "seen": 3,
-   "killed": 2,
+   "killed": 1,
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 1236,
-     "median": 1236
+     "best": 1660,
+     "median": 1660
     },
     "punish counter": {
      "n": 2,
@@ -718,12 +975,12 @@
     }
    },
    "best": 2320,
-   "max_dist": 1.13,
+   "max_dist": 1.23,
    "oki": {
-    "adv": 73,
+    "adv": 76,
     "min": 73,
-    "max": 73,
-    "n": 1,
+    "max": 79,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -759,90 +1016,38 @@
    }
   },
   {
-   "route": "2HP > Thunder Knuckle (H)",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 1860,
-     "median": 1860
-    }
-   },
-   "best": 1860,
-   "max_dist": 0.75,
-   "oki": {
-    "adv": 21,
-    "min": 21,
-    "max": 21,
-    "n": 1,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "2HP > Seismic Hammer (L)",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
-   "killed": 1,
+   "seen": 5,
+   "killed": 2,
    "damage": {
     "clean hit": {
      "n": 1,
      "best": 1160,
      "median": 1160
     },
+    "counter hit": {
+     "n": 1,
+     "best": 1660,
+     "median": 1660
+    },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 1791,
-     "median": 1725
+     "median": 1660
     }
    },
    "best": 1791,
    "max_dist": 1.2,
    "oki": {
-    "adv": 52,
+    "adv": 73,
     "min": 32,
-    "max": 73,
-    "n": 2,
-    "knockdown": "normal recovery"
-   }
-  },
-  {
-   "route": "2HP > Seismic Hammer (M)",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1360,
-     "median": 1360
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1660,
-     "median": 1660
-    }
-   },
-   "best": 1660,
-   "max_dist": 1.73,
-   "oki": {
-    "adv": 68,
-    "min": 53,
-    "max": 84,
-    "n": 2,
+    "max": 78,
+    "n": 3,
     "knockdown": "normal recovery"
    }
   },
@@ -884,11 +1089,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 6,
+     "n": 4,
      "best": 1490,
      "median": 1490
     },
@@ -903,8 +1108,34 @@
    "oki": {
     "adv": 18,
     "min": 1,
+    "max": 28,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LK > 2LP > 5LK > Thunder Knuckle (L)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1490,
+     "median": 1340
+    }
+   },
+   "best": 1490,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 26,
+    "min": 1,
     "max": 51,
-    "n": 7,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -915,13 +1146,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 2,
      "best": 1490,
-     "median": 1190
+     "median": 1340
     },
     "counter hit": {
      "n": 1,
@@ -930,13 +1161,44 @@
     }
    },
    "best": 1490,
-   "max_dist": 0.96,
+   "max_dist": 0.87,
    "oki": {
     "adv": 1,
     "min": 1,
     "max": 18,
-    "n": 5,
+    "n": 3,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LK > 2LP > Thunder Knuckle (M)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1370,
+     "median": 1370
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1480,
+     "median": 1232
+    }
+   },
+   "best": 1480,
+   "max_dist": 0.92,
+   "oki": {
+    "adv": 31,
+    "min": 25,
+    "max": 48,
+    "n": 3,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -967,6 +1229,68 @@
     "min": 26,
     "max": 36,
     "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LK > 5LP > Thunder Knuckle (M)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1370,
+     "median": 1370
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 1480,
+     "median": 1410
+    }
+   },
+   "best": 1480,
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 25,
+    "min": 21,
+    "max": 36,
+    "n": 7,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LK > 5LP > Thunder Knuckle (M)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1370,
+     "median": 1370
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1480,
+     "median": 1480
+    }
+   },
+   "best": 1480,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -1023,17 +1347,79 @@
    }
   },
   {
-   "route": "2LK > 2LP",
+   "route": "2LK > 2LP > 5LK > Thunder Knuckle (L)",
    "starter": "2LK",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
+     "n": 2,
+     "best": 1190,
+     "median": 1190
+    },
+    "counter hit": {
      "n": 1,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1230,
+   "max_dist": 0.96,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 1,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LK > 2LP > 5LP > Thunder Knuckle (M)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1190,
+     "median": 1190
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    }
+   },
+   "best": 1230,
+   "max_dist": 0.76,
+   "oki": {
+    "adv": 21,
+    "min": 21,
+    "max": 22,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LK > 2LP",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
      "best": 440,
      "median": 440
     },
@@ -1044,38 +1430,43 @@
     }
    },
    "best": 480,
-   "max_dist": 0.75,
+   "max_dist": 0.99,
    "oki": {
-    "adv": 10,
+    "adv": 9,
     "min": 5,
-    "max": 15,
-    "n": 2,
+    "max": 14,
+    "n": 3,
     "knockdown": "none"
    }
   },
   {
    "route": "2LK > 2LP",
    "starter": "2LK",
-   "position": "midscreen",
+   "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
      "best": 440,
      "median": 440
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 480,
+     "median": 480
     }
    },
-   "best": 440,
+   "best": 480,
    "max_dist": 0.99,
    "oki": {
-    "adv": 11,
-    "min": 9,
-    "max": 14,
-    "n": 2,
+    "adv": 5,
+    "min": -5,
+    "max": 15,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -1143,11 +1534,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 2720,
      "median": 2720
     }
@@ -1158,7 +1549,7 @@
     "adv": 30,
     "min": 30,
     "max": 30,
-    "n": 2,
+    "n": 1,
     "knockdown": "back recovery"
    }
   },
@@ -1169,11 +1560,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 2680,
      "median": 2680
     },
@@ -1184,12 +1575,12 @@
     }
    },
    "best": 2680,
-   "max_dist": 1.23,
+   "max_dist": 0.7,
    "oki": {
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 4,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -1200,7 +1591,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -1209,7 +1600,7 @@
      "median": 2480
     },
     "punish counter": {
-     "n": 5,
+     "n": 4,
      "best": 2480,
      "median": 2480
     }
@@ -1220,8 +1611,8 @@
     "adv": 35,
     "min": 35,
     "max": 45,
-    "n": 6,
-    "knockdown": "hard knockdown"
+    "n": 5,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1398,11 +1789,52 @@
   {
    "route": "2LP > 5LK > Thunder Knuckle (M)",
    "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 31,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1530,
+     "median": 1380
+    },
+    "counter hit": {
+     "n": 22,
+     "best": 1650,
+     "median": 1350
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1230,
+     "median": 1230
+    },
+    "reversal": {
+     "n": 3,
+     "best": 1440,
+     "median": 1230
+    }
+   },
+   "best": 1650,
+   "max_dist": 1.58,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 18,
+    "n": 30,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 5LK > Thunder Knuckle (M)",
+   "starter": "2LP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 29,
+   "seen": 30,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1411,9 +1843,9 @@
      "median": 1530
     },
     "counter hit": {
-     "n": 19,
+     "n": 20,
      "best": 1590,
-     "median": 1350
+     "median": 1290
     },
     "punish counter": {
      "n": 4,
@@ -1432,48 +1864,7 @@
     "adv": 1,
     "min": 1,
     "max": 18,
-    "n": 28,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "2LP > 5LK > Thunder Knuckle (M)",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 28,
-   "killed": 1,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 1530,
-     "median": 1455
-    },
-    "counter hit": {
-     "n": 21,
-     "best": 1650,
-     "median": 1350
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1230,
-     "median": 1230
-    },
-    "reversal": {
-     "n": 2,
-     "best": 1440,
-     "median": 1335
-    }
-   },
-   "best": 1650,
-   "max_dist": 1.58,
-   "oki": {
-    "adv": 1,
-    "min": 1,
-    "max": 18,
-    "n": 27,
+    "n": 29,
     "knockdown": "none"
    }
   },
@@ -1525,12 +1916,12 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 3,
-     "best": 1600,
+     "n": 4,
+     "best": 1616,
      "median": 1600
     },
     "reversal": {
@@ -1539,13 +1930,44 @@
      "median": 1600
     }
    },
-   "best": 1600,
+   "best": 1616,
    "max_dist": 0.71,
    "oki": {
     "adv": 25,
     "min": 25,
     "max": 25,
-    "n": 3,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 5LP > Thunder Knuckle (H)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1530,
+     "median": 1350
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1600,
+     "median": 1600
+    }
+   },
+   "best": 1600,
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 25,
+    "min": 21,
+    "max": 26,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -1582,37 +2004,6 @@
     "min": 21,
     "max": 35,
     "n": 8,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2LP > 5LP > Thunder Knuckle (H)",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 5,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 1530,
-     "median": 1350
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 1600,
-     "median": 1600
-    }
-   },
-   "best": 1600,
-   "max_dist": 1.03,
-   "oki": {
-    "adv": 25,
-    "min": 21,
-    "max": 26,
-    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -1747,11 +2138,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 1110,
      "median": 1110
     }
@@ -1824,7 +2215,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1837,6 +2228,11 @@
      "best": 600,
      "median": 600
     },
+    "punish counter": {
+     "n": 1,
+     "best": 810,
+     "median": 810
+    },
     "reversal": {
      "n": 1,
      "best": 810,
@@ -1844,12 +2240,12 @@
     }
    },
    "best": 930,
-   "max_dist": 1.0,
+   "max_dist": 1.09,
    "oki": {
     "adv": 3,
     "min": 3,
     "max": 16,
-    "n": 3,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -1880,6 +2276,63 @@
     "adv": 23,
     "min": 23,
     "max": 23,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 2LK",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 520,
+     "median": 520
+    }
+   },
+   "best": 520,
+   "max_dist": 1.07,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 2LK",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 460,
+     "median": 460
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 520,
+     "median": 520
+    }
+   },
+   "best": 520,
+   "max_dist": 1.15,
+   "oki": {
+    "adv": 6,
+    "min": 4,
+    "max": 8,
     "n": 2,
     "knockdown": "none"
    }
@@ -1922,8 +2375,8 @@
    "drive": 0,
    "super": 3,
    "stocks": 0,
-   "seen": 3,
-   "killed": 2,
+   "seen": 2,
+   "killed": 1,
    "damage": {
     "clean hit": {
      "n": 1,
@@ -1934,15 +2387,10 @@
      "n": 1,
      "best": 2670,
      "median": 2670
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1800,
-     "median": 1800
     }
    },
    "best": 3720,
-   "max_dist": 1.55,
+   "max_dist": 1.42,
    "oki": null
   },
   {
@@ -1952,23 +2400,59 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 2700,
      "median": 2700
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2700,
+     "median": 2700
     }
    },
    "best": 2700,
-   "max_dist": 1.39,
+   "max_dist": 1.5,
    "oki": {
-    "adv": 32,
-    "min": 27,
+    "adv": 27,
+    "min": 26,
     "max": 38,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > 2HP > Seismic Hammer (L) > j.MP > Burn Kick",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2540,
+     "median": 2540
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2660,
+     "median": 2660
+    }
+   },
+   "best": 2660,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 57,
+    "min": 57,
+    "max": 57,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -2004,21 +2488,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 26,
+   "seen": 25,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 9,
+     "n": 10,
      "best": 1740,
-     "median": 1680
+     "median": 1500
     },
     "counter hit": {
-     "n": 13,
+     "n": 12,
      "best": 1860,
      "median": 1860
     },
     "punish counter": {
-     "n": 4,
+     "n": 3,
      "best": 2460,
      "median": 1860
     }
@@ -2029,7 +2513,7 @@
     "adv": 18,
     "min": 1,
     "max": 41,
-    "n": 25,
+    "n": 24,
     "knockdown": "none"
    }
   },
@@ -2040,16 +2524,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
-   "killed": 1,
+   "seen": 13,
+   "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 1740,
-     "median": 1740
+     "median": 1530
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1860,
      "median": 1860
     },
@@ -2065,7 +2549,38 @@
     "adv": 37,
     "min": 2,
     "max": 37,
-    "n": 9,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > 5LK > Thunder Knuckle (L)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1470,
+     "median": 1470
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1950,
+     "median": 1590
+    }
+   },
+   "best": 1950,
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 18,
+    "n": 5,
     "knockdown": "none"
    }
   },
@@ -2076,16 +2591,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 7,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1470,
-     "median": 1470
-    },
     "counter hit": {
-     "n": 8,
+     "n": 7,
      "best": 1950,
      "median": 1590
     }
@@ -2093,11 +2603,11 @@
    "best": 1950,
    "max_dist": 0.94,
    "oki": {
-    "adv": 1,
+    "adv": 9,
     "min": 1,
     "max": 18,
-    "n": 8,
-    "knockdown": "none"
+    "n": 6,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -2169,21 +2679,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 40,
-   "killed": 0,
+   "seen": 50,
+   "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 14,
+     "n": 18,
      "best": 1740,
      "median": 1740
     },
     "counter hit": {
-     "n": 8,
+     "n": 12,
      "best": 1860,
      "median": 1860
     },
     "punish counter": {
-     "n": 18,
+     "n": 20,
      "best": 1860,
      "median": 1860
     }
@@ -2192,9 +2702,9 @@
    "max_dist": 1.96,
    "oki": {
     "adv": 37,
-    "min": 2,
+    "min": 1,
     "max": 47,
-    "n": 38,
+    "n": 47,
     "knockdown": "back recovery"
    }
   },
@@ -2258,6 +2768,37 @@
     "max": 22,
     "n": 1,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MK > 5MK",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1280,
+     "median": 1280
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1280,
+   "max_dist": 1.16,
+   "oki": {
+    "adv": 10,
+    "min": 5,
+    "max": 15,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -2406,22 +2947,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2260,
-     "median": 1940
+     "median": 2260
     }
    },
    "best": 2260,
    "max_dist": 1.51,
    "oki": {
-    "adv": 51,
-    "min": 51,
+    "adv": 37,
+    "min": 23,
     "max": 51,
-    "n": 1,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -2477,6 +3018,32 @@
    "oki": null
   },
   {
+   "route": "2MP > Burn Kick",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1500,
+     "median": 1500
+    }
+   },
+   "best": 1500,
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 54,
+    "min": 51,
+    "max": 58,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5HK > j.HP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SDN_OD > SA3",
    "starter": "5HK",
    "position": "corner",
@@ -2529,28 +3096,28 @@
    }
   },
   {
-   "route": "5HK > j.HP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
+   "route": "5HK > j.HP > 2HP > Seismic Hammer (L) > Burn Kick (H) > 5HK > Thunder Knuckle (H)",
    "starter": "5HK",
    "position": "corner",
    "drive": 0,
-   "super": 1,
+   "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 1,
+   "killed": 0,
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 4800,
-     "median": 4710
+     "best": 4510,
+     "median": 4435
     }
    },
-   "best": 4800,
-   "max_dist": 1.53,
+   "best": 4510,
+   "max_dist": 1.39,
    "oki": {
-    "adv": 22,
-    "min": 22,
-    "max": 22,
-    "n": 1,
+    "adv": 21,
+    "min": 19,
+    "max": 24,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -2561,22 +3128,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 2,
    "killed": 1,
    "damage": {
     "punish counter": {
-     "n": 4,
-     "best": 4510,
-     "median": 4360
+     "n": 2,
+     "best": 4360,
+     "median": 4210
     }
    },
-   "best": 4510,
-   "max_dist": 1.39,
+   "best": 4360,
+   "max_dist": 1.33,
    "oki": {
-    "adv": 19,
+    "adv": 18,
     "min": 18,
-    "max": 24,
-    "n": 3,
+    "max": 18,
+    "n": 1,
     "knockdown": "back recovery"
    }
   },
@@ -2587,13 +3154,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 3860,
-     "median": 3675
+     "n": 1,
+     "best": 3490,
+     "median": 3490
     },
     "punish counter": {
      "n": 1,
@@ -2601,13 +3168,13 @@
      "median": 1930
     }
    },
-   "best": 3860,
+   "best": 3490,
    "max_dist": 0.7,
    "oki": {
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 2,
+    "n": 1,
     "knockdown": "back recovery"
    }
   },
@@ -2638,35 +3205,24 @@
    }
   },
   {
-   "route": "5HP > 2MP > Seismic Hammer (OD) > Seismic Hammer (M) > Burn Kick > 5HK > SDN_OD > SA2",
-   "starter": "5HP",
+   "route": "5HK > 2HP",
+   "starter": "5HK",
    "position": "corner",
-   "drive": 2,
-   "super": 2,
+   "drive": 0,
+   "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 0,
+   "killed": 2,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 5540,
-     "median": 5540
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 5720,
-     "median": 5720
+    "punish counter": {
+     "n": 2,
+     "best": 1470,
+     "median": 1444
     }
    },
-   "best": 5720,
-   "max_dist": 1.09,
-   "oki": {
-    "adv": 19,
-    "min": 19,
-    "max": 19,
-    "n": 2,
-    "knockdown": "hard knockdown"
-   }
+   "best": 1470,
+   "max_dist": 0.7,
+   "oki": null
   },
   {
    "route": "5HP > 2HP > Seismic Hammer (L) > Burn Kick > SA1",
@@ -2718,6 +3274,32 @@
     "max": 40,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HP > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3910,
+     "median": 3760
+    }
+   },
+   "best": 3910,
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -2928,6 +3510,32 @@
    }
   },
   {
+   "route": "5HP > Burn Kick",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2080,
+     "median": 2030
+    }
+   },
+   "best": 2080,
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 59,
+    "min": 54,
+    "max": 64,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5HP > 2HP",
    "starter": "5HP",
    "position": "corner",
@@ -3028,7 +3636,7 @@
     "counter hit": {
      "n": 2,
      "best": 3480,
-     "median": 3158
+     "median": 3240
     }
    },
    "best": 3480,
@@ -3048,13 +3656,18 @@
    "drive": 0,
    "super": 3,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
     "counter hit": {
      "n": 1,
      "best": 2140,
      "median": 2140
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3480,
+     "median": 3480
     },
     "reversal": {
      "n": 1,
@@ -3063,12 +3676,12 @@
     }
    },
    "best": 3480,
-   "max_dist": 1.29,
+   "max_dist": 1.6,
    "oki": {
     "adv": 21,
     "min": 21,
     "max": 21,
-    "n": 1,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -3079,21 +3692,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 49,
+   "seen": 42,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 3,
      "best": 1440,
-     "median": 1230
+     "median": 1440
     },
     "counter hit": {
-     "n": 38,
+     "n": 34,
      "best": 1500,
-     "median": 1080
+     "median": 1455
     },
     "punish counter": {
-     "n": 7,
+     "n": 5,
      "best": 1940,
      "median": 1500
     }
@@ -3104,7 +3717,43 @@
     "adv": 18,
     "min": 1,
     "max": 24,
-    "n": 48,
+    "n": 41,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LK > Thunder Knuckle (L)",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 10,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1440,
+     "median": 1230
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 1500,
+     "median": 1080
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 1500,
+     "median": 1500
+    }
+   },
+   "best": 1500,
+   "max_dist": 1.6,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 37,
+    "n": 10,
     "knockdown": "none"
    }
   },
@@ -3115,16 +3764,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 64,
+   "seen": 57,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 8,
      "best": 1440,
-     "median": 1020
+     "median": 1230
     },
     "counter hit": {
-     "n": 50,
+     "n": 45,
      "best": 1500,
      "median": 1080
     },
@@ -3137,10 +3786,10 @@
    "best": 1500,
    "max_dist": 1.83,
    "oki": {
-    "adv": 2,
+    "adv": 18,
     "min": 1,
     "max": 28,
-    "n": 63,
+    "n": 57,
     "knockdown": "none"
    }
   },
@@ -3151,23 +3800,38 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 23,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1020,
+     "median": 1020
+    },
+    "counter hit": {
+     "n": 16,
+     "best": 1500,
+     "median": 1080
+    },
     "punish counter": {
      "n": 2,
      "best": 1500,
      "median": 1500
+    },
+    "reversal": {
+     "n": 3,
+     "best": 1080,
+     "median": 1080
     }
    },
    "best": 1500,
-   "max_dist": 1.53,
+   "max_dist": 1.71,
    "oki": {
-    "adv": 37,
-    "min": 37,
-    "max": 37,
-    "n": 2,
-    "knockdown": "back recovery"
+    "adv": 1,
+    "min": 1,
+    "max": 47,
+    "n": 22,
+    "knockdown": "none"
    }
   },
   {
@@ -3239,58 +3903,63 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 4,
      "best": 1790,
-     "median": 1585
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1350,
-     "median": 1350
-    }
-   },
-   "best": 1790,
-   "max_dist": 1.01,
-   "oki": {
-    "adv": 1,
-    "min": 1,
-    "max": 1,
-    "n": 2,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
-   "starter": "5LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 1540,
      "median": 1540
     },
     "counter hit": {
      "n": 2,
      "best": 1746,
-     "median": 1693
+     "median": 1548
     }
    },
-   "best": 1746,
+   "best": 1790,
    "max_dist": 1.08,
    "oki": {
     "adv": 26,
-    "min": 26,
+    "min": 1,
     "max": 26,
-    "n": 4,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LP > Thunder Knuckle (M)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1344,
+     "median": 1344
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 550,
+     "median": 550
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1640,
+     "median": 1640
+    }
+   },
+   "best": 1640,
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 26,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -3301,14 +3970,9 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 5,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1344,
-     "median": 1344
-    },
     "counter hit": {
      "n": 1,
      "best": 1600,
@@ -3320,29 +3984,29 @@
      "median": 1430
     },
     "reversal": {
-     "n": 2,
-     "best": 1640,
-     "median": 1620
+     "n": 1,
+     "best": 1600,
+     "median": 1600
     }
    },
-   "best": 1640,
-   "max_dist": 0.81,
+   "best": 1600,
+   "max_dist": 0.76,
    "oki": {
-    "adv": 26,
+    "adv": 28,
     "min": 25,
     "max": 35,
-    "n": 7,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "5LP > 2LP > 5LK > Thunder Knuckle (H)",
+   "route": "5LP > 2LP > 5LK > Thunder Knuckle (M)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -3354,15 +4018,20 @@
      "n": 1,
      "best": 1600,
      "median": 1600
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1350,
+     "median": 1350
     }
    },
    "best": 1600,
-   "max_dist": 0.98,
+   "max_dist": 1.13,
    "oki": {
     "adv": 25,
-    "min": 25,
+    "min": 1,
     "max": 26,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -3403,6 +4072,32 @@
    }
   },
   {
+   "route": "5LP > 2LP > 5LP > Thunder Knuckle (H)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1600,
+     "median": 1550
+    }
+   },
+   "best": 1600,
+   "max_dist": 0.79,
+   "oki": {
+    "adv": 23,
+    "min": 21,
+    "max": 26,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5LP > 5LK > Thunder Knuckle (M)",
    "starter": "5LP",
    "position": "midscreen",
@@ -3435,22 +4130,27 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 1080,
      "median": 897
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1430,
+     "median": 1430
     }
    },
-   "best": 1080,
+   "best": 1430,
    "max_dist": 1.25,
    "oki": {
-    "adv": 1,
+    "adv": 14,
     "min": 1,
-    "max": 1,
-    "n": 1,
+    "max": 28,
+    "n": 2,
     "knockdown": "none"
    }
   },
@@ -3537,32 +4237,6 @@
    }
   },
   {
-   "route": "5MK > Seismic Hammer (M) > Burn Kick > 5HK > Thunder Knuckle (H)",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 3680,
-     "median": 3555
-    }
-   },
-   "best": 3680,
-   "max_dist": 1.67,
-   "oki": {
-    "adv": 21,
-    "min": 19,
-    "max": 24,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "5MK > Seismic Hammer (M) > Burn Kick > SA1",
    "starter": "5MK",
    "position": "midscreen",
@@ -3595,27 +4269,27 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 12,
+   "seen": 9,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 6,
+     "n": 5,
      "best": 3190,
      "median": 3190
     },
     "punish counter": {
-     "n": 6,
+     "n": 4,
      "best": 3190,
      "median": 3190
     }
    },
    "best": 3190,
-   "max_dist": 1.84,
+   "max_dist": 1.83,
    "oki": {
     "adv": 27,
-    "min": 19,
+    "min": 22,
     "max": 50,
-    "n": 12,
+    "n": 9,
     "knockdown": "hard knockdown"
    }
   },
@@ -3672,17 +4346,48 @@
    }
   },
   {
+   "route": "5MK > Seismic Hammer (M) > Burn Kick (H) > Thunder Knuckle (H)",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3190,
+     "median": 3040
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3190,
+     "median": 3190
+    }
+   },
+   "best": 3190,
+   "max_dist": 1.84,
+   "oki": {
+    "adv": 24,
+    "min": 19,
+    "max": 27,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5MK > Seismic Hammer (M) > Burn Kick > 5HK",
    "starter": "5MK",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 2890,
      "median": 2890
     }
@@ -3690,10 +4395,10 @@
    "best": 2890,
    "max_dist": 1.66,
    "oki": {
-    "adv": 35,
+    "adv": 22,
     "min": 10,
     "max": 35,
-    "n": 3,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -3704,11 +4409,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 2890,
      "median": 2890
     },
@@ -3721,42 +4426,73 @@
    "best": 2890,
    "max_dist": 1.92,
    "oki": {
-    "adv": 35,
+    "adv": 39,
     "min": 35,
     "max": 43,
-    "n": 3,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "5MK > Thunder Knuckle (M)",
+   "route": "5MK > Seismic Hammer (M) > Burn Kick",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2260,
+     "median": 2260
+    }
+   },
+   "best": 2260,
+   "max_dist": 1.62,
+   "oki": {
+    "adv": 64,
+    "min": 61,
+    "max": 68,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MK > Thunder Knuckle (L)",
    "starter": "5MK",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
-   "killed": 1,
+   "seen": 5,
+   "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 1,
      "best": 2080,
-     "median": 1840
+     "median": 2080
     },
     "counter hit": {
-     "n": 7,
+     "n": 1,
+     "best": 1740,
+     "median": 1740
+    },
+    "punish counter": {
+     "n": 3,
      "best": 2220,
      "median": 2220
     }
    },
    "best": 2220,
-   "max_dist": 1.79,
+   "max_dist": 1.56,
    "oki": {
-    "adv": 18,
+    "adv": 37,
     "min": 1,
-    "max": 41,
-    "n": 10,
-    "knockdown": "none"
+    "max": 37,
+    "n": 5,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -3766,7 +4502,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 19,
+   "seen": 18,
    "killed": 2,
    "damage": {
     "clean hit": {
@@ -3775,7 +4511,7 @@
      "median": 1600
     },
     "counter hit": {
-     "n": 11,
+     "n": 10,
      "best": 2220,
      "median": 1740
     },
@@ -3791,7 +4527,38 @@
     "adv": 1,
     "min": 1,
     "max": 18,
-    "n": 17,
+    "n": 16,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5MK > Thunder Knuckle (M)",
+   "starter": "5MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 9,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2080,
+     "median": 1600
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 2220,
+     "median": 2220
+    }
+   },
+   "best": 2220,
+   "max_dist": 1.79,
+   "oki": {
+    "adv": 18,
+    "min": 1,
+    "max": 41,
+    "n": 8,
     "knockdown": "none"
    }
   },
@@ -3802,13 +4569,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2220,
-     "median": 1980
+     "median": 1740
     },
     "punish counter": {
      "n": 2,
@@ -3819,37 +4586,11 @@
    "best": 2220,
    "max_dist": 1.62,
    "oki": {
-    "adv": 19,
+    "adv": 2,
     "min": 2,
     "max": 37,
-    "n": 4,
+    "n": 5,
     "knockdown": "none"
-   }
-  },
-  {
-   "route": "5MK > Thunder Knuckle (L)",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 3,
-     "best": 2220,
-     "median": 2220
-    }
-   },
-   "best": 2220,
-   "max_dist": 1.56,
-   "oki": {
-    "adv": 37,
-    "min": 37,
-    "max": 37,
-    "n": 3,
-    "knockdown": "back recovery"
    }
   },
   {
@@ -3859,8 +4600,8 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
-   "killed": 0,
+   "seen": 4,
+   "killed": 1,
    "damage": {
     "counter hit": {
      "n": 2,
@@ -3868,13 +4609,13 @@
      "median": 1540
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 1540,
-     "median": 1540
+     "median": 1210
     }
    },
    "best": 1540,
-   "max_dist": 1.69,
+   "max_dist": 1.76,
    "oki": {
     "adv": 74,
     "min": 74,
@@ -3884,38 +4625,7 @@
    }
   },
   {
-   "route": "5MP > 2MP > Seismic Hammer (OD) > Seismic Hammer (M) > Burn Kick > 5HK",
-   "starter": "5MP",
-   "position": "corner",
-   "drive": 2,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3400,
-     "median": 3400
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3600,
-     "median": 3600
-    }
-   },
-   "best": 3600,
-   "max_dist": 0.7,
-   "oki": {
-    "adv": 8,
-    "min": 8,
-    "max": 8,
-    "n": 1,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "5MP > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (H)",
+   "route": "5MP > 2HP > Seismic Hammer (L) > Burn Kick (H) > Thunder Knuckle (H)",
    "starter": "5MP",
    "position": "midscreen",
    "drive": 0,
@@ -3978,13 +4688,13 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
-     "best": 3300,
-     "median": 3195
+     "n": 1,
+     "best": 3090,
+     "median": 3090
     },
     "counter hit": {
      "n": 3,
@@ -3997,8 +4707,8 @@
    "oki": {
     "adv": 35,
     "min": 9,
-    "max": 51,
-    "n": 5,
+    "max": 49,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
@@ -4096,6 +4806,32 @@
    }
   },
   {
+   "route": "5MP > 2MP > Armor_kick",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2120,
+     "median": 2120
+    }
+   },
+   "best": 2120,
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 29,
+    "min": 24,
+    "max": 34,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5MP > 5LP > Thunder Knuckle (H)",
    "starter": "5MP",
    "position": "corner",
@@ -4118,7 +4854,33 @@
     "min": 22,
     "max": 22,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5MP > 2MP",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1320,
+     "median": 1030
+    }
+   },
+   "best": 1320,
+   "max_dist": 0.99,
+   "oki": {
+    "adv": 5,
+    "min": 5,
+    "max": 5,
+    "n": 1,
+    "knockdown": "none"
    }
   },
   {
@@ -4153,66 +4915,24 @@
    }
   },
   {
-   "route": "6HK > 2MP > Seismic Hammer (OD) > Burn Kick > SA1",
-   "starter": "6HK",
-   "position": "midscreen",
-   "drive": 2,
-   "super": 1,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3730,
-     "median": 3730
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3630,
-     "median": 3630
-    }
-   },
-   "best": 3730,
-   "max_dist": 1.3,
-   "oki": {
-    "adv": 22,
-    "min": 22,
-    "max": 22,
-    "n": 1,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "6HK > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (H)",
+   "route": "6HK > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
    "starter": "6HK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 0,
+   "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 3400,
-     "median": 3400
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3200,
-     "median": 3200
+     "median": 3136
     }
    },
    "best": 3400,
-   "max_dist": 1.59,
-   "oki": {
-    "adv": 24,
-    "min": 21,
-    "max": 27,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
+   "max_dist": 1.44,
+   "oki": null
   },
   {
    "route": "6HK > 2MP > Thunder Knuckle (L)",
@@ -4272,13 +4992,39 @@
    }
   },
   {
-   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
+   "route": "6MP > 2MP > Thunder Knuckle (L)",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2340,
+     "median": 2130
+    }
+   },
+   "best": 2340,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 19,
+    "min": 1,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
    "starter": "ATK_Aerial_J",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4287,24 +5033,81 @@
      "median": 3790
     },
     "punish counter": {
-     "n": 2,
+     "n": 1,
      "best": 3790,
      "median": 3790
     }
    },
    "best": 3790,
-   "max_dist": 1.31,
+   "max_dist": 0.41,
    "oki": {
     "adv": 30,
     "min": 30,
     "max": 30,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Armor_kick > 2MP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (H)",
-   "starter": "Armor_kick",
+   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (H)",
+   "starter": "ATK_Aerial_J",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3740,
+     "median": 3740
+    }
+   },
+   "best": 3740,
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 1,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "starter": "ATK_Aerial_J",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3580,
+     "median": 3580
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3490,
+     "median": 3490
+    }
+   },
+   "best": 3580,
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 25,
+    "min": 22,
+    "max": 28,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Burn Kick > Drive Impact",
+   "starter": "Burn Kick",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -4314,49 +5117,43 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3000,
-     "median": 2568
+     "best": 1410,
+     "median": 1410
     }
    },
-   "best": 3000,
-   "max_dist": 1.76,
-   "oki": {
-    "adv": 27,
-    "min": 27,
-    "max": 28,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
+   "best": 1410,
+   "max_dist": 0.9,
+   "oki": null
   },
   {
-   "route": "Burn Kick > Thunder Knuckle (H)",
-   "starter": "Burn Kick",
+   "route": "Drive Impact > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
+   "starter": "Drive Impact",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 0,
+   "killed": 1,
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2200,
-     "median": 2200
+     "best": 1840,
+     "median": 1840
     },
     "counter hit": {
      "n": 1,
-     "best": 2380,
-     "median": 2380
+     "best": 3080,
+     "median": 3080
     }
    },
-   "best": 2380,
-   "max_dist": 1.21,
+   "best": 3080,
+   "max_dist": 0.79,
    "oki": {
-    "adv": 26,
-    "min": 26,
-    "max": 26,
+    "adv": 35,
+    "min": 35,
+    "max": 35,
     "n": 1,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -4392,22 +5189,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 2,
      "best": 2120,
      "median": 2120
     }
    },
    "best": 2120,
-   "max_dist": 0.77,
+   "max_dist": 0.72,
    "oki": {
     "adv": 35,
     "min": 35,
     "max": 35,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -4449,11 +5246,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 2490,
      "median": 2490
     },
@@ -4466,25 +5263,25 @@
    "best": 2490,
    "max_dist": 2.64,
    "oki": {
-    "adv": 26,
+    "adv": 25,
     "min": 24,
-    "max": 27,
-    "n": 3,
+    "max": 26,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Seismic Hammer (H) > Burn Kick",
+   "route": "Seismic Hammer (H) > Burn Kick (H)",
    "starter": "Seismic Hammer (H)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 1,
      "best": 1420,
      "median": 1420
     },
@@ -4495,12 +5292,38 @@
     }
    },
    "best": 1560,
+   "max_dist": 3.66,
+   "oki": {
+    "adv": 63,
+    "min": 62,
+    "max": 64,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Seismic Hammer (H) > Burn Kick",
+   "starter": "Seismic Hammer (H)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1420,
+     "median": 1420
+    }
+   },
+   "best": 1420,
    "max_dist": 3.77,
    "oki": {
     "adv": 64,
     "min": 59,
     "max": 67,
-    "n": 5,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -4515,24 +5338,24 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 1,
      "best": 2350,
      "median": 2350
     },
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2490,
      "median": 2490
     }
    },
    "best": 2490,
-   "max_dist": 1.9,
+   "max_dist": 1.69,
    "oki": {
     "adv": 27,
     "min": 27,
     "max": 28,
     "n": 4,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -4567,33 +5390,28 @@
    }
   },
   {
-   "route": "Seismic Hammer (M) > Burn Kick > 5HK > Thunder Knuckle (H)",
+   "route": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
    "starter": "Seismic Hammer (M)",
-   "position": "corner",
+   "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 1,
-     "best": 2980,
-     "median": 2980
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2980,
-     "median": 2980
+     "n": 5,
+     "best": 2550,
+     "median": 2550
     }
    },
-   "best": 2980,
-   "max_dist": 2.53,
+   "best": 2550,
+   "max_dist": 2.0,
    "oki": {
-    "adv": 24,
-    "min": 24,
-    "max": 24,
-    "n": 2,
+    "adv": 30,
+    "min": 30,
+    "max": 40,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -4604,16 +5422,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 9,
+     "n": 7,
      "best": 2490,
      "median": 2350
     },
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 2490,
      "median": 2490
     },
@@ -4634,7 +5452,7 @@
     "adv": 26,
     "min": 24,
     "max": 28,
-    "n": 12,
+    "n": 9,
     "knockdown": "back recovery"
    }
   },
@@ -4645,7 +5463,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4654,11 +5472,6 @@
      "median": 2270
     },
     "counter hit": {
-     "n": 1,
-     "best": 2490,
-     "median": 2490
-    },
-    "punish counter": {
      "n": 1,
      "best": 2490,
      "median": 2490
@@ -4672,10 +5485,72 @@
    "best": 2490,
    "max_dist": 2.33,
    "oki": {
-    "adv": 27,
+    "adv": 26,
     "min": 20,
     "max": 27,
-    "n": 5,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick (H) > Thunder Knuckle (H)",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2490,
+     "median": 2420
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2490,
+     "median": 2490
+    }
+   },
+   "best": 2490,
+   "max_dist": 2.55,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 27,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "starter": "Seismic Hammer (M)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2050,
+     "median": 2050
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2490,
+     "median": 2490
+    }
+   },
+   "best": 2490,
+   "max_dist": 2.03,
+   "oki": {
+    "adv": 25,
+    "min": 22,
+    "max": 28,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -4686,18 +5561,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 4,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2050,
-     "median": 2050
-    },
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 2446,
-     "median": 2190
+     "median": 2318
     },
     "reversal": {
      "n": 2,
@@ -4710,8 +5580,8 @@
    "oki": {
     "adv": 33,
     "min": 8,
-    "max": 55,
-    "n": 6,
+    "max": 34,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -4742,17 +5612,48 @@
    }
   },
   {
+   "route": "Seismic Hammer (M) > Burn Kick (H) > 5HK",
+   "starter": "Seismic Hammer (M)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2050,
+     "median": 2050
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2190,
+     "median": 2190
+    }
+   },
+   "best": 2190,
+   "max_dist": 2.71,
+   "oki": {
+    "adv": 45,
+    "min": 35,
+    "max": 55,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "Seismic Hammer (M) > Burn Kick",
    "starter": "Seismic Hammer (M)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 22,
+   "seen": 17,
    "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 13,
+     "n": 10,
      "best": 1578,
      "median": 1420
     },
@@ -4762,12 +5663,12 @@
      "median": 1560
     },
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 1560,
      "median": 1560
     },
     "reversal": {
-     "n": 5,
+     "n": 4,
      "best": 1420,
      "median": 1420
     }
@@ -4775,15 +5676,51 @@
    "best": 1578,
    "max_dist": 3.34,
    "oki": {
-    "adv": 66,
-    "min": 59,
+    "adv": 67,
+    "min": 61,
     "max": 78,
-    "n": 20,
+    "n": 15,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Seismic Hammer (M) > Burn Kick",
+   "route": "Seismic Hammer (M) > Burn Kick (H)",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1560,
+     "median": 1490
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1560,
+     "median": 1560
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1420,
+     "median": 1420
+    }
+   },
+   "best": 1560,
+   "max_dist": 3.13,
+   "oki": {
+    "adv": 60,
+    "min": 59,
+    "max": 63,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick (H)",
    "starter": "Seismic Hammer (M)",
    "position": "corner",
    "drive": 0,
@@ -4814,29 +5751,30 @@
    }
   },
   {
-   "route": "Seismic Hammer (OD) > Burn Kick > 5HK > Burn Kick (OD)",
-   "starter": "Seismic Hammer (OD)",
+   "route": "Seismic Hammer (M) > Burn Kick (M)",
+   "starter": "Seismic Hammer (M)",
    "position": "midscreen",
-   "drive": 4,
+   "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 2,
+   "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 2710,
-     "median": 2710
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3010,
-     "median": 3010
+     "n": 2,
+     "best": 1420,
+     "median": 1350
     }
    },
-   "best": 3010,
-   "max_dist": 1.81,
-   "oki": null
+   "best": 1420,
+   "max_dist": 2.92,
+   "oki": {
+    "adv": 68,
+    "min": 67,
+    "max": 69,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Seismic Hammer (OD) > Burn Kick",
@@ -4989,39 +5927,13 @@
    }
   },
   {
-   "route": "j.MK > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
-   "starter": "j.MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 3514,
-     "median": 3470
-    }
-   },
-   "best": 3514,
-   "max_dist": 0.92,
-   "oki": {
-    "adv": 35,
-    "min": 35,
-    "max": 35,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "j.MK > 5MP > 2MP > Burn Kick",
    "starter": "j.MK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5030,9 +5942,9 @@
      "median": 2690
     },
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 3076,
-     "median": 2790
+     "median": 2933
     },
     "punish counter": {
      "n": 1,
@@ -5046,8 +5958,34 @@
     "adv": 23,
     "min": 23,
     "max": 33,
-    "n": 5,
+    "n": 4,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > Thunder Knuckle (M)",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 3,
+     "best": 2670,
+     "median": 2670
+    }
+   },
+   "best": 2670,
+   "max_dist": 0.6,
+   "oki": {
+    "adv": 18,
+    "min": 18,
+    "max": 18,
+    "n": 3,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -5057,11 +5995,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 3,
+     "best": 2380,
+     "median": 2380
+    },
+    "punish counter": {
+     "n": 1,
      "best": 2380,
      "median": 2380
     }
@@ -5070,9 +6013,9 @@
    "max_dist": 0.64,
    "oki": {
     "adv": 34,
-    "min": 34,
+    "min": 24,
     "max": 34,
-    "n": 3,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
@@ -5171,11 +6114,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 1,
      "best": 1500,
      "median": 1500
     },
@@ -5188,10 +6131,10 @@
    "best": 1620,
    "max_dist": 1.41,
    "oki": {
-    "adv": 58,
+    "adv": 57,
     "min": 57,
-    "max": 60,
-    "n": 2,
+    "max": 57,
+    "n": 1,
     "knockdown": "hard knockdown"
    }
   },
@@ -5229,41 +6172,7 @@
  ],
  "composed": [
   {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > Critical Art",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 5520,
-     "median": 5520
-    },
-    "counter hit": {
-     "n": 5,
-     "best": 6100,
-     "median": 5680
-    },
-    "punish counter": {
-     "n": 7,
-     "best": 6100,
-     "median": 6100
-    }
-   },
-   "best": 6100,
-   "max_dist": 1.37,
-   "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
-   "super_add": 2310,
-   "super_add_n": 7,
-   "transition_seen": 7
-  },
-  {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > Critical Art",
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M) > Critical Art",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
@@ -5272,32 +6181,27 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 5520,
-     "median": 5520
-    },
     "counter hit": {
-     "n": 3,
-     "best": 6100,
-     "median": 6100
+     "n": 1,
+     "best": 5680,
+     "median": 5680
     },
     "punish counter": {
-     "n": 4,
+     "n": 2,
      "best": 6100,
      "median": 5890
     }
    },
    "best": 6100,
-   "max_dist": 1.29,
+   "max_dist": 1.02,
    "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
+   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
-   "route": "2HP > Seismic Hammer (L) > j.MP > Burn Kick > SA3",
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M) > Critical Art",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
@@ -5308,54 +6212,20 @@
    "damage": {
     "punish counter": {
      "n": 3,
-     "best": 5625,
-     "median": 5625
+     "best": 6100,
+     "median": 6100
     }
    },
-   "best": 5625,
-   "max_dist": 1.0,
+   "best": 6100,
+   "max_dist": 1.3,
    "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > j.MP > Burn Kick",
-   "super_add": 2345,
-   "super_add_n": 2,
-   "transition_seen": 4
+   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
   },
   {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > SA3",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 5000,
-     "median": 5000
-    },
-    "counter hit": {
-     "n": 5,
-     "best": 5580,
-     "median": 5160
-    },
-    "punish counter": {
-     "n": 7,
-     "best": 5580,
-     "median": 5580
-    }
-   },
-   "best": 5580,
-   "max_dist": 1.37,
-   "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
-  },
-  {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > SA3",
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > Critical Art",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
@@ -5366,30 +6236,59 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 5000,
-     "median": 5000
+     "best": 4830,
+     "median": 4830
     },
     "counter hit": {
-     "n": 3,
-     "best": 5580,
-     "median": 5580
+     "n": 1,
+     "best": 5620,
+     "median": 5620
     },
     "punish counter": {
-     "n": 4,
-     "best": 5580,
-     "median": 5370
+     "n": 6,
+     "best": 6050,
+     "median": 5620
     }
    },
-   "best": 5580,
-   "max_dist": 1.29,
+   "best": 6050,
+   "max_dist": 1.32,
    "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
   },
   {
-   "route": "2HP > Burn Kick > SA3",
+   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > Burn Kick (OD) > SA3",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5645,
+     "median": 5645
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4015,
+     "median": 4015
+    }
+   },
+   "best": 5645,
+   "max_dist": 1.16,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > Burn Kick (OD)",
+   "super_add": 1895,
+   "super_add_n": 6,
+   "transition_seen": 30
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L) > Critical Art",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
@@ -5400,83 +6299,156 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 5140,
-     "median": 5140
+     "best": 5055,
+     "median": 5055
     },
     "counter hit": {
+     "n": 4,
+     "best": 5635,
+     "median": 5425
+    },
+    "punish counter": {
      "n": 5,
-     "best": 5300,
-     "median": 5300
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 5300,
-     "median": 5300
-    }
-   },
-   "best": 5300,
-   "max_dist": 1.2,
-   "oki": null,
-   "composed_from": "2HP > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
-  },
-  {
-   "route": "2HP > Burn Kick > SA3",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 5300,
-     "median": 5300
-    }
-   },
-   "best": 5300,
-   "max_dist": 1.2,
-   "oki": null,
-   "composed_from": "2HP > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
-  },
-  {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > SA3",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 4725,
-     "median": 4725
-    },
-    "punish counter": {
-     "n": 3,
-     "best": 5295,
+     "best": 5635,
      "median": 5215
     }
    },
-   "best": 5295,
-   "max_dist": 1.04,
+   "best": 5635,
+   "max_dist": 1.37,
    "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick",
-   "super_add": 2345,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
+   "super_add": 1845,
    "super_add_n": 2,
-   "transition_seen": 4
+   "transition_seen": 2
   },
   {
-   "route": "2HP > 2MP > Burn Kick > SA3",
+   "route": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L) > Critical Art",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5055,
+     "median": 5055
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 5635,
+     "median": 5635
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5635,
+     "median": 5635
+    }
+   },
+   "best": 5635,
+   "max_dist": 1.29,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L) > Critical Art",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5635,
+     "median": 5245
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5635,
+     "median": 5425
+    }
+   },
+   "best": 5635,
+   "max_dist": 1.61,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L) > Critical Art",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4695,
+     "median": 4695
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4855,
+     "median": 4855
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5635,
+     "median": 5245
+    }
+   },
+   "best": 5635,
+   "max_dist": 1.18,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > Critical Art",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 5620,
+     "median": 5620
+    },
+    "punish counter": {
+     "n": 5,
+     "best": 5620,
+     "median": 5620
+    }
+   },
+   "best": 5620,
+   "max_dist": 1.23,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L) > SA3",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
@@ -5487,17 +6459,211 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 5025,
-     "median": 4522
+     "best": 5020,
+     "median": 5020
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 5600,
+     "median": 5390
+    },
+    "punish counter": {
+     "n": 5,
+     "best": 5600,
+     "median": 5180
     }
    },
-   "best": 5025,
-   "max_dist": 0.7,
+   "best": 5600,
+   "max_dist": 1.37,
    "oki": null,
-   "composed_from": "2HP > 2MP > Burn Kick",
-   "super_add": 2345,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
+   "super_add": 1810,
    "super_add_n": 2,
-   "transition_seen": 4
+   "transition_seen": 7
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L) > SA3",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5020,
+     "median": 5020
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 5600,
+     "median": 5600
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5600,
+     "median": 5600
+    }
+   },
+   "best": 5600,
+   "max_dist": 1.29,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L) > SA3",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5600,
+     "median": 5210
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5600,
+     "median": 5390
+    }
+   },
+   "best": 5600,
+   "max_dist": 1.61,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L) > SA3",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4660,
+     "median": 4660
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4820,
+     "median": 4820
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5600,
+     "median": 5210
+    }
+   },
+   "best": 5600,
+   "max_dist": 1.18,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M) > SA3",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 5128,
+     "median": 5128
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5548,
+     "median": 5338
+    }
+   },
+   "best": 5548,
+   "max_dist": 1.02,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M) > SA3",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 3,
+     "best": 5548,
+     "median": 5548
+    }
+   },
+   "best": 5548,
+   "max_dist": 1.3,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > SA3",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4278,
+     "median": 4278
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 5068,
+     "median": 5068
+    },
+    "punish counter": {
+     "n": 6,
+     "best": 5498,
+     "median": 5068
+    }
+   },
+   "best": 5498,
+   "max_dist": 1.32,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > Burn Kick (OD) > SA2",
@@ -5511,49 +6677,25 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4880,
-     "median": 4880
+     "best": 5105,
+     "median": 5105
     },
     "punish counter": {
      "n": 1,
-     "best": 3250,
-     "median": 3250
+     "best": 3475,
+     "median": 3475
     }
    },
-   "best": 4880,
+   "best": 5105,
    "max_dist": 1.16,
    "oki": null,
    "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > Burn Kick (OD)",
-   "super_add": 1130,
-   "super_add_n": 3,
-   "transition_seen": 25
-  },
-  {
-   "route": "2HP > 5MK > Thunder Knuckle (L) > SA3",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 4790,
-     "median": 4790
-    }
-   },
-   "best": 4790,
-   "max_dist": 1.3,
-   "oki": null,
-   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
-   "super_add": 1990,
+   "super_add": 1355,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 29
   },
   {
-   "route": "2HP > 5MK > Thunder Knuckle (L) > SA3",
+   "route": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > SA3",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
@@ -5564,95 +6706,71 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 4790,
-     "median": 4790
+     "best": 5068,
+     "median": 5068
+    },
+    "punish counter": {
+     "n": 5,
+     "best": 5068,
+     "median": 5068
     }
    },
-   "best": 4790,
-   "max_dist": 1.19,
+   "best": 5068,
+   "max_dist": 1.23,
    "oki": null,
-   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
+   "composed_from": "2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > SA3",
+   "route": "2HP > Seismic Hammer (L) > Burn Kick (H) > 5HK > SA1",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4690,
+     "median": 4690
+    }
+   },
+   "best": 4690,
+   "max_dist": 1.04,
+   "oki": null,
+   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick (H) > 5HK",
+   "super_add": 1200,
+   "super_add_n": 3,
+   "transition_seen": 15
+  },
+  {
+   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
-   "super": 3,
+   "super": 1,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4565,
-     "median": 4565
+     "best": 3480,
+     "median": 3480
     },
-    "punish counter": {
-     "n": 1,
-     "best": 4725,
-     "median": 4725
-    }
-   },
-   "best": 4725,
-   "max_dist": 1.3,
-   "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick",
-   "super_add": 2345,
-   "super_add_n": 2,
-   "transition_seen": 4
-  },
-  {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 4210,
-     "median": 4210
-    },
-    "punish counter": {
-     "n": 3,
-     "best": 4690,
-     "median": 4690
-    }
-   },
-   "best": 4690,
-   "max_dist": 1.05,
-   "oki": null,
-   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > 5HK",
-   "super_add": 1200,
-   "super_add_n": 3,
-   "transition_seen": 13
-  },
-  {
-   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
     "counter hit": {
      "n": 2,
      "best": 4690,
      "median": 4375
     },
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 4690,
-     "median": 4610
+     "median": 4650
     }
    },
    "best": 4690,
@@ -5661,84 +6779,7 @@
    "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > 5HK",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 13
-  },
-  {
-   "route": "2HP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3425,
-     "median": 3425
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 4690,
-     "median": 4480
-    }
-   },
-   "best": 4690,
-   "max_dist": 0.92,
-   "oki": null,
-   "composed_from": "2HP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
-  },
-  {
-   "route": "2HP > 5MK > Thunder Knuckle (L) > Critical Art",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 4575,
-     "median": 4575
-    }
-   },
-   "best": 4575,
-   "max_dist": 1.3,
-   "oki": null,
-   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
-   "super_add": 1775,
-   "super_add_n": 2,
-   "transition_seen": 2
-  },
-  {
-   "route": "2HP > 5MK > Thunder Knuckle (L) > Critical Art",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 4575,
-     "median": 4575
-    }
-   },
-   "best": 4575,
-   "max_dist": 1.19,
-   "oki": null,
-   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
-   "super_add": 1775,
-   "super_add_n": 2,
-   "transition_seen": 2
+   "transition_seen": 15
   },
   {
    "route": "2HP > Seismic Hammer (L) > j.MP > Burn Kick > SA1",
@@ -5751,18 +6792,114 @@
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
-     "best": 4520,
-     "median": 4520
+     "n": 4,
+     "best": 4680,
+     "median": 3860
     }
    },
-   "best": 4520,
+   "best": 4680,
    "max_dist": 1.0,
    "oki": null,
    "composed_from": "2HP > Seismic Hammer (L) > j.MP > Burn Kick",
-   "super_add": 1240,
-   "super_add_n": 11,
-   "transition_seen": 36
+   "super_add": 1400,
+   "super_add_n": 9,
+   "transition_seen": 25
+  },
+  {
+   "route": "2HP > 5MK > Thunder Knuckle (L) > Critical Art",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4645,
+     "median": 4645
+    }
+   },
+   "best": 4645,
+   "max_dist": 1.3,
+   "oki": null,
+   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2HP > 5MK > Thunder Knuckle (L) > Critical Art",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4645,
+     "median": 4645
+    }
+   },
+   "best": 4645,
+   "max_dist": 1.19,
+   "oki": null,
+   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2HP > 5MK > Thunder Knuckle (L) > SA3",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4610,
+     "median": 4610
+    }
+   },
+   "best": 4610,
+   "max_dist": 1.3,
+   "oki": null,
+   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "2HP > 5MK > Thunder Knuckle (L) > SA3",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4610,
+     "median": 4610
+    }
+   },
+   "best": 4610,
+   "max_dist": 1.19,
+   "oki": null,
+   "composed_from": "2HP > 5MK > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
   },
   {
    "route": "2HP > 2MP > Thunder Knuckle (L) > Critical Art",
@@ -5776,49 +6913,54 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3210,
-     "median": 3210
+     "best": 3280,
+     "median": 3280
     },
     "counter hit": {
      "n": 2,
-     "best": 4475,
-     "median": 4265
+     "best": 4545,
+     "median": 4335
     }
    },
-   "best": 4475,
+   "best": 4545,
    "max_dist": 0.92,
    "oki": null,
    "composed_from": "2HP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
   },
   {
-   "route": "2HP > 2MP > Seismic Hammer (OD) > Burn Kick > 5HK > SA1",
+   "route": "2HP > 2MP > Thunder Knuckle (L) > SA3",
    "starter": "2HP",
    "position": "midscreen",
-   "drive": 2,
-   "super": 1,
+   "drive": 0,
+   "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3245,
+     "median": 3245
+    },
     "counter hit": {
      "n": 2,
-     "best": 4210,
-     "median": 4210
+     "best": 4510,
+     "median": 4300
     }
    },
-   "best": 4210,
-   "max_dist": 0.93,
+   "best": 4510,
+   "max_dist": 0.92,
    "oki": null,
-   "composed_from": "2HP > 2MP > Seismic Hammer (OD) > Burn Kick > 5HK",
-   "super_add": 760,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "composed_from": "2HP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
   },
   {
-   "route": "2HP > 2MP > Burn Kick > SA1",
+   "route": "2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
@@ -5827,19 +6969,24 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 3920,
-     "median": 3417
+    "counter hit": {
+     "n": 1,
+     "best": 4210,
+     "median": 4210
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2850,
+     "median": 2850
     }
    },
-   "best": 3920,
-   "max_dist": 0.7,
+   "best": 4210,
+   "max_dist": 1.05,
    "oki": null,
-   "composed_from": "2HP > 2MP > Burn Kick",
-   "super_add": 1240,
-   "super_add_n": 11,
-   "transition_seen": 36
+   "composed_from": "2HP > Seismic Hammer (L) > Burn Kick > 5HK",
+   "super_add": 1200,
+   "super_add_n": 3,
+   "transition_seen": 15
   },
   {
    "route": "2HP > Burn Kick > SA1",
@@ -5852,12 +6999,12 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 1,
      "best": 3740,
      "median": 3740
     },
     "counter hit": {
-     "n": 5,
+     "n": 3,
      "best": 3900,
      "median": 3900
     },
@@ -5873,7 +7020,7 @@
    "composed_from": "2HP > Burn Kick",
    "super_add": 1400,
    "super_add_n": 5,
-   "transition_seen": 36
+   "transition_seen": 25
   },
   {
    "route": "2HP > Burn Kick > SA1",
@@ -5886,7 +7033,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 3900,
      "median": 3900
     }
@@ -5897,7 +7044,7 @@
    "composed_from": "2HP > Burn Kick",
    "super_add": 1400,
    "super_add_n": 5,
-   "transition_seen": 36
+   "transition_seen": 25
   },
   {
    "route": "2HP > Seismic Hammer (L) > Burn Kick > SA1",
@@ -5911,22 +7058,22 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3460,
-     "median": 3460
+     "best": 3620,
+     "median": 3620
     },
     "punish counter": {
      "n": 1,
-     "best": 3620,
-     "median": 3620
+     "best": 3780,
+     "median": 3780
     }
    },
-   "best": 3620,
+   "best": 3780,
    "max_dist": 1.3,
    "oki": null,
    "composed_from": "2HP > Seismic Hammer (L) > Burn Kick",
-   "super_add": 1240,
-   "super_add_n": 11,
-   "transition_seen": 36
+   "super_add": 1400,
+   "super_add_n": 9,
+   "transition_seen": 25
   },
   {
    "route": "2HP > Seismic Hammer (L) > SA1",
@@ -5940,8 +7087,8 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 2481,
-     "median": 2481
+     "best": 2905,
+     "median": 2905
     },
     "punish counter": {
      "n": 2,
@@ -5950,7 +7097,7 @@
     }
    },
    "best": 3565,
-   "max_dist": 1.13,
+   "max_dist": 1.23,
    "oki": null,
    "composed_from": "2HP > Seismic Hammer (L)",
    "super_add": 1245,
@@ -5972,10 +7119,15 @@
      "best": 2405,
      "median": 2405
     },
+    "counter hit": {
+     "n": 1,
+     "best": 2905,
+     "median": 2905
+    },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3036,
-     "median": 2970
+     "median": 2905
     }
    },
    "best": 3036,
@@ -5997,7 +7149,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 6,
+     "n": 4,
      "best": 3800,
      "median": 3800
     },
@@ -6013,7 +7165,7 @@
    "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "2LK > 2LP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -6026,9 +7178,9 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 2,
      "best": 3800,
-     "median": 3500
+     "median": 3650
     },
     "counter hit": {
      "n": 1,
@@ -6037,11 +7189,175 @@
     }
    },
    "best": 3800,
-   "max_dist": 0.96,
+   "max_dist": 0.87,
    "oki": null,
    "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LK > 2LP > Thunder Knuckle (M) > Critical Art",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3680,
+     "median": 3680
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3790,
+     "median": 3542
+    }
+   },
+   "best": 3790,
+   "max_dist": 0.92,
+   "oki": null,
+   "composed_from": "2LK > 2LP > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LK > 5LP > Thunder Knuckle (M) > Critical Art",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3680,
+     "median": 3680
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 3790,
+     "median": 3720
+    }
+   },
+   "best": 3790,
+   "max_dist": 0.94,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LK > 5LP > Thunder Knuckle (M) > Critical Art",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3680,
+     "median": 3680
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3790,
+     "median": 3790
+    }
+   },
+   "best": 3790,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LK > 2LP > 5LP > Thunder Knuckle (M) > Critical Art",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3500,
+     "median": 3500
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3540,
+     "median": 3540
+    }
+   },
+   "best": 3540,
+   "max_dist": 0.76,
+   "oki": null,
+   "composed_from": "2LK > 2LP > 5LP > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "2LK > 2LP > 5LK > Thunder Knuckle (L) > Critical Art",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3335,
+     "median": 3185
+    }
+   },
+   "best": 3335,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2LK > 2LP > 5LK > Thunder Knuckle (L) > SA3",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3300,
+     "median": 3150
+    }
+   },
+   "best": 3300,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
    "transition_seen": 7
   },
   {
@@ -6055,23 +7371,23 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 6,
-     "best": 3280,
-     "median": 3280
+     "n": 4,
+     "best": 3248,
+     "median": 3248
     },
     "counter hit": {
      "n": 1,
-     "best": 3320,
-     "median": 3320
+     "best": 3288,
+     "median": 3288
     }
    },
-   "best": 3320,
+   "best": 3288,
    "max_dist": 0.97,
    "oki": null,
    "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "2LK > 2LP > 5LK > Thunder Knuckle (M) > SA3",
@@ -6084,27 +7400,85 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
-     "best": 3280,
-     "median": 2980
+     "n": 2,
+     "best": 3248,
+     "median": 3098
     },
     "counter hit": {
      "n": 1,
-     "best": 3020,
-     "median": 3020
+     "best": 2988,
+     "median": 2988
     }
    },
-   "best": 3280,
-   "max_dist": 0.96,
+   "best": 3248,
+   "max_dist": 0.87,
    "oki": null,
    "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
-   "route": "2LP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick > SA3",
-   "starter": "2LP",
+   "route": "2LK > 2LP > Thunder Knuckle (M) > SA3",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3128,
+     "median": 3128
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3238,
+     "median": 2990
+    }
+   },
+   "best": 3238,
+   "max_dist": 0.92,
+   "oki": null,
+   "composed_from": "2LK > 2LP > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "2LK > 5LP > Thunder Knuckle (M) > SA3",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3128,
+     "median": 3128
+    },
+    "counter hit": {
+     "n": 7,
+     "best": 3238,
+     "median": 3168
+    }
+   },
+   "best": 3238,
+   "max_dist": 0.94,
+   "oki": null,
+   "composed_from": "2LK > 5LP > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "2LK > 5LP > Thunder Knuckle (M) > SA3",
+   "starter": "2LK",
    "position": "corner",
    "drive": 0,
    "super": 3,
@@ -6112,19 +7486,111 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 5100,
-     "median": 5100
+    "clean hit": {
+     "n": 1,
+     "best": 3128,
+     "median": 3128
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3238,
+     "median": 3238
     }
    },
-   "best": 5100,
-   "max_dist": 1.2,
+   "best": 3238,
+   "max_dist": 0.8,
    "oki": null,
-   "composed_from": "2LP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
+   "composed_from": "2LK > 5LP > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "2LK > 2LP > 5LK > Thunder Knuckle (L) > Critical Art",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3035,
+     "median": 3035
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3075,
+     "median": 3075
+    }
+   },
+   "best": 3075,
+   "max_dist": 0.96,
+   "oki": null,
+   "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2LK > 2LP > 5LK > Thunder Knuckle (L) > SA3",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3000,
+     "median": 3000
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3040,
+     "median": 3040
+    }
+   },
+   "best": 3040,
+   "max_dist": 0.96,
+   "oki": null,
+   "composed_from": "2LK > 2LP > 5LK > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "2LK > 2LP > 5LP > Thunder Knuckle (M) > SA3",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2948,
+     "median": 2948
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2988,
+     "median": 2988
+    }
+   },
+   "best": 2988,
+   "max_dist": 0.76,
+   "oki": null,
+   "composed_from": "2LK > 2LP > 5LP > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "2LP > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > Critical Art",
@@ -6137,7 +7603,7 @@
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 5030,
      "median": 5030
     }
@@ -6148,7 +7614,7 @@
    "composed_from": "2LP > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "2LP > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > SA3",
@@ -6161,7 +7627,7 @@
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 2,
      "best": 4700,
      "median": 4700
     }
@@ -6172,7 +7638,46 @@
    "composed_from": "2LP > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
    "super_add": 1980,
    "super_add_n": 23,
-   "transition_seen": 27
+   "transition_seen": 25
+  },
+  {
+   "route": "2LP > 5LK > Thunder Knuckle (M) > Critical Art",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 3840,
+     "median": 3690
+    },
+    "counter hit": {
+     "n": 22,
+     "best": 3960,
+     "median": 3660
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3540,
+     "median": 3540
+    },
+    "reversal": {
+     "n": 3,
+     "best": 3750,
+     "median": 3540
+    }
+   },
+   "best": 3960,
+   "max_dist": 1.58,
+   "oki": null,
+   "composed_from": "2LP > 5LK > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
   },
   {
    "route": "2LP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -6190,9 +7695,9 @@
      "median": 3840
     },
     "counter hit": {
-     "n": 19,
+     "n": 20,
      "best": 3900,
-     "median": 3660
+     "median": 3600
     },
     "punish counter": {
      "n": 4,
@@ -6211,99 +7716,7 @@
    "composed_from": "2LP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
-  },
-  {
-   "route": "2LP > 5LK > Thunder Knuckle (M) > Critical Art",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 3840,
-     "median": 3765
-    },
-    "counter hit": {
-     "n": 21,
-     "best": 3960,
-     "median": 3660
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3540,
-     "median": 3540
-    },
-    "reversal": {
-     "n": 2,
-     "best": 3750,
-     "median": 3645
-    }
-   },
-   "best": 3960,
-   "max_dist": 1.58,
-   "oki": null,
-   "composed_from": "2LP > 5LK > Thunder Knuckle (M)",
-   "super_add": 2310,
-   "super_add_n": 7,
-   "transition_seen": 7
-  },
-  {
-   "route": "2LP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 3820,
-     "median": 3460
-    }
-   },
-   "best": 3820,
-   "max_dist": 1.25,
-   "oki": null,
-   "composed_from": "2LP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
-  },
-  {
-   "route": "2LP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 6,
-     "best": 3820,
-     "median": 3820
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3820,
-     "median": 3820
-    }
-   },
-   "best": 3820,
-   "max_dist": 1.24,
-   "oki": null,
-   "composed_from": "2LP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 8
   },
   {
    "route": "2LP > 5LP > 2LP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -6332,36 +7745,7 @@
    "composed_from": "2LP > 5LP > 2LP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
-  },
-  {
-   "route": "2LP > 5LK > Burn Kick (OD) > SA3",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 2,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3650,
-     "median": 3650
-    },
-    "counter hit": {
-     "n": 6,
-     "best": 3710,
-     "median": 3710
-    }
-   },
-   "best": 3710,
-   "max_dist": 0.98,
-   "oki": null,
-   "composed_from": "2LP > 5LK > Burn Kick (OD)",
-   "super_add": 2000,
-   "super_add_n": 7,
-   "transition_seen": 27
+   "transition_seen": 8
   },
   {
    "route": "2LP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick > SA1",
@@ -6384,8 +7768,8 @@
    "oki": null,
    "composed_from": "2LP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick",
    "super_add": 1400,
-   "super_add_n": 16,
-   "transition_seen": 36
+   "super_add_n": 14,
+   "transition_seen": 25
   },
   {
    "route": "2LP > 2MP > Thunder Knuckle (L) > Critical Art",
@@ -6399,15 +7783,15 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 3605,
-     "median": 3245
+     "best": 3675,
+     "median": 3315
     }
    },
-   "best": 3605,
+   "best": 3675,
    "max_dist": 1.25,
    "oki": null,
    "composed_from": "2LP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
   },
@@ -6423,22 +7807,104 @@
    "damage": {
     "counter hit": {
      "n": 6,
-     "best": 3605,
-     "median": 3605
+     "best": 3675,
+     "median": 3675
     },
     "punish counter": {
      "n": 1,
-     "best": 3605,
-     "median": 3605
+     "best": 3675,
+     "median": 3675
     }
    },
-   "best": 3605,
+   "best": 3675,
    "max_dist": 1.24,
    "oki": null,
    "composed_from": "2LP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "2LP > 2MP > Thunder Knuckle (L) > SA3",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3640,
+     "median": 3280
+    }
+   },
+   "best": 3640,
+   "max_dist": 1.25,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "2LP > 2MP > Thunder Knuckle (L) > SA3",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 6,
+     "best": 3640,
+     "median": 3640
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3640,
+     "median": 3640
+    }
+   },
+   "best": 3640,
+   "max_dist": 1.24,
+   "oki": null,
+   "composed_from": "2LP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "2LP > 5LK > Burn Kick (OD) > SA3",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3440,
+     "median": 3440
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 3500,
+     "median": 3500
+    }
+   },
+   "best": 3500,
+   "max_dist": 0.98,
+   "oki": null,
+   "composed_from": "2LP > 5LK > Burn Kick (OD)",
+   "super_add": 1790,
+   "super_add_n": 7,
+   "transition_seen": 30
   },
   {
    "route": "2LP > 5LP > 2LP > 5LK > Thunder Knuckle (M) > SA3",
@@ -6467,7 +7933,7 @@
    "composed_from": "2LP > 5LP > 2LP > 5LK > Thunder Knuckle (M)",
    "super_add": 1980,
    "super_add_n": 23,
-   "transition_seen": 27
+   "transition_seen": 25
   },
   {
    "route": "2LP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
@@ -6481,22 +7947,22 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3240,
-     "median": 3240
+     "best": 3280,
+     "median": 3280
     },
     "punish counter": {
-     "n": 5,
-     "best": 3240,
-     "median": 3240
+     "n": 4,
+     "best": 3280,
+     "median": 3280
     }
    },
-   "best": 3240,
+   "best": 3280,
    "max_dist": 1.36,
    "oki": null,
    "composed_from": "2LP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
-   "super_add": 760,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "super_add": 800,
+   "super_add_n": 5,
+   "transition_seen": 15
   },
   {
    "route": "2LP > 5LK > Burn Kick (OD) > SA2",
@@ -6510,22 +7976,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2103,
-     "median": 2103
+     "best": 2793,
+     "median": 2793
     },
     "counter hit": {
      "n": 6,
-     "best": 2163,
-     "median": 2163
+     "best": 2853,
+     "median": 2853
     }
    },
-   "best": 2163,
+   "best": 2853,
    "max_dist": 0.98,
    "oki": null,
    "composed_from": "2LP > 5LK > Burn Kick (OD)",
-   "super_add": 453,
-   "super_add_n": 6,
-   "transition_seen": 25
+   "super_add": 1143,
+   "super_add_n": 4,
+   "transition_seen": 29
   },
   {
    "route": "2MK > Thunder Knuckle (M) > Critical Art",
@@ -6538,17 +8004,17 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 9,
+     "n": 10,
      "best": 4135,
-     "median": 4075
+     "median": 3895
     },
     "counter hit": {
-     "n": 13,
+     "n": 12,
      "best": 4255,
      "median": 4255
     },
     "punish counter": {
-     "n": 4,
+     "n": 3,
      "best": 4855,
      "median": 4255
     }
@@ -6559,7 +8025,7 @@
    "composed_from": "2MK > Thunder Knuckle (M)",
    "super_add": 2395,
    "super_add_n": 6,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "2MK > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -6571,13 +8037,8 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3780,
-     "median": 3780
-    },
     "counter hit": {
-     "n": 8,
+     "n": 7,
      "best": 4260,
      "median": 3900
     }
@@ -6588,7 +8049,7 @@
    "composed_from": "2MK > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "2MK > Thunder Knuckle (M) > Critical Art",
@@ -6622,7 +8083,36 @@
    "composed_from": "2MK > Thunder Knuckle (M)",
    "super_add": 2395,
    "super_add_n": 6,
-   "transition_seen": 7
+   "transition_seen": 8
+  },
+  {
+   "route": "2MK > 2HP > Seismic Hammer (L) > j.MP > Burn Kick > SA1",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3940,
+     "median": 3940
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4060,
+     "median": 4060
+    }
+   },
+   "best": 4060,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "2MK > 2HP > Seismic Hammer (L) > j.MP > Burn Kick",
+   "super_add": 1400,
+   "super_add_n": 14,
+   "transition_seen": 25
   },
   {
    "route": "2MK > Thunder Knuckle (L) > SA3",
@@ -6635,28 +8125,28 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
-     "best": 3730,
-     "median": 3730
+     "n": 4,
+     "best": 3608,
+     "median": 3398
     },
     "counter hit": {
-     "n": 3,
-     "best": 3850,
-     "median": 3850
+     "n": 4,
+     "best": 3728,
+     "median": 3728
     },
     "punish counter": {
      "n": 5,
-     "best": 4180,
-     "median": 3820
+     "best": 4058,
+     "median": 3698
     }
    },
-   "best": 4180,
+   "best": 4058,
    "max_dist": 1.74,
    "oki": null,
    "composed_from": "2MK > Thunder Knuckle (L)",
-   "super_add": 1990,
+   "super_add": 1868,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 7
   },
   {
    "route": "2MK > Thunder Knuckle (L) > Critical Art",
@@ -6669,28 +8159,86 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
-     "best": 3515,
-     "median": 3515
+     "n": 4,
+     "best": 3585,
+     "median": 3375
     },
     "counter hit": {
-     "n": 3,
-     "best": 3635,
-     "median": 3635
+     "n": 4,
+     "best": 3705,
+     "median": 3705
     },
     "punish counter": {
      "n": 5,
-     "best": 3965,
-     "median": 3605
+     "best": 4035,
+     "median": 3675
     }
    },
-   "best": 3965,
+   "best": 4035,
    "max_dist": 1.74,
    "oki": null,
    "composed_from": "2MK > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "2MK > 5LK > Thunder Knuckle (L) > Critical Art",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3315,
+     "median": 3315
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 3795,
+     "median": 3435
+    }
+   },
+   "best": 3795,
+   "max_dist": 0.87,
+   "oki": null,
+   "composed_from": "2MK > 5LK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2MK > 5LK > Thunder Knuckle (L) > SA3",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3280,
+     "median": 3280
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 3760,
+     "median": 3400
+    }
+   },
+   "best": 3760,
+   "max_dist": 0.87,
+   "oki": null,
+   "composed_from": "2MK > 5LK > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
   },
   {
    "route": "2MK > Thunder Knuckle (L) > SA3",
@@ -6703,28 +8251,28 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 14,
-     "best": 3730,
-     "median": 3730
+     "n": 18,
+     "best": 3608,
+     "median": 3608
     },
     "counter hit": {
-     "n": 8,
-     "best": 3850,
-     "median": 3850
+     "n": 12,
+     "best": 3728,
+     "median": 3728
     },
     "punish counter": {
-     "n": 18,
-     "best": 3850,
-     "median": 3850
+     "n": 20,
+     "best": 3728,
+     "median": 3728
     }
    },
-   "best": 3850,
+   "best": 3728,
    "max_dist": 1.96,
    "oki": null,
    "composed_from": "2MK > Thunder Knuckle (L)",
-   "super_add": 1990,
+   "super_add": 1868,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 7
   },
   {
    "route": "2MK > 5LK > Thunder Knuckle (M) > SA3",
@@ -6736,24 +8284,19 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3260,
-     "median": 3260
-    },
     "counter hit": {
-     "n": 8,
-     "best": 3740,
-     "median": 3380
+     "n": 7,
+     "best": 3708,
+     "median": 3348
     }
    },
-   "best": 3740,
+   "best": 3708,
    "max_dist": 0.94,
    "oki": null,
    "composed_from": "2MK > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "2MK > Thunder Knuckle (L) > Critical Art",
@@ -6766,81 +8309,28 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 14,
-     "best": 3515,
-     "median": 3515
+     "n": 18,
+     "best": 3585,
+     "median": 3585
     },
     "counter hit": {
-     "n": 8,
-     "best": 3635,
-     "median": 3635
+     "n": 12,
+     "best": 3705,
+     "median": 3705
     },
     "punish counter": {
-     "n": 18,
-     "best": 3635,
-     "median": 3635
+     "n": 20,
+     "best": 3705,
+     "median": 3705
     }
    },
-   "best": 3635,
+   "best": 3705,
    "max_dist": 1.96,
    "oki": null,
    "composed_from": "2MK > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
-  },
-  {
-   "route": "2MP > Burn Kick > SA3",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 5060,
-     "median": 4740
-    }
-   },
-   "best": 5060,
-   "max_dist": 1.51,
-   "oki": null,
-   "composed_from": "2MP > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
-  },
-  {
-   "route": "2MP > 2MK > Thunder Knuckle (L) > SA3",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4330,
-     "median": 4330
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4450,
-     "median": 4450
-    }
-   },
-   "best": 4450,
-   "max_dist": 1.44,
-   "oki": null,
-   "composed_from": "2MP > 2MK > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
   },
   {
    "route": "2MP > Thunder Knuckle (M) > Critical Art",
@@ -6869,7 +8359,7 @@
    "composed_from": "2MP > Thunder Knuckle (M)",
    "super_add": 2395,
    "super_add_n": 6,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "2MP > 2MK > Thunder Knuckle (L) > Critical Art",
@@ -6883,22 +8373,51 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4115,
-     "median": 4115
+     "best": 4185,
+     "median": 4185
     },
     "punish counter": {
      "n": 1,
-     "best": 4235,
-     "median": 4235
+     "best": 4305,
+     "median": 4305
     }
    },
-   "best": 4235,
+   "best": 4305,
    "max_dist": 1.44,
    "oki": null,
    "composed_from": "2MP > 2MK > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "2MP > 2MK > Thunder Knuckle (L) > SA3",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4150,
+     "median": 4150
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4270,
+     "median": 4270
+    }
+   },
+   "best": 4270,
+   "max_dist": 1.44,
+   "oki": null,
+   "composed_from": "2MP > 2MK > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
   },
   {
    "route": "2MP > Thunder Knuckle (M) > SA3",
@@ -6912,22 +8431,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4055,
-     "median": 4055
+     "best": 3960,
+     "median": 3960
     },
     "counter hit": {
      "n": 2,
-     "best": 3695,
-     "median": 3695
+     "best": 3600,
+     "median": 3600
     }
    },
-   "best": 4055,
+   "best": 3960,
    "max_dist": 1.44,
    "oki": null,
    "composed_from": "2MP > Thunder Knuckle (M)",
-   "super_add": 2075,
-   "super_add_n": 14,
-   "transition_seen": 27
+   "super_add": 1980,
+   "super_add_n": 15,
+   "transition_seen": 25
   },
   {
    "route": "2MP > Burn Kick > SA1",
@@ -6940,9 +8459,9 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 3660,
-     "median": 3340
+     "median": 3660
     }
    },
    "best": 3660,
@@ -6951,7 +8470,31 @@
    "composed_from": "2MP > Burn Kick",
    "super_add": 1400,
    "super_add_n": 5,
-   "transition_seen": 36
+   "transition_seen": 25
+  },
+  {
+   "route": "2MP > Burn Kick > SA1",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2900,
+     "median": 2900
+    }
+   },
+   "best": 2900,
+   "max_dist": 1.4,
+   "oki": null,
+   "composed_from": "2MP > Burn Kick",
+   "super_add": 1400,
+   "super_add_n": 5,
+   "transition_seen": 25
   },
   {
    "route": "5HK > Burn Kick (OD) > SA3",
@@ -6965,17 +8508,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4400,
-     "median": 4400
+     "best": 4190,
+     "median": 4190
     }
    },
-   "best": 4400,
+   "best": 4190,
    "max_dist": 0.62,
    "oki": null,
    "composed_from": "5HK > Burn Kick (OD)",
-   "super_add": 2000,
+   "super_add": 1790,
    "super_add_n": 7,
-   "transition_seen": 27
+   "transition_seen": 30
   },
   {
    "route": "5HK > Burn Kick (OD) > SA2",
@@ -6989,17 +8532,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3070,
-     "median": 3070
+     "best": 3543,
+     "median": 3543
     }
    },
-   "best": 3070,
+   "best": 3543,
    "max_dist": 0.62,
    "oki": null,
    "composed_from": "5HK > Burn Kick (OD)",
-   "super_add": 670,
-   "super_add_n": 9,
-   "transition_seen": 25
+   "super_add": 1143,
+   "super_add_n": 6,
+   "transition_seen": 29
   },
   {
    "route": "5HP > 5HK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M) > Critical Art",
@@ -7023,10 +8566,10 @@
    "composed_from": "5HP > 5HK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
-   "route": "5HP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick > SA3",
+   "route": "5HP > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M) > Critical Art",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -7037,17 +8580,17 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 6200,
-     "median": 6200
+     "best": 6220,
+     "median": 6070
     }
    },
-   "best": 6200,
-   "max_dist": 1.27,
+   "best": 6220,
+   "max_dist": 0.88,
    "oki": null,
-   "composed_from": "5HP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
+   "composed_from": "5HP > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
   },
   {
    "route": "5HP > 5HK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M) > SA3",
@@ -7071,7 +8614,31 @@
    "composed_from": "5HP > 5HK > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
    "super_add": 1980,
    "super_add_n": 23,
-   "transition_seen": 27
+   "transition_seen": 25
+  },
+  {
+   "route": "5HP > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M) > SA3",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 5890,
+     "median": 5740
+    }
+   },
+   "best": 5890,
+   "max_dist": 0.88,
+   "oki": null,
+   "composed_from": "5HP > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (M)",
+   "super_add": 1980,
+   "super_add_n": 23,
+   "transition_seen": 25
   },
   {
    "route": "5HP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -7100,75 +8667,7 @@
    "composed_from": "5HP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
-  },
-  {
-   "route": "5HP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4630,
-     "median": 4630
-    },
-    "counter hit": {
-     "n": 5,
-     "best": 4810,
-     "median": 4810
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4810,
-     "median": 4810
-    }
-   },
-   "best": 4810,
-   "max_dist": 1.08,
-   "oki": null,
-   "composed_from": "5HP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
-  },
-  {
-   "route": "5HP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 4630,
-     "median": 4630
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 4810,
-     "median": 4810
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4080,
-     "median": 4080
-    }
-   },
-   "best": 4810,
-   "max_dist": 1.0,
-   "oki": null,
-   "composed_from": "5HP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 8
   },
   {
    "route": "5HP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick > SA1",
@@ -7191,8 +8690,76 @@
    "oki": null,
    "composed_from": "5HP > 2HP > Seismic Hammer (L) > j.MP > Burn Kick",
    "super_add": 1400,
-   "super_add_n": 16,
-   "transition_seen": 36
+   "super_add_n": 14,
+   "transition_seen": 25
+  },
+  {
+   "route": "5HP > 2MP > Thunder Knuckle (L) > Critical Art",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4485,
+     "median": 4485
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 4665,
+     "median": 4665
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4665,
+     "median": 4665
+    }
+   },
+   "best": 4665,
+   "max_dist": 1.08,
+   "oki": null,
+   "composed_from": "5HP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5HP > 2MP > Thunder Knuckle (L) > Critical Art",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4485,
+     "median": 4485
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4665,
+     "median": 4665
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3935,
+     "median": 3935
+    }
+   },
+   "best": 4665,
+   "max_dist": 1.0,
+   "oki": null,
+   "composed_from": "5HP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
   },
   {
    "route": "5HP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -7216,10 +8783,10 @@
    "composed_from": "5HP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
-   "route": "5HP > 2MP > Thunder Knuckle (L) > Critical Art",
+   "route": "5HP > 2MP > Thunder Knuckle (L) > SA3",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -7230,30 +8797,30 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4415,
-     "median": 4415
+     "best": 4450,
+     "median": 4450
     },
     "counter hit": {
      "n": 5,
-     "best": 4595,
-     "median": 4595
+     "best": 4630,
+     "median": 4630
     },
     "punish counter": {
      "n": 1,
-     "best": 4595,
-     "median": 4595
+     "best": 4630,
+     "median": 4630
     }
    },
-   "best": 4595,
+   "best": 4630,
    "max_dist": 1.08,
    "oki": null,
    "composed_from": "5HP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1810,
    "super_add_n": 2,
-   "transition_seen": 2
+   "transition_seen": 7
   },
   {
-   "route": "5HP > 2MP > Thunder Knuckle (L) > Critical Art",
+   "route": "5HP > 2MP > Thunder Knuckle (L) > SA3",
    "starter": "5HP",
    "position": "corner",
    "drive": 0,
@@ -7264,25 +8831,102 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4415,
-     "median": 4415
+     "best": 4450,
+     "median": 4450
     },
     "counter hit": {
      "n": 2,
-     "best": 4595,
-     "median": 4595
+     "best": 4630,
+     "median": 4630
     },
     "punish counter": {
      "n": 1,
-     "best": 3865,
-     "median": 3865
+     "best": 3900,
+     "median": 3900
     }
    },
-   "best": 4595,
+   "best": 4630,
    "max_dist": 1.0,
    "oki": null,
    "composed_from": "5HP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "5HP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4410,
+     "median": 4410
+    }
+   },
+   "best": 4410,
+   "max_dist": 1.18,
+   "oki": null,
+   "composed_from": "5HP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
+   "super_add": 800,
+   "super_add_n": 5,
+   "transition_seen": 15
+  },
+  {
+   "route": "5HP > 5LK > Thunder Knuckle (M) > SA3",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 3678,
+     "median": 3678
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4278,
+     "median": 4278
+    }
+   },
+   "best": 4278,
+   "max_dist": 1.21,
+   "oki": null,
+   "composed_from": "5HP > 5LK > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "5HP > 2MK > Thunder Knuckle (L) > Critical Art",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4245,
+     "median": 4245
+    }
+   },
+   "best": 4245,
+   "max_dist": 1.3,
+   "oki": null,
+   "composed_from": "5HP > 2MK > Thunder Knuckle (L)",
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
   },
@@ -7298,20 +8942,44 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 4390,
-     "median": 4390
+     "best": 4210,
+     "median": 4210
     }
    },
-   "best": 4390,
+   "best": 4210,
    "max_dist": 1.3,
    "oki": null,
    "composed_from": "5HP > 2MK > Thunder Knuckle (L)",
-   "super_add": 1990,
+   "super_add": 1810,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 7
   },
   {
-   "route": "5HP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
+   "route": "5HP > 5LK > Thunder Knuckle (M) > SA3",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4098,
+     "median": 3888
+    }
+   },
+   "best": 4098,
+   "max_dist": 1.16,
+   "oki": null,
+   "composed_from": "5HP > 5LK > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "5HP > Burn Kick > SA1",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -7320,96 +8988,19 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 4370,
-     "median": 4370
-    }
-   },
-   "best": 4370,
-   "max_dist": 1.18,
-   "oki": null,
-   "composed_from": "5HP > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
-   "super_add": 760,
-   "super_add_n": 4,
-   "transition_seen": 13
-  },
-  {
-   "route": "5HP > 5LK > Thunder Knuckle (M) > SA3",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 3710,
-     "median": 3710
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 4310,
-     "median": 4310
-    }
-   },
-   "best": 4310,
-   "max_dist": 1.21,
-   "oki": null,
-   "composed_from": "5HP > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
-  },
-  {
-   "route": "5HP > 2MK > Thunder Knuckle (L) > Critical Art",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
     "counter hit": {
      "n": 2,
-     "best": 4175,
-     "median": 4175
+     "best": 3480,
+     "median": 3430
     }
    },
-   "best": 4175,
-   "max_dist": 1.3,
+   "best": 3480,
+   "max_dist": 1.24,
    "oki": null,
-   "composed_from": "5HP > 2MK > Thunder Knuckle (L)",
-   "super_add": 1775,
-   "super_add_n": 2,
-   "transition_seen": 2
-  },
-  {
-   "route": "5HP > 5LK > Thunder Knuckle (M) > SA3",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 4130,
-     "median": 3920
-    }
-   },
-   "best": 4130,
-   "max_dist": 1.16,
-   "oki": null,
-   "composed_from": "5HP > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "composed_from": "5HP > Burn Kick",
+   "super_add": 1400,
+   "super_add_n": 5,
+   "transition_seen": 25
   },
   {
    "route": "5LK > Thunder Knuckle (M) > Critical Art",
@@ -7422,17 +9013,17 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 3,
      "best": 3835,
-     "median": 3625
+     "median": 3835
     },
     "counter hit": {
-     "n": 38,
+     "n": 34,
      "best": 3895,
-     "median": 3475
+     "median": 3850
     },
     "punish counter": {
-     "n": 7,
+     "n": 5,
      "best": 4335,
      "median": 3895
     }
@@ -7443,7 +9034,7 @@
    "composed_from": "5LK > Thunder Knuckle (M)",
    "super_add": 2395,
    "super_add_n": 6,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "5LK > Thunder Knuckle (M) > Critical Art",
@@ -7456,12 +9047,12 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 8,
      "best": 3835,
-     "median": 3415
+     "median": 3625
     },
     "counter hit": {
-     "n": 50,
+     "n": 45,
      "best": 3895,
      "median": 3475
     },
@@ -7477,6 +9068,40 @@
    "composed_from": "5LK > Thunder Knuckle (M)",
    "super_add": 2395,
    "super_add_n": 6,
+   "transition_seen": 8
+  },
+  {
+   "route": "5LK > Thunder Knuckle (L) > SA3",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3308,
+     "median": 3098
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 3368,
+     "median": 2948
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3368,
+     "median": 3368
+    }
+   },
+   "best": 3368,
+   "max_dist": 1.6,
+   "oki": null,
+   "composed_from": "5LK > Thunder Knuckle (L)",
+   "super_add": 1868,
+   "super_add_n": 2,
    "transition_seen": 7
   },
   {
@@ -7489,19 +9114,68 @@
    "seen": 0,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2888,
+     "median": 2888
+    },
+    "counter hit": {
+     "n": 16,
+     "best": 3368,
+     "median": 2948
+    },
     "punish counter": {
      "n": 2,
-     "best": 3490,
-     "median": 3490
+     "best": 3368,
+     "median": 3368
+    },
+    "reversal": {
+     "n": 3,
+     "best": 2948,
+     "median": 2948
     }
    },
-   "best": 3490,
-   "max_dist": 1.53,
+   "best": 3368,
+   "max_dist": 1.71,
    "oki": null,
    "composed_from": "5LK > Thunder Knuckle (L)",
-   "super_add": 1990,
+   "super_add": 1868,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 7
+  },
+  {
+   "route": "5LK > Thunder Knuckle (L) > Critical Art",
+   "starter": "5LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3285,
+     "median": 3075
+    },
+    "counter hit": {
+     "n": 5,
+     "best": 3345,
+     "median": 2925
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3345,
+     "median": 3345
+    }
+   },
+   "best": 3345,
+   "max_dist": 1.6,
+   "oki": null,
+   "composed_from": "5LK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
   },
   {
    "route": "5LK > Thunder Knuckle (L) > Critical Art",
@@ -7513,48 +9187,34 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "punish counter": {
+    "clean hit": {
      "n": 2,
-     "best": 3275,
-     "median": 3275
-    }
-   },
-   "best": 3275,
-   "max_dist": 1.53,
-   "oki": null,
-   "composed_from": "5LK > Thunder Knuckle (L)",
-   "super_add": 1775,
-   "super_add_n": 2,
-   "transition_seen": 2
-  },
-  {
-   "route": "5LP > 2MP > Burn Kick > SA3",
-   "starter": "5LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
+     "best": 2865,
+     "median": 2865
+    },
     "counter hit": {
-     "n": 1,
-     "best": 4295,
-     "median": 4295
+     "n": 16,
+     "best": 3345,
+     "median": 2925
     },
     "punish counter": {
-     "n": 1,
-     "best": 4295,
-     "median": 4295
+     "n": 2,
+     "best": 3345,
+     "median": 3345
+    },
+    "reversal": {
+     "n": 3,
+     "best": 2925,
+     "median": 2925
     }
    },
-   "best": 4295,
-   "max_dist": 1.17,
+   "best": 3345,
+   "max_dist": 1.71,
    "oki": null,
-   "composed_from": "5LP > 2MP > Burn Kick",
-   "super_add": 2345,
+   "composed_from": "5LK > Thunder Knuckle (L)",
+   "super_add": 1845,
    "super_add_n": 2,
-   "transition_seen": 4
+   "transition_seen": 2
   },
   {
    "route": "5LP > 2LP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -7567,23 +9227,91 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 4,
      "best": 4100,
-     "median": 3895
+     "median": 3850
     },
     "counter hit": {
+     "n": 2,
+     "best": 4056,
+     "median": 3858
+    }
+   },
+   "best": 4100,
+   "max_dist": 1.08,
+   "oki": null,
+   "composed_from": "5LP > 2LP > 5LK > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "5LP > Thunder Knuckle (M) > Critical Art",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3739,
+     "median": 3739
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2945,
+     "median": 2945
+    },
+    "reversal": {
+     "n": 1,
+     "best": 4035,
+     "median": 4035
+    }
+   },
+   "best": 4035,
+   "max_dist": 1.14,
+   "oki": null,
+   "composed_from": "5LP > Thunder Knuckle (M)",
+   "super_add": 2395,
+   "super_add_n": 6,
+   "transition_seen": 8
+  },
+  {
+   "route": "5LP > 2LP > 5LK > Thunder Knuckle (M) > Critical Art",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3850,
+     "median": 3850
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3910,
+     "median": 3910
+    },
+    "punish counter": {
      "n": 1,
      "best": 3660,
      "median": 3660
     }
    },
-   "best": 4100,
-   "max_dist": 1.01,
+   "best": 3910,
+   "max_dist": 1.13,
    "oki": null,
    "composed_from": "5LP > 2LP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "5LP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -7607,94 +9335,7 @@
    "composed_from": "5LP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
-  },
-  {
-   "route": "5LP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3820,
-     "median": 3820
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3460,
-     "median": 3460
-    }
-   },
-   "best": 3820,
-   "max_dist": 1.25,
-   "oki": null,
-   "composed_from": "5LP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
-  },
-  {
-   "route": "5LP > 2MP > Thunder Knuckle (L) > Critical Art",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3605,
-     "median": 3605
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3245,
-     "median": 3245
-    }
-   },
-   "best": 3605,
-   "max_dist": 1.25,
-   "oki": null,
-   "composed_from": "5LP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
-   "super_add_n": 2,
-   "transition_seen": 2
-  },
-  {
-   "route": "5LP > 2LP > 5LK > Thunder Knuckle (M) > SA3",
-   "starter": "5LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 3580,
-     "median": 3375
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3140,
-     "median": 3140
-    }
-   },
-   "best": 3580,
-   "max_dist": 1.01,
-   "oki": null,
-   "composed_from": "5LP > 2LP > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "transition_seen": 8
   },
   {
    "route": "5LP > Thunder Knuckle (M) > Critical Art",
@@ -7710,18 +9351,23 @@
      "n": 2,
      "best": 3475,
      "median": 3292
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3825,
+     "median": 3825
     }
    },
-   "best": 3475,
+   "best": 3825,
    "max_dist": 1.25,
    "oki": null,
    "composed_from": "5LP > Thunder Knuckle (M)",
    "super_add": 2395,
    "super_add_n": 6,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
-   "route": "5LP > 5LK > Thunder Knuckle (M) > SA3",
+   "route": "5LP > 2MP > Thunder Knuckle (L) > Critical Art",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
@@ -7731,47 +9377,115 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 3380,
-     "median": 3200
+     "n": 1,
+     "best": 3675,
+     "median": 3675
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3315,
+     "median": 3315
     }
    },
-   "best": 3380,
-   "max_dist": 1.12,
+   "best": 3675,
+   "max_dist": 1.25,
    "oki": null,
-   "composed_from": "5LP > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "composed_from": "5LP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
   },
   {
-   "route": "5LP > 2MP > Burn Kick > SA1",
+   "route": "5LP > 2MP > Thunder Knuckle (L) > SA3",
    "starter": "5LP",
-   "position": "corner",
+   "position": "midscreen",
    "drive": 0,
-   "super": 1,
+   "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3190,
-     "median": 3190
+     "best": 3640,
+     "median": 3640
     },
     "punish counter": {
      "n": 1,
-     "best": 3190,
-     "median": 3190
+     "best": 3280,
+     "median": 3280
     }
    },
-   "best": 3190,
-   "max_dist": 1.17,
+   "best": 3640,
+   "max_dist": 1.25,
    "oki": null,
-   "composed_from": "5LP > 2MP > Burn Kick",
-   "super_add": 1240,
-   "super_add_n": 11,
-   "transition_seen": 36
+   "composed_from": "5LP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "5LP > Thunder Knuckle (M) > SA3",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3324,
+     "median": 3324
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2530,
+     "median": 2530
+    },
+    "reversal": {
+     "n": 1,
+     "best": 3620,
+     "median": 3620
+    }
+   },
+   "best": 3620,
+   "max_dist": 1.14,
+   "oki": null,
+   "composed_from": "5LP > Thunder Knuckle (M)",
+   "super_add": 1980,
+   "super_add_n": 15,
+   "transition_seen": 25
+  },
+  {
+   "route": "5LP > 2LP > 5LK > Thunder Knuckle (M) > SA3",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 3548,
+     "median": 3298
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3504,
+     "median": 3306
+    }
+   },
+   "best": 3548,
+   "max_dist": 1.08,
+   "oki": null,
+   "composed_from": "5LP > 2LP > 5LK > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "5LP > Thunder Knuckle (M) > SA3",
@@ -7785,22 +9499,27 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3155,
-     "median": 2972
+     "best": 3060,
+     "median": 2877
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3410,
+     "median": 3410
     }
    },
-   "best": 3155,
+   "best": 3410,
    "max_dist": 1.25,
    "oki": null,
    "composed_from": "5LP > Thunder Knuckle (M)",
-   "super_add": 2075,
-   "super_add_n": 14,
-   "transition_seen": 27
+   "super_add": 1980,
+   "super_add_n": 15,
+   "transition_seen": 25
   },
   {
-   "route": "5MK > Thunder Knuckle (M) > Critical Art",
-   "starter": "5MK",
-   "position": "corner",
+   "route": "5LP > 2LP > 5LK > Thunder Knuckle (M) > SA3",
+   "starter": "5LP",
+   "position": "midscreen",
    "drive": 0,
    "super": 3,
    "stocks": 0,
@@ -7808,23 +9527,81 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
-     "best": 4475,
-     "median": 4235
+     "n": 1,
+     "best": 3298,
+     "median": 3298
     },
     "counter hit": {
-     "n": 7,
-     "best": 4615,
-     "median": 4615
+     "n": 1,
+     "best": 3358,
+     "median": 3358
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3108,
+     "median": 3108
     }
    },
-   "best": 4615,
-   "max_dist": 1.79,
+   "best": 3358,
+   "max_dist": 1.13,
    "oki": null,
-   "composed_from": "5MK > Thunder Knuckle (M)",
-   "super_add": 2395,
-   "super_add_n": 6,
-   "transition_seen": 7
+   "composed_from": "5LP > 2LP > 5LK > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
+  },
+  {
+   "route": "5LP > 2MP > Burn Kick > SA1",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3350,
+     "median": 3350
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3350,
+     "median": 3350
+    }
+   },
+   "best": 3350,
+   "max_dist": 1.17,
+   "oki": null,
+   "composed_from": "5LP > 2MP > Burn Kick",
+   "super_add": 1400,
+   "super_add_n": 9,
+   "transition_seen": 25
+  },
+  {
+   "route": "5LP > 5LK > Thunder Knuckle (M) > SA3",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3348,
+     "median": 3168
+    }
+   },
+   "best": 3348,
+   "max_dist": 1.12,
+   "oki": null,
+   "composed_from": "5LP > 5LK > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "5MK > Thunder Knuckle (M) > Critical Art",
@@ -7842,7 +9619,7 @@
      "median": 3995
     },
     "counter hit": {
-     "n": 11,
+     "n": 10,
      "best": 4615,
      "median": 4135
     },
@@ -7858,7 +9635,36 @@
    "composed_from": "5MK > Thunder Knuckle (M)",
    "super_add": 2395,
    "super_add_n": 6,
-   "transition_seen": 7
+   "transition_seen": 8
+  },
+  {
+   "route": "5MK > Thunder Knuckle (M) > Critical Art",
+   "starter": "5MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 4475,
+     "median": 3995
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 4615,
+     "median": 4615
+    }
+   },
+   "best": 4615,
+   "max_dist": 1.79,
+   "oki": null,
+   "composed_from": "5MK > Thunder Knuckle (M)",
+   "super_add": 2395,
+   "super_add_n": 6,
+   "transition_seen": 8
   },
   {
    "route": "5MK > Thunder Knuckle (M) > SA3",
@@ -7872,80 +9678,27 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3675,
-     "median": 3675
+     "best": 3580,
+     "median": 3580
     },
     "counter hit": {
-     "n": 11,
-     "best": 4295,
-     "median": 3815
+     "n": 10,
+     "best": 4200,
+     "median": 3720
     },
     "punish counter": {
      "n": 5,
-     "best": 4295,
-     "median": 3815
+     "best": 4200,
+     "median": 3720
     }
    },
-   "best": 4295,
+   "best": 4200,
    "max_dist": 1.68,
    "oki": null,
    "composed_from": "5MK > Thunder Knuckle (M)",
-   "super_add": 2075,
-   "super_add_n": 14,
-   "transition_seen": 27
-  },
-  {
-   "route": "5MK > Thunder Knuckle (L) > SA3",
-   "starter": "5MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4210,
-     "median": 3970
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 4210,
-     "median": 3970
-    }
-   },
-   "best": 4210,
-   "max_dist": 1.62,
-   "oki": null,
-   "composed_from": "5MK > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
-  },
-  {
-   "route": "5MK > Thunder Knuckle (L) > SA3",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 3,
-     "best": 4210,
-     "median": 4210
-    }
-   },
-   "best": 4210,
-   "max_dist": 1.56,
-   "oki": null,
-   "composed_from": "5MK > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
+   "super_add": 1980,
+   "super_add_n": 15,
+   "transition_seen": 25
   },
   {
    "route": "5MK > Seismic Hammer (M) > Burn Kick > 5HK > SA1",
@@ -7958,7 +9711,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 4090,
      "median": 4090
     },
@@ -7974,39 +9727,10 @@
    "composed_from": "5MK > Seismic Hammer (M) > Burn Kick > 5HK",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 13
+   "transition_seen": 15
   },
   {
-   "route": "5MK > Thunder Knuckle (L) > Critical Art",
-   "starter": "5MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 3995,
-     "median": 3755
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 3995,
-     "median": 3755
-    }
-   },
-   "best": 3995,
-   "max_dist": 1.62,
-   "oki": null,
-   "composed_from": "5MK > Thunder Knuckle (L)",
-   "super_add": 1775,
-   "super_add_n": 2,
-   "transition_seen": 2
-  },
-  {
-   "route": "5MK > Thunder Knuckle (L) > Critical Art",
+   "route": "5MK > Thunder Knuckle (L) > SA3",
    "starter": "5MK",
    "position": "corner",
    "drive": 0,
@@ -8015,81 +9739,33 @@
    "seen": 0,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3948,
+     "median": 3948
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3608,
+     "median": 3608
+    },
     "punish counter": {
      "n": 3,
-     "best": 3995,
-     "median": 3995
+     "best": 4088,
+     "median": 4088
     }
    },
-   "best": 3995,
+   "best": 4088,
    "max_dist": 1.56,
    "oki": null,
    "composed_from": "5MK > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1868,
    "super_add_n": 2,
-   "transition_seen": 2
+   "transition_seen": 7
   },
   {
-   "route": "5MP > 2MP > Burn Kick > SA3",
-   "starter": "5MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4825,
-     "median": 4825
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 4945,
-     "median": 4945
-    }
-   },
-   "best": 4945,
-   "max_dist": 1.07,
-   "oki": null,
-   "composed_from": "5MP > 2MP > Burn Kick",
-   "super_add": 2345,
-   "super_add_n": 2,
-   "transition_seen": 4
-  },
-  {
-   "route": "5MP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "5MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 4930,
-     "median": 4630
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 4780,
-     "median": 4615
-    }
-   },
-   "best": 4930,
-   "max_dist": 1.06,
-   "oki": null,
-   "composed_from": "5MP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
-  },
-  {
-   "route": "5MP > 2MP > Thunder Knuckle (L) > SA3",
-   "starter": "5MP",
+   "route": "5MK > Thunder Knuckle (L) > SA3",
+   "starter": "5MK",
    "position": "midscreen",
    "drive": 0,
    "super": 3,
@@ -8097,24 +9773,87 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 4330,
-     "median": 4330
-    },
     "counter hit": {
-     "n": 8,
-     "best": 4780,
-     "median": 4780
+     "n": 3,
+     "best": 4088,
+     "median": 3608
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4088,
+     "median": 3848
     }
    },
-   "best": 4780,
-   "max_dist": 1.04,
+   "best": 4088,
+   "max_dist": 1.62,
    "oki": null,
-   "composed_from": "5MP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
+   "composed_from": "5MK > Thunder Knuckle (L)",
+   "super_add": 1868,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 7
+  },
+  {
+   "route": "5MK > Thunder Knuckle (L) > Critical Art",
+   "starter": "5MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3925,
+     "median": 3925
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3585,
+     "median": 3585
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 4065,
+     "median": 4065
+    }
+   },
+   "best": 4065,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "5MK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5MK > Thunder Knuckle (L) > Critical Art",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 4065,
+     "median": 3585
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4065,
+     "median": 3825
+    }
+   },
+   "best": 4065,
+   "max_dist": 1.62,
+   "oki": null,
+   "composed_from": "5MK > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
   },
   {
    "route": "5MP > 2MP > Thunder Knuckle (L) > Critical Art",
@@ -8128,22 +9867,51 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4715,
-     "median": 4415
+     "best": 4785,
+     "median": 4485
     },
     "counter hit": {
      "n": 2,
-     "best": 4565,
-     "median": 4400
+     "best": 4635,
+     "median": 4470
     }
    },
-   "best": 4715,
+   "best": 4785,
    "max_dist": 1.06,
    "oki": null,
    "composed_from": "5MP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "5MP > 2MP > Thunder Knuckle (L) > SA3",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4750,
+     "median": 4450
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4600,
+     "median": 4435
+    }
+   },
+   "best": 4750,
+   "max_dist": 1.06,
+   "oki": null,
+   "composed_from": "5MP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
   },
   {
    "route": "5MP > 2MP > Thunder Knuckle (L) > Critical Art",
@@ -8157,51 +9925,51 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 4115,
-     "median": 4115
+     "best": 4185,
+     "median": 4185
     },
     "counter hit": {
      "n": 8,
-     "best": 4565,
-     "median": 4565
+     "best": 4635,
+     "median": 4635
     }
    },
-   "best": 4565,
+   "best": 4635,
    "max_dist": 1.04,
    "oki": null,
    "composed_from": "5MP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
   },
   {
-   "route": "5MP > 2MP > Seismic Hammer (OD) > Seismic Hammer (M) > Burn Kick > 5HK > SA1",
+   "route": "5MP > 2MP > Thunder Knuckle (L) > SA3",
    "starter": "5MP",
-   "position": "corner",
-   "drive": 2,
-   "super": 1,
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 4160,
-     "median": 4160
+     "n": 3,
+     "best": 4150,
+     "median": 4150
     },
     "counter hit": {
-     "n": 1,
-     "best": 4360,
-     "median": 4360
+     "n": 8,
+     "best": 4600,
+     "median": 4600
     }
    },
-   "best": 4360,
-   "max_dist": 0.7,
+   "best": 4600,
+   "max_dist": 1.04,
    "oki": null,
-   "composed_from": "5MP > 2MP > Seismic Hammer (OD) > Seismic Hammer (M) > Burn Kick > 5HK",
-   "super_add": 760,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "composed_from": "5MP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
   },
   {
    "route": "5MP > 2MP > Seismic Hammer (OD) > Burn Kick > 5HK > SA1",
@@ -8214,23 +9982,23 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
-     "best": 4060,
-     "median": 3955
+     "n": 1,
+     "best": 3890,
+     "median": 3890
     },
     "counter hit": {
      "n": 3,
-     "best": 4180,
-     "median": 4180
+     "best": 4220,
+     "median": 4220
     }
    },
-   "best": 4180,
+   "best": 4220,
    "max_dist": 0.84,
    "oki": null,
    "composed_from": "5MP > 2MP > Seismic Hammer (OD) > Burn Kick > 5HK",
-   "super_add": 760,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "super_add": 800,
+   "super_add_n": 5,
+   "transition_seen": 15
   },
   {
    "route": "5MP > 2MP > Burn Kick > SA1",
@@ -8244,25 +10012,25 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3720,
-     "median": 3720
+     "best": 3880,
+     "median": 3880
     },
     "counter hit": {
      "n": 1,
-     "best": 3840,
-     "median": 3840
+     "best": 4000,
+     "median": 4000
     }
    },
-   "best": 3840,
+   "best": 4000,
    "max_dist": 1.07,
    "oki": null,
    "composed_from": "5MP > 2MP > Burn Kick",
-   "super_add": 1240,
-   "super_add_n": 11,
-   "transition_seen": 36
+   "super_add": 1400,
+   "super_add_n": 9,
+   "transition_seen": 25
   },
   {
-   "route": "6HK > 2MP > Thunder Knuckle (L) > SA3",
+   "route": "6HK > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > Critical Art",
    "starter": "6HK",
    "position": "midscreen",
    "drive": 0,
@@ -8272,23 +10040,42 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 1,
-     "best": 4180,
-     "median": 4180
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4180,
-     "median": 4180
+     "n": 2,
+     "best": 5710,
+     "median": 5446
     }
    },
-   "best": 4180,
-   "max_dist": 1.38,
+   "best": 5710,
+   "max_dist": 1.44,
    "oki": null,
-   "composed_from": "6HK > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
+   "composed_from": "6HK > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "6HK > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > SA3",
+   "starter": "6HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5380,
+     "median": 5116
+    }
+   },
+   "best": 5380,
+   "max_dist": 1.44,
+   "oki": null,
+   "composed_from": "6HK > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 1980,
+   "super_add_n": 23,
+   "transition_seen": 25
   },
   {
    "route": "6HK > 2MP > Thunder Knuckle (L) > Critical Art",
@@ -8302,26 +10089,26 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 3965,
-     "median": 3965
+     "best": 4035,
+     "median": 4035
     },
     "punish counter": {
      "n": 1,
-     "best": 3965,
-     "median": 3965
+     "best": 4035,
+     "median": 4035
     }
    },
-   "best": 3965,
+   "best": 4035,
    "max_dist": 1.38,
    "oki": null,
    "composed_from": "6HK > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
   },
   {
-   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > Critical Art",
-   "starter": "ATK_Aerial_J",
+   "route": "6HK > 2MP > Thunder Knuckle (L) > SA3",
+   "starter": "6HK",
    "position": "midscreen",
    "drive": 0,
    "super": 3,
@@ -8329,27 +10116,75 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
+    "counter hit": {
      "n": 1,
-     "best": 6100,
-     "median": 6100
+     "best": 4000,
+     "median": 4000
     },
     "punish counter": {
-     "n": 2,
-     "best": 6100,
-     "median": 6100
+     "n": 1,
+     "best": 4000,
+     "median": 4000
     }
    },
-   "best": 6100,
-   "max_dist": 1.31,
+   "best": 4000,
+   "max_dist": 1.38,
    "oki": null,
-   "composed_from": "ATK_Aerial_J > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
-   "super_add": 2310,
-   "super_add_n": 7,
+   "composed_from": "6HK > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
    "transition_seen": 7
   },
   {
-   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M) > SA3",
+   "route": "6MP > 2MP > Thunder Knuckle (L) > Critical Art",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4185,
+     "median": 3975
+    }
+   },
+   "best": 4185,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "6MP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "6MP > 2MP > Thunder Knuckle (L) > SA3",
+   "starter": "6MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4150,
+     "median": 3940
+    }
+   },
+   "best": 4150,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "6MP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > Critical Art",
    "starter": "ATK_Aerial_J",
    "position": "midscreen",
    "drive": 0,
@@ -8360,22 +10195,138 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 5770,
-     "median": 5770
+     "best": 5890,
+     "median": 5890
     },
     "punish counter": {
-     "n": 2,
-     "best": 5770,
-     "median": 5770
+     "n": 1,
+     "best": 5800,
+     "median": 5800
     }
    },
-   "best": 5770,
-   "max_dist": 1.31,
+   "best": 5890,
+   "max_dist": 1.14,
    "oki": null,
-   "composed_from": "ATK_Aerial_J > 2HP > Seismic Hammer (L) > Burn Kick > Thunder Knuckle (M)",
+   "composed_from": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L) > SA3",
+   "starter": "ATK_Aerial_J",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5658,
+     "median": 5658
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5658,
+     "median": 5658
+    }
+   },
+   "best": 5658,
+   "max_dist": 0.41,
+   "oki": null,
+   "composed_from": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
+   "super_add": 1868,
+   "super_add_n": 4,
+   "transition_seen": 7
+  },
+  {
+   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L) > Critical Art",
+   "starter": "ATK_Aerial_J",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5635,
+     "median": 5635
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5635,
+     "median": 5635
+    }
+   },
+   "best": 5635,
+   "max_dist": 0.41,
+   "oki": null,
+   "composed_from": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > SA3",
+   "starter": "ATK_Aerial_J",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5560,
+     "median": 5560
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5470,
+     "median": 5470
+    }
+   },
+   "best": 5560,
+   "max_dist": 1.14,
+   "oki": null,
+   "composed_from": "ATK_Aerial_J > 2HP > Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
    "super_add": 1980,
    "super_add_n": 23,
-   "transition_seen": 27
+   "transition_seen": 25
+  },
+  {
+   "route": "Drive Impact > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2640,
+     "median": 2640
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3880,
+     "median": 3880
+    }
+   },
+   "best": 3880,
+   "max_dist": 0.79,
+   "oki": null,
+   "composed_from": "Drive Impact > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
+   "super_add": 800,
+   "super_add_n": 5,
+   "transition_seen": 15
   },
   {
    "route": "Drive Impact > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
@@ -8388,47 +10339,18 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
-     "best": 2880,
-     "median": 2880
+     "n": 2,
+     "best": 2920,
+     "median": 2920
     }
    },
-   "best": 2880,
-   "max_dist": 0.77,
+   "best": 2920,
+   "max_dist": 0.72,
    "oki": null,
    "composed_from": "Drive Impact > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
-   "super_add": 760,
-   "super_add_n": 4,
-   "transition_seen": 13
-  },
-  {
-   "route": "Seismic Hammer (H) > Burn Kick > SA3",
-   "starter": "Seismic Hammer (H)",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 4220,
-     "median": 4220
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4360,
-     "median": 4360
-    }
-   },
-   "best": 4360,
-   "max_dist": 3.77,
-   "oki": null,
-   "composed_from": "Seismic Hammer (H) > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
+   "super_add": 800,
+   "super_add_n": 5,
+   "transition_seen": 15
   },
   {
    "route": "Seismic Hammer (H) > Burn Kick > SA1",
@@ -8441,65 +10363,21 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 3,
      "best": 2820,
      "median": 2820
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2960,
-     "median": 2960
     }
    },
-   "best": 2960,
+   "best": 2820,
    "max_dist": 3.77,
    "oki": null,
    "composed_from": "Seismic Hammer (H) > Burn Kick",
    "super_add": 1400,
    "super_add_n": 5,
-   "transition_seen": 36
+   "transition_seen": 25
   },
   {
-   "route": "Seismic Hammer (M) > Burn Kick > SA3",
-   "starter": "Seismic Hammer (M)",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 13,
-     "best": 4378,
-     "median": 4220
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 4360,
-     "median": 4360
-    },
-    "punish counter": {
-     "n": 3,
-     "best": 4360,
-     "median": 4360
-    },
-    "reversal": {
-     "n": 5,
-     "best": 4220,
-     "median": 4220
-    }
-   },
-   "best": 4378,
-   "max_dist": 3.34,
-   "oki": null,
-   "composed_from": "Seismic Hammer (M) > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
-  },
-  {
-   "route": "Seismic Hammer (M) > Burn Kick > SA3",
+   "route": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > Critical Art",
    "starter": "Seismic Hammer (M)",
    "position": "corner",
    "drive": 0,
@@ -8510,22 +10388,123 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4220,
-     "median": 4220
+     "best": 4360,
+     "median": 4360
     },
-    "punish counter": {
+    "counter hit": {
      "n": 1,
-     "best": 4030,
-     "median": 4030
+     "best": 4800,
+     "median": 4800
     }
    },
-   "best": 4220,
-   "max_dist": 2.79,
+   "best": 4800,
+   "max_dist": 2.03,
    "oki": null,
-   "composed_from": "Seismic Hammer (M) > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
+   "composed_from": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick (M) > SA3",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4430,
+     "median": 4360
+    }
+   },
+   "best": 4430,
+   "max_dist": 2.92,
+   "oki": null,
+   "composed_from": "Seismic Hammer (M) > Burn Kick (M)",
+   "super_add": 3010,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L) > Critical Art",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 4395,
+     "median": 4395
+    }
+   },
+   "best": 4395,
+   "max_dist": 2.0,
+   "oki": null,
+   "composed_from": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
+   "super_add": 1845,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L) > SA3",
+   "starter": "Seismic Hammer (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 4360,
+     "median": 4360
+    }
+   },
+   "best": 4360,
+   "max_dist": 2.0,
+   "oki": null,
+   "composed_from": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M) > SA3",
+   "starter": "Seismic Hammer (M)",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3808,
+     "median": 3808
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4248,
+     "median": 4248
+    }
+   },
+   "best": 4248,
+   "max_dist": 2.03,
+   "oki": null,
+   "composed_from": "Seismic Hammer (M) > Burn Kick (M) > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick > 5HK > SA1",
@@ -8537,15 +10516,10 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3250,
-     "median": 3250
-    },
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 3646,
-     "median": 3390
+     "median": 3518
     },
     "reversal": {
      "n": 2,
@@ -8559,7 +10533,7 @@
    "composed_from": "Seismic Hammer (M) > Burn Kick > 5HK",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 13
+   "transition_seen": 15
   },
   {
    "route": "Seismic Hammer (M) > Burn Kick > 5HK > SA1",
@@ -8583,10 +10557,10 @@
    "composed_from": "Seismic Hammer (M) > Burn Kick > 5HK",
    "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 13
+   "transition_seen": 15
   },
   {
-   "route": "Seismic Hammer (M) > Burn Kick > SA1",
+   "route": "Seismic Hammer (M) > Burn Kick (H) > 5HK > SA1",
    "starter": "Seismic Hammer (M)",
    "position": "corner",
    "drive": 0,
@@ -8597,109 +10571,46 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2820,
-     "median": 2820
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2630,
-     "median": 2630
-    }
-   },
-   "best": 2820,
-   "max_dist": 2.79,
-   "oki": null,
-   "composed_from": "Seismic Hammer (M) > Burn Kick",
-   "super_add": 1400,
-   "super_add_n": 5,
-   "transition_seen": 36
-  },
-  {
-   "route": "Seismic Hammer (OD) > Burn Kick > 5HK > Burn Kick (OD) > SA3",
-   "starter": "Seismic Hammer (OD)",
-   "position": "midscreen",
-   "drive": 4,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4710,
-     "median": 4710
+     "best": 3250,
+     "median": 3250
     },
     "counter hit": {
      "n": 1,
-     "best": 5010,
-     "median": 5010
+     "best": 3390,
+     "median": 3390
     }
    },
-   "best": 5010,
-   "max_dist": 1.81,
+   "best": 3390,
+   "max_dist": 2.71,
    "oki": null,
-   "composed_from": "Seismic Hammer (OD) > Burn Kick > 5HK > Burn Kick (OD)",
-   "super_add": 2000,
-   "super_add_n": 7,
-   "transition_seen": 27
-  },
-  {
-   "route": "Seismic Hammer (OD) > Burn Kick > SA3",
-   "starter": "Seismic Hammer (OD)",
-   "position": "corner",
-   "drive": 2,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4420,
-     "median": 4420
-    },
-    "reversal": {
-     "n": 1,
-     "best": 3950,
-     "median": 3950
-    }
-   },
-   "best": 4420,
-   "max_dist": 2.18,
-   "oki": null,
-   "composed_from": "Seismic Hammer (OD) > Burn Kick",
-   "super_add": 2800,
+   "composed_from": "Seismic Hammer (M) > Burn Kick (H) > 5HK",
+   "super_add": 1200,
    "super_add_n": 3,
-   "transition_seen": 4
+   "transition_seen": 15
   },
   {
-   "route": "Seismic Hammer (OD) > Burn Kick > 5HK > Burn Kick (OD) > SA2",
-   "starter": "Seismic Hammer (OD)",
+   "route": "Seismic Hammer (M) > Burn Kick (M) > SA1",
+   "starter": "Seismic Hammer (M)",
    "position": "midscreen",
-   "drive": 4,
-   "super": 2,
+   "drive": 0,
+   "super": 1,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 3163,
-     "median": 3163
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3463,
-     "median": 3463
+     "n": 2,
+     "best": 2740,
+     "median": 2670
     }
    },
-   "best": 3463,
-   "max_dist": 1.81,
+   "best": 2740,
+   "max_dist": 2.92,
    "oki": null,
-   "composed_from": "Seismic Hammer (OD) > Burn Kick > 5HK > Burn Kick (OD)",
-   "super_add": 453,
-   "super_add_n": 6,
-   "transition_seen": 25
+   "composed_from": "Seismic Hammer (M) > Burn Kick (M)",
+   "super_add": 1320,
+   "super_add_n": 4,
+   "transition_seen": 8
   },
   {
    "route": "Seismic Hammer (OD) > Burn Kick > SA1",
@@ -8728,7 +10639,7 @@
    "composed_from": "Seismic Hammer (OD) > Burn Kick",
    "super_add": 1400,
    "super_add_n": 5,
-   "transition_seen": 36
+   "transition_seen": 25
   },
   {
    "route": "Thunder Knuckle (L) > 2LP > 5LK > Thunder Knuckle (M) > Critical Art",
@@ -8757,7 +10668,7 @@
    "composed_from": "Thunder Knuckle (L) > 2LP > 5LK > Thunder Knuckle (M)",
    "super_add": 2310,
    "super_add_n": 7,
-   "transition_seen": 7
+   "transition_seen": 8
   },
   {
    "route": "Thunder Knuckle (L) > 2LP > 5LK > Thunder Knuckle (M) > SA3",
@@ -8771,25 +10682,25 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4040,
-     "median": 4040
+     "best": 4008,
+     "median": 4008
     },
     "counter hit": {
      "n": 1,
-     "best": 4040,
-     "median": 4040
+     "best": 4008,
+     "median": 4008
     }
    },
-   "best": 4040,
+   "best": 4008,
    "max_dist": 1.15,
    "oki": null,
    "composed_from": "Thunder Knuckle (L) > 2LP > 5LK > Thunder Knuckle (M)",
-   "super_add": 1790,
-   "super_add_n": 9,
-   "transition_seen": 27
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
-   "route": "j.MK > 5MP > 2MP > Burn Kick > SA3",
+   "route": "j.MK > 5MP > 2MP > Thunder Knuckle (M) > Critical Art",
    "starter": "j.MK",
    "position": "midscreen",
    "drive": 0,
@@ -8798,29 +10709,19 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 5035,
-     "median": 5035
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 5421,
-     "median": 5135
-    },
     "punish counter": {
-     "n": 1,
-     "best": 5135,
-     "median": 5135
+     "n": 3,
+     "best": 4980,
+     "median": 4980
     }
    },
-   "best": 5421,
-   "max_dist": 0.4,
+   "best": 4980,
+   "max_dist": 0.6,
    "oki": null,
-   "composed_from": "j.MK > 5MP > 2MP > Burn Kick",
-   "super_add": 2345,
-   "super_add_n": 2,
-   "transition_seen": 4
+   "composed_from": "j.MK > 5MP > 2MP > Thunder Knuckle (M)",
+   "super_add": 2310,
+   "super_add_n": 7,
+   "transition_seen": 8
   },
   {
    "route": "j.MK > 5MP > 2MP > Burn Kick > SA1",
@@ -8834,30 +10735,30 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3930,
-     "median": 3930
+     "best": 4090,
+     "median": 4090
     },
     "counter hit": {
-     "n": 3,
-     "best": 4316,
-     "median": 4030
+     "n": 2,
+     "best": 4476,
+     "median": 4333
     },
     "punish counter": {
      "n": 1,
-     "best": 4030,
-     "median": 4030
+     "best": 4190,
+     "median": 4190
     }
    },
-   "best": 4316,
+   "best": 4476,
    "max_dist": 0.4,
    "oki": null,
    "composed_from": "j.MK > 5MP > 2MP > Burn Kick",
-   "super_add": 1240,
-   "super_add_n": 11,
-   "transition_seen": 36
+   "super_add": 1400,
+   "super_add_n": 9,
+   "transition_seen": 25
   },
   {
-   "route": "j.MK > 5MP > 2MP > Thunder Knuckle (L) > SA3",
+   "route": "j.MK > 5MP > 2MP > Thunder Knuckle (M) > SA3",
    "starter": "j.MK",
    "position": "midscreen",
    "drive": 0,
@@ -8866,43 +10767,19 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4300,
-     "median": 4300
-    }
-   },
-   "best": 4300,
-   "max_dist": 0.28,
-   "oki": null,
-   "composed_from": "j.MK > 5MP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1990,
-   "super_add_n": 2,
-   "transition_seen": 3
-  },
-  {
-   "route": "j.MK > 2HP > Seismic Hammer (L) > Burn Kick > 5HK > SA1",
-   "starter": "j.MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
     "punish counter": {
-     "n": 2,
-     "best": 4274,
-     "median": 4230
+     "n": 3,
+     "best": 4428,
+     "median": 4428
     }
    },
-   "best": 4274,
-   "max_dist": 0.92,
+   "best": 4428,
+   "max_dist": 0.6,
    "oki": null,
-   "composed_from": "j.MK > 2HP > Seismic Hammer (L) > Burn Kick > 5HK",
-   "super_add": 760,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "composed_from": "j.MK > 5MP > 2MP > Thunder Knuckle (M)",
+   "super_add": 1758,
+   "super_add_n": 8,
+   "transition_seen": 25
   },
   {
    "route": "j.MK > 5MP > 2MP > Thunder Knuckle (L) > Critical Art",
@@ -8916,21 +10793,21 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 4085,
-     "median": 4085
+     "best": 4155,
+     "median": 4155
     }
    },
-   "best": 4085,
+   "best": 4155,
    "max_dist": 0.28,
    "oki": null,
    "composed_from": "j.MK > 5MP > 2MP > Thunder Knuckle (L)",
-   "super_add": 1775,
+   "super_add": 1845,
    "super_add_n": 2,
    "transition_seen": 2
   },
   {
-   "route": "j.MP > Burn Kick > SA3",
-   "starter": "j.MP",
+   "route": "j.MK > 5MP > 2MP > Thunder Knuckle (L) > SA3",
+   "starter": "j.MK",
    "position": "midscreen",
    "drive": 0,
    "super": 3,
@@ -8938,53 +10815,19 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 4300,
-     "median": 4300
-    },
     "counter hit": {
-     "n": 1,
-     "best": 4420,
-     "median": 4420
+     "n": 2,
+     "best": 4120,
+     "median": 4120
     }
    },
-   "best": 4420,
-   "max_dist": 1.41,
+   "best": 4120,
+   "max_dist": 0.28,
    "oki": null,
-   "composed_from": "j.MP > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
-  },
-  {
-   "route": "j.MP > Burn Kick > SA3",
-   "starter": "j.MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4300,
-     "median": 4300
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4420,
-     "median": 4420
-    }
-   },
-   "best": 4420,
-   "max_dist": 0.73,
-   "oki": null,
-   "composed_from": "j.MP > Burn Kick",
-   "super_add": 2800,
-   "super_add_n": 3,
-   "transition_seen": 4
+   "composed_from": "j.MK > 5MP > 2MP > Thunder Knuckle (L)",
+   "super_add": 1810,
+   "super_add_n": 2,
+   "transition_seen": 7
   },
   {
    "route": "j.MP > Burn Kick > SA1",
@@ -8997,7 +10840,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 1,
      "best": 2900,
      "median": 2900
     },
@@ -9013,7 +10856,7 @@
    "composed_from": "j.MP > Burn Kick",
    "super_add": 1400,
    "super_add_n": 5,
-   "transition_seen": 36
+   "transition_seen": 25
   },
   {
    "route": "j.MP > Burn Kick > SA1",
@@ -9042,7 +10885,7 @@
    "composed_from": "j.MP > Burn Kick",
    "super_add": 1400,
    "super_add_n": 5,
-   "transition_seen": 36
+   "transition_seen": 25
   }
  ],
  "hand": []

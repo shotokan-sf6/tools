@@ -1,20 +1,20 @@
 {
  "character": "Dee Jay",
- "built_from": "sf6.db combo_routes (1045 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1202 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
-   "route": "2HK > Jackknife Maximum (M)",
+   "route": "2HK > Jackknife Maximum (H)",
    "starter": "2HK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 2380,
      "median": 2380
     },
@@ -25,48 +25,12 @@
     }
    },
    "best": 2380,
-   "max_dist": 0.44,
+   "max_dist": 1.03,
    "oki": {
     "adv": 41,
-    "min": 41,
+    "min": 40,
     "max": 45,
-    "n": 4,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2HP > 2MP > Jackknife Maximum (M)",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 5,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1575,
-     "median": 1575
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 3150,
-     "median": 2600
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3670,
-     "median": 3670
-    }
-   },
-   "best": 3670,
-   "max_dist": 0.7,
-   "oki": {
-    "adv": 42,
-    "min": 37,
-    "max": 42,
-    "n": 4,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -77,7 +41,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -91,18 +55,18 @@
      "median": 2769
     },
     "punish counter": {
-     "n": 2,
+     "n": 1,
      "best": 3670,
-     "median": 3135
+     "median": 3670
     }
    },
    "best": 3670,
-   "max_dist": 0.86,
+   "max_dist": 0.75,
    "oki": {
     "adv": 37,
     "min": 37,
-    "max": 42,
-    "n": 3,
+    "max": 37,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -164,43 +128,38 @@
    }
   },
   {
-   "route": "2HP > Jackknife Maximum (M)",
+   "route": "2HP > 2MP > Jackknife Maximum (H)",
    "starter": "2HP",
-   "position": "corner",
+   "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
-   "killed": 1,
+   "seen": 4,
+   "killed": 0,
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 630,
-     "median": 630
+     "best": 1575,
+     "median": 1575
     },
     "counter hit": {
-     "n": 1,
-     "best": 2260,
-     "median": 2260
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3260,
-     "median": 3260
+     "n": 3,
+     "best": 3150,
+     "median": 2600
     }
    },
-   "best": 3260,
-   "max_dist": 1.46,
+   "best": 3150,
+   "max_dist": 0.7,
    "oki": {
-    "adv": 31,
-    "min": 22,
-    "max": 41,
-    "n": 2,
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "2HP > 5HP > Jus Cool (OD) > Jackknife Maximum (M)",
+   "route": "2HP > 5HP > Jus Cool (OD) > Jackknife Maximum (H)",
    "starter": "2HP",
    "position": "corner",
    "drive": 2,
@@ -231,7 +190,7 @@
    }
   },
   {
-   "route": "2HP > 5HP > 2LP > Jackknife Maximum (M)",
+   "route": "2HP > 5HP > 2LP > Jackknife Maximum (H)",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
@@ -262,17 +221,17 @@
    }
   },
   {
-   "route": "2HP > Jackknife Maximum (M)",
+   "route": "2HP > Jackknife Maximum (H)",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
+   "seen": 13,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 8,
+     "n": 10,
      "best": 2260,
      "median": 2260
     },
@@ -293,7 +252,43 @@
     "adv": 42,
     "min": 41,
     "max": 52,
-    "n": 11,
+    "n": 13,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2HP > Jackknife Maximum (H)",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 630,
+     "median": 630
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1130,
+     "median": 1130
+    }
+   },
+   "best": 2260,
+   "max_dist": 1.46,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 42,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -329,38 +324,95 @@
    }
   },
   {
+   "route": "2HP > 5HP",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1465,
+     "median": 1465
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 880,
+     "median": 880
+    }
+   },
+   "best": 1465,
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 1,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2LK > 2LP > Jackknife Maximum (M)",
    "starter": "2LK",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
      "best": 1870,
-     "median": 1610
+     "median": 1870
     },
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1900,
      "median": 1900
     }
    },
    "best": 1900,
-   "max_dist": 1.16,
+   "max_dist": 1.07,
    "oki": {
     "adv": 37,
     "min": 37,
-    "max": 52,
-    "n": 3,
+    "max": 37,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "2LK > 2LP > Jackknife Maximum (M)",
+   "route": "2LK > 2LP > DRC > 5LP > 2HP > 2MP > Jackknife Maximum (H)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1719,
+     "median": 1693
+    }
+   },
+   "best": 1719,
+   "max_dist": 1.01,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LK > 2LP > Jackknife Maximum (H)",
    "starter": "2LK",
    "position": "midscreen",
    "drive": 0,
@@ -443,6 +495,32 @@
    }
   },
   {
+   "route": "2LK > 2LP",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 2,
+     "best": 480,
+     "median": 460
+    }
+   },
+   "best": 480,
+   "max_dist": 1.13,
+   "oki": {
+    "adv": 9,
+    "min": 4,
+    "max": 14,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2LP > DRC > 5LP > 2HP > 2MP > DRC (burnout) > 2HP",
    "starter": "2LP",
    "position": "corner",
@@ -468,7 +546,7 @@
    "oki": null
   },
   {
-   "route": "2LP > Jackknife Maximum (M)",
+   "route": "2LP > Jackknife Maximum (H)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
@@ -477,22 +555,22 @@
    "seen": 2,
    "killed": 0,
    "damage": {
-    "punish counter": {
+    "counter hit": {
      "n": 1,
      "best": 1590,
      "median": 1590
     },
-    "reversal": {
+    "punish counter": {
      "n": 1,
-     "best": 1310,
-     "median": 1310
+     "best": 1590,
+     "median": 1590
     }
    },
    "best": 1590,
    "max_dist": 0.8,
    "oki": {
-    "adv": 41,
-    "min": 41,
+    "adv": 42,
+    "min": 42,
     "max": 42,
     "n": 2,
     "knockdown": "hard knockdown"
@@ -541,12 +619,17 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
-   "killed": 0,
+   "seen": 4,
+   "killed": 1,
    "damage": {
-    "counter hit": {
+    "clean hit": {
      "n": 1,
-     "best": 1300,
+     "best": 1350,
+     "median": 1350
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1301,
      "median": 1300
     },
     "reversal": {
@@ -555,14 +638,14 @@
      "median": 1300
     }
    },
-   "best": 1300,
+   "best": 1350,
    "max_dist": 1.43,
    "oki": {
-    "adv": 39,
+    "adv": 34,
     "min": 34,
     "max": 44,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "n": 3,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -643,43 +726,7 @@
    }
   },
   {
-   "route": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (M)",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 5,
-   "killed": 1,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2671,
-     "median": 2671
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 3151,
-     "median": 2791
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3151,
-     "median": 3151
-    }
-   },
-   "best": 3151,
-   "max_dist": 1.11,
-   "oki": {
-    "adv": 39,
-    "min": 37,
-    "max": 42,
-    "n": 4,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (M)",
+   "route": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (H)",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 3,
@@ -705,7 +752,69 @@
    }
   },
   {
-   "route": "2MP > 4_L_Macinegunapper > 4_L_Macinegunapper_HIT_1st > 4_L_Macinegunapper_HIT_2nd",
+   "route": "2MP > Jus Cool (OD) > Jus Cool > Double Rolling Sobat",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2610,
+     "median": 2610
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3120,
+     "median": 3120
+    }
+   },
+   "best": 3120,
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 33,
+    "min": 29,
+    "max": 37,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (H)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2671,
+     "median": 2671
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2791,
+     "median": 2573
+    }
+   },
+   "best": 2791,
+   "max_dist": 1.11,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > Machine Gun Upper (L)",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 0,
@@ -714,13 +823,8 @@
    "seen": 2,
    "killed": 0,
    "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 2370,
-     "median": 2370
-    },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2370,
      "median": 2370
     }
@@ -733,37 +837,6 @@
     "max": 34,
     "n": 2,
     "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2MP > Air Slasher (H)",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 5,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1600,
-     "median": 1600
-    },
-    "counter hit": {
-     "n": 4,
-     "best": 1720,
-     "median": 1720
-    }
-   },
-   "best": 1720,
-   "max_dist": 1.24,
-   "oki": {
-    "adv": 3,
-    "min": 3,
-    "max": 5,
-    "n": 5,
-    "knockdown": "none"
    }
   },
   {
@@ -798,6 +871,37 @@
    }
   },
   {
+   "route": "2MP > Air Slasher (H)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1600,
+     "median": 1600
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1720,
+     "median": 1720
+    }
+   },
+   "best": 1720,
+   "max_dist": 1.24,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 5,
+    "n": 5,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2MP > Double Rolling Sobat",
    "starter": "2MP",
    "position": "corner",
@@ -824,7 +928,7 @@
    }
   },
   {
-   "route": "3MK > 2MP > Jackknife Maximum (M)",
+   "route": "3MK > 2MP > Jackknife Maximum (H)",
    "starter": "3MK",
    "position": "midscreen",
    "drive": 0,
@@ -938,7 +1042,7 @@
    }
   },
   {
-   "route": "5LP > 4HK > 4_L_Macinegunapper > 4_L_Macinegunapper_HIT_1st > 4_L_Macinegunapper_HIT_2nd",
+   "route": "5LP > 4HK > Machine Gun Upper (L)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
@@ -960,7 +1064,7 @@
     "min": 34,
     "max": 34,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1016,7 +1120,7 @@
    }
   },
   {
-   "route": "5LP > 2LP > DRC > 5LP > 2HP > 2MP > Jackknife Maximum (M)",
+   "route": "5LP > 2LP > DRC > 5LP > 2HP > 2MP > Jackknife Maximum (H)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 3,
@@ -1104,6 +1208,37 @@
    }
   },
   {
+   "route": "5LP > Double Rolling Sobat",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1410,
+     "median": 1285
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    }
+   },
+   "best": 1410,
+   "max_dist": 1.58,
+   "oki": {
+    "adv": 41,
+    "min": 34,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5LP > LP_MK > LP_MK_MK",
    "starter": "5LP",
    "position": "midscreen",
@@ -1157,6 +1292,37 @@
     "min": 3,
     "max": 26,
     "n": 7,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5LP > 2LP",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1110,
+     "median": 1110
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 600,
+     "median": 600
+    }
+   },
+   "best": 1110,
+   "max_dist": 0.93,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
+    "n": 2,
     "knockdown": "none"
    }
   },
@@ -1292,32 +1458,6 @@
     "min": 34,
     "max": 34,
     "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Air Slasher (H) > DR > 5HP > Machine Gun Upper (H) > 4_L_Macinegunapper",
-   "starter": "Air Slasher (H)",
-   "position": "corner",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "reversal": {
-     "n": 2,
-     "best": 2803,
-     "median": 2744
-    }
-   },
-   "best": 2803,
-   "max_dist": 2.15,
-   "oki": {
-    "adv": 44,
-    "min": 44,
-    "max": 44,
-    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -1348,7 +1488,7 @@
    }
   },
   {
-   "route": "Air Slasher (H) > Jackknife Maximum (M)",
+   "route": "Air Slasher (H) > Jackknife Maximum (H)",
    "starter": "Air Slasher (H)",
    "position": "corner",
    "drive": 0,
@@ -1379,7 +1519,38 @@
    }
   },
   {
-   "route": "Drive Impact > 2HP > 2MP > Jackknife Maximum (M)",
+   "route": "Air Slasher (H) > DR > 5HP > Jackknife Maximum (H)",
+   "starter": "Air Slasher (H)",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2125,
+     "median": 2125
+    },
+    "reversal": {
+     "n": 2,
+     "best": 2443,
+     "median": 2318
+    }
+   },
+   "best": 2443,
+   "max_dist": 3.15,
+   "oki": {
+    "adv": 37,
+    "min": 36,
+    "max": 40,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Drive Impact > 2HP > 2MP > Jackknife Maximum (H)",
    "starter": "Drive Impact",
    "position": "midscreen",
    "drive": 0,
@@ -1405,8 +1576,8 @@
    }
   },
   {
-   "route": "Jus Cool > 2MP > Double Rolling Sobat",
-   "starter": "Jus Cool",
+   "route": "Jus Cool (L) > 2MP > Double Rolling Sobat",
+   "starter": "Jus Cool (L)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -1436,13 +1607,13 @@
    }
   },
   {
-   "route": "Jus Cool > 2MP > Jackknife Maximum (M)",
-   "starter": "Jus Cool",
+   "route": "Jus Cool (L) > 2MP > Jackknife Maximum (H)",
+   "starter": "Jus Cool (L)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1451,18 +1622,44 @@
      "median": 2350
     },
     "punish counter": {
-     "n": 4,
+     "n": 1,
      "best": 2350,
-     "median": 2158
+     "median": 2350
     }
    },
    "best": 2350,
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Jus Cool (M) > 2MP > Jackknife Maximum (M)",
+   "starter": "Jus Cool (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 3,
+     "best": 2158,
+     "median": 2158
+    }
+   },
+   "best": 2158,
    "max_dist": 1.07,
    "oki": {
     "adv": 42,
     "min": 42,
     "max": 42,
-    "n": 5,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -1529,7 +1726,7 @@
    }
   },
   {
-   "route": "j.MK > 2MP > Jackknife Maximum (M)",
+   "route": "j.MK > 2MP > Jackknife Maximum (H)",
    "starter": "j.MK",
    "position": "midscreen",
    "drive": 0,
@@ -1562,69 +1759,6 @@
  ],
  "composed": [
   {
-   "route": "2HK > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2HK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 3780,
-     "median": 3780
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3780,
-     "median": 3780
-    }
-   },
-   "best": 3780,
-   "max_dist": 0.44,
-   "oki": null,
-   "composed_from": "2HK > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
-   "route": "2HP > 2MP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2455,
-     "median": 2455
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 4030,
-     "median": 3480
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4550,
-     "median": 4550
-    }
-   },
-   "best": 4550,
-   "max_dist": 0.7,
-   "oki": null,
-   "composed_from": "2HP > 2MP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
    "route": "2HP > 2MP > Jackknife Maximum (M) > Super Lv1",
    "starter": "2HP",
    "position": "corner",
@@ -1636,26 +1770,26 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2485,
-     "median": 2485
+     "best": 2595,
+     "median": 2595
     },
     "counter hit": {
      "n": 1,
-     "best": 3649,
-     "median": 3649
+     "best": 3759,
+     "median": 3759
     },
     "punish counter": {
-     "n": 2,
-     "best": 4550,
-     "median": 4015
+     "n": 1,
+     "best": 4660,
+     "median": 4660
     }
    },
-   "best": 4550,
-   "max_dist": 0.86,
+   "best": 4660,
+   "max_dist": 0.75,
    "oki": null,
    "composed_from": "2HP > 2MP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
+   "super_add": 990,
+   "super_add_n": 2,
    "transition_seen": 11
   },
   {
@@ -1670,113 +1804,21 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 4210,
-     "median": 4210
+     "best": 4320,
+     "median": 4320
     },
     "punish counter": {
      "n": 1,
-     "best": 4210,
-     "median": 4210
+     "best": 4320,
+     "median": 4320
     }
    },
-   "best": 4210,
+   "best": 4320,
    "max_dist": 1.48,
    "oki": null,
    "composed_from": "2HP > 5HP > 2LP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
-   "route": "2HP > 5HP > Jus Cool (OD) > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 2,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3950,
-     "median": 3950
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3950,
-     "median": 3950
-    }
-   },
-   "best": 3950,
-   "max_dist": 0.7,
-   "oki": null,
-   "composed_from": "2HP > 5HP > Jus Cool (OD) > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
-   "route": "2HP > 5HP > 2LP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 3690,
-     "median": 3690
-    },
-    "punish counter": {
-     "n": 5,
-     "best": 3690,
-     "median": 3690
-    }
-   },
-   "best": 3690,
-   "max_dist": 1.48,
-   "oki": null,
-   "composed_from": "2HP > 5HP > 2LP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
-   "route": "2HP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 8,
-     "best": 3660,
-     "median": 3660
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 3660,
-     "median": 3660
-    },
-    "reversal": {
-     "n": 1,
-     "best": 3500,
-     "median": 3500
-    }
-   },
-   "best": 3660,
-   "max_dist": 1.43,
-   "oki": null,
-   "composed_from": "2HP > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 3,
+   "super_add": 990,
+   "super_add_n": 2,
    "transition_seen": 11
   },
   {
@@ -1791,20 +1833,20 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3137,
-     "median": 3137
+     "best": 3075,
+     "median": 3075
     },
     "punish counter": {
      "n": 2,
-     "best": 3137,
-     "median": 3137
+     "best": 3075,
+     "median": 3075
     }
    },
-   "best": 3137,
+   "best": 3075,
    "max_dist": 1.81,
    "oki": null,
    "composed_from": "2HP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -1820,21 +1862,21 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2750,
-     "median": 2490
+     "best": 2860,
+     "median": 2860
     },
     "counter hit": {
-     "n": 2,
-     "best": 2780,
-     "median": 2780
+     "n": 3,
+     "best": 2890,
+     "median": 2890
     }
    },
-   "best": 2780,
-   "max_dist": 1.16,
+   "best": 2890,
+   "max_dist": 1.07,
    "oki": null,
    "composed_from": "2LK > 2LP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
+   "super_add": 990,
+   "super_add_n": 2,
    "transition_seen": 11
   },
   {
@@ -1849,15 +1891,15 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 2387,
-     "median": 2357
+     "best": 2325,
+     "median": 2295
     }
    },
-   "best": 2387,
+   "best": 2325,
    "max_dist": 1.13,
    "oki": null,
    "composed_from": "2LK > 2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -1873,75 +1915,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 2357,
-     "median": 2352
+     "best": 2295,
+     "median": 2290
     }
    },
-   "best": 2357,
+   "best": 2295,
    "max_dist": 1.19,
    "oki": null,
    "composed_from": "2LK > 2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
-  },
-  {
-   "route": "2LK > 2LP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2LK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 2310,
-     "median": 2230
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 2270,
-     "median": 2270
-    }
-   },
-   "best": 2310,
-   "max_dist": 1.21,
-   "oki": null,
-   "composed_from": "2LK > 2LP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
-   "route": "2LP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 1,
-     "best": 2990,
-     "median": 2990
-    },
-    "reversal": {
-     "n": 1,
-     "best": 2710,
-     "median": 2710
-    }
-   },
-   "best": 2990,
-   "max_dist": 0.8,
-   "oki": null,
-   "composed_from": "2LP > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 3,
-   "transition_seen": 11
   },
   {
    "route": "2LP > Double Rolling Sobat > Super Lv3_SaturdayNight",
@@ -1955,25 +1939,25 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2527,
-     "median": 2527
+     "best": 2465,
+     "median": 2465
     },
     "counter hit": {
      "n": 4,
-     "best": 2587,
-     "median": 2532
+     "best": 2525,
+     "median": 2470
     },
     "punish counter": {
      "n": 1,
-     "best": 2337,
-     "median": 2337
+     "best": 2275,
+     "median": 2275
     }
    },
-   "best": 2587,
+   "best": 2525,
    "max_dist": 1.61,
    "oki": null,
    "composed_from": "2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -1987,82 +1971,58 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "counter hit": {
+    "clean hit": {
      "n": 1,
-     "best": 2477,
-     "median": 2477
+     "best": 2465,
+     "median": 2465
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 2416,
+     "median": 2415
     },
     "reversal": {
      "n": 1,
-     "best": 2477,
-     "median": 2477
+     "best": 2415,
+     "median": 2415
     }
    },
-   "best": 2477,
+   "best": 2465,
    "max_dist": 1.43,
    "oki": null,
    "composed_from": "2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
   {
-   "route": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (M) > Super Lv1",
+   "route": "2MP > Jus Cool (OD) > Jus Cool > Double Rolling Sobat > Super Lv3_SaturdayNight",
    "starter": "2MP",
    "position": "corner",
-   "drive": 3,
-   "super": 1,
+   "drive": 2,
+   "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4071,
-     "median": 4071
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 4551,
-     "median": 4191
+     "best": 3725,
+     "median": 3725
     },
     "punish counter": {
      "n": 1,
-     "best": 4551,
-     "median": 4551
+     "best": 4235,
+     "median": 4235
     }
    },
-   "best": 4551,
-   "max_dist": 1.11,
+   "best": 4235,
+   "max_dist": 1.05,
    "oki": null,
-   "composed_from": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 6,
-   "transition_seen": 11
-  },
-  {
-   "route": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 4,
-     "best": 4551,
-     "median": 4191
-    }
-   },
-   "best": 4551,
-   "max_dist": 1.12,
-   "oki": null,
-   "composed_from": "2MP > DRC > 5MP > 2HP > 2MP > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 6,
-   "transition_seen": 11
+   "composed_from": "2MP > Jus Cool (OD) > Jus Cool > Double Rolling Sobat",
+   "super_add": 1115,
+   "super_add_n": 2,
+   "transition_seen": 4
   },
   {
    "route": "2MP > Double Rolling Sobat > Super Lv3_SaturdayNight",
@@ -2076,46 +2036,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2237,
-     "median": 2237
+     "best": 2175,
+     "median": 2175
     }
    },
-   "best": 2237,
+   "best": 2175,
    "max_dist": 0.77,
    "oki": null,
    "composed_from": "2MP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
-  },
-  {
-   "route": "3MK > 2MP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "3MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3360,
-     "median": 3360
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 3360,
-     "median": 3360
-    }
-   },
-   "best": 3360,
-   "max_dist": 1.33,
-   "oki": null,
-   "composed_from": "3MK > 2MP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
   },
   {
    "route": "3MK > 2LP > Double Rolling Sobat > Super Lv3_SaturdayNight",
@@ -2129,15 +2060,15 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3117,
-     "median": 3117
+     "best": 3055,
+     "median": 3055
     }
    },
-   "best": 3117,
+   "best": 3055,
    "max_dist": 1.27,
    "oki": null,
    "composed_from": "3MK > 2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -2153,16 +2084,16 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 4382,
-     "median": 4382
+     "best": 3972,
+     "median": 3972
     }
    },
-   "best": 4382,
+   "best": 3972,
    "max_dist": 1.49,
    "oki": null,
    "composed_from": "5HK > DR > 5MP > 2HP > 2MP > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 6,
+   "super_add": 990,
+   "super_add_n": 2,
    "transition_seen": 11
   },
   {
@@ -2177,51 +2108,22 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2277,
-     "median": 2277
+     "best": 2215,
+     "median": 2215
     },
     "counter hit": {
      "n": 1,
-     "best": 2337,
-     "median": 2337
+     "best": 2275,
+     "median": 2275
     }
    },
-   "best": 2337,
+   "best": 2275,
    "max_dist": 1.23,
    "oki": null,
    "composed_from": "5LK > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
-  },
-  {
-   "route": "5LP > 2LP > DRC > 5LP > 2HP > 2MP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3279,
-     "median": 3279
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3279,
-     "median": 3279
-    }
-   },
-   "best": 3279,
-   "max_dist": 1.19,
-   "oki": null,
-   "composed_from": "5LP > 2LP > DRC > 5LP > 2HP > 2MP > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 6,
-   "transition_seen": 11
   },
   {
    "route": "5LP > 4HK > Double Rolling Sobat > Super Lv3_SaturdayNight",
@@ -2235,15 +2137,15 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 3157,
-     "median": 3157
+     "best": 3095,
+     "median": 3095
     }
    },
-   "best": 3157,
+   "best": 3095,
    "max_dist": 1.14,
    "oki": null,
    "composed_from": "5LP > 4HK > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -2259,15 +2161,15 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 3157,
-     "median": 3157
+     "best": 3095,
+     "median": 3095
     }
    },
-   "best": 3157,
+   "best": 3095,
    "max_dist": 1.4,
    "oki": null,
    "composed_from": "5LP > 4HK > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -2283,15 +2185,15 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 2667,
-     "median": 2587
+     "best": 2605,
+     "median": 2525
     }
    },
-   "best": 2667,
+   "best": 2605,
    "max_dist": 1.1,
    "oki": null,
    "composed_from": "5LP > 2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -2307,20 +2209,49 @@
    "damage": {
     "counter hit": {
      "n": 4,
-     "best": 2587,
-     "median": 2477
+     "best": 2525,
+     "median": 2415
     },
     "reversal": {
      "n": 2,
-     "best": 2587,
-     "median": 2532
+     "best": 2525,
+     "median": 2470
     }
    },
-   "best": 2587,
+   "best": 2525,
    "max_dist": 1.12,
    "oki": null,
    "composed_from": "5LP > 2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
+   "super_add_n": 2,
+   "transition_seen": 4
+  },
+  {
+   "route": "5LP > Double Rolling Sobat > Super Lv3_SaturdayNight",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2525,
+     "median": 2400
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2525,
+     "median": 2525
+    }
+   },
+   "best": 2525,
+   "max_dist": 1.58,
+   "oki": null,
+   "composed_from": "5LP > Double Rolling Sobat",
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
@@ -2336,46 +2267,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 2887,
-     "median": 2832
+     "best": 2825,
+     "median": 2770
     }
    },
-   "best": 2887,
+   "best": 2825,
    "max_dist": 0.76,
    "oki": null,
    "composed_from": "82LK > 2LP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
-  },
-  {
-   "route": "Air Slasher (H) > Jackknife Maximum (M) > Super Lv1",
-   "starter": "Air Slasher (H)",
-   "position": "corner",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3900,
-     "median": 3900
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 3900,
-     "median": 3900
-    }
-   },
-   "best": 3900,
-   "max_dist": 1.57,
-   "oki": null,
-   "composed_from": "Air Slasher (H) > Jackknife Maximum (M)",
-   "super_add": 1400,
-   "super_add_n": 3,
-   "transition_seen": 11
   },
   {
    "route": "Air Slasher (H) > DR > 5HP > Double Rolling Sobat > Super Lv3_SaturdayNight",
@@ -2389,45 +2291,21 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 3679,
-     "median": 3679
+     "best": 3617,
+     "median": 3617
     }
    },
-   "best": 3679,
+   "best": 3617,
    "max_dist": 2.91,
    "oki": null,
    "composed_from": "Air Slasher (H) > DR > 5HP > Double Rolling Sobat",
-   "super_add": 1177,
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
   {
-   "route": "Drive Impact > 2HP > 2MP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "Drive Impact",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2720,
-     "median": 2720
-    }
-   },
-   "best": 2720,
-   "max_dist": 0.74,
-   "oki": null,
-   "composed_from": "Drive Impact > 2HP > 2MP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
-   "route": "Jus Cool > 2MP > Double Rolling Sobat > Super Lv3_SaturdayNight",
-   "starter": "Jus Cool",
+   "route": "Jus Cool (L) > 2MP > Double Rolling Sobat > Super Lv3_SaturdayNight",
+   "starter": "Jus Cool (L)",
    "position": "midscreen",
    "drive": 0,
    "super": 3,
@@ -2437,26 +2315,26 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3597,
-     "median": 3597
+     "best": 3535,
+     "median": 3535
     },
     "punish counter": {
      "n": 1,
-     "best": 3597,
-     "median": 3597
+     "best": 3535,
+     "median": 3535
     }
    },
-   "best": 3597,
+   "best": 3535,
    "max_dist": 1.61,
    "oki": null,
-   "composed_from": "Jus Cool > 2MP > Double Rolling Sobat",
-   "super_add": 1177,
+   "composed_from": "Jus Cool (L) > 2MP > Double Rolling Sobat",
+   "super_add": 1115,
    "super_add_n": 2,
    "transition_seen": 4
   },
   {
-   "route": "Jus Cool > 2MP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "Jus Cool",
+   "route": "Jus Cool (M) > 2MP > Jackknife Maximum (M) > Super Lv1",
+   "starter": "Jus Cool (M)",
    "position": "midscreen",
    "drive": 0,
    "super": 1,
@@ -2464,52 +2342,18 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3230,
-     "median": 3230
-    },
     "punish counter": {
-     "n": 4,
-     "best": 3230,
-     "median": 3038
+     "n": 3,
+     "best": 3148,
+     "median": 3148
     }
    },
-   "best": 3230,
+   "best": 3148,
    "max_dist": 1.07,
    "oki": null,
-   "composed_from": "Jus Cool > 2MP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
-   "transition_seen": 11
-  },
-  {
-   "route": "j.MK > 2MP > Jackknife Maximum (M) > Super Lv1",
-   "starter": "j.MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 3418,
-     "median": 3120
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 3120,
-     "median": 3120
-    }
-   },
-   "best": 3418,
-   "max_dist": 1.45,
-   "oki": null,
-   "composed_from": "j.MK > 2MP > Jackknife Maximum (M)",
-   "super_add": 880,
-   "super_add_n": 3,
+   "composed_from": "Jus Cool (M) > 2MP > Jackknife Maximum (M)",
+   "super_add": 990,
+   "super_add_n": 2,
    "transition_seen": 11
   }
  ],

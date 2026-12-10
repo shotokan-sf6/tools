@@ -1,34 +1,8 @@
 {
  "character": "Ed",
- "built_from": "sf6.db combo_routes (1336 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1398 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
-  {
-   "route": "2HK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Uppercut (H)",
-   "starter": "2HK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 3150,
-     "median": 3150
-    }
-   },
-   "best": 3150,
-   "max_dist": 1.69,
-   "oki": {
-    "adv": -35,
-    "min": -78,
-    "max": 7,
-    "n": 2,
-    "knockdown": "hard knockdown"
-   }
-  },
   {
    "route": "2HK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Uppercut (H)",
    "starter": "2HK",
@@ -57,7 +31,33 @@
     "min": 7,
     "max": 38,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Uppercut (H)",
+   "starter": "2HK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3150,
+     "median": 3150
+    }
+   },
+   "best": 3150,
+   "max_dist": 1.69,
+   "oki": {
+    "adv": -35,
+    "min": -78,
+    "max": 7,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -87,6 +87,37 @@
     "adv": 24,
     "min": 9,
     "max": 40,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "starter": "2HK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2962,
+     "median": 2962
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2962,
+     "median": 2962
+    }
+   },
+   "best": 2962,
+   "max_dist": 1.48,
+   "oki": {
+    "adv": 21,
+    "min": 9,
+    "max": 34,
     "n": 2,
     "knockdown": "hard knockdown"
    }
@@ -191,7 +222,7 @@
     "min": 9,
     "max": 9,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -475,7 +506,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -484,44 +515,18 @@
      "median": 1070
     },
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 1230,
-     "median": 1170
+     "median": 1230
     }
    },
    "best": 1230,
    "max_dist": 0.83,
    "oki": {
-    "adv": 8,
+    "adv": 28,
     "min": 8,
     "max": 49,
-    "n": 5,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2LP > 2LK > Psycho Uppercut (M)",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 1180,
-     "median": 1180
-    }
-   },
-   "best": 1180,
-   "max_dist": 1.13,
-   "oki": {
-    "adv": 8,
-    "min": 8,
-    "max": 8,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -558,6 +563,32 @@
     "min": 8,
     "max": 8,
     "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 2LK > Psycho Uppercut (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1180,
+     "median": 1180
+    }
+   },
+   "best": 1180,
+   "max_dist": 1.13,
+   "oki": {
+    "adv": 8,
+    "min": 8,
+    "max": 8,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -621,6 +652,32 @@
     "max": 4,
     "n": 2,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "2MK > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch > Psycho Blitz (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3540,
+     "median": 3420
+    }
+   },
+   "best": 3540,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 21,
+    "min": 1,
+    "max": 42,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -769,6 +826,32 @@
    }
   },
   {
+   "route": "2MP > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2266,
+     "median": 2266
+    }
+   },
+   "best": 2266,
+   "max_dist": 1.18,
+   "oki": {
+    "adv": 9,
+    "min": 9,
+    "max": 9,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "2MP > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
    "starter": "2MP",
    "position": "corner",
@@ -907,48 +990,17 @@
    "oki": null
   },
   {
-   "route": "2MP > Psycho Spark > Psycho Shoot",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 1340,
-     "median": 1340
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1340,
-     "median": 1340
-    }
-   },
-   "best": 1340,
-   "max_dist": 0.91,
-   "oki": {
-    "adv": 15,
-    "min": 3,
-    "max": 27,
-    "n": 2,
-    "knockdown": "none"
-   }
-  },
-  {
    "route": "2MP > Psycho Flicker (L)",
    "starter": "2MP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 1140,
      "median": 1140
     },
@@ -959,12 +1011,12 @@
     }
    },
    "best": 1240,
-   "max_dist": 1.06,
+   "max_dist": 1.14,
    "oki": {
     "adv": 1,
     "min": 1,
-    "max": 1,
-    "n": 3,
+    "max": 24,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -975,11 +1027,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 5,
+     "n": 6,
      "best": 1140,
      "median": 1140
     }
@@ -990,7 +1042,7 @@
     "adv": 1,
     "min": 1,
     "max": 1,
-    "n": 5,
+    "n": 6,
     "knockdown": "none"
    }
   },
@@ -1272,6 +1324,37 @@
   {
    "route": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch > Psycho Uppercut (H)",
    "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3280,
+     "median": 3280
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3280,
+     "median": 3280
+    }
+   },
+   "best": 3280,
+   "max_dist": 1.79,
+   "oki": {
+    "adv": 39,
+    "min": 38,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch > Psycho Uppercut (H)",
+   "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -1301,19 +1384,19 @@
    }
   },
   {
-   "route": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Uppercut (H)",
+   "route": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Uppercut (M)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 1,
+   "killed": 0,
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 2962,
-     "median": 2962
+     "best": 3080,
+     "median": 3080
     },
     "punish counter": {
      "n": 1,
@@ -1322,12 +1405,12 @@
     }
    },
    "best": 3160,
-   "max_dist": 1.46,
+   "max_dist": 1.24,
    "oki": {
     "adv": 7,
     "min": 7,
-    "max": 7,
-    "n": 1,
+    "max": 8,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -1338,7 +1421,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1352,7 +1435,7 @@
      "median": 3130
     },
     "punish counter": {
-     "n": 4,
+     "n": 5,
      "best": 3130,
      "median": 3130
     }
@@ -1360,11 +1443,42 @@
    "best": 3130,
    "max_dist": 1.84,
    "oki": {
-    "adv": 44,
+    "adv": 45,
     "min": 44,
     "max": 45,
-    "n": 6,
+    "n": 7,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2960,
+     "median": 2960
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3120,
+     "median": 3120
+    }
+   },
+   "best": 3120,
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 8,
+    "min": 8,
+    "max": 9,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1400,13 +1514,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
-     "best": 2280,
-     "median": 1750
+     "n": 1,
+     "best": 1220,
+     "median": 1220
     },
     "counter hit": {
      "n": 1,
@@ -1425,7 +1539,7 @@
     "adv": 9,
     "min": 9,
     "max": 40,
-    "n": 4,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -1436,11 +1550,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
+     "best": 2440,
+     "median": 2440
+    },
+    "punish counter": {
+     "n": 1,
      "best": 2440,
      "median": 2440
     }
@@ -1448,11 +1567,11 @@
    "best": 2440,
    "max_dist": 1.57,
    "oki": {
-    "adv": 24,
+    "adv": 9,
     "min": 9,
     "max": 40,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "n": 3,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1706,37 +1825,6 @@
   {
    "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
    "starter": "5LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 1670,
-     "median": 1670
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1670,
-     "median": 1670
-    }
-   },
-   "best": 1670,
-   "max_dist": 0.96,
-   "oki": {
-    "adv": 42,
-    "min": 42,
-    "max": 42,
-    "n": 3,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
-   "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -1771,13 +1859,44 @@
    }
   },
   {
+   "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1670,
+     "median": 1670
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1670,
+     "median": 1670
+    }
+   },
+   "best": 1670,
+   "max_dist": 0.96,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5LP > Psycho Blitz (M)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 12,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1786,7 +1905,7 @@
      "median": 1290
     },
     "counter hit": {
-     "n": 11,
+     "n": 10,
      "best": 1350,
      "median": 1350
     }
@@ -1797,7 +1916,33 @@
     "adv": 39,
     "min": 8,
     "max": 49,
-    "n": 9,
+    "n": 8,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LP > 2LK > Psycho Uppercut (M)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 18,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 18,
+     "best": 1300,
+     "median": 1300
+    }
+   },
+   "best": 1300,
+   "max_dist": 1.39,
+   "oki": {
+    "adv": 8,
+    "min": 8,
+    "max": 39,
+    "n": 17,
     "knockdown": "back recovery"
    }
   },
@@ -1838,54 +1983,28 @@
    }
   },
   {
-   "route": "5LP > 2LK > Psycho Uppercut (M)",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 18,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 18,
-     "best": 1300,
-     "median": 1300
-    }
-   },
-   "best": 1300,
-   "max_dist": 1.39,
-   "oki": {
-    "adv": 8,
-    "min": 8,
-    "max": 39,
-    "n": 17,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "5LP > Psycho Blitz (L)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1290,
-     "median": 1225
+     "median": 1230
     }
    },
    "best": 1290,
-   "max_dist": 0.81,
+   "max_dist": 0.83,
    "oki": {
     "adv": 3,
     "min": 3,
-    "max": 3,
-    "n": 2,
+    "max": 8,
+    "n": 3,
     "knockdown": "none"
    }
   },
@@ -1958,11 +2077,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 1230,
      "median": 1230
     },
@@ -1973,12 +2092,12 @@
     }
    },
    "best": 1230,
-   "max_dist": 1.02,
+   "max_dist": 0.95,
    "oki": {
     "adv": 49,
-    "min": 8,
+    "min": 49,
     "max": 49,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -2103,7 +2222,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -2112,7 +2231,7 @@
      "median": 2722
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 2722,
      "median": 2722
     }
@@ -2122,8 +2241,8 @@
    "oki": {
     "adv": 9,
     "min": 9,
-    "max": 9,
-    "n": 5,
+    "max": 32,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -2227,11 +2346,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 15,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 1400,
      "median": 1400
     },
@@ -2252,7 +2371,7 @@
     "adv": 1,
     "min": 1,
     "max": 1,
-    "n": 13,
+    "n": 14,
     "knockdown": "none"
    }
   },
@@ -2299,7 +2418,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2308,18 +2427,18 @@
      "median": 1380
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1500,
      "median": 1500
     }
    },
    "best": 1500,
-   "max_dist": 1.86,
+   "max_dist": 1.93,
    "oki": {
     "adv": 4,
     "min": 4,
     "max": 35,
-    "n": 6,
+    "n": 7,
     "knockdown": "hard knockdown"
    }
   },
@@ -2356,22 +2475,27 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 2770,
      "median": 2770
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1384,
+     "median": 1384
     }
    },
    "best": 2770,
-   "max_dist": 0.73,
+   "max_dist": 0.89,
    "oki": {
-    "adv": 24,
+    "adv": 9,
     "min": 9,
     "max": 40,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -2490,17 +2614,48 @@
    }
   },
   {
+   "route": "5MP > 2LK > Psycho Uppercut (M)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1820,
+     "median": 1820
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1820,
+     "median": 1820
+    }
+   },
+   "best": 1820,
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 23,
+    "min": 8,
+    "max": 39,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "6HP > 2LK > Psycho Uppercut (M)",
    "starter": "6HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 5,
      "best": 2180,
      "median": 2180
     }
@@ -2511,7 +2666,7 @@
     "adv": 8,
     "min": 8,
     "max": 8,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -2677,17 +2832,48 @@
    }
   },
   {
+   "route": "j.HP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3510,
+     "median": 3510
+    }
+   },
+   "best": 3510,
+   "max_dist": 0.87,
+   "oki": {
+    "adv": 24,
+    "min": 9,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "j.HP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
    "starter": "j.HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 3,
+     "best": 3010,
+     "median": 3010
+    },
+    "punish counter": {
+     "n": 1,
      "best": 3010,
      "median": 3010
     }
@@ -2695,10 +2881,10 @@
    "best": 3010,
    "max_dist": 1.4,
    "oki": {
-    "adv": 40,
+    "adv": 24,
     "min": -51,
     "max": 40,
-    "n": 3,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
@@ -2905,7 +3091,7 @@
    "transition_seen": 4
   },
   {
-   "route": "2HK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "route": "2HK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
    "starter": "2HK",
    "position": "midscreen",
    "drive": 3,
@@ -2914,24 +3100,24 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4938,
-     "median": 4938
-    },
     "counter hit": {
      "n": 1,
-     "best": 5098,
-     "median": 5098
+     "best": 5114,
+     "median": 5114
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5114,
+     "median": 5114
     }
    },
-   "best": 5098,
-   "max_dist": 1.65,
+   "best": 5114,
+   "max_dist": 1.48,
    "oki": null,
-   "composed_from": "2HK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 16
+   "composed_from": "2HK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
   },
   {
    "route": "2HK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
@@ -2963,6 +3149,64 @@
    "transition_seen": 4
   },
   {
+   "route": "2HK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "2HK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4349,
+     "median": 4349
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4509,
+     "median": 4509
+    }
+   },
+   "best": 4509,
+   "max_dist": 1.65,
+   "oki": null,
+   "composed_from": "2HK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2HK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "2HK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4373,
+     "median": 4373
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4373,
+     "median": 4373
+    }
+   },
+   "best": 4373,
+   "max_dist": 1.48,
+   "oki": null,
+   "composed_from": "2HK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
    "route": "2HK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
    "starter": "2HK",
    "position": "midscreen",
@@ -2974,21 +3218,21 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4768,
-     "median": 4768
+     "best": 4179,
+     "median": 4179
     },
     "counter hit": {
      "n": 1,
-     "best": 4928,
-     "median": 4928
+     "best": 4339,
+     "median": 4339
     }
    },
-   "best": 4928,
+   "best": 4339,
    "max_dist": 0.95,
    "oki": null,
    "composed_from": "2HK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3036,7 +3280,7 @@
    "oki": null,
    "composed_from": "2HK > Psycho Blitz (H)",
    "super_add": 2000,
-   "super_add_n": 4,
+   "super_add_n": 3,
    "transition_seen": 16
   },
   {
@@ -3062,30 +3306,6 @@
    "super_add": 2152,
    "super_add_n": 2,
    "transition_seen": 4
-  },
-  {
-   "route": "2LK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
-   "starter": "2LK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 4008,
-     "median": 4008
-    }
-   },
-   "best": 4008,
-   "max_dist": 1.93,
-   "oki": null,
-   "composed_from": "2LK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 16
   },
   {
    "route": "2LK > DRC > 5LP > 5MP > 5MP_TC > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
@@ -3117,32 +3337,27 @@
    "transition_seen": 4
   },
   {
-   "route": "2LK > DRC > 5LP > 5MP > 5MP_TC > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "route": "2LK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
    "starter": "2LK",
-   "position": "corner",
+   "position": "midscreen",
    "drive": 3,
    "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3496,
-     "median": 3496
-    },
     "punish counter": {
-     "n": 1,
-     "best": 3496,
-     "median": 3496
+     "n": 2,
+     "best": 3419,
+     "median": 3419
     }
    },
-   "best": 3496,
-   "max_dist": 1.56,
+   "best": 3419,
+   "max_dist": 1.93,
    "oki": null,
-   "composed_from": "2LK > DRC > 5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "composed_from": "2LK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3200,7 +3415,36 @@
    "oki": null,
    "composed_from": "2LK > Psycho Blitz (H)",
    "super_add": 2000,
-   "super_add_n": 4,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LK > DRC > 5LP > 5MP > 5MP_TC > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2907,
+     "median": 2907
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2907,
+     "median": 2907
+    }
+   },
+   "best": 2907,
+   "max_dist": 1.56,
+   "oki": null,
+   "composed_from": "2LK > DRC > 5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3219,9 +3463,9 @@
      "median": 2609
     },
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 2769,
-     "median": 2709
+     "median": 2769
     }
    },
    "best": 2769,
@@ -3230,7 +3474,7 @@
    "composed_from": "2LP > 5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "2LP > 5LP > Psycho Blitz (M) > SA3 Psycho Chamber",
@@ -3259,7 +3503,31 @@
    "composed_from": "2LP > 5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
+  },
+  {
+   "route": "2MK > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch > Psycho Blitz (M) > SA3 Psycho Chamber",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5079,
+     "median": 4959
+    }
+   },
+   "best": 5079,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "2MK > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch > Psycho Blitz (M)",
+   "super_add": 1539,
+   "super_add_n": 2,
+   "transition_seen": 4
   },
   {
    "route": "2MP > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
@@ -3315,6 +3583,30 @@
    "transition_seen": 4
   },
   {
+   "route": "2MP > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4418,
+     "median": 4418
+    }
+   },
+   "best": 4418,
+   "max_dist": 1.18,
+   "oki": null,
+   "composed_from": "2MP > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
+  },
+  {
    "route": "2MP > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
    "starter": "2MP",
    "position": "corner",
@@ -3384,21 +3676,21 @@
    "damage": {
     "clean hit": {
      "n": 8,
-     "best": 4284,
-     "median": 4284
+     "best": 3695,
+     "median": 3695
     },
     "counter hit": {
      "n": 2,
-     "best": 4384,
-     "median": 4384
+     "best": 3795,
+     "median": 3795
     }
    },
-   "best": 4384,
+   "best": 3795,
    "max_dist": 1.4,
    "oki": null,
    "composed_from": "2MP > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3413,16 +3705,40 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 4284,
-     "median": 4284
+     "best": 3695,
+     "median": 3695
     }
    },
-   "best": 4284,
+   "best": 3695,
    "max_dist": 1.33,
    "oki": null,
    "composed_from": "2MP > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2MP > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3677,
+     "median": 3677
+    }
+   },
+   "best": 3677,
+   "max_dist": 1.18,
+   "oki": null,
+   "composed_from": "2MP > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3437,21 +3753,21 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4148,
-     "median": 4148
+     "best": 3559,
+     "median": 3559
     },
     "counter hit": {
      "n": 1,
-     "best": 4248,
-     "median": 4248
+     "best": 3659,
+     "median": 3659
     }
    },
-   "best": 4248,
+   "best": 3659,
    "max_dist": 1.29,
    "oki": null,
    "composed_from": "2MP > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3466,21 +3782,21 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4148,
-     "median": 4148
+     "best": 3559,
+     "median": 3559
     },
     "counter hit": {
      "n": 2,
-     "best": 4248,
-     "median": 4248
+     "best": 3659,
+     "median": 3659
     }
    },
-   "best": 4248,
+   "best": 3659,
    "max_dist": 1.26,
    "oki": null,
    "composed_from": "2MP > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3519,16 +3835,16 @@
    "damage": {
     "punish counter": {
      "n": 4,
-     "best": 3754,
-     "median": 3754
+     "best": 3165,
+     "median": 3165
     }
    },
-   "best": 3754,
+   "best": 3165,
    "max_dist": 0.76,
    "oki": null,
    "composed_from": "5HK > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3561,6 +3877,35 @@
    "transition_seen": 4
   },
   {
+   "route": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 5112,
+     "median": 5112
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5272,
+     "median": 5272
+    }
+   },
+   "best": 5272,
+   "max_dist": 1.49,
+   "oki": null,
+   "composed_from": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
+  },
+  {
    "route": "5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
    "starter": "5HP",
    "position": "midscreen",
@@ -3585,6 +3930,161 @@
    "transition_seen": 4
   },
   {
+   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3372,
+     "median": 3372
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4592,
+     "median": 4592
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4592,
+     "median": 4592
+    }
+   },
+   "best": 4592,
+   "max_dist": 1.34,
+   "oki": null,
+   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
+  },
+  {
+   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4592,
+     "median": 4592
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4592,
+     "median": 4592
+    }
+   },
+   "best": 4592,
+   "max_dist": 1.57,
+   "oki": null,
+   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
+  },
+  {
+   "route": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4371,
+     "median": 4371
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4531,
+     "median": 4531
+    }
+   },
+   "best": 4531,
+   "max_dist": 1.49,
+   "oki": null,
+   "composed_from": "5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3220,
+     "median": 3220
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4440,
+     "median": 4440
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4440,
+     "median": 4440
+    }
+   },
+   "best": 4440,
+   "max_dist": 1.34,
+   "oki": null,
+   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2000,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4440,
+     "median": 4440
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4440,
+     "median": 4440
+    }
+   },
+   "best": 4440,
+   "max_dist": 1.57,
+   "oki": null,
+   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2000,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
    "route": "5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
    "starter": "5HP",
    "position": "midscreen",
@@ -3596,132 +4096,16 @@
    "damage": {
     "punish counter": {
      "n": 3,
-     "best": 4810,
-     "median": 4810
+     "best": 4221,
+     "median": 4221
     }
    },
-   "best": 4810,
+   "best": 4221,
    "max_dist": 1.51,
    "oki": null,
    "composed_from": "5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 16
-  },
-  {
-   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 4432,
-     "median": 3902
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 4592,
-     "median": 4592
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4592,
-     "median": 4592
-    }
-   },
-   "best": 4592,
-   "max_dist": 1.34,
-   "oki": null,
-   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2152,
+   "super_add": 1411,
    "super_add_n": 2,
-   "transition_seen": 4
-  },
-  {
-   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4592,
-     "median": 4592
-    }
-   },
-   "best": 4592,
-   "max_dist": 1.57,
-   "oki": null,
-   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2152,
-   "super_add_n": 2,
-   "transition_seen": 4
-  },
-  {
-   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 4280,
-     "median": 3750
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 4440,
-     "median": 4440
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4440,
-     "median": 4440
-    }
-   },
-   "best": 4440,
-   "max_dist": 1.34,
-   "oki": null,
-   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 4,
-   "transition_seen": 16
-  },
-  {
-   "route": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4440,
-     "median": 4440
-    }
-   },
-   "best": 4440,
-   "max_dist": 1.57,
-   "oki": null,
-   "composed_from": "5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 4,
    "transition_seen": 16
   },
   {
@@ -3749,64 +4133,6 @@
    "max_dist": 1.29,
    "oki": null,
    "composed_from": "5LP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2152,
-   "super_add_n": 2,
-   "transition_seen": 4
-  },
-  {
-   "route": "5LP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 4196,
-     "median": 4080
-    },
-    "punish counter": {
-     "n": 3,
-     "best": 4080,
-     "median": 3040
-    }
-   },
-   "best": 4196,
-   "max_dist": 1.29,
-   "oki": null,
-   "composed_from": "5LP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 16
-  },
-  {
-   "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
-   "starter": "5LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 3822,
-     "median": 3822
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3822,
-     "median": 3822
-    }
-   },
-   "best": 3822,
-   "max_dist": 0.96,
-   "oki": null,
-   "composed_from": "5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
    "super_add": 2152,
    "super_add_n": 2,
    "transition_seen": 4
@@ -3846,7 +4172,7 @@
    "transition_seen": 4
   },
   {
-   "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
    "starter": "5LP",
    "position": "corner",
    "drive": 0,
@@ -3857,22 +4183,22 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3670,
-     "median": 3670
+     "best": 3822,
+     "median": 3822
     },
     "punish counter": {
      "n": 1,
-     "best": 3670,
-     "median": 3670
+     "best": 3822,
+     "median": 3822
     }
    },
-   "best": 3670,
+   "best": 3822,
    "max_dist": 0.96,
    "oki": null,
    "composed_from": "5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 4,
-   "transition_seen": 16
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
   },
   {
    "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H) > SA3 Psycho Chamber",
@@ -3905,7 +4231,65 @@
    "oki": null,
    "composed_from": "5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
    "super_add": 2000,
-   "super_add_n": 4,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "5LP > 5MP > 5MP_TC > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "5LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3670,
+     "median": 3670
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3670,
+     "median": 3670
+    }
+   },
+   "best": 3670,
+   "max_dist": 0.96,
+   "oki": null,
+   "composed_from": "5LP > 5MP > 5MP_TC > Psycho Blitz (H)",
+   "super_add": 2000,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "5LP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3607,
+     "median": 3491
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3491,
+     "median": 2451
+    }
+   },
+   "best": 3607,
+   "max_dist": 1.29,
+   "oki": null,
+   "composed_from": "5LP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -3924,7 +4308,7 @@
      "median": 2829
     },
     "counter hit": {
-     "n": 11,
+     "n": 10,
      "best": 2889,
      "median": 2889
     }
@@ -3935,7 +4319,7 @@
    "composed_from": "5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "5LP > 2LP > 5LP > Psycho Blitz (M) > SA3 Psycho Chamber",
@@ -3969,7 +4353,7 @@
    "composed_from": "5LP > 2LP > 5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "5LP > 2LK > Psycho Blitz (M) > SA3 Psycho Chamber",
@@ -3993,7 +4377,7 @@
    "composed_from": "5LP > 2LK > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "5LP > Psycho Blitz (M) > SA3 Psycho Chamber",
@@ -4006,7 +4390,7 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 2769,
      "median": 2769
     },
@@ -4017,12 +4401,12 @@
     }
    },
    "best": 2769,
-   "max_dist": 1.02,
+   "max_dist": 0.95,
    "oki": null,
    "composed_from": "5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "5MK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
@@ -4069,7 +4453,7 @@
      "median": 4874
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 4874,
      "median": 4874
     }
@@ -4078,6 +4462,69 @@
    "max_dist": 2.27,
    "oki": null,
    "composed_from": "5MK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
+  },
+  {
+   "route": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4720,
+     "median": 4720
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 4840,
+     "median": 4840
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4840,
+     "median": 4840
+    }
+   },
+   "best": 4840,
+   "max_dist": 2.07,
+   "oki": null,
+   "composed_from": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
+  },
+  {
+   "route": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
+   "starter": "5MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4720,
+     "median": 4720
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 4840,
+     "median": 4840
+    }
+   },
+   "best": 4840,
+   "max_dist": 1.62,
+   "oki": null,
+   "composed_from": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
    "super_add": 2152,
    "super_add_n": 2,
    "transition_seen": 4
@@ -4094,85 +4541,22 @@
    "damage": {
     "counter hit": {
      "n": 4,
-     "best": 4858,
-     "median": 4858
+     "best": 4269,
+     "median": 4269
     },
     "punish counter": {
      "n": 3,
-     "best": 4858,
-     "median": 4858
+     "best": 4269,
+     "median": 4269
     }
    },
-   "best": 4858,
+   "best": 4269,
    "max_dist": 2.17,
    "oki": null,
    "composed_from": "5MK > DRC > 5HK > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
-  },
-  {
-   "route": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
-   "starter": "5MK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 4720,
-     "median": 4720
-    },
-    "counter hit": {
-     "n": 6,
-     "best": 4840,
-     "median": 4840
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4840,
-     "median": 4840
-    }
-   },
-   "best": 4840,
-   "max_dist": 2.07,
-   "oki": null,
-   "composed_from": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2152,
-   "super_add_n": 2,
-   "transition_seen": 4
-  },
-  {
-   "route": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4720,
-     "median": 4720
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 4840,
-     "median": 4840
-    }
-   },
-   "best": 4840,
-   "max_dist": 1.62,
-   "oki": null,
-   "composed_from": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2152,
-   "super_add_n": 2,
-   "transition_seen": 4
   },
   {
    "route": "5MK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
@@ -4186,21 +4570,21 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 4722,
-     "median": 4722
+     "best": 4133,
+     "median": 4133
     },
     "punish counter": {
-     "n": 2,
-     "best": 4722,
-     "median": 4722
+     "n": 3,
+     "best": 4133,
+     "median": 4133
     }
    },
-   "best": 4722,
+   "best": 4133,
    "max_dist": 2.27,
    "oki": null,
    "composed_from": "5MK > DRC > 5HP > 2MK > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -4215,26 +4599,26 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4568,
-     "median": 4568
+     "best": 3979,
+     "median": 3979
     },
     "counter hit": {
      "n": 6,
-     "best": 4688,
-     "median": 4688
+     "best": 4099,
+     "median": 4099
     },
     "punish counter": {
      "n": 1,
-     "best": 4688,
-     "median": 4688
+     "best": 4099,
+     "median": 4099
     }
    },
-   "best": 4688,
+   "best": 4099,
    "max_dist": 2.07,
    "oki": null,
    "composed_from": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -4249,21 +4633,21 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 4568,
-     "median": 4568
+     "best": 3979,
+     "median": 3979
     },
     "counter hit": {
      "n": 1,
-     "best": 4688,
-     "median": 4688
+     "best": 4099,
+     "median": 4099
     }
    },
-   "best": 4688,
+   "best": 4099,
    "max_dist": 1.62,
    "oki": null,
    "composed_from": "5MK > DRC > 5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -4291,30 +4675,6 @@
    "transition_seen": 4
   },
   {
-   "route": "5MP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H) > SA3 Psycho Chamber",
-   "starter": "5MP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 5270,
-     "median": 4452
-    }
-   },
-   "best": 5270,
-   "max_dist": 1.02,
-   "oki": null,
-   "composed_from": "5MP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 16
-  },
-  {
    "route": "5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
    "starter": "5MP",
    "position": "midscreen",
@@ -4328,10 +4688,15 @@
      "n": 2,
      "best": 4922,
      "median": 4922
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3536,
+     "median": 3536
     }
    },
    "best": 4922,
-   "max_dist": 0.73,
+   "max_dist": 0.89,
    "oki": null,
    "composed_from": "5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
    "super_add": 2152,
@@ -4339,7 +4704,7 @@
    "transition_seen": 4
   },
   {
-   "route": "5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "route": "5MP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H) > SA3 Psycho Chamber",
    "starter": "5MP",
    "position": "midscreen",
    "drive": 0,
@@ -4348,18 +4713,18 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "counter hit": {
+    "punish counter": {
      "n": 2,
-     "best": 4770,
-     "median": 4770
+     "best": 4681,
+     "median": 3863
     }
    },
-   "best": 4770,
-   "max_dist": 0.73,
+   "best": 4681,
+   "max_dist": 1.02,
    "oki": null,
-   "composed_from": "5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "composed_from": "5MP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -4407,7 +4772,36 @@
    "oki": null,
    "composed_from": "5MP > 5MP_TC > Psycho Blitz (H)",
    "super_add": 2000,
-   "super_add_n": 4,
+   "super_add_n": 3,
+   "transition_seen": 16
+  },
+  {
+   "route": "5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4181,
+     "median": 4181
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2795,
+     "median": 2795
+    }
+   },
+   "best": 4181,
+   "max_dist": 0.89,
+   "oki": null,
+   "composed_from": "5MP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -4446,16 +4840,16 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3700,
-     "median": 3700
+     "best": 3111,
+     "median": 3111
     }
    },
-   "best": 3700,
+   "best": 3111,
    "max_dist": 1.38,
    "oki": null,
    "composed_from": "Drive Impact > 2HK > 2HK_TC > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -4494,17 +4888,41 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 4960,
-     "median": 4960
+     "best": 4371,
+     "median": 4371
     }
    },
-   "best": 4960,
+   "best": 4371,
    "max_dist": 3.14,
    "oki": null,
    "composed_from": "Psycho Flicker (M) > Psycho Anchor > Psycho Flicker > Psycho Anchor > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
+  },
+  {
+   "route": "j.HP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 5662,
+     "median": 5662
+    }
+   },
+   "best": 5662,
+   "max_dist": 0.87,
+   "oki": null,
+   "composed_from": "j.HP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
+   "super_add": 2152,
+   "super_add_n": 2,
+   "transition_seen": 4
   },
   {
    "route": "j.HP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
@@ -4520,6 +4938,11 @@
      "n": 3,
      "best": 5162,
      "median": 5162
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5162,
+     "median": 5162
     }
    },
    "best": 5162,
@@ -4529,6 +4952,30 @@
    "super_add": 2152,
    "super_add_n": 2,
    "transition_seen": 4
+  },
+  {
+   "route": "j.HP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H) > SA3 Psycho Chamber",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4921,
+     "median": 4921
+    }
+   },
+   "best": 4921,
+   "max_dist": 0.87,
+   "oki": null,
+   "composed_from": "j.HP > 5HP > Psycho Flicker > Psycho Anchor > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (H)",
+   "super_add": 1411,
+   "super_add_n": 2,
+   "transition_seen": 16
   },
   {
    "route": "j.HP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H) > SA3 Psycho Chamber",
@@ -4542,16 +4989,21 @@
    "damage": {
     "counter hit": {
      "n": 3,
-     "best": 5010,
-     "median": 5010
+     "best": 4421,
+     "median": 4421
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4421,
+     "median": 4421
     }
    },
-   "best": 5010,
+   "best": 4421,
    "max_dist": 1.4,
    "oki": null,
    "composed_from": "j.HP > 5HP > Kill Rush > Kill Switch > Psycho Blitz (H)",
-   "super_add": 2000,
-   "super_add_n": 3,
+   "super_add": 1411,
+   "super_add_n": 2,
    "transition_seen": 16
   },
   {
@@ -4581,7 +5033,7 @@
    "composed_from": "j.LK > 5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "j.MP > 5MP > 5MP_TC > Psycho Blitz (H) > Critical Art (Psycho Chamber)",
@@ -4638,7 +5090,7 @@
    "oki": null,
    "composed_from": "j.MP > 5MP > 5MP_TC > Psycho Blitz (H)",
    "super_add": 2000,
-   "super_add_n": 4,
+   "super_add_n": 3,
    "transition_seen": 16
   },
   {
@@ -4668,7 +5120,7 @@
    "composed_from": "j.MP > 5MP > 5MP_TC > Psycho Flicker (H) > Kill Rush > Kill Switch (L) > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "j.MP > 5LP > Psycho Blitz (M) > SA3 Psycho Chamber",
@@ -4692,7 +5144,7 @@
    "composed_from": "j.MP > 5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   },
   {
    "route": "j.MP > 2LP > 5LP > Psycho Blitz (M) > SA3 Psycho Chamber",
@@ -4716,7 +5168,7 @@
    "composed_from": "j.MP > 2LP > 5LP > Psycho Blitz (M)",
    "super_add": 1539,
    "super_add_n": 2,
-   "transition_seen": 3
+   "transition_seen": 4
   }
  ],
  "hand": []

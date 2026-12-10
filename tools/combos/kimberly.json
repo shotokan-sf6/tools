@@ -1,6 +1,6 @@
 {
  "character": "Kimberly",
- "built_from": "sf6.db combo_routes (2716 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (2833 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
@@ -30,42 +30,6 @@
    }
   },
   {
-   "route": "2HP > 2LP > Bushin Senpukyaku",
-   "starter": "2HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2097,
-     "median": 2011
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 2070,
-     "median": 2070
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2241,
-     "median": 2241
-    }
-   },
-   "best": 2241,
-   "max_dist": 1.29,
-   "oki": {
-    "adv": 37,
-    "min": 37,
-    "max": 37,
-    "n": 4,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "2HP > Sprint > HK (OD)",
    "starter": "2HP",
    "position": "corner",
@@ -89,6 +53,37 @@
     "max": 25,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HP > 2LP > Bushin Senpukyaku",
+   "starter": "2HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2097,
+     "median": 2011
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2070,
+     "median": 2070
+    }
+   },
+   "best": 2097,
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 37,
+    "min": 37,
+    "max": 37,
+    "n": 3,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -123,38 +118,7 @@
    }
   },
   {
-   "route": "2HP > Sprint > jump > Sprint > jump kick",
-   "starter": "2HP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1674,
-     "median": 1674
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1818,
-     "median": 1818
-    }
-   },
-   "best": 1818,
-   "max_dist": 1.04,
-   "oki": {
-    "adv": 54,
-    "min": 50,
-    "max": 59,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2HP > Vagabond Edge (H) > Tengu Stone",
+   "route": "2HP > Vagabond Edge (H) > Tengu Stone (H)",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
@@ -262,7 +226,7 @@
    }
   },
   {
-   "route": "2LK > 2LP > DRC (burnout) > 2LP > 2HP > Vagabond Edge (H) > Tengu Stone",
+   "route": "2LK > 2LP > DRC (burnout) > 2LP > 2HP > Vagabond Edge (H) > Tengu Stone (H)",
    "starter": "2LK",
    "position": "corner",
    "drive": 3,
@@ -329,7 +293,7 @@
    }
   },
   {
-   "route": "2LK > 5HP > Sprint > jump > Sprint > jump kick",
+   "route": "2LK > 5HP > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "2LK",
    "position": "midscreen",
    "drive": 0,
@@ -547,11 +511,11 @@
    "drive": 0,
    "super": 3,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 3215,
      "median": 3215
     },
@@ -567,7 +531,7 @@
     "adv": 16,
     "min": 16,
     "max": 16,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -598,31 +562,6 @@
    }
   },
   {
-   "route": "2LP > 5MP > DRC > 2HP > 2MP > 5MP > DRC (burnout) > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump > SA1 Bushin Beats",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 6,
-   "super": 1,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 2,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 2407,
-     "median": 2407
-    },
-    "reversal": {
-     "n": 1,
-     "best": 2829,
-     "median": 2829
-    }
-   },
-   "best": 2829,
-   "max_dist": 1.3,
-   "oki": null
-  },
-  {
    "route": "2LP > 2MP > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
    "starter": "2LP",
    "position": "midscreen",
@@ -649,7 +588,7 @@
    }
   },
   {
-   "route": "2LP > 5MP > 5MP~HP target combo > Sprint > MK > Bushin Senpukyaku",
+   "route": "2LP > 5MP > 5MP~HP target combo > Sprint > MK > Bushin Senpukyaku (M)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
@@ -809,33 +748,64 @@
    }
   },
   {
+   "route": "2LP > 5MP > 5MP~HP target combo > Vagabond Edge (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1656,
+     "median": 1656
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1656,
+     "median": 1656
+    }
+   },
+   "best": 1656,
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 26,
+    "min": 26,
+    "max": 26,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2LP > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 1656,
      "median": 1656
     },
     "punish counter": {
-     "n": 3,
-     "best": 1656,
-     "median": 1656
+     "n": 1,
+     "best": 1494,
+     "median": 1494
     }
    },
    "best": 1656,
    "max_dist": 1.18,
    "oki": {
-    "adv": 26,
+    "adv": 30,
     "min": 26,
     "max": 35,
-    "n": 5,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -938,33 +908,33 @@
    }
   },
   {
-   "route": "2LP > Bushin Senpukyaku",
+   "route": "2LP > Bushin Senpukyaku (H)",
    "starter": "2LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 1574,
-     "median": 1431
+     "median": 1502
     }
    },
    "best": 1574,
    "max_dist": 0.7,
    "oki": {
-    "adv": 38,
+    "adv": 37,
     "min": 37,
     "max": 38,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "2LP > 2MP > Vagabond Edge (L)",
+   "route": "2LP > 2MP > Vagabond Edge (M)",
    "starter": "2LP",
    "position": "corner",
    "drive": 0,
@@ -1018,37 +988,6 @@
     "max": 47,
     "n": 4,
     "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2LP > Bushin Senpukyaku",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1377,
-     "median": 1377
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1260,
-     "median": 1260
-    }
-   },
-   "best": 1377,
-   "max_dist": 0.71,
-   "oki": {
-    "adv": 42,
-    "min": 37,
-    "max": 47,
-    "n": 2,
-    "knockdown": "back recovery"
    }
   },
   {
@@ -1145,32 +1084,6 @@
    }
   },
   {
-   "route": "2LP > 5LP > Vagabond Edge (L)",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "reversal": {
-     "n": 2,
-     "best": 1215,
-     "median": 1215
-    }
-   },
-   "best": 1215,
-   "max_dist": 0.7,
-   "oki": {
-    "adv": 3,
-    "min": 3,
-    "max": 3,
-    "n": 2,
-    "knockdown": "none"
-   }
-  },
-  {
    "route": "2LP > Vagabond Edge (L)",
    "starter": "2LP",
    "position": "corner",
@@ -1208,6 +1121,32 @@
     "min": 3,
     "max": 28,
     "n": 15,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 5LP > Vagabond Edge (L)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "reversal": {
+     "n": 2,
+     "best": 1215,
+     "median": 1215
+    }
+   },
+   "best": 1215,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
     "knockdown": "none"
    }
   },
@@ -1446,7 +1385,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1455,7 +1394,7 @@
      "median": 1575
     },
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 1683,
      "median": 1683
     }
@@ -1466,7 +1405,7 @@
     "adv": 37,
     "min": 37,
     "max": 38,
-    "n": 8,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -1477,7 +1416,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1486,7 +1425,7 @@
      "median": 1575
     },
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 1683,
      "median": 1683
     }
@@ -1497,7 +1436,7 @@
     "adv": 38,
     "min": 38,
     "max": 38,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -1642,7 +1581,7 @@
    }
   },
   {
-   "route": "2MP > DRC > 2HP > 2MP > 5MP > DRC (burnout) > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump > SA1 Bushin Beats",
+   "route": "2MP > DRC > 2HP > 2MP > 5MP > DRC (burnout) > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump (H) > SA1 Bushin Beats",
    "starter": "2MP",
    "position": "corner",
    "drive": 6,
@@ -1736,6 +1675,32 @@
   {
    "route": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK",
    "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2742,
+     "median": 2742
+    }
+   },
+   "best": 2742,
+   "max_dist": 1.32,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK",
+   "starter": "2MP",
    "position": "corner",
    "drive": 2,
    "super": 0,
@@ -1761,33 +1726,7 @@
     "min": 55,
     "max": 55,
     "n": 2,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 2,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 2742,
-     "median": 2742
-    }
-   },
-   "best": 2742,
-   "max_dist": 1.32,
-   "oki": {
-    "adv": 55,
-    "min": 55,
-    "max": 55,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1901,64 +1840,8 @@
     "min": 47,
     "max": 47,
     "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2MP > 2LP > Bushin Senpukyaku",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1805,
-     "median": 1805
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1905,
-     "median": 1905
-    }
-   },
-   "best": 1905,
-   "max_dist": 0.8,
-   "oki": {
-    "adv": 37,
-    "min": 37,
-    "max": 37,
-    "n": 1,
     "knockdown": "hard knockdown"
    }
-  },
-  {
-   "route": "2MP > Vagabond Edge (L)",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 2,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 806,
-     "median": 806
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1457,
-     "median": 1457
-    }
-   },
-   "best": 1457,
-   "max_dist": 1.44,
-   "oki": null
   },
   {
    "route": "2MP > 2HK",
@@ -1967,13 +1850,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1410,
-     "median": 1171
+     "median": 1410
     }
    },
    "best": 1410,
@@ -1982,7 +1865,7 @@
     "adv": 38,
     "min": 38,
     "max": 38,
-    "n": 1,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -2019,11 +1902,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 5,
+     "n": 4,
      "best": 1764,
      "median": 1556
     }
@@ -2031,10 +1914,10 @@
    "best": 1764,
    "max_dist": 1.7,
    "oki": {
-    "adv": 38,
+    "adv": 42,
     "min": 37,
     "max": 47,
-    "n": 5,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -2066,7 +1949,7 @@
     "min": 37,
     "max": 38,
     "n": 4,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -2133,7 +2016,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2142,18 +2025,18 @@
      "median": 679
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 769,
      "median": 769
     }
    },
    "best": 769,
-   "max_dist": 1.51,
+   "max_dist": 1.52,
    "oki": {
     "adv": 4,
     "min": 4,
     "max": 4,
-    "n": 2,
+    "n": 3,
     "knockdown": "none"
    }
   },
@@ -2164,11 +2047,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 6,
+     "n": 7,
      "best": 1865,
      "median": 1682
     },
@@ -2179,12 +2062,12 @@
     }
    },
    "best": 1865,
-   "max_dist": 0.75,
+   "max_dist": 0.8,
    "oki": {
     "adv": 38,
     "min": 37,
     "max": 39,
-    "n": 7,
+    "n": 8,
     "knockdown": "back recovery"
    }
   },
@@ -2355,7 +2238,7 @@
     "min": 47,
     "max": 47,
     "n": 18,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -2557,7 +2440,7 @@
     "min": 37,
     "max": 48,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -2587,7 +2470,7 @@
    }
   },
   {
-   "route": "5HP > 5HK > 5HP > Vagabond Edge (H) > Tengu Stone",
+   "route": "5HP > 5HK > 5HP > Vagabond Edge (H) > Tengu Stone (H)",
    "starter": "5HP",
    "position": "corner",
    "drive": 0,
@@ -2613,7 +2496,7 @@
    }
   },
   {
-   "route": "5HP > 5HK > 5MP > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump > Sprint > jump kick",
+   "route": "5HP > 5HK > 5MP > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 3,
@@ -2635,7 +2518,7 @@
     "min": 50,
     "max": 50,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -2763,7 +2646,7 @@
    }
   },
   {
-   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
+   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Vagabond Edge (M)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -2786,6 +2669,37 @@
     "max": 26,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 27,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2502,
+     "median": 2502
+    },
+    "punish counter": {
+     "n": 25,
+     "best": 2765,
+     "median": 2502
+    }
+   },
+   "best": 2765,
+   "max_dist": 1.76,
+   "oki": {
+    "adv": 47,
+    "min": 47,
+    "max": 47,
+    "n": 26,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -2816,68 +2730,6 @@
     "min": 47,
     "max": 47,
     "n": 36,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 26,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 2502,
-     "median": 2502
-    },
-    "punish counter": {
-     "n": 24,
-     "best": 2765,
-     "median": 2502
-    }
-   },
-   "best": 2765,
-   "max_dist": 1.76,
-   "oki": {
-    "adv": 47,
-    "min": 47,
-    "max": 47,
-    "n": 25,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 2673,
-     "median": 2673
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2673,
-     "median": 2673
-    }
-   },
-   "best": 2673,
-   "max_dist": 1.33,
-   "oki": {
-    "adv": 47,
-    "min": 47,
-    "max": 47,
-    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -2913,6 +2765,37 @@
    }
   },
   {
+   "route": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2673,
+     "median": 2673
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2673,
+     "median": 2673
+    }
+   },
+   "best": 2673,
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 47,
+    "min": 47,
+    "max": 47,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5HP > 5HK > 5LP > 5MP > ATK_GOKUSA_Guy_5MP_5HP_TC > ATK_GOKUSA_Guy_NGA",
    "starter": "5HP",
    "position": "corner",
@@ -2940,7 +2823,7 @@
     "min": 16,
     "max": 26,
     "n": 4,
-    "knockdown": "normal recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -2975,13 +2858,13 @@
    }
   },
   {
-   "route": "5HP > Sprint > jump > Sprint > jump kick",
+   "route": "5HP > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 35,
+   "seen": 30,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -2990,7 +2873,7 @@
      "median": 1584
     },
     "counter hit": {
-     "n": 27,
+     "n": 22,
      "best": 1891,
      "median": 1710
     },
@@ -3005,8 +2888,8 @@
    "oki": {
     "adv": 50,
     "min": 50,
-    "max": 73,
-    "n": 30,
+    "max": 60,
+    "n": 25,
     "knockdown": "back recovery"
    }
   },
@@ -3063,13 +2946,13 @@
    }
   },
   {
-   "route": "5HP > Sprint > jump > Sprint > jump kick",
+   "route": "5HP > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5HP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 26,
+   "seen": 23,
    "killed": 2,
    "damage": {
     "clean hit": {
@@ -3078,7 +2961,7 @@
      "median": 1584
     },
     "counter hit": {
-     "n": 20,
+     "n": 17,
      "best": 1891,
      "median": 1710
     },
@@ -3094,7 +2977,7 @@
     "adv": 49,
     "min": 49,
     "max": 50,
-    "n": 23,
+    "n": 20,
     "knockdown": "back recovery"
    }
   },
@@ -3116,6 +2999,115 @@
    },
    "best": 1890,
    "max_dist": 0.7,
+   "oki": {
+    "adv": 25,
+    "min": 25,
+    "max": 25,
+    "n": 1,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5HP > 5HK > 5MP",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 1818,
+     "median": 1818
+    }
+   },
+   "best": 1818,
+   "max_dist": 1.99,
+   "oki": {
+    "adv": 23,
+    "min": 23,
+    "max": 23,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5HP > Sprint > jump > Sprint > jump kick",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 6,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 6,
+     "best": 1710,
+     "median": 1710
+    }
+   },
+   "best": 1710,
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 50,
+    "min": 50,
+    "max": 73,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HP > Sprint > jump > Sprint > jump kick",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1710,
+     "median": 1710
+    }
+   },
+   "best": 1710,
+   "max_dist": 1.29,
+   "oki": {
+    "adv": 49,
+    "min": 49,
+    "max": 50,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HP > 2HP",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1158,
+     "median": 1158
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1476,
+     "median": 1003
+    }
+   },
+   "best": 1476,
+   "max_dist": 1.0,
    "oki": {
     "adv": 25,
     "min": 25,
@@ -3151,37 +3143,6 @@
    }
   },
   {
-   "route": "5HP > 2HP",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 1158,
-     "median": 1158
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1476,
-     "median": 1476
-    }
-   },
-   "best": 1476,
-   "max_dist": 1.0,
-   "oki": {
-    "adv": 25,
-    "min": 25,
-    "max": 25,
-    "n": 1,
-    "knockdown": "none"
-   }
-  },
-  {
    "route": "5HP > 2LP",
    "starter": "5HP",
    "position": "corner",
@@ -3208,7 +3169,7 @@
    }
   },
   {
-   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > jump > Sprint > jump kick",
+   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -3240,13 +3201,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
-   "killed": 4,
+   "seen": 3,
+   "killed": 3,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 1302,
-     "median": 1046
+     "median": 1302
     },
     "punish counter": {
      "n": 2,
@@ -3259,10 +3220,10 @@
    "oki": null
   },
   {
-   "route": "5LK > DRC > 2LP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump > Sprint > jump kick",
+   "route": "5LK > Bushin Senpukyaku",
    "starter": "5LK",
-   "position": "midscreen",
-   "drive": 3,
+   "position": "corner",
+   "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
@@ -3270,43 +3231,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 1537,
-     "median": 1537
-    }
-   },
-   "best": 1537,
-   "max_dist": 1.13,
-   "oki": {
-    "adv": 50,
-    "min": 50,
-    "max": 50,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "5LK > Bushin Senpukyaku",
-   "starter": "5LK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
      "best": 1260,
-     "median": 1260
+     "median": 1244
     }
    },
    "best": 1260,
-   "max_dist": 1.51,
+   "max_dist": 1.25,
    "oki": {
-    "adv": 38,
-    "min": 37,
+    "adv": 39,
+    "min": 38,
     "max": 40,
-    "n": 3,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -3402,31 +3337,6 @@
     "n": 3,
     "knockdown": "back recovery"
    }
-  },
-  {
-   "route": "5MK > DRC > 2HP > 2MP > 5MP > DRC (burnout) > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 6,
-   "super": 3,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 2,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 4418,
-     "median": 4418
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3148,
-     "median": 3148
-    }
-   },
-   "best": 4418,
-   "max_dist": 1.67,
-   "oki": null
   },
   {
    "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
@@ -3578,17 +3488,17 @@
    }
   },
   {
-   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
+   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (M)",
    "starter": "5MK",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 2732,
      "median": 2732
     },
@@ -3604,12 +3514,12 @@
     "adv": 26,
     "min": 26,
     "max": 26,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump",
+   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump (H)",
    "starter": "5MK",
    "position": "midscreen",
    "drive": 3,
@@ -3702,7 +3612,7 @@
    }
   },
   {
-   "route": "5MK > DRC > 2MK > 2HP > Vagabond Edge (H) > Tengu Stone",
+   "route": "5MK > DRC > 2MK > 2HP > Vagabond Edge (H) > Tengu Stone (H)",
    "starter": "5MK",
    "position": "midscreen",
    "drive": 3,
@@ -3739,27 +3649,22 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
-     "best": 2402,
-     "median": 2402
-    },
-    "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2402,
      "median": 2402
     }
    },
    "best": 2402,
-   "max_dist": 1.47,
+   "max_dist": 1.27,
    "oki": {
     "adv": 50,
     "min": 50,
     "max": 50,
-    "n": 3,
+    "n": 1,
     "knockdown": "back recovery"
    }
   },
@@ -3790,7 +3695,7 @@
    }
   },
   {
-   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump",
+   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > jump (H)",
    "starter": "5MK",
    "position": "corner",
    "drive": 3,
@@ -3857,13 +3762,13 @@
    }
   },
   {
-   "route": "5MK > Sprint > jump > Sprint > jump kick",
+   "route": "5MK > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5MK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 17,
+   "seen": 16,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -3872,7 +3777,7 @@
      "median": 1394
     },
     "counter hit": {
-     "n": 12,
+     "n": 11,
      "best": 1998,
      "median": 1502
     },
@@ -3887,8 +3792,8 @@
    "oki": {
     "adv": 50,
     "min": 50,
-    "max": 60,
-    "n": 17,
+    "max": 50,
+    "n": 16,
     "knockdown": "back recovery"
    }
   },
@@ -3939,7 +3844,7 @@
    }
   },
   {
-   "route": "5MK > Sprint > jump > Sprint > jump kick",
+   "route": "5MK > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5MK",
    "position": "corner",
    "drive": 0,
@@ -3975,19 +3880,19 @@
    }
   },
   {
-   "route": "5MK > Vagabond Edge (L)",
+   "route": "5MK > Vagabond Edge (M)",
    "starter": "5MK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 2,
      "best": 1613,
-     "median": 1404
+     "median": 1508
     },
     "counter hit": {
      "n": 1,
@@ -4004,41 +3909,10 @@
    "max_dist": 1.66,
    "oki": {
     "adv": 37,
-    "min": 3,
-    "max": 37,
-    "n": 5,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "5MK > Vagabond Edge (L)",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 1566,
-     "median": 1566
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1130,
-     "median": 1130
-    }
-   },
-   "best": 1566,
-   "max_dist": 1.62,
-   "oki": {
-    "adv": 37,
     "min": 37,
     "max": 37,
-    "n": 1,
-    "knockdown": "back recovery"
+    "n": 4,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -4126,7 +4000,7 @@
    "drive": 4,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4135,7 +4009,7 @@
      "median": 2561
     },
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 2945,
      "median": 2669
     },
@@ -4151,7 +4025,7 @@
     "adv": 55,
     "min": 54,
     "max": 56,
-    "n": 7,
+    "n": 8,
     "knockdown": "hard knockdown"
    }
   },
@@ -4239,22 +4113,22 @@
    }
   },
   {
-   "route": "5MP > Sprint > jump > Sprint > jump kick",
+   "route": "5MP > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5MP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 1,
      "best": 1994,
-     "median": 1586
+     "median": 1994
     },
     "counter hit": {
-     "n": 7,
+     "n": 6,
      "best": 2066,
      "median": 1602
     }
@@ -4265,7 +4139,7 @@
     "adv": 50,
     "min": 50,
     "max": 60,
-    "n": 9,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -4359,17 +4233,17 @@
     "min": 53,
     "max": 53,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
-   "route": "5MP > Sprint > jump > Sprint > jump kick",
+   "route": "5MP > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "5MP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4378,7 +4252,7 @@
      "median": 1572
     },
     "counter hit": {
-     "n": 9,
+     "n": 8,
      "best": 1602,
      "median": 1602
     }
@@ -4389,8 +4263,39 @@
     "adv": 49,
     "min": 49,
     "max": 50,
-    "n": 11,
+    "n": 10,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > Sprint > jump (M) > Sprint > jump kick (M)",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1179,
+     "median": 1179
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1602,
+     "median": 1602
+    }
+   },
+   "best": 1602,
+   "max_dist": 1.06,
+   "oki": {
+    "adv": 50,
+    "min": 50,
+    "max": 50,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -4447,7 +4352,7 @@
     "min": 56,
     "max": 56,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -4540,11 +4445,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 1988,
      "median": 1802
     },
@@ -4555,12 +4460,12 @@
     }
    },
    "best": 1988,
-   "max_dist": 0.6,
+   "max_dist": 0.65,
    "oki": {
     "adv": 49,
     "min": 49,
     "max": 49,
-    "n": 4,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -4591,8 +4496,8 @@
    }
   },
   {
-   "route": "Sprint > LK",
-   "starter": "BAS_JUMP_B_AIR",
+   "route": "82HP > 5LP > 5MP > 5MP~HP target combo > ATK_GOKUSA_Kim_5MP_5HP_5HK_TC_Long",
+   "starter": "82HP",
    "position": "corner",
    "drive": 0,
    "super": 0,
@@ -4601,22 +4506,17 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 1710,
-     "median": 1710
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1080,
-     "median": 1080
+     "n": 2,
+     "best": 1718,
+     "median": 1718
     }
    },
-   "best": 1710,
-   "max_dist": 0.73,
+   "best": 1718,
+   "max_dist": 0.55,
    "oki": {
-    "adv": 55,
-    "min": 42,
-    "max": 68,
+    "adv": 49,
+    "min": 49,
+    "max": 49,
     "n": 2,
     "knockdown": "hard knockdown"
    }
@@ -4704,7 +4604,7 @@
    "oki": null
   },
   {
-   "route": "Drive Impact > 2HP > Vagabond Edge (H) > Tengu Stone",
+   "route": "Drive Impact > 2HP > Vagabond Edge (H) > Tengu Stone (H)",
    "starter": "Drive Impact",
    "position": "midscreen",
    "drive": 0,
@@ -4762,11 +4662,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 37,
+   "seen": 38,
    "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 36,
+     "n": 37,
      "best": 1400,
      "median": 900
     },
@@ -4782,7 +4682,7 @@
     "adv": 23,
     "min": 23,
     "max": 55,
-    "n": 33,
+    "n": 34,
     "knockdown": "hard knockdown"
    }
   },
@@ -4793,11 +4693,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 40,
+   "seen": 42,
    "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 36,
+     "n": 38,
      "best": 1554,
      "median": 900
     },
@@ -4813,7 +4713,7 @@
     "adv": 23,
     "min": 23,
     "max": 46,
-    "n": 37,
+    "n": 39,
     "knockdown": "back recovery"
    }
   },
@@ -4824,7 +4724,7 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 15,
+   "seen": 16,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -4833,9 +4733,9 @@
      "median": 1080
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1394,
-     "median": 1394
+     "median": 1345
     }
    },
    "best": 1394,
@@ -4844,7 +4744,7 @@
     "adv": 25,
     "min": 25,
     "max": 25,
-    "n": 15,
+    "n": 16,
     "knockdown": "back recovery"
    }
   },
@@ -4880,17 +4780,48 @@
    }
   },
   {
+   "route": "Sprint > LK",
+   "starter": "Sprint > LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1710,
+     "median": 1710
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1080,
+     "median": 1080
+    }
+   },
+   "best": 1710,
+   "max_dist": 0.73,
+   "oki": {
+    "adv": 55,
+    "min": 42,
+    "max": 68,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "Sprint > MK",
    "starter": "Sprint > MK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 18,
+   "seen": 21,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 12,
+     "n": 14,
      "best": 1064,
      "median": 720
     },
@@ -4900,7 +4831,7 @@
      "median": 911
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 864,
      "median": 864
     }
@@ -4908,10 +4839,10 @@
    "best": 1514,
    "max_dist": 1.77,
    "oki": {
-    "adv": 42,
+    "adv": 43,
     "min": -5,
     "max": 50,
-    "n": 17,
+    "n": 20,
     "knockdown": "back recovery"
    }
   },
@@ -4922,13 +4853,13 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
-   "killed": 1,
+   "seen": 9,
+   "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 900,
-     "median": 550
+     "median": 900
     },
     "counter hit": {
      "n": 2,
@@ -4936,9 +4867,9 @@
      "median": 1080
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 1080,
-     "median": 1074
+     "median": 657
     }
    },
    "best": 1080,
@@ -4947,7 +4878,7 @@
     "adv": 47,
     "min": 47,
     "max": 49,
-    "n": 6,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -5015,16 +4946,78 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1297,
+     "median": 1188
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1170,
+     "median": 1170
+    }
+   },
+   "best": 1297,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 50,
+    "min": 50,
+    "max": 60,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Sprint > jump (H)",
+   "starter": "Sprint > jump (H)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 0,
+     "median": 0
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 540,
+     "median": 540
+    }
+   },
+   "best": 540,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 15,
+    "min": 15,
+    "max": 15,
+    "n": 1,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "Sprint > jump (L) > Sprint > jump kick (L)",
+   "starter": "Sprint > jump (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
    "seen": 33,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 8,
      "best": 1297,
      "median": 1170
     },
     "counter hit": {
-     "n": 23,
+     "n": 25,
      "best": 1297,
      "median": 1170
     }
@@ -5040,53 +5033,53 @@
    }
   },
   {
-   "route": "Sprint > jump > Sprint > jump kick",
-   "starter": "Sprint > jump",
+   "route": "Sprint > jump (L) > Sprint > jump kick (L)",
+   "starter": "Sprint > jump (L)",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 30,
+   "seen": 26,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 12,
+     "n": 7,
      "best": 1197,
-     "median": 1170
+     "median": 1080
     },
     "counter hit": {
-     "n": 18,
+     "n": 19,
      "best": 1297,
      "median": 1170
     }
    },
    "best": 1297,
-   "max_dist": 0.75,
+   "max_dist": 0.8,
    "oki": {
     "adv": 49,
     "min": 49,
     "max": 59,
-    "n": 28,
-    "knockdown": "back recovery"
+    "n": 24,
+    "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "Sprint > jump",
-   "starter": "Sprint > jump",
+   "route": "Sprint > jump (L)",
+   "starter": "Sprint > jump (L)",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 13,
-   "killed": 0,
+   "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 9,
+     "n": 8,
      "best": 0,
      "median": 0
     },
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 540,
      "median": 324
     }
@@ -5102,17 +5095,17 @@
    }
   },
   {
-   "route": "Sprint > jump",
-   "starter": "Sprint > jump",
+   "route": "Sprint > jump (L)",
+   "starter": "Sprint > jump (L)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
-   "killed": 1,
+   "seen": 6,
+   "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 5,
      "best": 324,
      "median": 0
     },
@@ -5133,8 +5126,54 @@
    }
   },
   {
-   "route": "Sprint > jump kick",
-   "starter": "Sprint > jump kick",
+   "route": "Sprint > jump (M) > Sprint > jump kick (M)",
+   "starter": "Sprint > jump (M)",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 1170,
+     "median": 1170
+    }
+   },
+   "best": 1170,
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 49,
+    "min": 49,
+    "max": 50,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Sprint > jump (M)",
+   "starter": "Sprint > jump (M)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 0,
+     "median": 0
+    }
+   },
+   "best": 0,
+   "max_dist": 0.57,
+   "oki": null
+  },
+  {
+   "route": "Sprint > jump kick (L)",
+   "starter": "Sprint > jump kick (L)",
    "position": "corner",
    "drive": 0,
    "super": 0,
@@ -5164,8 +5203,8 @@
    }
   },
   {
-   "route": "Sprint > jump kick",
-   "starter": "Sprint > jump kick",
+   "route": "Sprint > jump kick (L)",
+   "starter": "Sprint > jump kick (L)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
@@ -5247,6 +5286,37 @@
    }
   },
   {
+   "route": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2898,
+     "median": 2898
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2898,
+     "median": 2898
+    }
+   },
+   "best": 2898,
+   "max_dist": 1.54,
+   "oki": {
+    "adv": 55,
+    "min": 55,
+    "max": 55,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "j.HK > 5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
    "starter": "j.HK",
    "position": "midscreen",
@@ -5273,7 +5343,7 @@
    }
   },
   {
-   "route": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone",
+   "route": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone (H)",
    "starter": "j.HK",
    "position": "midscreen",
    "drive": 0,
@@ -5330,7 +5400,7 @@
    }
   },
   {
-   "route": "j.HK > 5HP > Sprint > jump > Sprint > jump kick",
+   "route": "j.HK > 5HP > Sprint > jump (L) > Sprint > jump kick (L)",
    "starter": "j.HK",
    "position": "midscreen",
    "drive": 0,
@@ -5392,32 +5462,6 @@
    }
   },
   {
-   "route": "j.MK > 2MP > 5MP > 5MP~HP target combo > Sprint > jump > Sprint > jump kick",
-   "starter": "j.MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 2417,
-     "median": 2417
-    }
-   },
-   "best": 2417,
-   "max_dist": 0.6,
-   "oki": {
-    "adv": 50,
-    "min": 50,
-    "max": 50,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "j.MK > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
    "starter": "j.MK",
    "position": "corner",
@@ -5440,7 +5484,7 @@
     "min": 47,
     "max": 47,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   }
  ],
@@ -5577,8 +5621,8 @@
    "oki": null,
    "composed_from": "2LK > 5MP > 5MP~HP target combo > Sprint > jump (OD) > Sprint > jump kick (OD) > Vagabond Edge (L)",
    "super_add": 2000,
-   "super_add_n": 9,
-   "transition_seen": 87
+   "super_add_n": 6,
+   "transition_seen": 86
   },
   {
    "route": "2LK > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
@@ -5644,30 +5688,6 @@
    "transition_seen": 9
   },
   {
-   "route": "2LK > 5MP > 5MP~HP target combo > Sprint > jump (OD) > Sprint > jump kick (OD) > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "2LK",
-   "position": "midscreen",
-   "drive": 4,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 3169,
-     "median": 3169
-    }
-   },
-   "best": 3169,
-   "max_dist": 1.19,
-   "oki": null,
-   "composed_from": "2LK > 5MP > 5MP~HP target combo > Sprint > jump (OD) > Sprint > jump kick (OD) > Vagabond Edge (L)",
-   "super_add": 1468,
-   "super_add_n": 2,
-   "transition_seen": 16
-  },
-  {
    "route": "2LK > 2LP > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
    "starter": "2LK",
    "position": "midscreen",
@@ -5679,22 +5699,22 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 3129,
-     "median": 3011
+     "best": 3177,
+     "median": 3059
     },
     "counter hit": {
      "n": 1,
-     "best": 3059,
-     "median": 3059
+     "best": 3107,
+     "median": 3107
     }
    },
-   "best": 3129,
+   "best": 3177,
    "max_dist": 0.96,
    "oki": null,
    "composed_from": "2LK > 2LP > Vagabond Edge (L)",
-   "super_add": 1952,
+   "super_add": 2000,
    "super_add_n": 14,
-   "transition_seen": 87
+   "transition_seen": 86
   },
   {
    "route": "2LK > 2LP > Vagabond Edge (L) > Critical Art HIT",
@@ -5723,6 +5743,30 @@
    "composed_from": "2LK > 2LP > Vagabond Edge (L)",
    "super_add": 1616,
    "super_add_n": 2,
+   "transition_seen": 16
+  },
+  {
+   "route": "2LK > 5MP > 5MP~HP target combo > Sprint > jump (OD) > Sprint > jump kick (OD) > Vagabond Edge (L) > Critical Art HIT",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2788,
+     "median": 2788
+    }
+   },
+   "best": 2788,
+   "max_dist": 1.19,
+   "oki": null,
+   "composed_from": "2LK > 5MP > 5MP~HP target combo > Sprint > jump (OD) > Sprint > jump kick (OD) > Vagabond Edge (L)",
+   "super_add": 1087,
+   "super_add_n": 4,
    "transition_seen": 16
   },
   {
@@ -5996,35 +6040,6 @@
    "transition_seen": 9
   },
   {
-   "route": "2LP > 2MP > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3432,
-     "median": 3432
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3432,
-     "median": 3432
-    }
-   },
-   "best": 3432,
-   "max_dist": 1.19,
-   "oki": null,
-   "composed_from": "2LP > 2MP > Vagabond Edge (L)",
-   "super_add": 1952,
-   "super_add_n": 14,
-   "transition_seen": 87
-  },
-  {
    "route": "2LP > 5MP > 5MP~HP target combo > Vagabond Edge (L) > Critical Art HIT",
    "starter": "2LP",
    "position": "midscreen",
@@ -6035,14 +6050,14 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 1,
      "best": 3272,
      "median": 3272
     },
     "punish counter": {
-     "n": 3,
-     "best": 3272,
-     "median": 3272
+     "n": 1,
+     "best": 3110,
+     "median": 3110
     }
    },
    "best": 3272,
@@ -6065,46 +6080,17 @@
    "damage": {
     "reversal": {
      "n": 2,
-     "best": 3167,
-     "median": 3167
+     "best": 3215,
+     "median": 3215
     }
    },
-   "best": 3167,
+   "best": 3215,
    "max_dist": 0.7,
    "oki": null,
    "composed_from": "2LP > 5LP > Vagabond Edge (L)",
-   "super_add": 1952,
+   "super_add": 2000,
    "super_add_n": 14,
-   "transition_seen": 87
-  },
-  {
-   "route": "2LP > 2MP > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3096,
-     "median": 3096
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3096,
-     "median": 3096
-    }
-   },
-   "best": 3096,
-   "max_dist": 1.19,
-   "oki": null,
-   "composed_from": "2LP > 2MP > Vagabond Edge (L)",
-   "super_add": 1616,
-   "super_add_n": 2,
-   "transition_seen": 16
+   "transition_seen": 86
   },
   {
    "route": "2LP > 5LP > Vagabond Edge (L) > Critical Art HIT",
@@ -6166,26 +6152,26 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2245,
-     "median": 1896
+     "best": 2140,
+     "median": 1791
     },
     "counter hit": {
      "n": 3,
-     "best": 2407,
-     "median": 2407
+     "best": 2302,
+     "median": 2302
     },
     "punish counter": {
      "n": 1,
-     "best": 2529,
-     "median": 2529
+     "best": 2424,
+     "median": 2424
     }
    },
-   "best": 2529,
+   "best": 2424,
    "max_dist": 1.22,
    "oki": null,
    "composed_from": "2LP > Vagabond Edge (L)",
-   "super_add": 1192,
-   "super_add_n": 5,
+   "super_add": 1087,
+   "super_add_n": 4,
    "transition_seen": 16
   },
   {
@@ -6200,31 +6186,31 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2245,
-     "median": 2245
+     "best": 2140,
+     "median": 2140
     },
     "counter hit": {
      "n": 14,
-     "best": 2407,
-     "median": 2299
+     "best": 2302,
+     "median": 2194
     },
     "punish counter": {
      "n": 1,
-     "best": 2299,
-     "median": 2299
+     "best": 2194,
+     "median": 2194
     },
     "reversal": {
      "n": 1,
-     "best": 2407,
-     "median": 2407
+     "best": 2302,
+     "median": 2302
     }
    },
-   "best": 2407,
+   "best": 2302,
    "max_dist": 1.36,
    "oki": null,
    "composed_from": "2LP > Vagabond Edge (L)",
-   "super_add": 1192,
-   "super_add_n": 5,
+   "super_add": 1087,
+   "super_add_n": 4,
    "transition_seen": 16
   },
   {
@@ -6383,22 +6369,22 @@
    "damage": {
     "clean hit": {
      "n": 9,
-     "best": 3275,
-     "median": 3275
+     "best": 3323,
+     "median": 3323
     },
     "counter hit": {
      "n": 3,
-     "best": 3531,
-     "median": 3383
+     "best": 3579,
+     "median": 3431
     }
    },
-   "best": 3531,
+   "best": 3579,
    "max_dist": 1.3,
    "oki": null,
    "composed_from": "2MK > 5LK > Vagabond Edge (L)",
-   "super_add": 1952,
+   "super_add": 2000,
    "super_add_n": 14,
-   "transition_seen": 87
+   "transition_seen": 86
   },
   {
    "route": "2MK > 2LP > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
@@ -6412,17 +6398,17 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3275,
-     "median": 3275
+     "best": 3323,
+     "median": 3323
     }
    },
-   "best": 3275,
+   "best": 3323,
    "max_dist": 0.71,
    "oki": null,
    "composed_from": "2MK > 2LP > Vagabond Edge (L)",
-   "super_add": 1952,
+   "super_add": 2000,
    "super_add_n": 14,
-   "transition_seen": 87
+   "transition_seen": 86
   },
   {
    "route": "2MK > 5LK > Vagabond Edge (L) > Critical Art HIT",
@@ -6566,8 +6552,8 @@
    "oki": null,
    "composed_from": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L)",
    "super_add": 2000,
-   "super_add_n": 9,
-   "transition_seen": 87
+   "super_add_n": 6,
+   "transition_seen": 86
   },
   {
    "route": "2MP > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
@@ -6633,35 +6619,6 @@
    "transition_seen": 2
   },
   {
-   "route": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 2,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 4534,
-     "median": 4534
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 4534,
-     "median": 4534
-    }
-   },
-   "best": 4534,
-   "max_dist": 1.58,
-   "oki": null,
-   "composed_from": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L)",
-   "super_add": 1468,
-   "super_add_n": 2,
-   "transition_seen": 16
-  },
-  {
    "route": "2MP > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
    "starter": "2MP",
    "position": "corner",
@@ -6684,6 +6641,35 @@
    "super_add": 2546,
    "super_add_n": 2,
    "transition_seen": 2
+  },
+  {
+   "route": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L) > Critical Art HIT",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4153,
+     "median": 4153
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4153,
+     "median": 4153
+    }
+   },
+   "best": 4153,
+   "max_dist": 1.58,
+   "oki": null,
+   "composed_from": "2MP > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L)",
+   "super_add": 1087,
+   "super_add_n": 4,
+   "transition_seen": 16
   },
   {
    "route": "2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
@@ -6739,64 +6725,6 @@
    "transition_seen": 9
   },
   {
-   "route": "2MP > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 2914,
-     "median": 2914
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3565,
-     "median": 3565
-    }
-   },
-   "best": 3565,
-   "max_dist": 1.44,
-   "oki": null,
-   "composed_from": "2MP > Vagabond Edge (L)",
-   "super_add": 2108,
-   "super_add_n": 9,
-   "transition_seen": 87
-  },
-  {
-   "route": "2MP > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 1998,
-     "median": 1998
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2649,
-     "median": 2649
-    }
-   },
-   "best": 2649,
-   "max_dist": 1.44,
-   "oki": null,
-   "composed_from": "2MP > Vagabond Edge (L)",
-   "super_add": 1192,
-   "super_add_n": 5,
-   "transition_seen": 16
-  },
-  {
    "route": "3MK > 2LP > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
    "starter": "3MK",
    "position": "midscreen",
@@ -6808,22 +6736,22 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3238,
-     "median": 3238
+     "best": 3286,
+     "median": 3286
     },
     "counter hit": {
      "n": 2,
-     "best": 3653,
-     "median": 3490
+     "best": 3701,
+     "median": 3538
     }
    },
-   "best": 3653,
+   "best": 3701,
    "max_dist": 1.58,
    "oki": null,
    "composed_from": "3MK > 2LP > Vagabond Edge (L)",
-   "super_add": 1952,
+   "super_add": 2000,
    "super_add_n": 14,
-   "transition_seen": 87
+   "transition_seen": 86
   },
   {
    "route": "3MK > 2LK > 2LP > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
@@ -6837,17 +6765,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3581,
-     "median": 3581
+     "best": 3629,
+     "median": 3629
     }
    },
-   "best": 3581,
+   "best": 3629,
    "max_dist": 1.16,
    "oki": null,
    "composed_from": "3MK > 2LK > 2LP > Vagabond Edge (L)",
-   "super_add": 1952,
+   "super_add": 2000,
    "super_add_n": 14,
-   "transition_seen": 87
+   "transition_seen": 86
   },
   {
    "route": "3MK > 2LP > Vagabond Edge (L) > Critical Art HIT",
@@ -7136,6 +7064,35 @@
   {
    "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
    "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 5048,
+     "median": 5048
+    },
+    "punish counter": {
+     "n": 25,
+     "best": 5311,
+     "median": 5048
+    }
+   },
+   "best": 5311,
+   "max_dist": 1.76,
+   "oki": null,
+   "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
+   "super_add": 2546,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
+   "starter": "5HP",
    "position": "corner",
    "drive": 0,
    "super": 3,
@@ -7158,64 +7115,6 @@
    "max_dist": 1.49,
    "oki": null,
    "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
-   "super_add": 2546,
-   "super_add_n": 2,
-   "transition_seen": 2
-  },
-  {
-   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 5048,
-     "median": 5048
-    },
-    "punish counter": {
-     "n": 24,
-     "best": 5311,
-     "median": 5048
-    }
-   },
-   "best": 5311,
-   "max_dist": 1.76,
-   "oki": null,
-   "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
-   "super_add": 2546,
-   "super_add_n": 2,
-   "transition_seen": 2
-  },
-  {
-   "route": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 1,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 5219,
-     "median": 5219
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 5219,
-     "median": 5219
-    }
-   },
-   "best": 5219,
-   "max_dist": 1.33,
-   "oki": null,
-   "composed_from": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
    "super_add": 2546,
    "super_add_n": 2,
    "transition_seen": 2
@@ -7250,6 +7149,64 @@
    "transition_seen": 2
   },
   {
+   "route": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
+   "starter": "5HP",
+   "position": "corner",
+   "drive": 1,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 5219,
+     "median": 5219
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 5219,
+     "median": 5219
+    }
+   },
+   "best": 5219,
+   "max_dist": 1.33,
+   "oki": null,
+   "composed_from": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
+   "super_add": 2546,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5HP > 2HP > SA3 Bushin Ninjastar Cypher",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4801,
+     "median": 4801
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 5119,
+     "median": 4646
+    }
+   },
+   "best": 5119,
+   "max_dist": 1.0,
+   "oki": null,
+   "composed_from": "5HP > 2HP",
+   "super_add": 3643,
+   "super_add_n": 3,
+   "transition_seen": 4
+  },
+  {
    "route": "5HP > 5HK > 5MP > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
    "starter": "5HP",
    "position": "corner",
@@ -7279,7 +7236,7 @@
    "transition_seen": 9
   },
   {
-   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
+   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -7288,19 +7245,24 @@
    "seen": 0,
    "killed": 0,
    "damage": {
-    "punish counter": {
+    "counter hit": {
      "n": 2,
-     "best": 4952,
-     "median": 4835
+     "best": 4502,
+     "median": 4502
+    },
+    "punish counter": {
+     "n": 25,
+     "best": 4765,
+     "median": 4502
     }
    },
-   "best": 4952,
-   "max_dist": 1.12,
+   "best": 4765,
+   "max_dist": 1.76,
    "oki": null,
-   "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
+   "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
    "super_add": 2000,
-   "super_add_n": 9,
-   "transition_seen": 87
+   "super_add_n": 8,
+   "transition_seen": 9
   },
   {
    "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
@@ -7327,64 +7289,6 @@
    "max_dist": 1.49,
    "oki": null,
    "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
-   "super_add": 2000,
-   "super_add_n": 8,
-   "transition_seen": 9
-  },
-  {
-   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4502,
-     "median": 4502
-    },
-    "punish counter": {
-     "n": 24,
-     "best": 4765,
-     "median": 4502
-    }
-   },
-   "best": 4765,
-   "max_dist": 1.76,
-   "oki": null,
-   "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Sprint > MK",
-   "super_add": 2000,
-   "super_add_n": 8,
-   "transition_seen": 9
-  },
-  {
-   "route": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
-   "starter": "5HP",
-   "position": "corner",
-   "drive": 1,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 3,
-     "best": 4673,
-     "median": 4673
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4673,
-     "median": 4673
-    }
-   },
-   "best": 4673,
-   "max_dist": 1.33,
-   "oki": null,
-   "composed_from": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
    "super_add": 2000,
    "super_add_n": 8,
    "transition_seen": 9
@@ -7419,57 +7323,33 @@
    "transition_seen": 9
   },
   {
-   "route": "5HP > 2HP > SA3 Bushin Ninjastar Cypher",
+   "route": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
    "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
+   "position": "corner",
+   "drive": 1,
    "super": 3,
    "stocks": 0,
    "seen": 0,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 1,
-     "best": 4329,
-     "median": 4329
+     "n": 3,
+     "best": 4673,
+     "median": 4673
     },
     "punish counter": {
      "n": 1,
-     "best": 4647,
-     "median": 4647
+     "best": 4673,
+     "median": 4673
     }
    },
-   "best": 4647,
-   "max_dist": 1.0,
+   "best": 4673,
+   "max_dist": 1.33,
    "oki": null,
-   "composed_from": "5HP > 2HP",
-   "super_add": 3171,
-   "super_add_n": 3,
-   "transition_seen": 4
-  },
-  {
-   "route": "5HP > 5HK > 5MP > 5MP~HP target combo > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "5HP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 4420,
-     "median": 4303
-    }
-   },
-   "best": 4420,
-   "max_dist": 1.12,
-   "oki": null,
-   "composed_from": "5HP > 5HK > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
-   "super_add": 1468,
-   "super_add_n": 2,
-   "transition_seen": 16
+   "composed_from": "5HP > DR > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK",
+   "super_add": 2000,
+   "super_add_n": 8,
+   "transition_seen": 9
   },
   {
    "route": "5LK > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
@@ -7497,8 +7377,8 @@
    "oki": null,
    "composed_from": "5LK > Vagabond Edge (L)",
    "super_add": 2108,
-   "super_add_n": 9,
-   "transition_seen": 87
+   "super_add_n": 10,
+   "transition_seen": 86
   },
   {
    "route": "5LK > Vagabond Edge (L) > Critical Art HIT",
@@ -7512,21 +7392,21 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 2164,
-     "median": 2164
+     "best": 2059,
+     "median": 2059
     },
     "punish counter": {
      "n": 1,
-     "best": 2164,
-     "median": 2164
+     "best": 2059,
+     "median": 2059
     }
    },
-   "best": 2164,
+   "best": 2059,
    "max_dist": 1.46,
    "oki": null,
    "composed_from": "5LK > Vagabond Edge (L)",
-   "super_add": 1192,
-   "super_add_n": 5,
+   "super_add": 1087,
+   "super_add_n": 4,
    "transition_seen": 16
   },
   {
@@ -7598,9 +7478,9 @@
    "transition_seen": 2
   },
   {
-   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
+   "route": "5MK > DRC > 2HP > SA3 Bushin Ninjastar Cypher",
    "starter": "5MK",
-   "position": "midscreen",
+   "position": "corner",
    "drive": 3,
    "super": 3,
    "stocks": 0,
@@ -7609,22 +7489,17 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 4732,
-     "median": 4732
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 4452,
-     "median": 4452
+     "best": 4809,
+     "median": 4665
     }
    },
-   "best": 4732,
-   "max_dist": 1.87,
+   "best": 4809,
+   "max_dist": 1.06,
    "oki": null,
-   "composed_from": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
-   "super_add": 2000,
-   "super_add_n": 9,
-   "transition_seen": 87
+   "composed_from": "5MK > DRC > 2HP",
+   "super_add": 3643,
+   "super_add_n": 3,
+   "transition_seen": 4
   },
   {
    "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
@@ -7659,151 +7534,6 @@
    "super_add": 2000,
    "super_add_n": 8,
    "transition_seen": 9
-  },
-  {
-   "route": "5MK > DRC > 2HP > SA3 Bushin Ninjastar Cypher",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4337,
-     "median": 4193
-    }
-   },
-   "best": 4337,
-   "max_dist": 1.06,
-   "oki": null,
-   "composed_from": "5MK > DRC > 2HP",
-   "super_add": 3171,
-   "super_add_n": 3,
-   "transition_seen": 4
-  },
-  {
-   "route": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "5MK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 4200,
-     "median": 4200
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 3920,
-     "median": 3920
-    }
-   },
-   "best": 4200,
-   "max_dist": 1.87,
-   "oki": null,
-   "composed_from": "5MK > DRC > 2HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
-   "super_add": 1468,
-   "super_add_n": 2,
-   "transition_seen": 16
-  },
-  {
-   "route": "5MK > Vagabond Edge (L) > SA3 Bushin Ninjastar Cypher",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3674,
-     "median": 3674
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 3238,
-     "median": 3238
-    }
-   },
-   "best": 3674,
-   "max_dist": 1.62,
-   "oki": null,
-   "composed_from": "5MK > Vagabond Edge (L)",
-   "super_add": 2108,
-   "super_add_n": 9,
-   "transition_seen": 87
-  },
-  {
-   "route": "5MK > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "5MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 2805,
-     "median": 2596
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 2758,
-     "median": 2758
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2758,
-     "median": 2758
-    }
-   },
-   "best": 2805,
-   "max_dist": 1.66,
-   "oki": null,
-   "composed_from": "5MK > Vagabond Edge (L)",
-   "super_add": 1192,
-   "super_add_n": 5,
-   "transition_seen": 16
-  },
-  {
-   "route": "5MK > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "5MK",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 2758,
-     "median": 2758
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2322,
-     "median": 2322
-    }
-   },
-   "best": 2758,
-   "max_dist": 1.62,
-   "oki": null,
-   "composed_from": "5MK > Vagabond Edge (L)",
-   "super_add": 1192,
-   "super_add_n": 5,
-   "transition_seen": 16
   },
   {
    "route": "5MP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
@@ -8125,8 +7855,8 @@
    "oki": null,
    "composed_from": "82HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
    "super_add": 2000,
-   "super_add_n": 9,
-   "transition_seen": 87
+   "super_add_n": 6,
+   "transition_seen": 86
   },
   {
    "route": "82HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L) > Critical Art HIT",
@@ -8140,21 +7870,21 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3948,
-     "median": 3948
+     "best": 3567,
+     "median": 3567
     },
     "punish counter": {
      "n": 1,
-     "best": 3786,
-     "median": 3786
+     "best": 3405,
+     "median": 3405
     }
    },
-   "best": 3948,
+   "best": 3567,
    "max_dist": 0.55,
    "oki": null,
    "composed_from": "82HP > 2MP > 5MP > 5MP~HP target combo > Vagabond Edge (L)",
-   "super_add": 1468,
-   "super_add_n": 2,
+   "super_add": 1087,
+   "super_add_n": 4,
    "transition_seen": 16
   },
   {
@@ -8274,7 +8004,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 12,
+     "n": 14,
      "best": 3610,
      "median": 3266
     },
@@ -8284,7 +8014,7 @@
      "median": 3457
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3410,
      "median": 3410
     }
@@ -8308,7 +8038,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 12,
+     "n": 14,
      "best": 3064,
      "median": 2720
     },
@@ -8318,7 +8048,7 @@
      "median": 2911
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 2864,
      "median": 2864
     }
@@ -8439,8 +8169,8 @@
    "oki": null,
    "composed_from": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L)",
    "super_add": 2000,
-   "super_add_n": 9,
-   "transition_seen": 87
+   "super_add_n": 6,
+   "transition_seen": 86
   },
   {
    "route": "j.HK > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",
@@ -8496,35 +8226,6 @@
    "transition_seen": 9
   },
   {
-   "route": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L) > Critical Art HIT",
-   "starter": "j.HK",
-   "position": "corner",
-   "drive": 2,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 4690,
-     "median": 4690
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4690,
-     "median": 4690
-    }
-   },
-   "best": 4690,
-   "max_dist": 0.86,
-   "oki": null,
-   "composed_from": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L)",
-   "super_add": 1468,
-   "super_add_n": 2,
-   "transition_seen": 16
-  },
-  {
    "route": "j.HK > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > SA3 Bushin Ninjastar Cypher",
    "starter": "j.HK",
    "position": "midscreen",
@@ -8552,6 +8253,35 @@
    "super_add": 2000,
    "super_add_n": 8,
    "transition_seen": 9
+  },
+  {
+   "route": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L) > Critical Art HIT",
+   "starter": "j.HK",
+   "position": "corner",
+   "drive": 2,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4309,
+     "median": 4309
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4309,
+     "median": 4309
+    }
+   },
+   "best": 4309,
+   "max_dist": 0.86,
+   "oki": null,
+   "composed_from": "j.HK > 5HP > Vagabond Edge (H) > Tengu Stone (OD) > Sprint > LK > Vagabond Edge (L)",
+   "super_add": 1087,
+   "super_add_n": 4,
+   "transition_seen": 16
   },
   {
    "route": "j.HP > 2MP > 5MP > 5MP~HP target combo > Sprint > MK > Critical Art HIT",

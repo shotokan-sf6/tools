@@ -1,6 +1,6 @@
 {
  "character": "Alex",
- "built_from": "sf6.db combo_routes (1822 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1941 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
@@ -87,17 +87,17 @@
    }
   },
   {
-   "route": "2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "route": "2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H)",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 5,
      "best": 3010,
      "median": 3010
     }
@@ -108,12 +108,12 @@
     "adv": 29,
     "min": 29,
     "max": 39,
-    "n": 4,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "route": "2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H)",
    "starter": "2HP",
    "position": "midscreen",
    "drive": 0,
@@ -139,7 +139,7 @@
    }
   },
   {
-   "route": "2HP > Flash Axe (M) > Prowler > Slashing Elbow > Air Knee Smash",
+   "route": "2HP > Flash Axe (M) > Prowler > Slashing Elbow > Air Knee Smash (M)",
    "starter": "2HP",
    "position": "corner",
    "drive": 0,
@@ -232,7 +232,7 @@
    }
   },
   {
-   "route": "2LK > 2LP > Flash Chop (OD) > SA2 > DR > 2HP > Flash Axe (M) > Prowler > Slashing Elbow > Air Knee Smash",
+   "route": "2LK > 2LP > Flash Chop (OD) > SA2 > DR > 2HP > Flash Axe (M) > Prowler > Slashing Elbow > Air Knee Smash (M)",
    "starter": "2LK",
    "position": "midscreen",
    "drive": 3,
@@ -284,7 +284,7 @@
    }
   },
   {
-   "route": "2LK > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "route": "2LK > 5LK > Air Knee Smash (H)",
    "starter": "2LK",
    "position": "midscreen",
    "drive": 0,
@@ -315,7 +315,7 @@
    }
   },
   {
-   "route": "2LK > 2LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "2LK > 2LP > Air Knee Smash (H)",
    "starter": "2LK",
    "position": "midscreen",
    "drive": 0,
@@ -378,11 +378,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 5,
      "best": 1040,
      "median": 1040
     }
@@ -390,10 +390,10 @@
    "best": 1040,
    "max_dist": 1.61,
    "oki": {
-    "adv": 30,
+    "adv": 34,
     "min": 30,
     "max": 34,
-    "n": 3,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -429,37 +429,6 @@
    }
   },
   {
-   "route": "2LK > 2LP > Flash Axe (L)",
-   "starter": "2LK",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 5,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 1000,
-     "median": 1000
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1040,
-     "median": 1040
-    }
-   },
-   "best": 1040,
-   "max_dist": 1.14,
-   "oki": {
-    "adv": 3,
-    "min": 3,
-    "max": 3,
-    "n": 5,
-    "knockdown": "none"
-   }
-  },
-  {
    "route": "2LK > 2LK_HK",
    "starter": "2LK",
    "position": "corner",
@@ -488,6 +457,37 @@
     "max": 34,
     "n": 3,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LK > 2LP > Flash Axe (L)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 1000,
+     "median": 1000
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1040,
+     "median": 1040
+    }
+   },
+   "best": 1040,
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 5,
+    "knockdown": "none"
    }
   },
   {
@@ -605,16 +605,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 13,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 1328,
-     "median": 1328
+     "median": 1279
     },
     "counter hit": {
-     "n": 6,
+     "n": 9,
      "best": 1290,
      "median": 1290
     },
@@ -630,7 +630,7 @@
     "adv": 3,
     "min": 3,
     "max": 3,
-    "n": 9,
+    "n": 13,
     "knockdown": "none"
    }
   },
@@ -868,33 +868,33 @@
    }
   },
   {
-   "route": "2MP > DRC > 4MK > 2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "route": "2MP > DRC > 4MK > 2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H)",
    "starter": "2MP",
    "position": "corner",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 3097,
      "median": 3097
     }
    },
    "best": 3097,
-   "max_dist": 1.35,
+   "max_dist": 1.39,
    "oki": {
     "adv": 29,
     "min": 29,
     "max": 29,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "2MP > DRC (burnout) > 4MK > 2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "route": "2MP > DRC (burnout) > 4MK > 2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H)",
    "starter": "2MP",
    "position": "corner",
    "drive": 3,
@@ -1019,11 +1019,42 @@
   {
    "route": "2MP > DRC > 4MK > 5MP",
    "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 10,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1926,
+     "median": 1926
+    },
+    "counter hit": {
+     "n": 8,
+     "best": 2046,
+     "median": 2046
+    }
+   },
+   "best": 2046,
+   "max_dist": 1.81,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 64,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > DRC > 4MK > 5MP",
+   "starter": "2MP",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 12,
+   "seen": 14,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1032,12 +1063,12 @@
      "median": 1926
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 2046,
      "median": 2046
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 2046,
      "median": 2046
     }
@@ -1048,7 +1079,7 @@
     "adv": 41,
     "min": 41,
     "max": 41,
-    "n": 12,
+    "n": 13,
     "knockdown": "hard knockdown"
    }
   },
@@ -1076,37 +1107,6 @@
     "max": 41,
     "n": 3,
     "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "2MP > DRC > 4MK > 5MP",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 10,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 1926,
-     "median": 1926
-    },
-    "counter hit": {
-     "n": 8,
-     "best": 2046,
-     "median": 2046
-    }
-   },
-   "best": 2046,
-   "max_dist": 1.81,
-   "oki": {
-    "adv": 41,
-    "min": 41,
-    "max": 64,
-    "n": 10,
-    "knockdown": "back recovery"
    }
   },
   {
@@ -1142,11 +1142,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 5,
      "best": 1720,
      "median": 1720
     },
@@ -1162,7 +1162,7 @@
     "adv": 63,
     "min": 40,
     "max": 63,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -1198,6 +1198,32 @@
    }
   },
   {
+   "route": "4MK > 2HP",
+   "starter": "4MK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1400,
+     "median": 1400
+    }
+   },
+   "best": 1400,
+   "max_dist": 0.77,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 28,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "5HK > 5[HP] (hold) > Air Knee Smash (OD)",
    "starter": "5HK",
    "position": "midscreen",
@@ -1224,7 +1250,33 @@
    }
   },
   {
-   "route": "5HP > 5MP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "5HP > 5MP > Air Knee Smash (OD)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2980,
+     "median": 2980
+    }
+   },
+   "best": 2980,
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 27,
+    "min": 27,
+    "max": 27,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HP > 5MP > Air Knee Smash (H)",
    "starter": "5HP",
    "position": "midscreen",
    "drive": 0,
@@ -1395,7 +1447,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 25,
+   "seen": 27,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1404,7 +1456,7 @@
      "median": 940
     },
     "counter hit": {
-     "n": 18,
+     "n": 20,
      "best": 1408,
      "median": 1000
     },
@@ -1420,7 +1472,7 @@
     "adv": 3,
     "min": 3,
     "max": 28,
-    "n": 23,
+    "n": 25,
     "knockdown": "none"
    }
   },
@@ -1431,22 +1483,27 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 1400,
      "median": 1400
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1400,
+     "median": 1400
     }
    },
    "best": 1400,
-   "max_dist": 1.43,
+   "max_dist": 1.78,
    "oki": {
     "adv": 54,
     "min": 54,
     "max": 54,
-    "n": 1,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -1508,7 +1565,7 @@
    }
   },
   {
-   "route": "5LP > 5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "5LP > 5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 5,
@@ -1539,7 +1596,7 @@
    }
   },
   {
-   "route": "5LP > 4MK > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "5LP > 4MK > 5LP > Air Knee Smash (H)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
@@ -1596,7 +1653,7 @@
    }
   },
   {
-   "route": "5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "5LP > Air Knee Smash (H)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
@@ -1658,7 +1715,7 @@
    }
   },
   {
-   "route": "5LP > 2LK > 2LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "5LP > 2LK > 2LP > Air Knee Smash (H)",
    "starter": "5LP",
    "position": "corner",
    "drive": 0,
@@ -1824,7 +1881,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 16,
+   "seen": 18,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1833,7 +1890,7 @@
      "median": 660
     },
     "counter hit": {
-     "n": 7,
+     "n": 9,
      "best": 1320,
      "median": 1320
     },
@@ -1854,7 +1911,7 @@
     "adv": 41,
     "min": 31,
     "max": 41,
-    "n": 16,
+    "n": 18,
     "knockdown": "back recovery"
    }
   },
@@ -1865,13 +1922,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 1100,
-     "median": 1100
+     "n": 2,
+     "best": 1230,
+     "median": 1165
     },
     "counter hit": {
      "n": 1,
@@ -1895,7 +1952,7 @@
     "adv": 3,
     "min": 3,
     "max": 3,
-    "n": 7,
+    "n": 8,
     "knockdown": "none"
    }
   },
@@ -1926,37 +1983,6 @@
     "adv": 3,
     "min": 3,
     "max": 49,
-    "n": 5,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "5LP > Flash Axe (L)",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 5,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 940,
-     "median": 940
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 1160,
-     "median": 1000
-    }
-   },
-   "best": 1160,
-   "max_dist": 1.6,
-   "oki": {
-    "adv": 3,
-    "min": 3,
-    "max": 3,
     "n": 5,
     "knockdown": "none"
    }
@@ -1994,6 +2020,42 @@
     "min": 3,
     "max": 3,
     "n": 4,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5LP > Flash Axe (L)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 8,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 940,
+     "median": 940
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1160,
+     "median": 1000
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1000,
+     "median": 1000
+    }
+   },
+   "best": 1160,
+   "max_dist": 1.6,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 7,
     "knockdown": "none"
    }
   },
@@ -2179,7 +2241,7 @@
    }
   },
   {
-   "route": "5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H)",
    "starter": "5MP",
    "position": "midscreen",
    "drive": 5,
@@ -2308,19 +2370,50 @@
    }
   },
   {
-   "route": "5[HK] (hold) > 5[HP] (hold) > Air Knee Smash (H) > Air Knee Smash",
+   "route": "5[HK] (hold) > 5[HP] (hold) > Flash Axe (M)",
    "starter": "5[HK] (hold)",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 1,
+     "best": 2650,
+     "median": 2650
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3248,
+     "median": 3248
+    }
+   },
+   "best": 3248,
+   "max_dist": 1.74,
+   "oki": {
+    "adv": 69,
+    "min": 69,
+    "max": 69,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5[HK] (hold) > 5[HP] (hold) > Air Knee Smash (H)",
+   "starter": "5[HK] (hold)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
      "best": 3175,
-     "median": 3062
+     "median": 3175
     },
     "punish counter": {
      "n": 2,
@@ -2334,7 +2427,7 @@
     "adv": 39,
     "min": 39,
     "max": 39,
-    "n": 4,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -2474,7 +2567,7 @@
    }
   },
   {
-   "route": "6MP > 5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "6MP > 5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H)",
    "starter": "6MP",
    "position": "midscreen",
    "drive": 5,
@@ -2500,33 +2593,7 @@
    }
   },
   {
-   "route": "Air Knee Smash (H) > Air Knee Smash",
-   "starter": "Air Knee Smash (H)",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 1640,
-     "median": 1570
-    }
-   },
-   "best": 1640,
-   "max_dist": 0.65,
-   "oki": {
-    "adv": 34,
-    "min": 29,
-    "max": 39,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Drive Impact > 5[HP] (hold) > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Drive Impact > 5[HP] (hold) > Air Knee Smash (H)",
    "starter": "Drive Impact",
    "position": "midscreen",
    "drive": 0,
@@ -2552,17 +2619,17 @@
    }
   },
   {
-   "route": "Drive Impact > j.HK > 5[HP] (hold) > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Drive Impact > j.HK > 5[HP] (hold) > Air Knee Smash (H)",
    "starter": "Drive Impact",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 2,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 2,
      "best": 2240,
      "median": 2240
     }
@@ -2570,15 +2637,15 @@
    "best": 2240,
    "max_dist": 0.79,
    "oki": {
-    "adv": 39,
+    "adv": 34,
     "min": 29,
     "max": 39,
-    "n": 3,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Drive Impact > j.HK > 5[HP] (hold) > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Drive Impact > j.HK > 5[HP] (hold) > Air Knee Smash (H)",
    "starter": "Drive Impact",
    "position": "midscreen",
    "drive": 0,
@@ -2666,7 +2733,7 @@
    }
   },
   {
-   "route": "Prowler > Air Stampede > DR > 2HP > Prowler > Slashing Elbow > Air Knee Smash",
+   "route": "Prowler > Air Stampede > DR > 2HP > Prowler > Slashing Elbow > Air Knee Smash (M)",
    "starter": "Prowler > Air Stampede",
    "position": "midscreen",
    "drive": 1,
@@ -2692,7 +2759,7 @@
    }
   },
   {
-   "route": "Prowler > Air Stampede > DR > 2HP > Prowler > Slashing Elbow > Air Knee Smash",
+   "route": "Prowler > Air Stampede > DR > 2HP > Prowler > Slashing Elbow > Air Knee Smash (M)",
    "starter": "Prowler > Air Stampede",
    "position": "corner",
    "drive": 1,
@@ -2718,33 +2785,7 @@
    }
   },
   {
-   "route": "Prowler > Air Stampede > DR > 2HP > Flash Axe (M) > Prowler > Slashing Elbow",
-   "starter": "Prowler > Air Stampede",
-   "position": "midscreen",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2964,
-     "median": 2964
-    }
-   },
-   "best": 2964,
-   "max_dist": 0.91,
-   "oki": {
-    "adv": 57,
-    "min": 52,
-    "max": 63,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Prowler > Air Stampede > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Prowler > Air Stampede > Air Knee Smash (M)",
    "starter": "Prowler > Air Stampede",
    "position": "midscreen",
    "drive": 0,
@@ -2754,12 +2795,17 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
-     "best": 2844,
-     "median": 2562
+     "n": 1,
+     "best": 2280,
+     "median": 2280
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2440,
+     "median": 2440
     }
    },
-   "best": 2844,
+   "best": 2440,
    "max_dist": 0.67,
    "oki": {
     "adv": 39,
@@ -2776,7 +2822,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 25,
+   "seen": 27,
    "killed": 3,
    "damage": {
     "clean hit": {
@@ -2785,7 +2831,7 @@
      "median": 1300
     },
     "counter hit": {
-     "n": 3,
+     "n": 5,
      "best": 1538,
      "median": 1320
     }
@@ -2796,7 +2842,7 @@
     "adv": 28,
     "min": -32,
     "max": 63,
-    "n": 19,
+    "n": 21,
     "knockdown": "hard knockdown"
    }
   },
@@ -2807,13 +2853,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 11,
    "killed": 3,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 11,
      "best": 1320,
-     "median": 1210
+     "median": 1100
     }
    },
    "best": 1320,
@@ -2822,7 +2868,7 @@
     "adv": 28,
     "min": -17,
     "max": 62,
-    "n": 7,
+    "n": 8,
     "knockdown": "hard knockdown"
    }
   },
@@ -2849,11 +2895,11 @@
     "min": 46,
     "max": 54,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "Prowler > Heavy Lariat (hold) > 5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Prowler > Heavy Lariat (hold) > 5MP > DRC > 2HP > Flash Chop (OD) > 5LP > Air Knee Smash (H)",
    "starter": "Prowler > Heavy Lariat (hold)",
    "position": "midscreen",
    "drive": 5,
@@ -2875,11 +2921,11 @@
     "min": 29,
     "max": 39,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "Prowler > Heavy Lariat (hold) > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Prowler > Heavy Lariat (hold) > 5LP > Air Knee Smash (H)",
    "starter": "Prowler > Heavy Lariat (hold)",
    "position": "midscreen",
    "drive": 0,
@@ -2905,7 +2951,7 @@
    }
   },
   {
-   "route": "Prowler > Heavy Lariat (hold) > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Prowler > Heavy Lariat (hold) > Air Knee Smash (H)",
    "starter": "Prowler > Heavy Lariat (hold)",
    "position": "midscreen",
    "drive": 0,
@@ -2937,11 +2983,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
+     "best": 2400,
+     "median": 2400
+    },
+    "counter hit": {
+     "n": 1,
      "best": 2400,
      "median": 2400
     }
@@ -2949,32 +3000,38 @@
    "best": 2400,
    "max_dist": 1.24,
    "oki": {
-    "adv": 36,
+    "adv": 41,
     "min": 31,
     "max": 41,
-    "n": 2,
-    "knockdown": "back recovery"
+    "n": 3,
+    "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "Prowler > Heavy Lariat (hold) > Air Knee Smash",
+   "route": "Prowler > Heavy Lariat (hold) > Air Knee Smash (M)",
    "starter": "Prowler > Heavy Lariat (hold)",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 2,
-     "best": 1871,
-     "median": 1851
+     "n": 3,
+     "best": 2320,
+     "median": 1871
     }
    },
-   "best": 1871,
-   "max_dist": 0.53,
-   "oki": null
+   "best": 2320,
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
   },
   {
    "route": "Prowler > Heavy Lariat (hold)",
@@ -3065,13 +3122,13 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 2390,
-     "median": 2360
+     "median": 2330
     }
    },
    "best": 2390,
@@ -3080,12 +3137,12 @@
     "adv": 27,
     "min": 27,
     "max": 27,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
   {
-   "route": "Prowler > Palm Jab > Prowler > Heavy Lariat > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Prowler > Palm Jab > Prowler > Heavy Lariat > 5LP > Air Knee Smash (H)",
    "starter": "Prowler > Palm Jab",
    "position": "midscreen",
    "drive": 0,
@@ -3111,7 +3168,7 @@
    }
   },
   {
-   "route": "Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H)",
    "starter": "Prowler > Palm Jab",
    "position": "midscreen",
    "drive": 0,
@@ -3143,22 +3200,27 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 6,
      "best": 1410,
-     "median": 1185
+     "median": 1110
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1170,
+     "median": 1170
     }
    },
    "best": 1410,
-   "max_dist": 0.75,
+   "max_dist": 0.97,
    "oki": {
-    "adv": 26,
-    "min": 23,
+    "adv": 28,
+    "min": 22,
     "max": 29,
-    "n": 4,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -3200,13 +3262,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 5,
-     "best": 360,
-     "median": 300
+     "n": 6,
+     "best": 540,
+     "median": 330
     },
     "counter hit": {
      "n": 4,
@@ -3214,13 +3276,13 @@
      "median": 360
     }
    },
-   "best": 360,
+   "best": 540,
    "max_dist": 1.72,
    "oki": {
-    "adv": 7,
+    "adv": 9,
     "min": -6,
     "max": 23,
-    "n": 9,
+    "n": 10,
     "knockdown": "none"
    }
   },
@@ -3231,13 +3293,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 15,
    "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 7,
+     "n": 8,
      "best": 2680,
-     "median": 2680
+     "median": 2615
     },
     "counter hit": {
      "n": 5,
@@ -3256,7 +3318,7 @@
     "adv": 22,
     "min": 22,
     "max": 51,
-    "n": 11,
+    "n": 12,
     "knockdown": "hard knockdown"
    }
   },
@@ -3297,33 +3359,33 @@
    }
   },
   {
-   "route": "Prowler > Shoulder Launcher > Air Knee Smash",
+   "route": "Prowler > Shoulder Launcher > Air Knee Smash (M)",
    "starter": "Prowler > Shoulder Launcher",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 2200,
      "median": 1800
     }
    },
    "best": 2200,
-   "max_dist": 0.95,
+   "max_dist": 1.02,
    "oki": {
-    "adv": 39,
+    "adv": 34,
     "min": 29,
     "max": 39,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Prowler > Shoulder Launcher > Air Knee Smash",
+   "route": "Prowler > Shoulder Launcher > Air Knee Smash (M)",
    "starter": "Prowler > Shoulder Launcher",
    "position": "midscreen",
    "drive": 0,
@@ -3349,33 +3411,38 @@
    }
   },
   {
-   "route": "Prowler > Slashing Elbow > Air Knee Smash",
+   "route": "Prowler > Slashing Elbow > Air Knee Smash (M)",
    "starter": "Prowler > Slashing Elbow",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 18,
+   "seen": 20,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 18,
+     "n": 17,
      "best": 2748,
+     "median": 2320
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 2820,
      "median": 2320
     }
    },
-   "best": 2748,
-   "max_dist": 1.17,
+   "best": 2820,
+   "max_dist": 1.32,
    "oki": {
     "adv": 39,
     "min": 29,
     "max": 39,
-    "n": 18,
+    "n": 20,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Prowler > Slashing Elbow > Air Knee Smash",
+   "route": "Prowler > Slashing Elbow > Air Knee Smash (M)",
    "starter": "Prowler > Slashing Elbow",
    "position": "corner",
    "drive": 0,
@@ -3401,7 +3468,7 @@
    }
   },
   {
-   "route": "Prowler > Slashing Elbow > DR > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "Prowler > Slashing Elbow > DR > 5LP > Air Knee Smash (H)",
    "starter": "Prowler > Slashing Elbow",
    "position": "midscreen",
    "drive": 1,
@@ -3464,11 +3531,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 35,
+   "seen": 36,
    "killed": 5,
    "damage": {
     "clean hit": {
-     "n": 33,
+     "n": 34,
      "best": 1200,
      "median": 1000
     },
@@ -3500,16 +3567,21 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
-   "killed": 2,
+   "seen": 5,
+   "killed": 3,
    "damage": {
     "clean hit": {
      "n": 4,
      "best": 1000,
      "median": 922
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1007,
+     "median": 1007
     }
    },
-   "best": 1000,
+   "best": 1007,
    "max_dist": 1.34,
    "oki": {
     "adv": 37,
@@ -3629,7 +3701,7 @@
    }
   },
   {
-   "route": "j.HP > 2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H) > Air Knee Smash",
+   "route": "j.HP > 2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Air Knee Smash (H)",
    "starter": "j.HP",
    "position": "corner",
    "drive": 0,
@@ -3655,7 +3727,7 @@
    }
   },
   {
-   "route": "j.LK > 5LP > Air Knee Smash (H) > Air Knee Smash",
+   "route": "j.LK > 5LP > Air Knee Smash (H)",
    "starter": "j.LK",
    "position": "corner",
    "drive": 0,
@@ -3678,6 +3750,37 @@
     "max": 29,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "j.LK > 2LP > 5LP > Air Knee Smash (H)",
+   "starter": "j.LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1950,
+     "median": 1950
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1892,
+     "median": 1892
+    }
+   },
+   "best": 1950,
+   "max_dist": 0.5,
+   "oki": {
+    "adv": 29,
+    "min": 29,
+    "max": 29,
+    "n": 1,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -3731,6 +3834,32 @@
     "n": 1,
     "knockdown": "none"
    }
+  },
+  {
+   "route": "j.MP > j.2HP (Flying Cross Chop)",
+   "starter": "j.MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2180,
+     "median": 1910
+    }
+   },
+   "best": 2180,
+   "max_dist": 1.05,
+   "oki": {
+    "adv": 31,
+    "min": 29,
+    "max": 33,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
   }
  ],
  "composed": [
@@ -3756,7 +3885,7 @@
    "composed_from": "2HP > Prowler > Palm Jab > Prowler > Heavy Lariat > 5LK > Flash Chop (OD)",
    "super_add": 524,
    "super_add_n": 3,
-   "transition_seen": 4
+   "transition_seen": 5
   },
   {
    "route": "2HP > Prowler > Slashing Elbow > SA1",
@@ -3848,7 +3977,7 @@
    "composed_from": "2LK > 2LP > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "2LK > 2LP > Flash Axe (L) > SA3_HIT_notKO",
@@ -3877,7 +4006,7 @@
    "composed_from": "2LK > 2LP > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "2LK > 2LP > Flash Chop (OD) > SA2",
@@ -3901,7 +4030,7 @@
    "composed_from": "2LK > 2LP > Flash Chop (OD)",
    "super_add": 524,
    "super_add_n": 3,
-   "transition_seen": 4
+   "transition_seen": 5
   },
   {
    "route": "2LP > Flash Axe (L) > CA_HIT_notKO",
@@ -3914,12 +4043,12 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 3501,
-     "median": 3501
+     "median": 3452
     },
     "counter hit": {
-     "n": 6,
+     "n": 9,
      "best": 3463,
      "median": 3463
     },
@@ -4001,12 +4130,12 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 3248,
-     "median": 3248
+     "median": 3199
     },
     "counter hit": {
-     "n": 6,
+     "n": 9,
      "best": 3210,
      "median": 3210
     },
@@ -4022,7 +4151,7 @@
    "composed_from": "2LP > Flash Axe (L)",
    "super_add": 1920,
    "super_add_n": 8,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "2LP > 5LK > Flash Axe (L) > SA3_HIT_notKO",
@@ -4046,7 +4175,7 @@
    "composed_from": "2LP > 5LK > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "2MK > 5LK > Flash Axe (L) > CA_HIT_notKO",
@@ -4123,7 +4252,7 @@
    "composed_from": "2MK > 5LK > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "2MK > 5LK > Flash Axe (L) > SA3_HIT_notKO",
@@ -4152,7 +4281,65 @@
    "composed_from": "2MK > 5LK > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
+  },
+  {
+   "route": "2MK > 2MP > Flash Axe (M) > SA3_HIT_notKO",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3218,
+     "median": 3148
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 3338,
+     "median": 3268
+    }
+   },
+   "best": 3338,
+   "max_dist": 1.07,
+   "oki": null,
+   "composed_from": "2MK > 2MP > Flash Axe (M)",
+   "super_add": 1438,
+   "super_add_n": 2,
+   "transition_seen": 5
+  },
+  {
+   "route": "2MP > Flash Axe (M) > SA3_HIT_notKO",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 5,
+     "best": 3158,
+     "median": 3158
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 3158,
+     "median": 3158
+    }
+   },
+   "best": 3158,
+   "max_dist": 1.99,
+   "oki": null,
+   "composed_from": "2MP > Flash Axe (M)",
+   "super_add": 1438,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "2MP > DRC > 4MK > 5MP > DRC (burnout) > 2HP > Flash Chop (OD) > SA2",
@@ -4181,7 +4368,31 @@
    "composed_from": "2MP > DRC > 4MK > 5MP > DRC (burnout) > 2HP > Flash Chop (OD)",
    "super_add": 524,
    "super_add_n": 3,
-   "transition_seen": 4
+   "transition_seen": 5
+  },
+  {
+   "route": "5HP > 5MP > Flash Axe (M) > SA3_HIT_notKO",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3858,
+     "median": 3858
+    }
+   },
+   "best": 3858,
+   "max_dist": 0.81,
+   "oki": null,
+   "composed_from": "5HP > 5MP > Flash Axe (M)",
+   "super_add": 1438,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "5LK > Flash Axe (L) > CA_HIT_notKO",
@@ -4199,7 +4410,7 @@
      "median": 3113
     },
     "counter hit": {
-     "n": 18,
+     "n": 20,
      "best": 3581,
      "median": 3173
     },
@@ -4273,7 +4484,7 @@
    "composed_from": "5LK > Flash Axe (L)",
    "super_add": 1920,
    "super_add_n": 8,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "5LP > 2LP > Flash Axe (L) > CA_HIT_notKO",
@@ -4351,7 +4562,7 @@
    "composed_from": "5LP > 2LP > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "5LP > 2LP > Flash Axe (L) > CA_HIT_notKO",
@@ -4364,9 +4575,9 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 3273,
-     "median": 3273
+     "n": 2,
+     "best": 3403,
+     "median": 3338
     },
     "counter hit": {
      "n": 1,
@@ -4422,35 +4633,6 @@
    "transition_seen": 7
   },
   {
-   "route": "5LP > Flash Axe (L) > CA_HIT_notKO",
-   "starter": "5LP",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 3113,
-     "median": 3113
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 3333,
-     "median": 3173
-    }
-   },
-   "best": 3333,
-   "max_dist": 1.6,
-   "oki": null,
-   "composed_from": "5LP > Flash Axe (L)",
-   "super_add": 2173,
-   "super_add_n": 2,
-   "transition_seen": 7
-  },
-  {
    "route": "5LP > 5LK > Flash Axe (L) > CA_HIT_notKO",
    "starter": "5LP",
    "position": "corner",
@@ -4480,6 +4662,40 @@
    "max_dist": 1.54,
    "oki": null,
    "composed_from": "5LP > 5LK > Flash Axe (L)",
+   "super_add": 2173,
+   "super_add_n": 2,
+   "transition_seen": 7
+  },
+  {
+   "route": "5LP > Flash Axe (L) > CA_HIT_notKO",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 3113,
+     "median": 3113
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 3333,
+     "median": 3173
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3173,
+     "median": 3173
+    }
+   },
+   "best": 3333,
+   "max_dist": 1.6,
+   "oki": null,
+   "composed_from": "5LP > Flash Axe (L)",
    "super_add": 2173,
    "super_add_n": 2,
    "transition_seen": 7
@@ -4524,9 +4740,9 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 3100,
-     "median": 3100
+     "n": 2,
+     "best": 3230,
+     "median": 3165
     },
     "counter hit": {
      "n": 1,
@@ -4550,7 +4766,7 @@
    "composed_from": "5LP > 2LP > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "5LP > Flash Axe (L) > SA3_HIT_notKO",
@@ -4579,7 +4795,7 @@
    "composed_from": "5LP > Flash Axe (L)",
    "super_add": 1920,
    "super_add_n": 8,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "5LP > 5LK > Flash Axe (L) > SA3_HIT_notKO",
@@ -4613,7 +4829,7 @@
    "composed_from": "5LP > 5LK > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "5LP > 5LK > Flash Axe (L) > SA3_HIT_notKO",
@@ -4642,7 +4858,7 @@
    "composed_from": "5LP > 5LK > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   },
   {
    "route": "5LP > Flash Axe (L) > SA3_HIT_notKO",
@@ -4655,13 +4871,18 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 4,
      "best": 2860,
      "median": 2860
     },
     "counter hit": {
      "n": 3,
      "best": 3080,
+     "median": 2920
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2920,
      "median": 2920
     }
    },
@@ -4671,7 +4892,41 @@
    "composed_from": "5LP > Flash Axe (L)",
    "super_add": 1920,
    "super_add_n": 8,
-   "transition_seen": 19
+   "transition_seen": 20
+  },
+  {
+   "route": "5LP > 5MP > Flash Axe (M) > SA3_HIT_notKO",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2918,
+     "median": 2918
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3038,
+     "median": 3038
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2978,
+     "median": 2978
+    }
+   },
+   "best": 3038,
+   "max_dist": 1.29,
+   "oki": null,
+   "composed_from": "5LP > 5MP > Flash Axe (M)",
+   "super_add": 1438,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "5LP > 2LK > 2LP > Flash Chop (OD) > SA2",
@@ -4700,7 +4955,36 @@
    "composed_from": "5LP > 2LK > 2LP > Flash Chop (OD)",
    "super_add": 524,
    "super_add_n": 3,
-   "transition_seen": 4
+   "transition_seen": 5
+  },
+  {
+   "route": "5[HK] (hold) > 5[HP] (hold) > Flash Axe (M) > SA3_HIT_notKO",
+   "starter": "5[HK] (hold)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4088,
+     "median": 4088
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4686,
+     "median": 4686
+    }
+   },
+   "best": 4686,
+   "max_dist": 1.74,
+   "oki": null,
+   "composed_from": "5[HK] (hold) > 5[HP] (hold) > Flash Axe (M)",
+   "super_add": 1438,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "5[HP] (hold) > Flash Chop (OD) > SA2",
@@ -4724,7 +5008,36 @@
    "composed_from": "5[HP] (hold) > Flash Chop (OD)",
    "super_add": 524,
    "super_add_n": 3,
-   "transition_seen": 4
+   "transition_seen": 5
+  },
+  {
+   "route": "Prowler > Slashing Elbow > DR > 5LP > Flash Axe (M) > SA3_HIT_notKO",
+   "starter": "Prowler > Slashing Elbow",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3432,
+     "median": 3432
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3432,
+     "median": 3432
+    }
+   },
+   "best": 3432,
+   "max_dist": 0.98,
+   "oki": null,
+   "composed_from": "Prowler > Slashing Elbow > DR > 5LP > Flash Axe (M)",
+   "super_add": 1438,
+   "super_add_n": 2,
+   "transition_seen": 5
   },
   {
    "route": "Prowler > Slashing Elbow > SA1",
@@ -4737,7 +5050,7 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 33,
+     "n": 34,
      "best": 2040,
      "median": 1840
     },
@@ -4774,9 +5087,14 @@
      "n": 4,
      "best": 1840,
      "median": 1762
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1847,
+     "median": 1847
     }
    },
-   "best": 1840,
+   "best": 1847,
    "max_dist": 1.34,
    "oki": null,
    "composed_from": "Prowler > Slashing Elbow",
@@ -4830,7 +5148,7 @@
    "composed_from": "j.LK > 5LP > 2LP > Flash Axe (L)",
    "super_add": 2000,
    "super_add_n": 4,
-   "transition_seen": 19
+   "transition_seen": 20
   }
  ],
  "hand": []

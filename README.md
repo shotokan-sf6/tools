@@ -5,6 +5,8 @@
 
 **New to Claude?** Start with [GETTING-STARTED.md](GETTING-STARTED.md): install the skills and capture scripts, record a replay, and get your first review.
 
+**Collecting replay data yourself?** [docs/data-collection.md](docs/data-collection.md) covers the whole pipeline (Buckler replay IDs, batch recording, what a capture holds, decoding rules and the traps we hit), and the mods repo's [capture reference](https://github.com/shotokan-sf6/mods/blob/main/docs/capture-reference.md) documents every captured field.
+
 SHOTOKAN is the SF6 Claude Coaching replay-review system. The name is a nod to SHODAN from System Shock.
 
 Replay reviews for Street Fighter 6. Claude reads each game's REFramework capture (exact frame-by-frame game data), checks key moments against the video, and builds a dashboard showing what happened, why, and what to train next. Everything lives in `D:\SF6-Claude-Coaching`.

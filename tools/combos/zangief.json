@@ -1,6 +1,6 @@
 {
  "character": "Zangief",
- "built_from": "sf6.db combo_routes (974 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1016 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
   {
@@ -41,11 +41,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 19,
+   "seen": 20,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 9,
+     "n": 10,
      "best": 660,
      "median": 490
     },
@@ -61,7 +61,7 @@
     "adv": 6,
     "min": 6,
     "max": 15,
-    "n": 19,
+    "n": 20,
     "knockdown": "none"
    }
   },
@@ -336,6 +336,32 @@
     "min": 27,
     "max": 37,
     "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "3MP > Double Lariat",
+   "starter": "3MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760,
+   "max_dist": 0.86,
+   "oki": {
+    "adv": 28,
+    "min": 28,
+    "max": 28,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -620,8 +646,8 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
-   "killed": 1,
+   "seen": 5,
+   "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
@@ -629,9 +655,9 @@
      "median": 2510
     },
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 3020,
-     "median": 2710
+     "median": 2865
     },
     "punish counter": {
      "n": 1,
@@ -687,7 +713,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -696,7 +722,7 @@
      "median": 2510
     },
     "counter hit": {
-     "n": 3,
+     "n": 2,
      "best": 2710,
      "median": 2710
     },
@@ -707,12 +733,12 @@
     }
    },
    "best": 2710,
-   "max_dist": 1.03,
+   "max_dist": 0.86,
    "oki": {
     "adv": 37,
     "min": 37,
     "max": 37,
-    "n": 5,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -863,13 +889,13 @@
    "drive": 4,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
-   "killed": 1,
+   "seen": 3,
+   "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 4400,
-     "median": 4400
+     "median": 4050
     },
     "counter hit": {
      "n": 1,
@@ -878,7 +904,7 @@
     }
    },
    "best": 4400,
-   "max_dist": 0.45,
+   "max_dist": 0.68,
    "oki": {
     "adv": 19,
     "min": 19,
@@ -888,7 +914,7 @@
    }
   },
   {
-   "route": "Drive Impact > Screw Piledriver (H)",
+   "route": "Drive Impact > Screw Piledriver (M)",
    "starter": "Drive Impact",
    "position": "midscreen",
    "drive": 0,
@@ -1034,37 +1060,6 @@
     "min": 38,
     "max": 48,
     "n": 5,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "j.MK > 3MP > Double Lariat",
-   "starter": "j.MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 2240,
-     "median": 2240
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2520,
-     "median": 2520
-    }
-   },
-   "best": 2520,
-   "max_dist": 1.25,
-   "oki": {
-    "adv": 37,
-    "min": 37,
-    "max": 37,
-    "n": 1,
     "knockdown": "back recovery"
    }
   },

@@ -1,44 +1,8 @@
 {
  "character": "Jamie",
- "built_from": "sf6.db combo_routes (1063 combos, routes seen 2+ times)",
+ "built_from": "sf6.db combo_routes (1337 combos, routes seen 2+ times)",
  "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
  "seen": [
-  {
-   "route": "2HK > 2HK_HK",
-   "starter": "2HK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 9,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 6,
-     "best": 1430,
-     "median": 1311
-    },
-    "counter hit": {
-     "n": 2,
-     "best": 1460,
-     "median": 1220
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 1314,
-     "median": 1314
-    }
-   },
-   "best": 1460,
-   "max_dist": 1.66,
-   "oki": {
-    "adv": 64,
-    "min": 64,
-    "max": 87,
-    "n": 9,
-    "knockdown": "hard knockdown"
-   }
-  },
   {
    "route": "2HK > 2HK_HK",
    "starter": "2HK",
@@ -71,6 +35,73 @@
    }
   },
   {
+   "route": "2HK > 2HK_HK",
+   "starter": "2HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 12,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 7,
+     "best": 1430,
+     "median": 1300
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 1460,
+     "median": 1314
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1314,
+     "median": 1314
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1170,
+     "median": 1170
+    }
+   },
+   "best": 1460,
+   "max_dist": 1.66,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 87,
+    "n": 12,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2HP > Swagger Step > 2HK > 2HK_HK",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2377,
+     "median": 2298
+    }
+   },
+   "best": 2377,
+   "max_dist": 1.09,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "2HP > Swagger Step",
    "starter": "2HP",
    "position": "corner",
@@ -92,6 +123,37 @@
     "adv": 57,
     "min": 42,
     "max": 73,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LK > 2LP > Freeflow Strikes",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 953,
+     "median": 953
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 953,
+     "median": 953
+    }
+   },
+   "best": 953,
+   "max_dist": 0.88,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
     "n": 2,
     "knockdown": "hard knockdown"
    }
@@ -129,23 +191,59 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 2198,
      "median": 2099
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2000,
+     "median": 2000
     }
    },
    "best": 2198,
    "max_dist": 0.96,
    "oki": {
-    "adv": 47,
+    "adv": 42,
     "min": 42,
     "max": 52,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 2HP > Swagger Step",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 895,
+     "median": 895
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1860,
+     "median": 1860
+    }
+   },
+   "best": 1860,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 57,
+    "min": 42,
+    "max": 73,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -185,28 +283,69 @@
    }
   },
   {
+   "route": "2LP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Bakkai (L)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1630,
+     "median": 1630
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1680,
+     "median": 1660
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1427,
+     "median": 1427
+    }
+   },
+   "best": 1680,
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2LP > 2MK > Freeflow Strikes",
    "starter": "2LP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 3,
      "best": 1680,
      "median": 1589
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1269,
+     "median": 1269
     }
    },
    "best": 1680,
    "max_dist": 1.3,
    "oki": {
-    "adv": 1,
+    "adv": 0,
     "min": -1,
     "max": 1,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -242,49 +381,13 @@
    }
   },
   {
-   "route": "2LP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Bakkai (L)",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 1,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1630,
-     "median": 1630
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1640,
-     "median": 1640
-    },
-    "reversal": {
-     "n": 1,
-     "best": 1427,
-     "median": 1427
-    }
-   },
-   "best": 1640,
-   "max_dist": 1.09,
-   "oki": {
-    "adv": 42,
-    "min": 42,
-    "max": 42,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "2LP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Arrow Kick (L)",
    "starter": "2LP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -301,15 +404,20 @@
      "n": 1,
      "best": 1634,
      "median": 1634
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1554,
+     "median": 1554
     }
    },
    "best": 1634,
    "max_dist": 1.16,
    "oki": {
-    "adv": 40,
+    "adv": 39,
     "min": 39,
     "max": 42,
-    "n": 3,
+    "n": 4,
     "knockdown": "hard knockdown"
    }
   },
@@ -414,6 +522,37 @@
     "max": -2,
     "n": 2,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 2MK > Freeflow Strikes",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1320,
+     "median": 1249
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1249,
+     "median": 1249
+    }
+   },
+   "best": 1320,
+   "max_dist": 1.23,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 4,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -531,9 +670,14 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1057,
+     "median": 1057
+    },
     "counter hit": {
      "n": 2,
      "best": 1160,
@@ -551,7 +695,7 @@
     "adv": -1,
     "min": -1,
     "max": -1,
-    "n": 5,
+    "n": 6,
     "knockdown": "hard knockdown"
    }
   },
@@ -587,13 +731,44 @@
    }
   },
   {
+   "route": "2LP > 2LK",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 414,
+     "median": 414
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 414,
+     "median": 414
+    }
+   },
+   "best": 414,
+   "max_dist": 1.08,
+   "oki": {
+    "adv": 5,
+    "min": 3,
+    "max": 7,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2MK > DRC > 4MK > j.HK > 5HP > 2HK > 2HK_HK",
    "starter": "2MK",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -602,18 +777,54 @@
      "median": 2266
     },
     "counter hit": {
-     "n": 3,
+     "n": 5,
      "best": 2503,
-     "median": 2144
+     "median": 2266
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2266,
+     "median": 2205
     }
    },
    "best": 2503,
-   "max_dist": 1.37,
+   "max_dist": 1.56,
    "oki": {
     "adv": 64,
     "min": 64,
     "max": 89,
-    "n": 6,
+    "n": 10,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > Freeflow Strikes (OD)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1660,
+     "median": 1660
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2268,
+     "median": 2268
+    }
+   },
+   "best": 2268,
+   "max_dist": 1.42,
+   "oki": {
+    "adv": 32,
+    "min": 31,
+    "max": 34,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -712,7 +923,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -724,15 +935,20 @@
      "n": 1,
      "best": 2081,
      "median": 2081
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1970,
+     "median": 1970
     }
    },
    "best": 2081,
-   "max_dist": 1.4,
+   "max_dist": 1.55,
    "oki": {
     "adv": -1,
     "min": -1,
     "max": -1,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -773,27 +989,58 @@
    }
   },
   {
+   "route": "2MK > DRC > 5MP > 2HP > Swagger Step",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1923,
+     "median": 1923
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1923,
+     "median": 1923
+    }
+   },
+   "best": 1923,
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "2MK > Freeflow Strikes",
    "starter": "2MK",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
+   "seen": 17,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 6,
+     "n": 8,
      "best": 1701,
      "median": 1459
     },
     "counter hit": {
-     "n": 2,
+     "n": 6,
      "best": 1820,
-     "median": 1727
+     "median": 1430
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 1480,
      "median": 1480
     },
@@ -806,10 +1053,10 @@
    "best": 1820,
    "max_dist": 1.63,
    "oki": {
-    "adv": 12,
+    "adv": 24,
     "min": -1,
-    "max": 41,
-    "n": 10,
+    "max": 197,
+    "n": 17,
     "knockdown": "back recovery"
    }
   },
@@ -877,18 +1124,18 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 22,
+   "seen": 26,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 15,
+     "n": 16,
      "best": 1548,
-     "median": 1287
+     "median": 1274
     },
     "counter hit": {
-     "n": 3,
+     "n": 6,
      "best": 1665,
-     "median": 1287
+     "median": 1298
     },
     "punish counter": {
      "n": 4,
@@ -902,7 +1149,33 @@
     "adv": -1,
     "min": -1,
     "max": 41,
-    "n": 21,
+    "n": 25,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > 5MK > Freeflow Strikes",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2107,
+     "median": 2052
+    }
+   },
+   "best": 2107,
+   "max_dist": 1.52,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -939,7 +1212,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -951,10 +1224,46 @@
      "n": 1,
      "best": 1946,
      "median": 1946
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1845,
+     "median": 1845
     }
    },
    "best": 1946,
-   "max_dist": 1.42,
+   "max_dist": 1.51,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > Freeflow Strikes",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1935,
+     "median": 1935
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 710,
+     "median": 710
+    }
+   },
+   "best": 1935,
+   "max_dist": 1.19,
    "oki": {
     "adv": -1,
     "min": -1,
@@ -1001,11 +1310,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 5,
      "best": 2936,
      "median": 2784
     },
@@ -1021,7 +1330,7 @@
     "adv": 64,
     "min": 64,
     "max": 64,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -1032,7 +1341,7 @@
    "drive": 1,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1046,9 +1355,9 @@
      "median": 3104
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2936,
-     "median": 2936
+     "median": 2859
     }
    },
    "best": 3104,
@@ -1057,7 +1366,68 @@
     "adv": 64,
     "min": 64,
     "max": 64,
-    "n": 5,
+    "n": 6,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5HK > 2HP > Swagger Step",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2771,
+     "median": 2771
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2116,
+     "median": 2116
+    }
+   },
+   "best": 2771,
+   "max_dist": 1.59,
+   "oki": null
+  },
+  {
+   "route": "5HK > Freeflow Strikes",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 13,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 10,
+     "best": 2450,
+     "median": 1804
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1890,
+     "median": 1860
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1831,
+     "median": 1831
+    }
+   },
+   "best": 2450,
+   "max_dist": 1.59,
+   "oki": {
+    "adv": -1,
+    "min": -66,
+    "max": 41,
+    "n": 13,
     "knockdown": "back recovery"
    }
   },
@@ -1095,32 +1465,58 @@
   {
    "route": "5HK > Freeflow Strikes",
    "starter": "5HK",
-   "position": "midscreen",
+   "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 10,
-   "killed": 0,
+   "seen": 4,
+   "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 9,
-     "best": 1958,
-     "median": 1778
+     "n": 1,
+     "best": 1755,
+     "median": 1755
     },
     "counter hit": {
-     "n": 1,
-     "best": 1890,
-     "median": 1890
+     "n": 3,
+     "best": 2035,
+     "median": 1930
     }
    },
-   "best": 1958,
-   "max_dist": 1.59,
+   "best": 2035,
+   "max_dist": 1.48,
    "oki": {
     "adv": -1,
-    "min": -66,
-    "max": 41,
-    "n": 10,
-    "knockdown": "back recovery"
+    "min": -1,
+    "max": -1,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HK > DR > 4MK > j.HK",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2014,
+     "median": 1911
+    }
+   },
+   "best": 2014,
+   "max_dist": 1.41,
+   "oki": {
+    "adv": 46,
+    "min": 45,
+    "max": 47,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1156,9 +1552,14 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1224,
+     "median": 1224
+    },
     "punish counter": {
      "n": 2,
      "best": 1848,
@@ -1176,33 +1577,28 @@
    }
   },
   {
-   "route": "5HK > Freeflow Strikes",
+   "route": "5HK > 4MK",
    "starter": "5HK",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
    "seen": 2,
-   "killed": 1,
+   "killed": 0,
    "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1755,
-     "median": 1755
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 1367,
-     "median": 1367
+    "punish counter": {
+     "n": 2,
+     "best": 780,
+     "median": 756
     }
    },
-   "best": 1755,
-   "max_dist": 1.25,
+   "best": 780,
+   "max_dist": 0.75,
    "oki": {
-    "adv": -1,
-    "min": -1,
-    "max": -1,
-    "n": 1,
+    "adv": 69,
+    "min": 69,
+    "max": 69,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -1234,6 +1630,68 @@
     "min": 39,
     "max": 39,
     "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Bakkai (L)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1365,
+     "median": 1365
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2714,
+     "median": 2714
+    }
+   },
+   "best": 2714,
+   "max_dist": 1.13,
+   "oki": {
+    "adv": 42,
+    "min": 42,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HP > 2LP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Freeflow Strikes",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2273,
+     "median": 2197
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2535,
+     "median": 2535
+    }
+   },
+   "best": 2535,
+   "max_dist": 1.07,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": 33,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -1295,28 +1753,28 @@
    }
   },
   {
-   "route": "5HP > 2LP > 5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > Freeflow Strikes",
-   "starter": "5HP",
+   "route": "5LK > 2LK > 5LK > Freeflow Strikes",
+   "starter": "5LK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 2,
-     "best": 2273,
-     "median": 2197
+     "n": 3,
+     "best": 1275,
+     "median": 1185
     }
    },
-   "best": 2273,
-   "max_dist": 1.07,
+   "best": 1275,
+   "max_dist": 0.8,
    "oki": {
     "adv": -1,
     "min": -1,
-    "max": -1,
-    "n": 2,
+    "max": 31,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -1349,6 +1807,37 @@
     "max": 31,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5LP_DRK > 5LP_DRK_TC1 > 5LP_DRK_TC2 > DRC > 4MK > j.HK > 5HP > 2HK > 2HK_HK",
+   "starter": "5LP_DRK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2069,
+     "median": 2069
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1960,
+     "median": 1960
+    }
+   },
+   "best": 2069,
+   "max_dist": 1.4,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1435,6 +1924,32 @@
    }
   },
   {
+   "route": "5LP_DRK_TC2 > Freeflow Strikes",
+   "starter": "5LP_DRK_TC2",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1560,
+     "median": 1400
+    }
+   },
+   "best": 1560,
+   "max_dist": 1.35,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "5MK > DRC > 4MK > j.HK > 5HP > 2HK > 2HK_HK",
    "starter": "5MK",
    "position": "midscreen",
@@ -1498,7 +2013,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 9,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1512,18 +2027,18 @@
      "median": 2177
     },
     "punish counter": {
-     "n": 2,
-     "best": 1622,
+     "n": 3,
+     "best": 2120,
      "median": 1622
     }
    },
    "best": 2370,
-   "max_dist": 1.63,
+   "max_dist": 1.82,
    "oki": {
-    "adv": 0,
+    "adv": 1,
     "min": -1,
     "max": 44,
-    "n": 8,
+    "n": 9,
     "knockdown": "hard knockdown"
    }
   },
@@ -1534,7 +2049,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1543,19 +2058,50 @@
      "median": 2131
     },
     "counter hit": {
-     "n": 2,
-     "best": 1764,
-     "median": 1693
+     "n": 4,
+     "best": 1860,
+     "median": 1779
     }
    },
    "best": 2250,
-   "max_dist": 1.52,
+   "max_dist": 1.56,
    "oki": {
     "adv": 16,
     "min": -1,
     "max": 34,
-    "n": 4,
-    "knockdown": "back recovery"
+    "n": 6,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5MK > DRC > 5MP > 2HP > Freeflow Strikes",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2127,
+     "median": 2127
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2236,
+     "median": 2236
+    }
+   },
+   "best": 2236,
+   "max_dist": 1.33,
+   "oki": {
+    "adv": -1,
+    "min": -1,
+    "max": -1,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1590,6 +2136,37 @@
    }
   },
   {
+   "route": "5MK > Swagger Step",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1785,
+     "median": 1785
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 1824,
+     "median": 1729
+    }
+   },
+   "best": 1824,
+   "max_dist": 1.79,
+   "oki": {
+    "adv": 78,
+    "min": 42,
+    "max": 219,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5MP > 2MP > Swagger Step",
    "starter": "5MP",
    "position": "midscreen",
@@ -1621,6 +2198,32 @@
    }
   },
   {
+   "route": "5MP > 2MP > Swagger Step > 2HK > 2HK_HK",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2940,
+     "median": 2864
+    }
+   },
+   "best": 2940,
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5MP > 2HP > Freeflow Strikes",
    "starter": "5MP",
    "position": "midscreen",
@@ -1643,7 +2246,7 @@
     "min": -1,
     "max": -1,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -1653,7 +2256,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1662,8 +2265,8 @@
      "median": 1840
     },
     "counter hit": {
-     "n": 2,
-     "best": 1998,
+     "n": 4,
+     "best": 2041,
      "median": 1998
     }
    },
@@ -1673,7 +2276,7 @@
     "adv": -1,
     "min": -1,
     "max": 31,
-    "n": 5,
+    "n": 7,
     "knockdown": "hard knockdown"
    }
   },
@@ -1704,6 +2307,37 @@
     "adv": 39,
     "min": 39,
     "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > 2MP > Freeflow Strikes",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1935,
+     "median": 1935
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1152,
+     "median": 1152
+    }
+   },
+   "best": 1935,
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 0,
+    "min": -1,
+    "max": 1,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -1797,22 +2431,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 1320,
-     "median": 1200
+     "median": 1260
     }
    },
    "best": 1320,
    "max_dist": 0.9,
    "oki": {
     "adv": 63,
-    "min": 63,
+    "min": 34,
     "max": 63,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -1823,13 +2457,13 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 1260,
-     "median": 1000
+     "median": 995
     },
     "counter hit": {
      "n": 1,
@@ -1845,10 +2479,10 @@
    "best": 1260,
    "max_dist": 1.01,
    "oki": {
-    "adv": 43,
+    "adv": 45,
     "min": 41,
     "max": 49,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -1916,13 +2550,13 @@
    "drive": 2,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 1976,
-     "median": 1920
+     "median": 1720
     },
     "punish counter": {
      "n": 2,
@@ -1931,13 +2565,13 @@
     }
    },
    "best": 1976,
-   "max_dist": 1.42,
+   "max_dist": 1.47,
    "oki": {
     "adv": 40,
     "min": 40,
     "max": 43,
-    "n": 5,
-    "knockdown": "hard knockdown"
+    "n": 6,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -2008,6 +2642,63 @@
    }
   },
   {
+   "route": "Luminous Dive Kick (OD) > Arrow Kick (L)",
+   "starter": "Luminous Dive Kick (OD)",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1824,
+     "median": 1787
+    }
+   },
+   "best": 1824,
+   "max_dist": 1.1,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 40,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Swagger Step > 2HK > 2HK_HK",
+   "starter": "Swagger Step",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1881,
+     "median": 1881
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2192,
+     "median": 2192
+    }
+   },
+   "best": 2192,
+   "max_dist": 1.12,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "j.HK > 2HK > 2HK_HK",
    "starter": "j.HK",
    "position": "corner",
@@ -2035,6 +2726,37 @@
     "min": 64,
     "max": 89,
     "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.HK > 2HK > 2HK_HK",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2000,
+     "median": 2000
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1680,
+     "median": 1680
+    }
+   },
+   "best": 2000,
+   "max_dist": 0.6,
+   "oki": {
+    "adv": 64,
+    "min": 64,
+    "max": 64,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -2076,13 +2798,13 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 2896,
-     "median": 2760
+     "median": 2690
     }
    },
    "best": 2896,
@@ -2091,7 +2813,7 @@
     "adv": -1,
     "min": -1,
     "max": 22,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -2102,22 +2824,22 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 2,
+     "n": 3,
      "best": 2679,
-     "median": 2456
+     "median": 2553
     }
    },
    "best": 2679,
    "max_dist": 0.7,
    "oki": {
-    "adv": 42,
-    "min": 42,
+    "adv": 30,
+    "min": 19,
     "max": 42,
-    "n": 1,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -2149,7 +2871,7 @@
     "min": 64,
     "max": 64,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -2176,6 +2898,63 @@
     "max": 64,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > Arrow Kick (L)",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2394,
+     "median": 2325
+    }
+   },
+   "best": 2394,
+   "max_dist": 0.56,
+   "oki": {
+    "adv": 41,
+    "min": 39,
+    "max": 43,
+    "n": 2,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > Swagger Step",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2142,
+     "median": 2142
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2256,
+     "median": 2256
+    }
+   },
+   "best": 2256,
+   "max_dist": 0.46,
+   "oki": {
+    "adv": 39,
+    "min": 39,
+    "max": 39,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -2257,6 +3036,364 @@
    }
   }
  ],
- "composed": [],
+ "composed": [
+  {
+   "route": "2HP > Swagger Step > SA1",
+   "starter": "2HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2943,
+     "median": 2924
+    }
+   },
+   "best": 2943,
+   "max_dist": 0.85,
+   "oki": null,
+   "composed_from": "2HP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2LP > 2HP > Swagger Step > SA1",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2242,
+     "median": 2242
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3207,
+     "median": 3207
+    }
+   },
+   "best": 3207,
+   "max_dist": 0.8,
+   "oki": null,
+   "composed_from": "2LP > 2HP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2HP > Swagger Step > SA1",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3270,
+     "median": 3270
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3270,
+     "median": 3270
+    }
+   },
+   "best": 3270,
+   "max_dist": 1.38,
+   "oki": null,
+   "composed_from": "2MK > DRC > 5MP > 2HP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5HK > 2HP > Swagger Step > SA1",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4118,
+     "median": 4118
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3463,
+     "median": 3463
+    }
+   },
+   "best": 4118,
+   "max_dist": 1.59,
+   "oki": null,
+   "composed_from": "5HK > 2HP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5HK > Swagger Step > SA1",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3399,
+     "median": 3399
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2796,
+     "median": 2796
+    }
+   },
+   "best": 3399,
+   "max_dist": 1.49,
+   "oki": null,
+   "composed_from": "5HK > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5HK > Swagger Step > SA1",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3291,
+     "median": 3169
+    }
+   },
+   "best": 3291,
+   "max_dist": 1.97,
+   "oki": null,
+   "composed_from": "5HK > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5MK > Swagger Step > SA1",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3132,
+     "median": 3132
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 3171,
+     "median": 3076
+    }
+   },
+   "best": 3171,
+   "max_dist": 1.79,
+   "oki": null,
+   "composed_from": "5MK > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5MP > 2MP > Swagger Step > SA1",
+   "starter": "5MP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3361,
+     "median": 3361
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 4372,
+     "median": 3849
+    }
+   },
+   "best": 4372,
+   "max_dist": 0.78,
+   "oki": null,
+   "composed_from": "5MP > 2MP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "5MP > 2MP > Swagger Step > SA1",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3361,
+     "median": 3361
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3573,
+     "median": 3573
+    }
+   },
+   "best": 3573,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "5MP > 2MP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "6HK_DRK > 6HK_2ND > Swagger Step > SA1",
+   "starter": "6HK_DRK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 4357,
+     "median": 3939
+    }
+   },
+   "best": 4357,
+   "max_dist": 1.29,
+   "oki": null,
+   "composed_from": "6HK_DRK > 6HK_2ND > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "j.HP > 2HP > Swagger Step > SA1",
+   "starter": "j.HP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4026,
+     "median": 3955
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 5142,
+     "median": 5142
+    }
+   },
+   "best": 5142,
+   "max_dist": 0.95,
+   "oki": null,
+   "composed_from": "j.HP > 2HP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "j.HP > 2HP > Swagger Step > SA1",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 4026,
+     "median": 3900
+    }
+   },
+   "best": 4026,
+   "max_dist": 0.7,
+   "oki": null,
+   "composed_from": "j.HP > 2HP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  },
+  {
+   "route": "j.MK > 5MP > 2MP > Swagger Step > SA1",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 3489,
+     "median": 3489
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3603,
+     "median": 3603
+    }
+   },
+   "best": 3603,
+   "max_dist": 0.46,
+   "oki": null,
+   "composed_from": "j.MK > 5MP > 2MP > Swagger Step",
+   "super_add": 1347,
+   "super_add_n": 2,
+   "transition_seen": 2
+  }
+ ],
  "hand": []
 }
