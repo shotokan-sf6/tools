@@ -39,7 +39,7 @@ OBS_HOST = os.getenv("OBS_HOST", "localhost")
 OBS_PORT = int(os.getenv("OBS_PORT", "4455"))
 START_TIMEOUT = int(os.getenv("START_TIMEOUT", "120"))     # seconds from search to match start
 MATCH_TIMEOUT = int(os.getenv("MATCH_TIMEOUT", "900"))     # longest replay
-END_TIMEOUT = int(os.getenv("END_TIMEOUT", "90"))          # closing the replay menu
+END_TIMEOUT = int(os.getenv("END_TIMEOUT", "600"))         # closing the replay menu (600 s: room for a replay restarted by a dropped key, 2026-12-10)
 
 LOG = Path(__file__).with_name("batch_record.log")
 
@@ -61,6 +61,7 @@ def status():
 
 
 _seq = int(time.time())
+SPEED = 1   # --speed: replay playback speed (batch_replays.lua sets via.Application GlobalSpeed while a replay plays)
 
 
 def command(action, replay_id=None):
@@ -68,7 +69,7 @@ def command(action, replay_id=None):
     _seq += 1
     BATCH.mkdir(parents=True, exist_ok=True)
     tmp = BATCH / "command.tmp"
-    tmp.write_text(json.dumps({"seq": _seq, "action": action, "replay_id": replay_id}), encoding="utf-8")
+    tmp.write_text(json.dumps({"seq": _seq, "action": action, "replay_id": replay_id, "speed": SPEED}), encoding="utf-8")
     os.replace(tmp, BATCH / "command.json")
     return _seq
 
@@ -180,7 +181,9 @@ def main():
     ap.add_argument("--probe", action="store_true")
     ap.add_argument("--no-obs", action="store_true")
     ap.add_argument("--retries", type=int, default=1)
+    ap.add_argument("--speed", type=float, default=1, help="replay playback speed (test: check the capture for skipped frames)")
     a = ap.parse_args()
+    global SPEED; SPEED = a.speed
     if not (BATCH / "status.json").exists():
         sys.exit(f"No status from batch_replays.lua in {BATCH}. Is SF6 running with the script loaded, and REFRAMEWORK_DATA right?")
     if a.probe:

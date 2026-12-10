@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (box libraries, recorder end-menu fix)
+- Box libraries (`frame_data/<char>_boxes.json`, from box_probe.lua in Training Mode) for Manon, Kimberly, Juri, Ryu (now complete, was dummy hurtboxes only), Terry and Chun-Li, plus dummy hurtboxes for Marisa and E. Honda. The whiff step uses them when both characters have one; rerunning it moved punished whiffs that contact reach called out of reach back into reach (e.g. Ryu 138 to 69, Terry 105 to 46). Juri and Chun-Li have separate neutral- and forward-jump HK animations (ATK_8HK / ATK_9HK).
+- `batch/batch_record.py`: waits up to 600 s (was 90) for the replay to close, so a replay restarted by a dropped key on the end menu can finish (see the mods repo's batch_replays.lua fix).
+
 ## 2026-12-10 (character baselines recount)
 - sf6-character-notes: per-character baselines recounted over 19,890 rounds (was 2026-11-24); E. Honda, Rashid and Marisa now have real samples; Juri / Yasmine / Mai / Dee Jay Drive Rush numbers and the Cammy comparison updated.
 
