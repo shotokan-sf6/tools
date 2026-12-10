@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (character baselines recount)
+- sf6-character-notes: per-character baselines recounted over 19,890 rounds (was 2026-11-24); E. Honda, Rashid and Marisa now have real samples; Juri / Yasmine / Mai / Dee Jay Drive Rush numbers and the Cammy comparison updated.
+
+## 2026-12-09 (Buckler rankings: slower, with backoff)
+- `batch/buckler_ranking.py`: 2.5 s between pages plus up to 1 s of random jitter (was 1.5 s); a 502/504 or connection error waits 20 s then 60 s and retries; a firewall rate limit (405) waits 3 minutes once and doubles the delay; a second one stops the run. Prints a `pacing:` line (requests, retries, rate limits, seconds) and each slowdown.
+
 ## 2026-12-09 (Buckler rankings: North America)
 - `batch/buckler_ranking.py`: also pulls the North America top 100 and the top 20 North American players of each character (`home_filter=2&home_category_id=5`; `--na-top`, `--na-per-char`). North America rows keep the worldwide `rank` and add `na_rank`; the slim file gains `na_overall` and `na_per_character`.
 

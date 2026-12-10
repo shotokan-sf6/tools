@@ -17,7 +17,7 @@ Writes <out>.json (both lists, with every field Buckler returned for each row) a
 and marks players already in sf6.db and flagged notable. Needs the logged-in Buckler cookie, read the same way as buckler_replays.py
 (BUCKLER_COOKIE in tools\batch\.env, or --cookie-file). Waits --delay seconds between pages (default 1.5); on a 405 rate limit, stop and wait.
 """
-import argparse, datetime, json, os, sqlite3, sys, time, urllib.parse
+import argparse, datetime, json, os, random, sqlite3, sys, time, urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -93,23 +93,55 @@ class Puller:
     def __init__(self, cookie, delay, raw):
         self.cookie, self.delay, self.raw = cookie, delay, raw
         self.bid, self.first = build_id(cookie), True
+        self.requests, self.retries, self.rate_limited, self.t0 = 0, 0, 0, time.time()
+
+    # Pacing (Sean, 2026-12-09: spread the ~94 calls out, watch for rate limiting): each request waits delay + up to 1 s of jitter.
+    # A transient error (502/504, timeout) waits 20 s then 60 s and retries; a firewall rate limit (405) waits 3 minutes once and
+    # doubles the delay for the rest of the run. Every slowdown is printed (the scheduled job's log keeps those lines).
+    BACKOFF = (20, 60)
+
+    def get(self, url):
+        tries = 0
+        while True:
+            self.requests += 1
+            try:
+                return get(url(), self.cookie)
+            except (BucklerError, OSError) as e:   # OSError: timeouts and connection errors (urllib's URLError is one)
+                msg = str(e) if isinstance(e, BucklerError) else f"Connection {type(e).__name__}: {e}"
+                if msg == "stale-build":
+                    raise
+                if msg.startswith("405") and not self.rate_limited:
+                    self.rate_limited += 1
+                    self.delay *= 2
+                    print(f"  rate limited after {self.requests} requests: waiting 180 s, delay now {self.delay:.1f} s")
+                    time.sleep(180)
+                    continue
+                transient = any(c in msg for c in ("502", "504", "timed out", "Connection", "URLError"))
+                if not transient or tries >= len(self.BACKOFF):
+                    raise e if isinstance(e, BucklerError) else BucklerError(msg)
+                self.retries += 1
+                print(f"  retry: {msg[:60]} (waiting {self.BACKOFF[tries]} s)")
+                time.sleep(self.BACKOFF[tries]); tries += 1
+
+    def summary(self):
+        return f"requests {self.requests}, retries {self.retries}, rate limited {self.rate_limited}, {time.time() - self.t0:.0f} s"
 
     def page(self, page, filt, char=None, region=0):
         url = lambda: f"{BASE}/6/buckler/_next/data/{self.bid}/en/ranking/master.json?{params(page, filt, char, region)}"
         try:
-            props = get(url(), self.cookie)["pageProps"]
+            props = self.get(url)["pageProps"]
         except BucklerError as e:
             if str(e) != "stale-build":
                 raise
             self.bid = build_id(self.cookie)          # redeployed mid-run: fetch the new buildId once
-            props = get(url(), self.cookie)["pageProps"]
+            props = self.get(url)["pageProps"]
         if self.raw is not None:
             self.raw.append(dict(filter=filt, character=char, region=region, page=page, pageProps=props))
         if self.first:
             rows = find_rows(props)
             print(f"  pageProps keys: {sorted(props)[:12]}; ranking rows a page: {len(rows)}; row keys: {sorted(rows[0])[:12] if rows else '-'}")
             self.first = False
-        time.sleep(self.delay)
+        time.sleep(self.delay + random.uniform(0, 1))
         return props
 
     def ranking(self, want, filt, char=None, region=0):
@@ -136,7 +168,7 @@ def main():
     ap.add_argument("--chars", help="comma-separated Buckler character ids (default: the site's list, else a built-in one)")
     ap.add_argument("--out", default=f"ranking_{datetime.date.today()}", help="output name, without extension (next to this script)")
     ap.add_argument("--raw", help="also save Buckler's raw pageProps for every page fetched")
-    ap.add_argument("--delay", type=float, default=1.5, help="seconds between pages")
+    ap.add_argument("--delay", type=float, default=2.5, help="seconds between pages (plus up to 1 s of jitter)")
     ap.add_argument("--cookie-file", help="file holding the Cookie header (else BUCKLER_COOKIE from .env)")
     ap.add_argument("--slim", help="also write the site's rankings file here (no raw fields, UTC time); only when the pull is complete")
     ap.add_argument("--slim-only", action="store_true", help="with --slim: skip <out>.json / .tsv (the hourly job)")
@@ -183,6 +215,7 @@ def main():
     except BucklerError as e:
         print(f"stopped: {e}")   # keep what was pulled so far
     finally:
+        print(f"pacing: {P.summary()}")
         here = Path(__file__).resolve().parent
         if raw is not None:
             Path(a.raw).write_text(json.dumps(raw, ensure_ascii=False), encoding="utf-8")
