@@ -128,6 +128,11 @@ Each of these cost us a wrong number at some point.
 - Credit the work this builds on: rkaganda's SF6_replay_capture and sf6_replays_data, alphazolam's MMDK, sfbuff (alanoliveira),
   the SuperCombo wiki.
 
+## Meaty timing and frame advantage (2026-12-10)
+A move's advantage depends on which active frame makes contact. With k the active frame that hit (1 = first), advantage = listed advantage + (k - 1): the later active frames are skipped, so the attacker recovers sooner. A hit at the edge of a move's reach contacts on a later active frame for the same reason. Drive Rush normals add their own bonus on top.
+
+From a capture: on the first frame where the defender's `blockstun` (or hitstun) goes above 0 while the attacker is in the move, k = the attacker's `action_frame` - startup + 2 (startup from the wiki; `action_frame` counts from 0). The advantage can also be measured directly: the frame the defender's blockstun reaches 0 minus the frame the attacker leaves the move. Checked on Cammy 2HP (startup 10, 4 active, +1 on block): k 1 to 4 measured +1, +2, +3, +4, and +5 from Drive Rush. Measurements are only unreliable when blockstun is interrupted (another hit, a parry, a trade).
+
 ## 8. Open challenges (not solved yet)
 Problems we know about and haven't got through. If you solve one, we'd like to hear how.
 

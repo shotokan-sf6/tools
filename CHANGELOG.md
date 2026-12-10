@@ -2,6 +2,13 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-09 (Buckler rankings: North America)
+- `batch/buckler_ranking.py`: also pulls the North America top 100 and the top 20 North American players of each character (`home_filter=2&home_category_id=5`; `--na-top`, `--na-per-char`). North America rows keep the worldwide `rank` and add `na_rank`; the slim file gains `na_overall` and `na_per_character`.
+
+## 2026-12-09 (notables from Buckler rankings, anti-air strength, round openers)
+- New `tools/flag_ranked_notables.py`: flags every player in Buckler's Master top 500 or a character's top 20 as notable (matched by CFN ID from `batch/rankings_latest.json`; safe to rerun at every publish; never removes a flag).
+- sf6-coach-shog: "Pick the anti-air strength" rule. replay-review-prediction: round starts as a prediction input.
+
 ## 2026-12-09 (special strength from inputs, Blanka rolls)
 - `shared_core_analyze.py`: special strengths now come from the capture's input log, not the animation name. The game reuses one animation for several strengths (every Cammy Cannon Spike plays `SPA_CANNONSPIKE_H`); checked against inputs, Spiral Arrow's name matched the button 90 of 176 times and 76 specials (Hadoken, Sonic Boom, Kikoken, Mai's fans...) had no strength in the name at all. The strength is the last new button press in the 10 frames before the special starts, for specials that come in strengths; it carries through the special's later phases and into the hit list. OD still comes from the 2-bar Drive drop. OD actions, names that carry a button (Arjun `236K_LP`), labels with their own details and unnamed moves are left alone. `SF6_NO_INPUT_STRENGTH=1` turns it off. Block advantage now resolves for specials that used to have no strength (e.g. "Hadoken (H)").
 - `shared_core_analyze.py`: Blanka roll labels. `BST_ROLLING` is the real Backstep Rolling; roll loops and bounces take the name of the roll that started them (mostly Vertical Rolling), where the old labels called them Backstep Rolling.

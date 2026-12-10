@@ -4,6 +4,8 @@ Two lists, with the same Next.js data route buckler_replays.py uses for the Batt
   1. Top N players overall by MR, one row per player (their highest-rated character): character_filter=2.
   2. Top K players of each character: character_filter=4&character_id=<id>.
 Both use platform=1, home_filter=1 (all regions), season_type=1 (the current phase), as on the site's own ranking page.
+  3-4. The same two lists for North America (2026-12-09): home_filter=2 (a region) with home_category_id=5 (North America;
+     Buckler's regions: 1 Africa, 2 Asia, 3 Europe, 4 South America, 5 North America, 6 Oceania). --na-top / --na-per-char.
 
 Usage (from tools\batch):
   py buckler_ranking.py                      # top 500 overall + top 20 per character
@@ -29,8 +31,8 @@ DEFAULT_CHARS = ["ryu", "luke", "jamie", "chunli", "guile", "kimberly", "juri", 
 DB = Path(__file__).resolve().parents[2] / "history" / "sf6.db"
 
 
-def params(page, filt, char=None):
-    q = dict(character_filter=filt, character_id=char or "luke", platform=1, home_filter=1, home_category_id=0, home_id=0, page=page, season_type=1)
+def params(page, filt, char=None, region=0):
+    q = dict(character_filter=filt, character_id=char or "luke", platform=1, home_filter=2 if region else 1, home_category_id=region, home_id=0, page=page, season_type=1)
     return urllib.parse.urlencode(q)
 
 
@@ -92,8 +94,8 @@ class Puller:
         self.cookie, self.delay, self.raw = cookie, delay, raw
         self.bid, self.first = build_id(cookie), True
 
-    def page(self, page, filt, char=None):
-        url = lambda: f"{BASE}/6/buckler/_next/data/{self.bid}/en/ranking/master.json?{params(page, filt, char)}"
+    def page(self, page, filt, char=None, region=0):
+        url = lambda: f"{BASE}/6/buckler/_next/data/{self.bid}/en/ranking/master.json?{params(page, filt, char, region)}"
         try:
             props = get(url(), self.cookie)["pageProps"]
         except BucklerError as e:
@@ -102,7 +104,7 @@ class Puller:
             self.bid = build_id(self.cookie)          # redeployed mid-run: fetch the new buildId once
             props = get(url(), self.cookie)["pageProps"]
         if self.raw is not None:
-            self.raw.append(dict(filter=filt, character=char, page=page, pageProps=props))
+            self.raw.append(dict(filter=filt, character=char, region=region, page=page, pageProps=props))
         if self.first:
             rows = find_rows(props)
             print(f"  pageProps keys: {sorted(props)[:12]}; ranking rows a page: {len(rows)}; row keys: {sorted(rows[0])[:12] if rows else '-'}")
@@ -110,10 +112,10 @@ class Puller:
         time.sleep(self.delay)
         return props
 
-    def ranking(self, want, filt, char=None):
+    def ranking(self, want, filt, char=None, region=0):
         out, page = [], 1
         while len(out) < want:
-            props = self.page(page, filt, char)
+            props = self.page(page, filt, char, region)
             rows = find_rows(props)
             if not rows:
                 break
@@ -129,6 +131,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--top", type=int, default=500, help="top N overall by MR, one character per player (0 to skip)")
     ap.add_argument("--per-char", type=int, default=20, help="top K per character (0 to skip)")
+    ap.add_argument("--na-top", type=int, default=100, help="top N in North America, one character per player (0 to skip)")
+    ap.add_argument("--na-per-char", type=int, default=20, help="top K North American players per character (0 to skip)")
     ap.add_argument("--chars", help="comma-separated Buckler character ids (default: the site's list, else a built-in one)")
     ap.add_argument("--out", default=f"ranking_{datetime.date.today()}", help="output name, without extension (next to this script)")
     ap.add_argument("--raw", help="also save Buckler's raw pageProps for every page fetched")
@@ -146,7 +150,8 @@ def main():
         return
     raw = [] if a.raw else None
     P = Puller(load_cookie(a.cookie_file), a.delay, raw)
-    res = dict(pulled_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), season_type=1, overall=[], per_character={})
+    res = dict(pulled_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), season_type=1, overall=[], per_character={},
+               na_overall=[], na_per_character={})
     complete = False
     try:
         if a.top:
@@ -163,7 +168,18 @@ def main():
             if rows and len(ok) < len(rows):
                 note += f"  ({len(rows) - len(ok)} rows of other characters dropped: {sorted({r.get('character_tool_name') for r in rows} - {ch})})"
             print(f"  {ch}: {len(ok)}{note}")
-        complete = len(res["overall"]) >= a.top and all(res["per_character"].get(ch) for ch in chars)
+        if a.na_top:
+            print(f"North America top {a.na_top} (one character per player) ...")
+            res["na_overall"] = [dict(slim(r), na_rank=i, raw=r) for i, r in enumerate(P.ranking(a.na_top, 2, None, NA), 1)]
+            print(f"  got {len(res['na_overall'])}")
+        na_chars = (a.chars.split(",") if a.chars else DEFAULT_CHARS) if a.na_per_char else []
+        for ch in na_chars:
+            ok = [r for r in P.ranking(a.na_per_char, 4, ch, NA) if r.get("character_tool_name") in (ch, None)]
+            res["na_per_character"][ch] = [dict(slim(r), na_rank=i, raw=r) for i, r in enumerate(ok, 1)]   # rank stays the worldwide rank
+            print(f"  NA {ch}: {len(ok)}")
+        # a character with fewer North American Masters than asked still counts as complete; an empty list doesn't
+        complete = (len(res["overall"]) >= a.top and all(res["per_character"].get(ch) for ch in chars)
+                    and len(res["na_overall"]) >= a.na_top and all(ch in res["na_per_character"] for ch in na_chars))
     except BucklerError as e:
         print(f"stopped: {e}")   # keep what was pulled so far
     finally:
@@ -181,17 +197,21 @@ def main():
         sys.exit(1)
 
 
+NA = 5   # Buckler home_category_id for North America
+
+
 def write_slim(res, path):
     """The site's rankings.json: rank, CFN ID, name, character and MR per row, written to a temp file and moved into place."""
-    keep = ("rank", "cfn_id", "name", "character", "character_id", "mr")
-    cut = lambda L: [{k: r.get(k) for k in keep} for r in L]
-    out = dict(pulled_at=res.get("pulled_at"), season_type=res.get("season_type", 1), source="Buckler Master ranking, all platforms and regions",
-               overall=cut(res.get("overall") or []), per_character={ch: cut(L) for ch, L in (res.get("per_character") or {}).items()})
+    keep = ("rank", "na_rank", "cfn_id", "name", "character", "character_id", "mr")
+    cut = lambda L: [{k: r.get(k) for k in keep if k in r} for r in L]
+    out = dict(pulled_at=res.get("pulled_at"), season_type=res.get("season_type", 1), source="Buckler Master ranking, all platforms; overall and per_character: all regions; na_*: North America",
+               overall=cut(res.get("overall") or []), per_character={ch: cut(L) for ch, L in (res.get("per_character") or {}).items()},
+               na_overall=cut(res.get("na_overall") or []), na_per_character={ch: cut(L) for ch, L in (res.get("na_per_character") or {}).items()})
     p = Path(path)
     tmp = p.with_name(p.name + ".part")
     tmp.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     os.replace(tmp, p)
-    return len(out["overall"]) + sum(map(len, out["per_character"].values()))
+    return len(out["overall"]) + sum(map(len, out["per_character"].values())) + len(out["na_overall"]) + sum(map(len, out["na_per_character"].values()))
 
 
 def write_full(res, here, out):
@@ -203,7 +223,8 @@ def write_full(res, here, out):
         for p, f in c.execute("select player_id, flag from player_flags"):
             fl.setdefault(p, []).append(f)
         flags = {cf: ("in sf6.db" + (", " + ", ".join(fl[p]) if p in fl else "")) for cf, p in pid.items()}
-    rows = [("overall", r) for r in res["overall"]] + [(ch, r) for ch, L in res["per_character"].items() for r in L]
+    rows = ([("overall", r) for r in res["overall"]] + [(ch, r) for ch, L in res["per_character"].items() for r in L]
+            + [("NA overall", r) for r in res.get("na_overall", [])] + [("NA " + ch, r) for ch, L in res.get("na_per_character", {}).items() for r in L])
     for _, r in rows:
         r["shotokan"] = flags.get(r["cfn_id"], "")
     (here / f"{out}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -213,7 +234,8 @@ def write_full(res, here, out):
             f.write(f"{lst}\t{r['rank']}\t{r['cfn_id']}\t{r['name']}\t{r['character']}\t{r['mr']}\t{r['shotokan']}\n")
     known = sum(1 for _, r in rows if r["shotokan"])
     print(f"wrote {here / (out + '.json')} and .tsv: {len(res['overall'])} overall, "
-          f"{sum(len(v) for v in res['per_character'].values())} per-character rows; {known} rows are players already in sf6.db")
+          f"{sum(len(v) for v in res['per_character'].values())} per-character rows, NA {len(res.get('na_overall', []))} overall and "
+          f"{sum(len(v) for v in res.get('na_per_character', {}).values())} per-character; {known} rows are players already in sf6.db")
 
 
 if __name__ == "__main__":
