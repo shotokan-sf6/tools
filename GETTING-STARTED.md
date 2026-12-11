@@ -121,6 +121,9 @@ Just keep chatting. For example:
 
 If something looks wrong ("that wasn't a counter hit"), say so. Claude checks the data or the video and corrects it.
 
+## Under the hood
+Everything Claude runs is also a command: `py tools/cli.py help` lists them (review steps, batch Quick reviews, importing captures from another PC, the database, reports). How the pieces fit: `tools/docs/ARCHITECTURE.md` and the diagrams in `tools/docs/architecture-diagram.md`.
+
 ## Tips and troubleshooting
 | Problem | What to do |
 |---|---|

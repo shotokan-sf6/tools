@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (architecture docs)
+- `tools/docs/architecture-diagram.md`: Mermaid diagrams of the pipeline (capture PCs to site), the package (what defines what) and the sf6.db layers; linked from ARCHITECTURE.md.
+- ARCHITECTURE.md rule 9: every addition updates ARCHITECTURE.md and the diagram in the same piece of work, the web repo's docs when the site sees it, and the plugin on sync.
+- README.md and GETTING-STARTED.md point to `tools/docs/` and `cli.py`.
+
 ## 2026-12-10 (package fix)
 - `tools/shotokan/review/` (review folder steps, ingest pipeline, queue) was left out of the last push by the `review/` ignore rule (meant for analyzer output); .gitignore now excepts it.
 

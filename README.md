@@ -213,6 +213,8 @@ When a player has history in the database, the dashboard compares this set with 
 
 | Path | What it is |
 |---|---|
+| `tools/shotokan/`, `tools/cli.py` | The package the pipeline runs on (2026-12-10): store (`schema.sql`, table layers, migrations), metrics registry, capture intake (sidecars, bundles), review steps and the ingest pipeline, batch queues, modular reports. One command line: `py tools/cli.py help`. |
+| `tools/docs/` | **Start here for how it fits together:** `ARCHITECTURE.md` (flow, layout, the rules for changing it, how-tos), `architecture-diagram.md` (Mermaid diagrams), and the generated `metrics.md` and `data-model.md`. |
 | `tools/shared_core_analyze.py` | Turns REFramework capture files into review datasets (hits, events, parries, resources, timings). |
 | `tools/shared_core_db.py`, `rank.py`, `spectra.py`, `behavior.py`, `beh_cache.py` | The history database (SQLite) and the player spectra and behaviour stats. `shared_core_db.py` commands: `ingest`, `predict`, `history`, `mr`, `odds`, `flag` / `flags` (notable players), `exclude` (sets left out of stats), `sql`. |
 | `tools/spectra_calibrate.py` | Recalibrate the spectra cut points from every player except you (each weighted equally, less below 10 games), store them in sf6.db and re-score every set. |
