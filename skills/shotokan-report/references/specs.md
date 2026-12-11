@@ -47,5 +47,6 @@ A dict builds any other group; every key is optional:
 {"label": "Since 1 Dec", "player": "@", "char": "@", "date_from": "2026-12-01"}   // "@" player = the report's player
 {"label": "vs Ryu", "player": "@", "vs_char": "Ryu"}   {"label": "vs {{PLAYER_CFN}}", "player": "@", "vs_player": "{{PLAYER_CFN}}"}
 {"label": "Ranked 1,700-1,900", "ranked": true, "mr_min": 1700, "mr_max": 1900, "char": "@"}
+{"label": "1601-1799", "mr_min": 1601, "mr_max": 1799, "notable": false, "exclude_player": "{{PLAYER_CFN}}"}   // non-notables only, one player left out
 ```
 MR is the player's MR at the start of the set. Bands: low ≤1600, mid 1601-1799, high 1800+; `band` keeps notables out.

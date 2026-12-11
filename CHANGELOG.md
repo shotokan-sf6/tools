@@ -2,6 +2,14 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (Drive Impact metrics, report filters, anti-air consistency)
+- Drive Impact metrics in the registry (group Drive): `drive_impacts` (pressed), `drive_impact_hit_pct` (started a combo), `drive_impact_beaten_pct` (hit while in a Drive Impact), `drive_impact_net` (net damage per Drive Impact), `drive_impact_reactions` (beat the opponent's Drive Impact). Counters from hit rows (`shared_core_db.drive_impact_stats`, armor hit + follow-up combo counted once) and presses from `usage` or the Drive spent in `resources` (`drive_impact_counts`, looked up by replay ID).
+- Migration `0003_drive_impact` fills every existing set and game (`cli.py db migrate`).
+- Analyzer: report.md keeps every move in the usage lines (was the 30 most used, so rare moves like Drive Impact dropped off).
+- `mr_band_gaps.py` prints the Drive Impact rows.
+- Reports: comparison groups take `exclude_player` and `notable: false`.
+- sf6-mr-band-coaching: anti-air consistency (rate in won vs lost sets) and the won vs lost "warning lights" section.
+
 ## 2026-12-10 (set start MR fix, band recount)
 - `shared_core_db.mr_changes` fills `sets.opp_mr_start` (and a missing `focus_mr_start`) from game 1 for every set, not only ranked ones; a re-ingest had erased it on custom-room and casual sets, which emptied the <=1600 MR band.
 - Migration `0002_set_start_mr`: refills it for existing sets (`cli.py db migrate`).
