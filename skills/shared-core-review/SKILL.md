@@ -7,39 +7,39 @@ description: "Shared core of every SF6 replay review (Quick and Full): setup, pl
 
 The first tier of every review. `sf6-replay-analysis` loads it, then `quick-review-report`, then (for a Full review) `full-review-report`. The rules here apply to all three.
 
-Sean submits recorded SF6 replays (REFramework captures, OBS or console video, sometimes paused screenshots) and says which character he played. His main is **Cammy**, but he plays others, so always use the character he names for that replay.
+{{PLAYER_NAME}} submits recorded SF6 replays (REFramework captures, OBS or console video, sometimes paused screenshots) and says which character they played. Their main is **Cammy**, but they play others, so always use the character they name for that replay.
 
-**Reference files** live in `D:\SF6-Claude-Coaching\skill-refs\shared-core-review\` (mirror in the tools repo under `skills/shared-core-review/references/`). Read one with the device tools (`device_bash cat` on `$HOME/mnt/SF6-Claude-Coaching/skill-refs/shared-core-review/<file>`) before the step that names it, not from memory.
+**Reference files** live in `{{COACHING_DIR}}\skill-refs\shared-core-review\` (mirror in the tools repo under `skills/shared-core-review/references/`). Read one with the device tools (`device_bash cat` on `$HOME/mnt/<coaching folder>/skill-refs/shared-core-review/<file>`) before the step that names it, not from memory.
 
-**Tools** live in `D:\SF6-Claude-Coaching\tools\`. The review-step scripts are named by tier: `shared_core_*.py` here, `quick_review_*.py` and `full_review_*.py` in the other tiers.
+**Tools** live in `{{COACHING_DIR}}\tools\`. The review-step scripts are named by tier: `shared_core_*.py` here, `quick_review_*.py` and `full_review_*.py` in the other tiers.
 
 ## 1. Confirm the setup (ask only what's missing)
-- **Sean's character:** he states it. If he doesn't, ask; don't assume Cammy.
+- **{{PLAYER_NAME}}'s character:** they state it. If they don't, ask; don't assume Cammy.
 - **Opponent's character:** from the capture, the HUD name plates or the intro frames. Ask only if unclear.
-- **Which side Sean is on (P1/P2):** from his CFN ID (1307078698) or name. Ask if you can't tell.
-- **Focus:** if Sean names something to work on, weight the review toward it.
+- **Which side {{PLAYER_NAME}} is on (P1/P2):** from their CFN ID ({{PLAYER_CFN_ID}}) or name. Ask if you can't tell.
+- **Focus:** if {{PLAYER_NAME}} names something to work on, weight the review toward it.
 - **Control type:** Classic or Modern (it changes which moves exist).
 - **Frame meter and input history** (video only): check whether they're on. If not, mention once that turning them on in replay display settings makes the analysis much more accurate, then carry on.
-- **Depth:** note whether he asked for a "Quick Review", "Full Review" or "Tournament review". If not, it's decided in step 5.
+- **Depth:** note whether they asked for a "Quick Review", "Full Review" or "Tournament review". If not, it's decided in step 5.
 
 ## 2. Captures and storage
 - `capture_replay.lua` (window "Replay Capture v3.3") autosaves `<ReplayID>.json` when a replay ends, with each player's CFN ID (`p1_cfn_id`/`p2_cfn_id`), MR and LP when the replay carries them. `export_moves.lua` writes `sf6_moves/<id>_<Name>.json`, `enums.json` and reads `char_names.json`. If a capture's CFN ID is missing, check its `player_fields` list and fix the script.
 - When a capture exists it is the source of truth for hits, damage, hit kinds, anti-airs, burnouts, parries, throw techs, Drive Reversals, Drive Rushes, inputs and timings. Video is only for story moments.
-- **Storage:** captures and videos `<ReplayID>.mp4` go in `D:\SF6-Claude-Coaching\replays\`. Move captures there from the game's `reframework\data` and videos from `C:\Users\seanh\Videos`. After analysis, `gzip -k` each capture, check the .gz decompresses to the same bytes, then delete the .json. Every tool reads .json and .json.gz alike.
-- **Review folder:** `D:\SF6-Claude-Coaching\reviews\<YYYY-MM>\<date>_<type>_<opponent>\` (type: ranked, training, tournament or review) holds prediction.json, manifest.json, meta.json and the analyzer's `review\` outputs. One-off analyses go in `work\`.
+- **Storage:** captures and videos `<ReplayID>.mp4` go in `{{COACHING_DIR}}\replays\`. Move captures there from the game's `reframework\data` and videos from `{{VIDEOS_DIR}}`. After analysis, `gzip -k` each capture, check the .gz decompresses to the same bytes, then delete the .json. Every tool reads .json and .json.gz alike.
+- **Review folder:** `{{COACHING_DIR}}\reviews\<YYYY-MM>\<date>_<type>_<opponent>\` (type: ranked, training, tournament or review) holds prediction.json, manifest.json, meta.json and the analyzer's `review\` outputs. One-off analyses go in `work\`.
 - **Captures from another PC** (2026-12-10): each capture travels with a sidecar `<ReplayID>.meta.json` (machine, recording time, Buckler upload time and battle type; never results, so it's safe before the prediction). The capture PC runs `py tools\cli.py bundle export --out <folder> --since <date>`; here, `py tools\cli.py inbox import <zip>` checks hashes, gzips, files the captures in `replays\` and records them in sf6.db's `captures` table.
 - Capture details (resource log, per-combo fields, parries, report.md sections, rank thresholds, decoding raw files): `shared-core-capture-data.md`. Read it before interpreting resources, parries or per-combo fields.
 - Replay IDs instead of files: `shared-core-recording-from-ids.md` (automatic playback of replay IDs through REFramework isn't set up yet).
 - A game with no capture: `shared-core-video-processing.md` (video passes, event log). In a mixed set, say which numbers are measured and which are read from video.
 
-## 3. Played order (from Sean, 2026-11-24)
-Review and analyze games in the order they were played, not recorded, unless Sean says otherwise. Captures carry no play time and the batch recorder records newest-first, so take the order from the Buckler battle log the recorder used (`tools\batch\<cfn_id>_replays.json`, field `uploaded_at`), reading only replay IDs and times before the prediction (never results). If no battle log covers the games, ask Sean.
+## 3. Played order (from 2026-11-24)
+Review and analyze games in the order they were played, not recorded, unless {{PLAYER_NAME}} says otherwise. Captures carry no play time and the batch recorder records newest-first, so take the order from the Buckler battle log the recorder used (`tools\batch\<cfn_id>_replays.json`, field `uploaded_at`), reading only replay IDs and times before the prediction (never results). If no battle log covers the games, ask {{PLAYER_NAME}}.
 `py tools\cli.py captures order ID1 ID2 ...` returns the played order from the sidecars and battle logs (Buckler time, else recording time).
 
 ## 4. Prediction first (always)
-Before opening any capture, analyzer output or video of a set, write the pre-set prediction with `replay-review-prediction`, even when Sean doesn't ask:
+Before opening any capture, analyzer output or video of a set, write the pre-set prediction with `replay-review-prediction`, even when {{PLAYER_NAME}} doesn't ask:
 1. `python tools\shared_core_blind_manifest.py <first game played> --out manifest.json` (first game's header only).
-   - **Several sets: one manifest at a time.** Build each set's manifest right before writing its prediction, never a batch for the whole session: each manifest carries the player's MR before that set, so a later set's manifest gives away the result of every set before it (2026-11-24 ranked session). Process the sets in played order: manifest, prediction stored, analyzer, ingest, then the next set.
+   - **Several sets: one manifest at a time.** Build each set's manifest right before writing its prediction, never a batch for the whole session: each manifest carries {{PLAYER_NAME}}'s MR before that set, so a later set's manifest gives away the result of every set before it (2026-11-24 ranked session). Process the sets in played order: manifest, prediction stored, analyzer, ingest, then the next set.
    - The number of games in a set is itself a hint (an FT2 that went 2 games was a sweep); say so in the prediction's `seen_before_writing`.
    - If a result was seen before the prediction anyway, still write it, mark `predicted` with "(known: ...)" so accuracy counts leave it out.
 2. `python tools\shared_core_db.py history DB --opp NAME|CFN --opp-char C --my-char C --before <first game's time>` for pre-set history (only earlier sets).
@@ -49,7 +49,7 @@ Before opening any capture, analyzer output or video of a set, write the pre-set
 
 ## 5. Analyze and decide the depth
 - Run `python3 tools/shared_core_analyze.py OUTDIR <focus player> <FT2|FT3|FT5> <game1> <game2> ...` with the games in played order. It writes `sets/games/hits/events/timings/resources/parries/presses.json` and `report.md`.
-- **Depth:** what Sean asked for; otherwise **Quick for sets Sean won, Full for sets he lost** (from that player's side when reviewing someone else). Say which each set got. Tournament is the level above Full (tournament sets, or when asked).
+- **Depth:** what {{PLAYER_NAME}} asked for; otherwise **Quick for sets {{PLAYER_NAME}} won, Full for sets they lost** (from that player's side when reviewing someone else). Say which each set got. Tournament is the level above Full (tournament sets, or when asked).
 - Before reviewing, query sf6.db for earlier sets against the same opponent (by CFN ID, else name) and the same character matchup, and say what changed.
 
 ## 6. Ingest
@@ -57,14 +57,15 @@ Work on a `$HOME` copy of sf6.db (SQLite on the device mount fails), then copy i
 - `python tools\shared_core_db.py ingest DB OUTDIR META.json`. META: `set_key`, `focus`, `played_date`, `ranked`, `review` (Quick / Full / Tournament), `format`, `captures`, `captures_local` (paths on the machine running the ingest), `focus_mr` (a list), `game_times` (played order), `note`, `source`, and `review_docs` with at least the graded `prediction`. Re-ingesting a set replaces it; review_docs are kept.
 - The ingest runs every derived step in one pipeline (`tools\shotokan\review\ingest.py STEPS`: set, MR, prediction link, lethal check, spectra, baseline, capture extras, archetypes) and writes the set's hand-written data to `history\review-export\` as a file backup. `py tools\cli.py review ingest DIR` is the same.
 - The ingest computes both players' eight spectra (definitions: `shared-core-player-spectra.md`), adding the set's replays to `beh_cache.json` first (`--no-spectra` skips it; `tools\spectra_backfill.py DB` fills any set without spectra), and links the stored prediction.
-- **Add every reviewed set**, including sets where neither player is .shog.
+- **Add every reviewed set**, including sets where neither player is {{PLAYER_CFN}}.
 - An incomplete set (e.g. a ranked FT2 left at 1-1) stays 1-1 with no winner and no prediction grade.
-- **1v1me betting matches:** a set whose rounds open with about 30 seconds of warm-up (jumping, random buttons, no real exchange) is a 1v1me betting match (2026-11-26). Tell .shog before reviewing it. If it's confirmed, ingest it with META `excluded: "1v1me"`: it stays in sf6.db but is left out of history, predictions and the published site. To exclude a set that's already in the database, run `shared_core_db.py exclude DB SETKEY 1v1me`.
+- **1v1me betting matches:** a set whose rounds open with about 30 seconds of warm-up (jumping, random buttons, no real exchange) is a 1v1me betting match (2026-11-26). Tell {{PLAYER_NAME}} before reviewing it. If it's confirmed, ingest it with META `excluded: "1v1me"`: it stays in sf6.db but is left out of history, predictions and the published site. To exclude a set that's already in the database, run `shared_core_db.py exclude DB SETKEY 1v1me`. The CFN Good sets of 23-24 Nov 2026 are excluded this way.
 - Grade the prediction (predicted vs actual, path, what happened, lessons) and store it in `review_docs.prediction`.
-- The long-term views are the SHOTOKAN site, published from sf6.db (no tracker sheet; retired 2026-11-25).
+- The long-term views are the SHOTOKAN site, published from sf6.db with `shotokan-publish` (no tracker sheet; retired 2026-11-25).
 - sf6.db also has the views `v_sets`, `v_player_matchups` (me vs an opponent) and `v_char_matchups` (my character vs theirs); the site is a view of it.
 
 ## 7. Rules every review follows
+- **Name the players (2026-11-28):** in every written field (sets note, prediction, what happened, story, habits, gameplans, fixes), refer to players by their player name, never "they / she / their / her / they" and never the character standing in for the player. Write "Cancel threw {{PLAYER_CFN}} 12 times", not "She threw Cammy 12 times". Character names stay for the character itself (moves, matchup notes: "Elena's Scratch Wheel").
 - **Timestamps:** round + `round_timer`, written "@" (G1 R2 @77).
 - **Rank labels:** below Master, the league only ("Diamond"); Master with an MR, "<MR> MR"; without, "MR unknown"; LP -1, "Unranked". Use `tools\rank.py`; keep the LP and MR themselves in the database.
 - **Results:** don't write a match as a round score ("Lost 1-2"). Say won or lost, with rounds separately; a set of matches is in games ("lost 2 games to 1").
@@ -73,7 +74,7 @@ Work on a `$HOME` copy of sf6.db (SQLite on the device mount fails), then copy i
 - **Burnouts:** a burnout spent on a combo that kills (lethal) isn't counted, including a combo that ends in a killing super; a burnout still running when the game ends counts (analyzer fixes 2026-11-30).
 - **Lethals:** every combo is checked against the character's route library (`tools/combos/<char>.json`); report lethals converted and each missed lethal with the route that would have killed (quick-review-report).
 - **OD specials:** the analyzer marks a special OD when its start drains at least 15,000 Drive within 12 frames. Trust the OD label over the strength label.
-- **Confidence:** never make up inputs or frame values; mark what the data can't prove "likely" or "unclear", and ask Sean what he was going for when it matters.
-- **Reviewing another player** (e.g. "Sayo, playing Ryu"): analyze from that player's side, keep it out of Sean's own stats, confirm which in-game name is theirs, and deliver what Sean asks for.
+- **Confidence:** never make up inputs or frame values; mark what the data can't prove "likely" or "unclear", and ask {{PLAYER_NAME}} what they were going for when it matters.
+- **Reviewing another player** (e.g. "Sayo, playing Ryu"): analyze from that player's side, keep it out of {{PLAYER_NAME}}'s own stats, confirm which in-game name is theirs, and deliver what {{PLAYER_NAME}} asks for.
 
 Then continue with `quick-review-report`.

@@ -7,14 +7,14 @@ description: "Third tier of an SF6 replay review, for Full and Tournament review
 
 Runs after `shared-core-review` and `quick-review-report`, for Full and Tournament reviews. Start from the Quick draft (its numbers, its generated reads and habits) and replace it with judgement: what each player was trying to do, which decisions were good, and what to practice.
 
-**Reference files** live in `D:\SF6-Claude-Coaching\skill-refs\full-review-report\` (mirror in the tools repo under `skills/full-review-report/references/`). Read one with the device tools (`device_bash cat` on `$HOME/mnt/SF6-Claude-Coaching/skill-refs/full-review-report/<file>`) before the step that names it. The video reference is in `skill-refs\shared-core-review\`.
+**Reference files** live in `{{COACHING_DIR}}\skill-refs\full-review-report\` (mirror in the tools repo under `skills/full-review-report/references/`). Read one with the device tools (`device_bash cat` on `$HOME/mnt/<coaching folder>/skill-refs/full-review-report/<file>`) before the step that names it. The video reference is in `skill-refs\shared-core-review\`.
 
 ## 1. Guideline skills
 Before analysing, load each of these with the Skill tool and apply them alongside this one. What each one checks in a review: `full-review-guideline-checks.md` (read it at the start of each Full review).
 
-`sf6-the-defense-equation-exdojo`, `sf6-improving-shimmy-exdojo`, `sf6-stagger-pressure-exdojo`, `sf6-player-archetypes-exdojo`, `sf6-structuring-offense-defense-exdojo`, `sf6-consistency-exdojo`, `sf6-how-to-jump-exdojo`, `sf6-jab-strings-exdojo`, `sf6-footsies-101-exdojo`, `sf6-spacing-traps-exdojo`, `sf6-defense-offense-101-exdojo`, `sf6-air-footsies-exdojo`, `sf6-dps-and-divekicks-exdojo`, `sf6-holistic-lens-exdojo`, `sf6-drive-parry-mindgames-exdojo`, `sf6-dealing-with-drive-rush-exdojo`, `sf6-drive-rush-blockstrings-exdojo`, `sf6-delay-option-selects-exdojo`, `sf6-drive-reversal-exdojo`, `sf6-back-recovery-exdojo`, `sf6-beating-unstable-players-exdojo`, `sf6-matchups-gameplans-exdojo`, `sf6-using-pokes-exdojo`, `sf6-fireball-101-exdojo`, `sf6-hit-confirms-exdojo`, `sf6-simple-gameplan-exdojo`, `sf6-delayed-throw-offense-exdojo`, `sf6-reactions-exdojo`, `sf6-coach-doctaafrikan`, `sf6-coach-coosco`, `sf6-coach-shog`, `sf6-character-notes`, `sf6-footsies-handbook-maj`, `sf6-fgc-glossary` (when needed), `sf6-drive-efficiency`, `sf6-replay-feedback`.
+`sf6-the-defense-equation-exdojo`, `sf6-improving-shimmy-exdojo`, `sf6-stagger-pressure-exdojo`, `sf6-player-archetypes-exdojo`, `sf6-structuring-offense-defense-exdojo`, `sf6-consistency-exdojo`, `sf6-how-to-jump-exdojo`, `sf6-jab-strings-exdojo`, `sf6-footsies-101-exdojo`, `sf6-spacing-traps-exdojo`, `sf6-defense-offense-101-exdojo`, `sf6-air-footsies-exdojo`, `sf6-dps-and-divekicks-exdojo`, `sf6-holistic-lens-exdojo`, `sf6-drive-parry-mindgames-exdojo`, `sf6-dealing-with-drive-rush-exdojo`, `sf6-drive-rush-blockstrings-exdojo`, `sf6-delay-option-selects-exdojo`, `sf6-drive-reversal-exdojo`, `sf6-back-recovery-exdojo`, `sf6-beating-unstable-players-exdojo`, `sf6-matchups-gameplans-exdojo`, `sf6-using-pokes-exdojo`, `sf6-fireball-101-exdojo`, `sf6-hit-confirms-exdojo`, `sf6-simple-gameplan-exdojo`, `sf6-delayed-throw-offense-exdojo`, `sf6-reactions-exdojo`, `sf6-coach-doctaafrikan`, `sf6-coach-coosco`, `sf6-coach-dualkevin`, `highspeedwara-coaching`, `sf6-coach-shog`, `sf6-character-notes`, `sf6-mr-band-coaching` (band check for each player by MR), `sf6-footsies-handbook-maj`, `sf6-fgc-glossary` (when needed), `sf6-drive-efficiency`, `sf6-replay-feedback`.
 
-`sf6-coach-shog` is Sean's own coaching rules; it overrides the others where they conflict. When Sean adds another guideline skill, add it to this list.
+`sf6-coach-shog` is {{PLAYER_NAME}}'s own coaching rules; it overrides the others where they conflict. When {{PLAYER_NAME}} adds another guideline skill, add it to this list.
 
 ## 2. Frame data (SuperCombo wiki)
 WebFetch is blocked by the wiki's bot check. Use the built-in browser (load the built-in-browser skill first; request_access if the site isn't allowed yet).
@@ -33,8 +33,8 @@ WebFetch is blocked by the wiki's bot check. Use the built-in browser (load the 
 - Check story moments and surprising rows on video (the detail pass in `shared-core-video-processing.md`): spacing, intent, what a player was going for. Pull short clips only for those moments.
 - Without a legible frame meter, one-frame timing can't be proven: mark it "likely" or "unclear".
 - To compare players' decisions (where they press, which buttons, what it leads to), run `python tools\full_review_decision_presses.py DB --player NAME[,ALIAS] ... [--char C]`.
-- Run the report checks in `full-review-report-checks.md`: standard opponent checks, missed anti-airs and Drive Rush checks, covering the whole match, where Sean gets hit, where Sean deals damage.
-- Missed punishes: go through every close punish window Sean didn't punish (report.md "Block punish windows"). Give the move, its block advantage, Sean's best punish at that range from his character's frame data, and what he did instead. A Drive Parry after blocking a DP or another big-recovery move is a missed punish, not a defensive choice.
+- Run the report checks in `full-review-report-checks.md`: standard opponent checks, missed anti-airs and Drive Rush checks, covering the whole match, where {{PLAYER_NAME}} gets hit, where {{PLAYER_NAME}} deals damage.
+- Missed punishes: go through every close punish window {{PLAYER_NAME}} didn't punish (report.md "Block punish windows"). Give the move, its block advantage, {{PLAYER_NAME}}'s best punish at that range from their character's frame data, and what they did instead. A Drive Parry after blocking a DP or another big-recovery move is a missed punish, not a defensive choice.
 - Missed whiff punishes: report.md "Whiff punishes" lists each chance (window >= 15 frames, punisher free, in reach). Check the misses on video before writing them up (reach is approximate), and say whether the player was waiting for the whiff (shimmy / walk-back spacing, a reaction they could have had) or busy thinking about something else (Structure note #2's mental stack).
 
 ## 4. Judge decisions: chess or poker?
@@ -63,17 +63,17 @@ Optional, when the set calls for them: `findings` (notable numbers), `punish` (m
 
 ## 6. The Full reply
 Start with the result (rounds won and lost, how each round ended) and the prediction grade, then:
-- **Sean's top 3 habits** that cost the most: round + timer references, what happened, the frame-data reason, and a Training Mode fix (with a dummy recording setup when that fits).
+- **{{PLAYER_NAME}}'s top 3 habits** that cost the most: round + timer references, what happened, the frame-data reason, and a Training Mode fix (with a dummy recording setup when that fits).
 - **Opponent's habits** (pressure enders, throw vs shimmy, wake-up choices, neutral pokes, Drive and super spending) with references, and how to exploit each using their frame data.
 - **What went well:** 1-2 things to keep doing.
 - **Resources:** burnouts and what the other player did with them; the three Drive Rush classes; Drive Impact and Parry; super left unspent; the Drive economy (Drive lost blocking and to punish counters / Drive Impact) and the Drive efficiency part from `sf6-drive-efficiency`.
 - **Gameplan:** each player's plan, adjustments, conditioning and Plant and Harvest.
 - **Matchup notes** for the opponent's character, from the wiki and this replay.
 - **Fixes and training.**
-- **Event log** at the end, grouped by round, so Sean can scrub to each moment.
+- **Event log** at the end, grouped by round, so {{PLAYER_NAME}} can scrub to each moment.
 
 ## 7. Tournament review (the level above Full)
-For tournament sets, or when Sean asks. On top of a Full review:
+For tournament sets, or when {{PLAYER_NAME}} asks. On top of a Full review:
 - **Every key exchange checked on video:** sync the capture to the video (the round timer first showing 98 gives the offset: video_t = offset + (frame-1)/60). For each moment, a composite strip (frames from -1.5 s to +0.5 s, the frame meter held at about +0.7 s, both input histories).
 - **Decision audit:** for each major guess (wake-up option, after-block choice, round start, resource spend): situation, options, the on-paper choice from the Defense Equation with modifiers, and a verdict (Good / Acceptable / Could have guessed better). Do the reward math when it's clear (e.g. a reversal that wins 800 and loses about 3,700 has to work more than 4 times in 5).
 - **Adaptation timeline:** round by round, what each player changed and what they didn't.
@@ -83,4 +83,4 @@ For tournament sets, or when Sean asks. On top of a Full review:
 - Store these as the `tournament` dataset (set_id, part, order, title, body, evidence, verdict) in review_docs (shown as a "Tournament review" section on the set's review page) and set the review to Tournament.
 
 ## 8. Dashboards for another player
-When Sean asks for a dashboard copy from the other player's side (e.g. "obi1-dash"), run the analyzer with that player as the focus, write the hand-written datasets from their side (format: `sf6-review-dashboard`), and keep it out of Sean's database views.
+When {{PLAYER_NAME}} asks for a dashboard copy from the other player's side (e.g. "obi1-dash"), run the analyzer with that player as the focus, write the hand-written datasets from their side (format: `sf6-review-dashboard`), and keep it out of {{PLAYER_NAME}}'s database views.

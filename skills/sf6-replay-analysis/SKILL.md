@@ -17,10 +17,10 @@ The entry point for every SF6 replay review. A review runs in tiers, each a sepa
 - **quick-review-report:** the stats layer: generated reads and habits in sf6.db, the numbers to pull, lessons held, and the Quick reply. In a Full review it is the starting draft.
 - **full-review-report:** the hand-written layer: guideline skills, frame data, video checks, chess or poker, the review_docs datasets, the Full reply, Tournament reviews.
 
-**Choosing the depth:** what Sean asks for ("Quick Review", "Full Review", "Tournament"). If he doesn't say, **Quick for sets Sean won, Full for sets he lost**, decided once the analyzer gives the result (shared-core-review step 5). Load `shared-core-review` first either way: the prediction has to be written before any result is seen. Say which depth each set got.
+**Choosing the depth:** what {{PLAYER_NAME}} asks for ("Quick Review", "Full Review", "Tournament"). If they don't say, **Quick for sets {{PLAYER_NAME}} won, Full for sets they lost**, decided once the analyzer gives the result (shared-core-review step 5). Load `shared-core-review` first either way: the prediction has to be written before any result is seen. Say which depth each set got.
 
 **Several sets at once:** run shared-core-review for each set (each with its own prediction before its analyzer run), then the Quick or Full tiers per set.
 
-**Naming:** the tiers' scripts follow the same prefixes (`shared_core_*.py`, `quick_review_*.py`, `full_review_*.py` in `D:\SF6-Claude-Coaching\tools\`), and so do their reference files (`skill-refs\shared-core-review\`, `skill-refs\full-review-report\`).
+**Naming:** the tiers' scripts follow the same prefixes (`shared_core_*.py`, `quick_review_*.py`, `full_review_*.py` in `{{COACHING_DIR}}\tools\`), and so do their reference files (`skill-refs\shared-core-review\`, `skill-refs\full-review-report\`).
 
-Open question (Sean, 2026-11-18): which parts of a review benefit from hand-written notes and which don't. The tiers exist so each can be tuned on its own; revisit with him before moving work between them.
+Open question (2026-11-18): which parts of a review benefit from hand-written notes and which don't. The tiers exist so each can be tuned on its own; revisit with them before moving work between them.

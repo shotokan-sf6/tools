@@ -21,8 +21,10 @@ A review runs in tiers: `sf6-replay-analysis` is the entry point and loads `shar
 | [sf6-fgc-glossary](sf6-fgc-glossary/SKILL.md) | FGC and Street Fighter vocabulary from Infil's *Fighting Game Glossary* (glossary.infil.net), paraphrased and grouped, so reviews use terms consistently. |
 | [sf6-coach-juzzy-tips](sf6-coach-juzzy-tips/SKILL.md) | Lessons from Juzzy's *Juzz the Tip* videos (YouTube @juzz87): neutral skips before footsies, pressing with intention, meter and cash-outs, plus frames, overextending, autopilot, the don't-whiff drill. Shared with permission. |
 | [sf6-coach-juzzy-sessions](sf6-coach-juzzy-sessions/SKILL.md) | Recurring themes from Juzzy's *Sit Down and Shut Up* coaching sessions and set reviews: play grounded, don't give up space, corner control, shimmy punishes and interactions to kill, block more, Drive discipline. Shared with permission. |
-| [sf6-coach-coosco](sf6-coach-coosco/SKILL.md) | Lessons from Coosco's replay breakdowns (Twitch/YouTube): walk forward before pressing, read the clues opponents leave, don't give up your turn, suffocate in the corner, responsible Drive Impact, jumps and wake-up supers. |
 | [sf6-character-notes](sf6-character-notes/SKILL.md) | Character-specific notes and baselines (how often each character jumps, Drive Rushes, parries and throws), so a player's habits are judged against what's normal for their character. |
+| [sf6-mr-band-coaching](sf6-mr-band-coaching/SKILL.md) | Data-backed coaching by MR band: what takes a 1600-and-below player to 1800+, and an 1800+ player toward notable players, checked against the character and matchup; `references/` holds the band tables. |
+| [pull-buckler-replays](pull-buckler-replays/SKILL.md) | Pull a player's last 100 replay IDs from Buckler (`batch/buckler_replays.py`), by battle type, ready to record. |
+| [batch-record-replays](batch-record-replays/SKILL.md) | Record replays by ID with no one at the controls (`batch/batch_record.py`): SF6 plays each replay, the capture script saves it, OBS records the video. |
 
 ## Personalize them
 Every copy here, and in `skills/local/`, has the author's details replaced with placeholders. Fill them in with your own before installing:
@@ -55,7 +57,9 @@ mkdir -p skills-personal && cp -r skills/. skills-personal/ && find skills-perso
 `skills-personal/` is gitignored, so your details stay out of the repo.
 
 ## Private coaching notes
-`sf6-coach-doctaafrikan` (notes from private coaching sessions) is kept local and gitignored. Without it the review still runs.
+`sf6-coach-doctaafrikan` (private coaching sessions), `sf6-coach-coosco` and `sf6-coach-dualkevin` (creators' material), `highspeedwara-coaching` (members-only articles) and `sf6-replay-feedback` are kept local. Without them the review still runs.
+
+These copies are generated, not edited here: the source is the coaching folder's `.claude/skills`, exported with `py tools/cli.py skills export` (see `tools/docs/ARCHITECTURE.md`, rule 10).
 
 ## Coaching lenses (`skills/local/`, not in the repo)
 The review method also loads coaching "lens" skills: paraphrased summaries of coaching seminars. They stay out of the public repo for now (`skills/local/` is in `.gitignore`). The list of what each one covers is in `SKILLS.md` (also local only).

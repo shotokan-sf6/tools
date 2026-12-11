@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (skills sync)
+- Every shared skill brought up to date from the coaching folder and re-anonymized the same way (`{{PLAYER_NAME}}`-style placeholders, neutral pronouns); E.X. Dojo matchup notes stripped from `sf6-character-notes`.
+- New in `skills/`: `sf6-mr-band-coaching` (with its band tables), `pull-buckler-replays`, `batch-record-replays`.
+- Removed `sf6-coach-coosco` (kept local from now on; gitignored).
+- `tools/shotokan/skills.py` + `cli.py skills check|export`: which skills are shared or local, the anonymized export, and a drift / leak check. ARCHITECTURE.md rule 10 and the diagram cover it.
+
 ## 2026-12-10 (architecture docs)
 - `tools/docs/architecture-diagram.md`: Mermaid diagrams of the pipeline (capture PCs to site), the package (what defines what) and the sf6.db layers; linked from ARCHITECTURE.md.
 - ARCHITECTURE.md rule 9: every addition updates ARCHITECTURE.md and the diagram in the same piece of work, the web repo's docs when the site sees it, and the plugin on sync.
