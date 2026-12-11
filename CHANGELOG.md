@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (package fix)
+- `tools/shotokan/review/` (review folder steps, ingest pipeline, queue) was left out of the last push by the `review/` ignore rule (meant for analyzer output); .gitignore now excepts it.
+
 ## 2026-12-10 (one package: store, metrics registry, intake, review pipeline, reports)
 - New `tools/shotokan/` package and one command line, `tools/cli.py` (`py tools/cli.py help`); how the parts fit and the rules for changing them: `tools/docs/ARCHITECTURE.md`.
 - Store: one schema (`shotokan/store/schema.sql`), a layer per table (`layers.py`), numbered migrations under `PRAGMA user_version` with a backup first (0001: stored per-set `rounds` counter). Scripts no longer CREATE / ALTER tables; they call `store.ensure()`.

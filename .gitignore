@@ -14,6 +14,7 @@ history/
 # capture files are large and contain match data
 captures/
 review/
+!tools/shotokan/review/
 batch_record.log
 
 # Python
