@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-11 (capture queue)
+- Capture queue: table `capture_queue` (review layer) and `cli.py wanted add | status | next | sync | drop` (`shotokan/intake/wanted.py`). IDs files added to it are tracked per replay as wanted, recorded, failed, expired or dropped; `wanted next N` writes the next N for `batch_record.py --file`.
+- `batch_record.py` syncs the queue at the end of a run (where sf6.db exists). Failures from the game being on the wrong screen leave a replay wanted; "No such replays" marks it expired.
+- pull-buckler-replays and batch-record-replays: queue a list with `wanted add`, record with `wanted next`; what to do when failures come seconds apart (game back at the start menu).
+- ARCHITECTURE.md, diagram and data-model.md updated.
+
 ## 2026-12-10 (Drive Impact metrics, report filters, anti-air consistency)
 - Drive Impact metrics in the registry (group Drive): `drive_impacts` (pressed), `drive_impact_hit_pct` (started a combo), `drive_impact_beaten_pct` (hit while in a Drive Impact), `drive_impact_net` (net damage per Drive Impact), `drive_impact_reactions` (beat the opponent's Drive Impact). Counters from hit rows (`shared_core_db.drive_impact_stats`, armor hit + follow-up combo counted once) and presses from `usage` or the Drive spent in `resources` (`drive_impact_counts`, looked up by replay ID).
 - Migration `0003_drive_impact` fills every existing set and game (`cli.py db migrate`).
