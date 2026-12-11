@@ -2,6 +2,13 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (punish windows, report formats)
+- Analyzer: block punish windows now follow a move into its own landing / recovery part (`_same_move`; e.g. SPA_SYORYU_START -> SPA_SYORYU_END), so punishes that hit on a DP's landing count. Before, a window ended at that change and most blocked DPs read "not punished". The window code moved into `block_punish_windows()`.
+- `tools/punish_backfill.py`: recomputes punish_windows and the punish metrics for every game in a database (parallel; `--set KEY` for one set).
+- Modular reports: 8 formats in `shotokan/reports` (player, mr-band, character, head-to-head, progress, session, matchups, free); comparison columns are groups (presets or filters: player, character, MR band or range, dates, ranked, opponent); new data sections `bands`, `roster`, `h2h`, `matchups`. Every build saves its spec in `reports/specs/`; `cli.py report rebuild` redoes them after a data fix.
+- New skill `shotokan-report` (how to pick a format, write a spec and check it), with `specs.md` and `formats.md` references.
+- ARCHITECTURE.md ("Add a report format") and the diagram updated; TODO.md checked against the code.
+
 ## 2026-12-10 (rankings feed in the docs)
 - ARCHITECTURE.md and the diagram show the 12-hour Buckler rankings pull: rankings.json to the site and the local MCP volume, read by the Rankings page and the MCP tool `buckler_rankings` (outside sf6.db and the snapshot).
 

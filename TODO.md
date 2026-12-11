@@ -8,8 +8,12 @@ Ideas and planned work for SHOTOKAN (the replay-review tooling and skills). Newe
 - [ ] **Revisit the 30-frame window for "first action after blocking / on wake-up"** (Sean, 2026-11-30, undecided). The analyzer's timings count any attack in the 30 frames after blockstun or wake-up as "attacked first" (set_stats `after_block_attack` / `wake_up_attack`; the site's "Attacks first after blocking" tile and the Quick read's "N of M first actions were attacks"), so a press 20+ frames late counts the same as a mash on frame 0; the frame 0-1 presses are only the separate `after_block_attack_f0` count. Decide how to split or narrow it (e.g. a within-2f number), then backfill.
 - [ ] **Button sequencing:** define it, with Cammy-specific examples (Sean to explain the concept).
 - [ ] **Structured gameplay:** better definition of offensive structure, and analysis of it in reviews (defaults, checkpoints, what follows each initiator).
-- [ ] **Matchup-specific punishes:** know what is and isn't punishable per matchup (e.g. Cammy can't always punish Blanka Ball), so reviews don't flag a "missed punish" that wasn't there.
-- [ ] **Missed whiff punishes:** find whiff-punish openings that went unused; possibly simulate other buttons to see which would have counter-hit.
+- [ ] **Matchup-specific punishes:** (2026-12-10: punish windows now follow a move into its landing, so blocked DPs punished on the landing count; per-matchup reach is still open) know what is and isn't punishable per matchup (e.g. Cammy can't always punish Blanka Ball), so reviews don't flag a "missed punish" that wasn't there.
+- [x] **Missed whiff punishes:** find whiff-punish openings that went unused (done: `shared_core_whiffs.py`, 15+ frame windows, reach from the box libraries where both characters have one). Still open: simulate other buttons to see which would have counter-hit.
+
+## Reports
+- [ ] Convert the reports written before 2026-12-10 (one-off scripts in work\) to specs in the modular formats (`shotokan-report` skill), each when it's next revised, so `report rebuild` keeps them current after data fixes.
+- [ ] Data sections still missing for the formats: decision presses by range, punish windows, hits by victim state, combo routes and lethals per player (today pulled by hand into the text).
 
 ## Review tiers
 - [ ] **sf6-coach-shog in Quick reviews?** Since the tier split (2026-11-24) it loads only in full-review-report. Try a few Quick reviews with and without it and decide whether some of its rules (2MK confirms, wake-up options, taking throws, risk vs skill gap) should move into quick-review-report.
@@ -32,9 +36,9 @@ Ideas and planned work for SHOTOKAN (the replay-review tooling and skills). Newe
 - [ ] Predictions: start from the MR gap and grade each key factor as data (as of 2026-11-26 blind winner picks are 74% of 182 sets, against 67% for the higher-MR player where both MRs are known; Low-confidence picks 61%).
 - [ ] Name the internal moves still shown as IDs for Zangief, Marisa, Ingrid and Yasmine; confirm Arjun's Divine Pillar (`03`) and Cruel Shoulder (`623P`) names. (Done 2026-11-26 from the wiki and capture inputs: A.K.I., Jamie, Alex, Elena.)
 - [ ] Measure conditioning: how players condition each other over a set.
-- [ ] Respect `sets.excluded` (1v1me betting matches) in the other tools that read the sets table: quick_review_reads, character_baselines, spectra_calibrate, full_review_fireball_drive_rush, sf6db_export. `shared_core_db.py history` and SHOTOKAN Web's publish already leave excluded sets out (2026-11-26).
+- [ ] Respect `sets.excluded` (1v1me betting matches) in the other tools that read the sets table: quick_review_reads, character_baselines, full_review_fireball_drive_rush, sf6db_export (spectra_calibrate done; checked 2026-12-10). `shared_core_db.py history` and SHOTOKAN Web's publish already leave excluded sets out (2026-11-26).
 - [ ] Winner weighting for the Economy of Buttons.
 - [ ] Correct the hand-written burnout counts in older review docs (cadii, Grozznuy) for the lethal-burnout rule (and since 2026-11-30 the end-of-game and killing-super recount, obs-0047).
 - [ ] Lethal check: add Critical Art routes (needs the attacker's life before the combo stored in `combo_routes`), and recheck route damage per starter scaling once more sets exist (many routes are still `likely`, seen once per starter type).
-- [ ] Combo routes: a few steps still show raw move codes (e.g. Mai "8PP"); name them in the analyzer's tables.
+- [ ] Combo routes: steps still show raw move codes (2026-12-10: 111 routes with Mai "8PP"; 69 hit starters with raw codes such as `_600`, `5360_DRD_CL_ST`); name them in the analyzer's tables.
 - [ ] Stick-figure viewer: character looks for characters beyond Cammy and Akuma.
