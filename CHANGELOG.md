@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (set start MR fix, band recount)
+- `shared_core_db.mr_changes` fills `sets.opp_mr_start` (and a missing `focus_mr_start`) from game 1 for every set, not only ranked ones; a re-ingest had erased it on custom-room and casual sets, which emptied the <=1600 MR band.
+- Migration `0002_set_start_mr`: refills it for existing sets (`cli.py db migrate`).
+- sf6-mr-band-coaching: recount 2026-12-10 (band-gaps files), close block punish numbers after the punish fix, change log.
+
 ## 2026-12-10 (punish windows, report formats)
 - sf6-mr-band-coaching: change-log note that close punish rates before the fix are too low; TODO for the band recount problem.
 - Analyzer: block punish windows now follow a move into its own landing / recovery part (`_same_move`; e.g. SPA_SYORYU_START -> SPA_SYORYU_END), so punishes that hit on a DP's landing count. Before, a window ended at that change and most blocked DPs read "not punished". The window code moved into `block_punish_windows()`.
