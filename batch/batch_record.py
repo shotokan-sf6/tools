@@ -118,6 +118,25 @@ def move_when_free(src, dst, timeout=60):
             time.sleep(1)
 
 
+SIDE = {}   # replay ID -> (uploaded_at, battle_type, queue_pos), from the IDs file comments (never results)
+SOURCE = None
+
+
+def write_sidecar(rid, cap):
+    """<ID>.meta.json next to the capture (2026-12-10): which machine recorded it and when, plus the Buckler time and type,
+    so captures can move between PCs and still sort into played order (tools/shotokan/intake/captures.py reads it)."""
+    import datetime, hashlib, json, socket
+    p = REPLAYS / f"{rid}.meta.json"
+    sc = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"sidecar": 1, "replay_id": rid}
+    ut, bt, pos = SIDE.get(rid, (None, None, None))
+    raw = cap.read_bytes()
+    sc.update({k: v for k, v in dict(machine=os.getenv("SHOTOKAN_MACHINE") or socket.gethostname(),
+                                     recorded_at=datetime.datetime.now().isoformat(timespec="seconds"), uploaded_at=ut, battle_type=bt,
+                                     source=SOURCE, queue_pos=pos, video=f"{rid}.mp4" if (REPLAYS / f"{rid}.mp4").exists() else None,
+                                     capture_sha256=hashlib.sha256(raw).hexdigest(), capture_bytes=len(raw)).items() if v is not None})
+    p.write_text(json.dumps(sc, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def record_one(rid, obs):
     vid, cap = REPLAYS / f"{rid}.mp4", REPLAYS / f"{rid}.json"
     if vid.exists() and cap.exists():
@@ -139,6 +158,10 @@ def record_one(rid, obs):
     src = DATA / f"{rid}.json"
     if src.exists() and not cap.exists():
         move_when_free(src, cap); log(f"{rid}: capture -> {cap}")
+        try:
+            write_sidecar(rid, cap)
+        except Exception as e:
+            log(f"{rid}: sidecar not written ({e})")
     elif not cap.exists():
         log(f"{rid}: WARNING no capture json found in {DATA}")
     return "ok"
@@ -189,8 +212,16 @@ def main():
     if a.probe:
         command("idle"); return probe()
     ids = list(a.ids)
+    global SOURCE
+    SOURCE = Path(a.file).name if a.file else "command line"
     if a.file:
-        ids += [l.split("#")[0].strip() for l in Path(a.file).read_text(encoding="utf-8-sig").splitlines()]
+        for line in Path(a.file).read_text(encoding="utf-8-sig").splitlines():
+            rid, _, c = line.partition("#"); rid, c = rid.strip().upper(), c.strip()
+            if not rid:
+                continue
+            ids.append(rid)
+            if len(c) >= 16 and c[4] == "-":   # "# 2026-11-22 02:49 ranked: P1 (char) vs P2 (char)"
+                SIDE[rid] = (c[:16], c[17:].split(":")[0].strip() or None, len(ids))
     ids = [i.upper() for i in ids if i]
     if not ids:
         sys.exit("No replay IDs given.")

@@ -2,6 +2,15 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (one package: store, metrics registry, intake, review pipeline, reports)
+- New `tools/shotokan/` package and one command line, `tools/cli.py` (`py tools/cli.py help`); how the parts fit and the rules for changing them: `tools/docs/ARCHITECTURE.md`.
+- Store: one schema (`shotokan/store/schema.sql`), a layer per table (`layers.py`), numbered migrations under `PRAGMA user_version` with a backup first (0001: stored per-set `rounds` counter). Scripts no longer CREATE / ALTER tables; they call `store.ensure()`.
+- Metrics registry (`shotokan/metrics.py`, 89 metrics), copied into sf6.db `metric_defs`; counts per round, rates pooled. `mr_band_gaps.py` reads it (same numbers, clearer labels). `docs/metrics.md` and `docs/data-model.md` are generated (`cli.py docs`).
+- One ingest pipeline (`shotokan/review/ingest.py STEPS`); `shared_core_db.py ingest` runs it. Review-folder steps (`review folder|manifest|predict|analyze|meta|ingest|digest|full`) and batch Quick reviews (`queue plan|run`).
+- Multi-machine intake: `batch_record.py` writes `<ID>.meta.json` sidecars (machine, recording time, Buckler time and type; no results); `bundle export` / `inbox import`; sf6.db `captures` table; `captures order` for played order.
+- Review layer exported to files (`db export-review` / `restore-review`; refreshed per set on ingest).
+- Modular reports: `report build spec.json` (templates + data sections on the registry + hand-written blocks).
+
 ## 2026-12-10 (box libraries, recorder end-menu fix)
 - Box libraries (`frame_data/<char>_boxes.json`, from box_probe.lua in Training Mode) for Manon, Kimberly, Juri, Ryu (now complete, was dummy hurtboxes only), Terry and Chun-Li, plus dummy hurtboxes for Marisa and E. Honda. The whiff step uses them when both characters have one; rerunning it moved punished whiffs that contact reach called out of reach back into reach (e.g. Ryu 138 to 69, Terry 105 to 46). Juri and Chun-Li have separate neutral- and forward-jump HK animations (ATK_8HK / ATK_9HK).
 - `batch/batch_record.py`: waits up to 600 s (was 90) for the replay to close, so a replay restarted by a dropped key on the end menu can finish (see the mods repo's batch_replays.lua fix).
