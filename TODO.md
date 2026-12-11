@@ -33,6 +33,7 @@ Ideas and planned work for SHOTOKAN (the replay-review tooling and skills). Newe
 - [ ] Test whether player traits plus the character matchup can predict pro match results.
 
 ## Already noted
+- [ ] `mr_band_gaps.py` recount came out wrong on 2026-12-10 (≤1600: 18 players / 2 decided low-vs-low sets, against 179 / 87 on 2026-12-09), likely band or player counting after the metrics-registry change; fix, then recount the bands (close punish rates changed with obs-0068).
 - [ ] Predictions: start from the MR gap and grade each key factor as data (as of 2026-11-26 blind winner picks are 74% of 182 sets, against 67% for the higher-MR player where both MRs are known; Low-confidence picks 61%).
 - [ ] Name the internal moves still shown as IDs for Zangief, Marisa, Ingrid and Yasmine; confirm Arjun's Divine Pillar (`03`) and Cruel Shoulder (`623P`) names. (Done 2026-11-26 from the wiki and capture inputs: A.K.I., Jamie, Alex, Elena.)
 - [ ] Measure conditioning: how players condition each other over a set.
