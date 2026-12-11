@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-10 (rankings feed in the docs)
+- ARCHITECTURE.md and the diagram show the 12-hour Buckler rankings pull: rankings.json to the site and the local MCP volume, read by the Rankings page and the MCP tool `buckler_rankings` (outside sf6.db and the snapshot).
+
 ## 2026-12-10 (skills sync)
 - Every shared skill brought up to date from the coaching folder and re-anonymized the same way (`{{PLAYER_NAME}}`-style placeholders, neutral pronouns); E.X. Dojo matchup notes stripped from `sf6-character-notes`.
 - New in `skills/`: `sf6-mr-band-coaching` (with its band tables), `pull-buckler-replays`, `batch-record-replays`.
