@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-11 (players are their CFN ID)
+- `shared_core_db.py history` reports `opp_lookup` (`cfn_id` / `name` / `not found`): a name only finds sets played under that name, so pass the CFN ID from the blind manifest.
+- replay-review-prediction, shared-core-review, pull-buckler-replays: look opponents up by CFN ID first; a name only when the capture has no CFN ID.
+- ARCHITECTURE.md: new rule 7, "Players are their CFN ID" (later rules renumbered; diagram reference updated).
+- quick-review-report: fixed a corrupted path (`toolsrchetype_calibrate.py`).
+
 ## 2026-12-11 (punish windows: Flash Kick and super recovery)
 - `shared_core_analyze._same_move` now matches move parts case-insensitively and knows `MISS` (a super's blocked / whiffed recovery). Guile's Flash Kick (`SPA_SOMERSAULT_Start` -> `_End`) and SA3 (`_MISS`) closed the block punish window early, so punishes that landed were logged as misses.
 - `punish_backfill.py` rerun on every set: 49 close windows changed from missed to punished.
