@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-11 (punish windows: Flash Kick and super recovery)
+- `shared_core_analyze._same_move` now matches move parts case-insensitively and knows `MISS` (a super's blocked / whiffed recovery). Guile's Flash Kick (`SPA_SOMERSAULT_Start` -> `_End`) and SA3 (`_MISS`) closed the block punish window early, so punishes that landed were logged as misses.
+- `punish_backfill.py` rerun on every set: 49 close windows changed from missed to punished.
+
 ## 2026-12-11 (capture queue)
 - Capture queue: table `capture_queue` (review layer) and `cli.py wanted add | status | next | sync | drop` (`shotokan/intake/wanted.py`). IDs files added to it are tracked per replay as wanted, recorded, failed, expired or dropped; `wanted next N` writes the next N for `batch_record.py --file`.
 - `batch_record.py` syncs the queue at the end of a run (where sf6.db exists). Failures from the game being on the wrong screen leave a replay wanted; "No such replays" marks it expired.
