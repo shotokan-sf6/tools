@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-12 (reversals against oki)
+- sf6-coach-shog: reversals against our oki are usually a small loss unless they end the game; bait them (block or walk back, then punish) when the opponent reverses a lot or in key moments, since a punished reversal with Level 3 does about as much as five OD DPs.
+
 ## 2026-12-12 (Blanka-chan dolls; oki buttons by block advantage)
 - New `shared_core_doll.py`: Blanka-chan dolls from the capture's projectile log (slot `mMasterActId` 935 / 936 / 937, likely L / M / H). One `doll_setups` row per doll: placed on a knockdown or not, trigger (Electric Thunder, super, other), the opponent's first action, Blanka's next button, outcome while it was out, damage both ways. The analyzer writes `dolls.json`, ingest stores it with `doll_*` metrics (`doll_oki`, `doll_oki_hit_pct`, `doll_oki_got_hit_pct`, `doll_oki_net_per`); `doll_backfill.py DB` rebuilds Blanka games. Schema change: `db migrate`.
 - Report `oki` section: each oki button's startup and block advantage (wiki), the share of oki that's plus on block, and doll oki rows for Blanka.
