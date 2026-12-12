@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-12 (code sync command)
+- New `shotokan/codesync.py` and `cli.py code changed | sync [FILES] | check`: tool code to the tools / claude-brain repo copies with the player's details replaced, and a scan of the copies for private strings. ARCHITECTURE.md updated.
+
 ## 2026-12-12 (reversals against oki)
 - sf6-coach-shog: reversals against our oki are usually a small loss unless they end the game; bait them (block or walk back, then punish) when the opponent reverses a lot or in key moments, since a punished reversal with Level 3 does about as much as five OD DPs.
 
