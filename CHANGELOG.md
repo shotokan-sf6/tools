@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-12 (Blanka-chan dolls; oki buttons by block advantage)
+- New `shared_core_doll.py`: Blanka-chan dolls from the capture's projectile log (slot `mMasterActId` 935 / 936 / 937, likely L / M / H). One `doll_setups` row per doll: placed on a knockdown or not, trigger (Electric Thunder, super, other), the opponent's first action, Blanka's next button, outcome while it was out, damage both ways. The analyzer writes `dolls.json`, ingest stores it with `doll_*` metrics (`doll_oki`, `doll_oki_hit_pct`, `doll_oki_got_hit_pct`, `doll_oki_net_per`); `doll_backfill.py DB` rebuilds Blanka games. Schema change: `db migrate`.
+- Report `oki` section: each oki button's startup and block advantage (wiki), the share of oki that's plus on block, and doll oki rows for Blanka.
+- Coaching rules: oki buttons plus on block first; frame traps after plus and minus buttons (follow-up startup vs the gap); lights chain. Blanka character note on doll oki.
+- ARCHITECTURE.md: character objects from the projectile log; metrics.md / data-model.md regenerated.
+
 ## 2026-12-12 (whiff punishes without throws; mr-band coaching sections)
 - Whiff punishes count whiffed ground normals only. Whiffed throws get `whiff_windows.throw_kind` (`tech` = a throw tech attempt pressed out of blockstun or on wake-up, `throw` = offensive) and their own stats next to the throw stats: `tech_whiff_punishes` / `throw_tech_punish_pct` (throw techs punished, i.e. shimmy punishes), `throw_whiff_punishes` / `throw_whiff_punish_pct`, `own_tech_whiffs_punished` / `own_tech_punished_pct`. Schema change (new column; `db migrate`), then `defense_backfill.py DB` rebuilds every set from the captures.
 - Analyzer report.md: whiffed throws listed apart from the button whiff punishes. `mr_band_gaps.py` prints the throw tech rows. New band-gaps files (2026-12-12) in sf6-mr-band-coaching.
