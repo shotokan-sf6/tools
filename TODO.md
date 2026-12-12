@@ -3,10 +3,10 @@
 Ideas and planned work for SHOTOKAN (the replay-review tooling and skills). Newest additions at the top of each section.
 
 ## Analysis depth
-- [ ] **Faster batch capture: play replays at 8x speed** (Sean, 2026-11-30). Each replay takes about 2 minutes to record at 1x. Test whether REFramework can speed up replay playback (game speed or the replay's time scale) without the capture dropping or merging frames. The capture logs every frame, so a sped-up run needs per-frame hooks that still fire on every simulated frame. OBS video would also play at 8x, so a fast run would likely be capture-only (`--no-obs`).
+- [ ] **Faster batch capture: play replays at 8x speed** (shog, 2026-11-30). Each replay takes about 2 minutes to record at 1x. Test whether REFramework can speed up replay playback (game speed or the replay's time scale) without the capture dropping or merging frames. The capture logs every frame, so a sped-up run needs per-frame hooks that still fire on every simulated frame. OBS video would also play at 8x, so a fast run would likely be capture-only (`--no-obs`).
 - [x] **Mai's flame stocks (Homura)** (done 2026-12-01). No readable stock counter exists in the game objects (probed with work/stock_probe.lua), so `tools/mai_stocks.py` derives the stocks from action IDs: SA1 (1200/1204) sets 5 on hit or whiff (not on block or when punished), each powered special (own action IDs) costs 1, reset each round. The analyzer tags powered steps "(Homura)" in combo routes and stores `combo_routes.stocks_before`; libraries carry `stocks` per route and the lethal check requires them.
-- [ ] **Revisit the 30-frame window for "first action after blocking / on wake-up"** (Sean, 2026-11-30, undecided). The analyzer's timings count any attack in the 30 frames after blockstun or wake-up as "attacked first" (set_stats `after_block_attack` / `wake_up_attack`; the site's "Attacks first after blocking" tile and the Quick read's "N of M first actions were attacks"), so a press 20+ frames late counts the same as a mash on frame 0; the frame 0-1 presses are only the separate `after_block_attack_f0` count. Decide how to split or narrow it (e.g. a within-2f number), then backfill.
-- [ ] **Button sequencing:** define it, with Cammy-specific examples (Sean to explain the concept).
+- [ ] **Revisit the 30-frame window for "first action after blocking / on wake-up"** (shog, 2026-11-30, undecided). The analyzer's timings count any attack in the 30 frames after blockstun or wake-up as "attacked first" (set_stats `after_block_attack` / `wake_up_attack`; the site's "Attacks first after blocking" tile and the Quick read's "N of M first actions were attacks"), so a press 20+ frames late counts the same as a mash on frame 0; the frame 0-1 presses are only the separate `after_block_attack_f0` count. Decide how to split or narrow it (e.g. a within-2f number), then backfill.
+- [ ] **Button sequencing:** define it, with Cammy-specific examples (shog to explain the concept).
 - [ ] **Structured gameplay:** better definition of offensive structure, and analysis of it in reviews (defaults, checkpoints, what follows each initiator).
 - [ ] **Matchup-specific punishes:** (2026-12-10: punish windows now follow a move into its landing, so blocked DPs punished on the landing count; per-matchup reach is still open) know what is and isn't punishable per matchup (e.g. Cammy can't always punish Blanka Ball), so reviews don't flag a "missed punish" that wasn't there.
 - [x] **Missed whiff punishes:** find whiff-punish openings that went unused (done: `shared_core_whiffs.py`, 15+ frame windows, reach from the box libraries where both characters have one). Still open: simulate other buttons to see which would have counter-hit.
@@ -17,10 +17,10 @@ Ideas and planned work for SHOTOKAN (the replay-review tooling and skills). Newe
 
 ## Review tiers
 - [ ] **sf6-coach-shog in Quick reviews?** Since the tier split (2026-11-24) it loads only in full-review-report. Try a few Quick reviews with and without it and decide whether some of its rules (2MK confirms, wake-up options, taking throws, risk vs skill gap) should move into quick-review-report.
-- [ ] Which other parts of a review benefit from hand-written notes and which can be generated (Sean's open question, 2026-11-18); move work between the tiers accordingly.
+- [ ] Which other parts of a review benefit from hand-written notes and which can be generated (shog's open question, 2026-11-18); move work between the tiers accordingly.
 
 ## Beyond the guideline skills
-- [ ] Look past the skills set by Sean or built from YouTube guides. Once sequence / structure analysis works better, track meta ideas long term: game plans, offensive structure and the sequences players use.
+- [ ] Look past the skills set by shog or built from YouTube guides. Once sequence / structure analysis works better, track meta ideas long term: game plans, offensive structure and the sequences players use.
 
 ## Long-term tracking and prediction
 - [x] Store long-term data for both players in every reviewed set (the reviewed player and the opponent). Every reviewed set is ingested, whoever it's for.

@@ -95,7 +95,7 @@ class Puller:
         self.bid, self.first = build_id(cookie), True
         self.requests, self.retries, self.rate_limited, self.t0 = 0, 0, 0, time.time()
 
-    # Pacing (Sean, 2026-12-09: spread the ~94 calls out, watch for rate limiting): each request waits delay + up to 1 s of jitter.
+    # Pacing (shog, 2026-12-09: spread the ~94 calls out, watch for rate limiting): each request waits delay + up to 1 s of jitter.
     # A transient error (502/504, timeout) waits 20 s then 60 s and retries; a firewall rate limit (405) waits 3 minutes once and
     # doubles the delay for the rest of the run. Every slowdown is printed (the scheduled job's log keeps those lines).
     BACKOFF = (20, 60)

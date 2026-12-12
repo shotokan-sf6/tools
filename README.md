@@ -19,7 +19,7 @@ Replay reviews for Street Fighter 6. Claude reads each game's REFramework captur
 - **Capture files (`.json`)**: recorded by `tools/capture_replay.lua` while a replay plays back in REFramework. Each one holds both players' state every frame: move, action state, HP, Drive, super, burnout, position, hitstun/blockstun and inputs, plus the game's own battle stats.
 - **Videos (`.mp4`)**: the same replays recorded with OBS. They're used to check moments the data can't explain (intent, a read, a super cinematic) and to cut clips.
 - **Replays folder**: `$SHOTOKAN_HOME/replays` (e.g. `D:\SF6-Claude-Coaching\replays`) is the default store; see [Paths](#paths). A review can also point at any other folder (e.g. `Juniper`).
-- **Local or offline matches** save no names, ranks or round results. Sean gives the player names, and round winners come from HP: the first player to reach 0, or whoever had more HP on a timeout.
+- **Local or offline matches** save no names, ranks or round results. shog gives the player names, and round winners come from HP: the first player to reach 0, or whoever had more HP on a timeout.
 
 ### Analysis
 - `tools/shared_core_analyze.py` turns the captures into datasets:
