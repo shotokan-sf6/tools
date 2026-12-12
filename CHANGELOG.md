@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-12 (whiff punishes without throws; mr-band coaching sections)
+- Whiff punishes count whiffed ground normals only. Whiffed throws get `whiff_windows.throw_kind` (`tech` = a throw tech attempt pressed out of blockstun or on wake-up, `throw` = offensive) and their own stats next to the throw stats: `tech_whiff_punishes` / `throw_tech_punish_pct` (throw techs punished, i.e. shimmy punishes), `throw_whiff_punishes` / `throw_whiff_punish_pct`, `own_tech_whiffs_punished` / `own_tech_punished_pct`. Schema change (new column; `db migrate`), then `defense_backfill.py DB` rebuilds every set from the captures.
+- Analyzer report.md: whiffed throws listed apart from the button whiff punishes. `mr_band_gaps.py` prints the throw tech rows. New band-gaps files (2026-12-12) in sf6-mr-band-coaching.
+- `shotokan/reports/coaching.py`: the mr-band coaching sections `neutral`, `oki`, `hardest_matchups`, `matchup`, `matchup_buttons`; `cli.py report evidence` prints them as text. shotokan-report: mr-band format saved (next MR step first).
+- ARCHITECTURE.md: how to change whiff / jump-in counting and backfill; coaching sections; metrics.md and data-model.md regenerated.
+
 ## 2026-12-11 (players are their CFN ID)
 - `shared_core_db.py history` reports `opp_lookup` (`cfn_id` / `name` / `not found`): a name only finds sets played under that name, so pass the CFN ID from the blind manifest.
 - replay-review-prediction, shared-core-review, pull-buckler-replays: look opponents up by CFN ID first; a name only when the capture has no CFN ID.
