@@ -1,4 +1,4 @@
-"""Flag every player in the Buckler Master rankings as notable (2026-12-09): the overall top 500 and the top 20 per
+"""Flag every player in the Buckler Master rankings as notable (shog, 2026-12-09): the overall top 500 and the top 20 per
 character, matched to sf6.db players by CFN ID.
 
     python flag_ranked_notables.py DB [RANKINGS_JSON] [--dry]
