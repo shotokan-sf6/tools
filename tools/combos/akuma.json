@@ -1,7 +1,7 @@
 {
  "character": "Akuma",
- "built_from": "sf6.db combo_routes (4337 combos, routes seen 2+ times)",
- "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.",
+ "built_from": "sf6.db combo_routes (5043 combos, routes seen 2+ times)",
+ "notes": "Groups every combo that character landed by route and starter type (clean hit / counter hit / punish counter), and writes\ntools/combos/<char>.json: for each route its starter, the Drive and super it needs (from its steps: DRC 3 bars, DR 1 bar, each\nOD move 2 bars; SA1/SA2/SA3 and CA 1/2/3/3 super bars), where it was landed (corner when the victim started within 2.5 of the\nwall), how often, best and median damage per starter type, how often it killed, and the farthest players' distance at the\nfirst hit it was landed from (max_dist; the lethal check only offers a route inside that range), and the oki it leaves when it\ndoesn't kill (oki: the median frame advantage when both players are free again, hits.kd_adv, its range, how many combos it's\nmeasured on, and the most common way the victim got up: hard knockdown, back recovery, normal recovery or none; 2026-11-30).\nMai: route steps tagged \"(Homura)\" are powered-up specials; `stocks` is how many flame stocks the route uses (2026-12-01).\nA route seen fewer than MIN times is left out.\nThe 'hand' section of an existing file (hand-added routes, e.g. from the wiki) is kept as is.\nSuper levels (2026-12-08): every label style the analyzer uses counts: SA1-3, Critical Art / CA (3), \"Super Lv1\" / \"Super LV3\",\n\"Super 01\" / \"Super 2\", \"Misogi (level 2 super)\" (super_level). Before this, those unnamed styles counted as 0 bars.\nComposed super routes (2026-12-08, the 'composed' section): super-ending routes rarely repeat exactly (each one seen once), so\nnone reached MIN and the lethal check never offered a super. For each route in 'seen' without a super, ending in move X,\na \"route > S\" is added for each super S that the character has gone into from X at least TRANS_MIN times in any combo. Its\ndamage is the route's median plus the super's added damage: the median of (combo damage - the median damage of the same\ncombo without the super) over that character's combos ending X > S, grouped by the steps before the super (1-2, 3-4, 5+;\nfalls back to all lengths). Needs ADD_MIN such pairs. Composed routes carry seen 0, `composed_from` and `super_add`; the\nlethal check marks them 'likely'.\nCounter flags (2026-12-16, T-63): `flagged` per route is {starter type: uses} counted only in games whose capture has the\ncounter flags (shotokan/counterflags.py); lethal_check.drc_needs learns button > DRC > button links from it, since an older\ncapture's \"clean hit\" may have been a punish counter. `damage` keeps every game.",
  "seen": [
   {
    "route": "2HP > Adamant Flame (H)",
@@ -20,6 +20,9 @@
     }
    },
    "best": 2460,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 0.74,
    "oki": {
     "adv": 47,
@@ -51,6 +54,7 @@
     }
    },
    "best": 2010,
+   "flagged": {},
    "max_dist": 0.79,
    "oki": {
     "adv": 39,
@@ -75,13 +79,17 @@
      "best": 1410,
      "median": 1410
     },
-    "reversal": {
+    "punish counter": {
      "n": 1,
      "best": 1410,
      "median": 1410
     }
    },
    "best": 1410,
+   "flagged": {
+    "counter hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 0.88,
    "oki": {
     "adv": 37,
@@ -113,6 +121,10 @@
     }
    },
    "best": 1410,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 0.75,
    "oki": {
     "adv": 37,
@@ -123,34 +135,73 @@
    }
   },
   {
+   "route": "2LK > 2LP > Adamant Flame (L)",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1240,
+     "median": 1240
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1360,
+     "median": 1360
+    }
+   },
+   "best": 1360,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
    "route": "2LK > 2LP > Tatsumaki Zanku-Kyaku (M)",
    "starter": "2LK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 12,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 6,
      "best": 1250,
      "median": 1250
     },
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 1290,
      "median": 1290
     }
    },
    "best": 1290,
-   "max_dist": 0.81,
+   "flagged": {
+    "clean hit": 5,
+    "counter hit": 5
+   },
+   "max_dist": 1.0,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 41,
-    "n": 9,
-    "knockdown": "hard knockdown"
+    "n": 12,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -160,27 +211,31 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 1250,
      "median": 1250
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1290,
      "median": 1290
     }
    },
    "best": 1290,
-   "max_dist": 0.83,
+   "flagged": {
+    "counter hit": 2,
+    "clean hit": 1
+   },
+   "max_dist": 0.9,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 41,
-    "n": 2,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -206,6 +261,10 @@
     }
    },
    "best": 1270,
+   "flagged": {
+    "clean hit": 1,
+    "reversal": 1
+   },
    "max_dist": 0.94,
    "oki": {
     "adv": 3,
@@ -213,6 +272,41 @@
     "max": 3,
     "n": 1,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LK > 5LP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1140,
+     "median": 1140
+    },
+    "reversal": {
+     "n": 1,
+     "best": 1180,
+     "median": 1180
+    }
+   },
+   "best": 1180,
+   "flagged": {
+    "reversal": 1,
+    "clean hit": 1
+   },
+   "max_dist": 0.97,
+   "oki": {
+    "adv": 46,
+    "min": 41,
+    "max": 51,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -232,6 +326,9 @@
     }
    },
    "best": 650,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 0.7,
    "oki": {
     "adv": 5,
@@ -263,11 +360,49 @@
     }
    },
    "best": 480,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 1.37,
    "oki": {
-    "adv": 8,
+    "adv": 4,
     "min": 2,
-    "max": 15,
+    "max": 7,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LK > 5LP",
+   "starter": "2LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 440,
+     "median": 440
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 480,
+     "median": 480
+    }
+   },
+   "best": 480,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
+   "max_dist": 1.0,
+   "oki": {
+    "adv": 4,
+    "min": 4,
+    "max": 4,
     "n": 2,
     "knockdown": "none"
    }
@@ -289,11 +424,14 @@
     }
    },
    "best": 440,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 1.05,
    "oki": {
-    "adv": 7,
-    "min": 5,
-    "max": 9,
+    "adv": 0,
+    "min": -5,
+    "max": 5,
     "n": 4,
     "knockdown": "none"
    }
@@ -320,6 +458,10 @@
     }
    },
    "best": 3000,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.24,
    "oki": null
   },
@@ -345,6 +487,9 @@
     }
    },
    "best": 2443,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.99,
    "oki": {
     "adv": 45,
@@ -376,6 +521,9 @@
     }
    },
    "best": 2392,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 0.96,
    "oki": {
     "adv": 44,
@@ -407,6 +555,10 @@
     }
    },
    "best": 2130,
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 1
+   },
    "max_dist": 0.98,
    "oki": {
     "adv": 43,
@@ -417,19 +569,124 @@
    }
   },
   {
+   "route": "2LP > 2MP > Adamant Flame (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 7,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1980,
+     "median": 1980
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1760,
+     "median": 1580
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1760,
+     "median": 1580
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1980,
+   "flagged": {
+    "punish counter": 2,
+    "reversal": 1,
+    "clean hit": 1,
+    "counter hit": 2
+   },
+   "max_dist": 1.2,
+   "oki": {
+    "adv": 32,
+    "min": 2,
+    "max": 32,
+    "n": 7,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LP > 5LK > Adamant Flame (L)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 1890,
+     "median": 1390
+    }
+   },
+   "best": 1890,
+   "flagged": {
+    "counter hit": 3
+   },
+   "max_dist": 1.36,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 3,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 5MP > Viscera Piercer (5MP~MP) > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1830,
+     "median": 1830
+    }
+   },
+   "best": 1830,
+   "flagged": {
+    "counter hit": 1
+   },
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
    "starter": "2LP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 8,
+   "seen": 10,
    "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 1110,
-     "median": 1110
+     "n": 2,
+     "best": 1760,
+     "median": 1435
     },
     "counter hit": {
      "n": 4,
@@ -437,18 +694,23 @@
      "median": 1020
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 1820,
-     "median": 690
+     "median": 1255
     }
    },
    "best": 1820,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 4,
+    "clean hit": 2
+   },
    "max_dist": 1.23,
    "oki": {
     "adv": 50,
     "min": 32,
     "max": 50,
-    "n": 6,
+    "n": 8,
     "knockdown": "back recovery"
    }
   },
@@ -469,6 +731,9 @@
     }
    },
    "best": 1770,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.53,
    "oki": {
     "adv": 3,
@@ -476,42 +741,6 @@
     "max": 3,
     "n": 3,
     "knockdown": "none"
-   }
-  },
-  {
-   "route": "2LP > 2MP > Adamant Flame (M)",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 6,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 1760,
-     "median": 1580
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 1760,
-     "median": 1580
-    },
-    "reversal": {
-     "n": 2,
-     "best": 1760,
-     "median": 1760
-    }
-   },
-   "best": 1760,
-   "max_dist": 1.2,
-   "oki": {
-    "adv": 32,
-    "min": 2,
-    "max": 32,
-    "n": 6,
-    "knockdown": "back recovery"
    }
   },
   {
@@ -541,12 +770,46 @@
     }
    },
    "best": 1760,
+   "flagged": {
+    "counter hit": 4,
+    "punish counter": 3,
+    "reversal": 1
+   },
    "max_dist": 1.27,
    "oki": {
     "adv": 32,
     "min": 32,
     "max": 42,
     "n": 9,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > Gou Hadoken (OD) > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1760,
+     "median": 1760
+    }
+   },
+   "best": 1760,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -572,6 +835,10 @@
     }
    },
    "best": 1710,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.08,
    "oki": {
     "adv": 30,
@@ -588,27 +855,31 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 1710,
-     "median": 1680
+     "median": 1710
     },
     "punish counter": {
-     "n": 1,
-     "best": 1650,
-     "median": 1650
+     "n": 2,
+     "best": 1710,
+     "median": 1680
     }
    },
    "best": 1710,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 2
+   },
    "max_dist": 1.25,
    "oki": {
     "adv": 39,
     "min": 30,
     "max": 40,
-    "n": 5,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -634,6 +905,7 @@
     }
    },
    "best": 1710,
+   "flagged": {},
    "max_dist": 0.93,
    "oki": {
     "adv": 29,
@@ -665,6 +937,7 @@
     }
    },
    "best": 1710,
+   "flagged": {},
    "max_dist": 0.7,
    "oki": {
     "adv": 39,
@@ -691,6 +964,9 @@
     }
    },
    "best": 1670,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 0.75,
    "oki": {
     "adv": 32,
@@ -717,6 +993,9 @@
     }
    },
    "best": 1656,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.41,
    "oki": {
     "adv": 41,
@@ -724,6 +1003,35 @@
     "max": 41,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 5LK > DRC > 2LP > 2HP > Adamant Flame (H)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1647,
+     "median": 1630
+    }
+   },
+   "best": 1647,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -743,6 +1051,7 @@
     }
    },
    "best": 1564,
+   "flagged": {},
    "max_dist": 0.88,
    "oki": {
     "adv": 6,
@@ -774,6 +1083,10 @@
     }
    },
    "best": 1540,
+   "flagged": {
+    "punish counter": 4,
+    "counter hit": 2
+   },
    "max_dist": 1.07,
    "oki": {
     "adv": 41,
@@ -805,6 +1118,10 @@
     }
    },
    "best": 1540,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 2
+   },
    "max_dist": 1.19,
    "oki": {
     "adv": 41,
@@ -841,6 +1158,11 @@
     }
    },
    "best": 1530,
+   "flagged": {
+    "counter hit": 5,
+    "punish counter": 1,
+    "clean hit": 2
+   },
    "max_dist": 1.31,
    "oki": {
     "adv": 47,
@@ -857,11 +1179,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 1,
    "damage": {
     "counter hit": {
      "n": 4,
+     "best": 1480,
+     "median": 1480
+    },
+    "punish counter": {
+     "n": 1,
      "best": 1480,
      "median": 1480
     },
@@ -872,12 +1199,46 @@
     }
    },
    "best": 1480,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 1,
+    "reversal": 1
+   },
    "max_dist": 0.76,
    "oki": {
     "adv": 3,
     "min": 1,
     "max": 3,
-    "n": 4,
+    "n": 5,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "2LP > 5LK > Adamant Flame (L)",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1480,
+     "median": 1435
+    }
+   },
+   "best": 1480,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 3,
+    "n": 2,
     "knockdown": "none"
    }
   },
@@ -903,6 +1264,10 @@
     }
    },
    "best": 1470,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 3
+   },
    "max_dist": 0.96,
    "oki": {
     "adv": 37,
@@ -934,43 +1299,16 @@
     }
    },
    "best": 1410,
+   "flagged": {
+    "counter hit": 2,
+    "punish counter": 2
+   },
    "max_dist": 0.75,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 64,
     "n": 6,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 9,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1240,
-     "median": 1240
-    },
-    "counter hit": {
-     "n": 8,
-     "best": 1410,
-     "median": 1300
-    }
-   },
-   "best": 1410,
-   "max_dist": 1.23,
-   "oki": {
-    "adv": 41,
-    "min": 41,
-    "max": 51,
-    "n": 9,
     "knockdown": "back recovery"
    }
   },
@@ -1001,6 +1339,10 @@
     }
    },
    "best": 1410,
+   "flagged": {
+    "counter hit": 2,
+    "clean hit": 1
+   },
    "max_dist": 0.7,
    "oki": {
     "adv": 41,
@@ -1017,7 +1359,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1026,8 +1368,13 @@
      "median": 1295
     },
     "counter hit": {
-     "n": 3,
+     "n": 5,
      "best": 1410,
+     "median": 1300
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1300,
      "median": 1300
     },
     "reversal": {
@@ -1037,13 +1384,58 @@
     }
    },
    "best": 1410,
-   "max_dist": 1.08,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 2
+   },
+   "max_dist": 1.35,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 51,
-    "n": 6,
+    "n": 10,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 13,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1350,
+     "median": 1295
+    },
+    "counter hit": {
+     "n": 8,
+     "best": 1410,
+     "median": 1300
+    },
+    "punish counter": {
+     "n": 3,
+     "best": 1300,
+     "median": 1300
+    }
+   },
+   "best": 1410,
+   "flagged": {
+    "counter hit": 2,
+    "clean hit": 2,
+    "punish counter": 3
+   },
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 51,
+    "n": 13,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1063,6 +1455,9 @@
     }
    },
    "best": 1300,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.3,
    "oki": {
     "adv": 55,
@@ -1079,7 +1474,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1088,7 +1483,7 @@
      "median": 960
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1170,
      "median": 1020
     },
@@ -1104,13 +1499,48 @@
     }
    },
    "best": 1170,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 4,
+    "reversal": 1,
+    "punish counter": 1
+   },
    "max_dist": 1.33,
    "oki": {
     "adv": 50,
     "min": 50,
     "max": 50,
-    "n": 7,
+    "n": 8,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2LP > 2MP",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1124,
+     "median": 982
+    }
+   },
+   "best": 1124,
+   "flagged": {
+    "counter hit": 1
+   },
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 6,
+    "min": 6,
+    "max": 6,
+    "n": 1,
+    "knockdown": "none"
    }
   },
   {
@@ -1120,7 +1550,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1129,18 +1559,22 @@
      "median": 1030
     },
     "counter hit": {
-     "n": 8,
+     "n": 9,
      "best": 1090,
      "median": 1090
     }
    },
    "best": 1090,
+   "flagged": {
+    "counter hit": 8,
+    "clean hit": 1
+   },
    "max_dist": 1.49,
    "oki": {
     "adv": -2,
-    "min": -25,
+    "min": -4,
     "max": -1,
-    "n": 9,
+    "n": 10,
     "knockdown": "none"
    }
   },
@@ -1161,6 +1595,9 @@
     }
    },
    "best": 1090,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.4,
    "oki": {
     "adv": -3,
@@ -1177,22 +1614,25 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 7,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 1090,
      "median": 1090
     }
    },
    "best": 1090,
+   "flagged": {
+    "counter hit": 8
+   },
    "max_dist": 1.49,
    "oki": {
     "adv": -2,
     "min": -4,
     "max": -1,
-    "n": 7,
+    "n": 8,
     "knockdown": "none"
    }
   },
@@ -1218,6 +1658,7 @@
     }
    },
    "best": 840,
+   "flagged": {},
    "max_dist": 0.94,
    "oki": {
     "adv": 4,
@@ -1234,7 +1675,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
+   "seen": 13,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1243,17 +1684,21 @@
      "median": 540
     },
     "counter hit": {
-     "n": 10,
+     "n": 12,
      "best": 600,
      "median": 600
     }
    },
    "best": 600,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 9
+   },
    "max_dist": 1.36,
    "oki": {
-    "adv": 15,
-    "min": 2,
-    "max": 15,
+    "adv": 2,
+    "min": -3,
+    "max": 7,
     "n": 10,
     "knockdown": "none"
    }
@@ -1265,7 +1710,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -1274,18 +1719,22 @@
      "median": 600
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 600,
      "median": 600
     }
    },
    "best": 600,
+   "flagged": {
+    "punish counter": 3,
+    "counter hit": 1
+   },
    "max_dist": 1.3,
    "oki": {
     "adv": 2,
-    "min": 2,
-    "max": 15,
-    "n": 3,
+    "min": -34,
+    "max": 7,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -1311,11 +1760,15 @@
     }
    },
    "best": 520,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.01,
    "oki": {
     "adv": 3,
-    "min": 3,
-    "max": 8,
+    "min": -5,
+    "max": 3,
     "n": 3,
     "knockdown": "none"
    }
@@ -1342,6 +1795,10 @@
     }
    },
    "best": 4250,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 1.28,
    "oki": {
     "adv": 18,
@@ -1373,6 +1830,10 @@
     }
    },
    "best": 3730,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1
+   },
    "max_dist": 0.7,
    "oki": null
   },
@@ -1398,6 +1859,9 @@
     }
    },
    "best": 2758,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.87,
    "oki": null
   },
@@ -1418,6 +1882,9 @@
     }
    },
    "best": 2681,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 1.19,
    "oki": {
     "adv": 47,
@@ -1425,6 +1892,47 @@
     "max": 47,
     "n": 1,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MK > DRC > 2MP > 2HP > Adamant Flame (H) > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 13,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 5,
+     "best": 2422,
+     "median": 2422
+    },
+    "counter hit": {
+     "n": 6,
+     "best": 2522,
+     "median": 2522
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2522,
+     "median": 2522
+    }
+   },
+   "best": 2522,
+   "flagged": {
+    "punish counter": 2,
+    "clean hit": 5,
+    "counter hit": 5
+   },
+   "max_dist": 1.23,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 31,
+    "n": 13,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -1449,6 +1957,10 @@
     }
    },
    "best": 2522,
+   "flagged": {
+    "counter hit": 5,
+    "clean hit": 3
+   },
    "max_dist": 1.48,
    "oki": {
     "adv": 31,
@@ -1459,49 +1971,13 @@
    }
   },
   {
-   "route": "2MK > DRC > 2MP > 2HP > Adamant Flame (H) > Tatsumaki Zanku-Kyaku (H)",
-   "starter": "2MK",
-   "position": "corner",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 12,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 2422,
-     "median": 2422
-    },
-    "counter hit": {
-     "n": 6,
-     "best": 2522,
-     "median": 2522
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 2522,
-     "median": 2522
-    }
-   },
-   "best": 2522,
-   "max_dist": 1.23,
-   "oki": {
-    "adv": 31,
-    "min": 31,
-    "max": 31,
-    "n": 12,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "2MK > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (H)",
    "starter": "2MK",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -1510,18 +1986,21 @@
      "median": 2491
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 2491,
      "median": 2491
     }
    },
    "best": 2491,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.77,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 57,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -1547,6 +2026,9 @@
     }
    },
    "best": 2453,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.18,
    "oki": null
   },
@@ -1557,11 +2039,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 7,
      "best": 2299,
      "median": 2299
     },
@@ -1572,12 +2054,16 @@
     }
    },
    "best": 2399,
+   "flagged": {
+    "clean hit": 5,
+    "counter hit": 2
+   },
    "max_dist": 1.3,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 34,
-    "n": 6,
+    "n": 10,
     "knockdown": "back recovery"
    }
   },
@@ -1603,6 +2089,10 @@
     }
    },
    "best": 2389,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 1.19,
    "oki": {
     "adv": 31,
@@ -1613,44 +2103,13 @@
    }
   },
   {
-   "route": "2MK > DRC > 5MP > 2HP > Tatsumaki Zanku-Kyaku (H)",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2255,
-     "median": 2255
-    },
-    "counter hit": {
-     "n": 1,
-     "best": 2355,
-     "median": 2355
-    }
-   },
-   "best": 2355,
-   "max_dist": 1.5,
-   "oki": {
-    "adv": 34,
-    "min": 34,
-    "max": 34,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "2MK > DRC > 2MP > 2HP > Tatsumaki Zanku-Kyaku (H)",
    "starter": "2MK",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 33,
+   "seen": 34,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -1664,18 +2123,23 @@
      "median": 2355
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2355,
      "median": 2355
     }
    },
    "best": 2355,
+   "flagged": {
+    "clean hit": 16,
+    "counter hit": 6,
+    "punish counter": 2
+   },
    "max_dist": 1.35,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 57,
-    "n": 32,
+    "n": 33,
     "knockdown": "back recovery"
    }
   },
@@ -1706,12 +2170,51 @@
     }
    },
    "best": 2355,
+   "flagged": {
+    "counter hit": 4,
+    "punish counter": 2,
+    "clean hit": 3
+   },
    "max_dist": 1.22,
    "oki": {
     "adv": 30,
     "min": 30,
     "max": 30,
     "n": 9,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > DRC > 5MP > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2255,
+     "median": 2255
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2355,
+     "median": 2355
+    }
+   },
+   "best": 2355,
+   "flagged": {
+    "clean hit": 2
+   },
+   "max_dist": 1.5,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 44,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -1737,6 +2240,7 @@
     }
    },
    "best": 2314,
+   "flagged": {},
    "max_dist": 1.19,
    "oki": {
     "adv": 30,
@@ -1773,6 +2277,11 @@
     }
    },
    "best": 2275,
+   "flagged": {
+    "clean hit": 6,
+    "punish counter": 1,
+    "counter hit": 5
+   },
    "max_dist": 1.49,
    "oki": {
     "adv": 41,
@@ -1789,22 +2298,31 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
+     "best": 2263,
+     "median": 2263
+    },
+    "punish counter": {
+     "n": 1,
      "best": 2263,
      "median": 2263
     }
    },
    "best": 2263,
-   "max_dist": 1.15,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 1
+   },
+   "max_dist": 1.25,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 34,
-    "n": 3,
+    "n": 5,
     "knockdown": "back recovery"
    }
   },
@@ -1825,6 +2343,9 @@
     }
    },
    "best": 2255,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 1.22,
    "oki": {
     "adv": 34,
@@ -1841,9 +2362,14 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 1,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1898,
+     "median": 1898
+    },
     "counter hit": {
      "n": 1,
      "best": 2250,
@@ -1856,12 +2382,17 @@
     }
    },
    "best": 2250,
-   "max_dist": 0.84,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1,
+    "clean hit": 1
+   },
+   "max_dist": 1.2,
    "oki": {
-    "adv": 47,
-    "min": 47,
+    "adv": 25,
+    "min": 3,
     "max": 47,
-    "n": 1,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -1887,6 +2418,10 @@
     }
    },
    "best": 2250,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 1.16,
    "oki": {
     "adv": 47,
@@ -1903,11 +2438,11 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 3,
+     "n": 4,
      "best": 2095,
      "median": 2095
     },
@@ -1918,12 +2453,44 @@
     }
    },
    "best": 2195,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 1.25,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 51,
-    "n": 4,
+    "n": 5,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MK > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "2MK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2185,
+     "median": 2185
+    }
+   },
+   "best": 2185,
+   "flagged": {
+    "punish counter": 1
+   },
+   "max_dist": 1.56,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -1949,6 +2516,10 @@
     }
    },
    "best": 2059,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.38,
    "oki": {
     "adv": 34,
@@ -1965,7 +2536,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 68,
+   "seen": 69,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -1979,18 +2550,23 @@
      "median": 2049
     },
     "punish counter": {
-     "n": 14,
+     "n": 15,
      "best": 2049,
      "median": 2049
     }
    },
    "best": 2049,
+   "flagged": {
+    "counter hit": 23,
+    "punish counter": 15,
+    "clean hit": 20
+   },
    "max_dist": 1.65,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 66,
-    "n": 65,
+    "n": 66,
     "knockdown": "back recovery"
    }
   },
@@ -2016,6 +2592,10 @@
     }
    },
    "best": 2049,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.24,
    "oki": {
     "adv": 41,
@@ -2047,6 +2627,9 @@
     }
    },
    "best": 2041,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 0.8,
    "oki": {
     "adv": 16,
@@ -2071,13 +2654,17 @@
      "best": 1998,
      "median": 1998
     },
-    "reversal": {
+    "punish counter": {
      "n": 1,
      "best": 1998,
      "median": 1998
     }
    },
    "best": 1998,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.28,
    "oki": {
     "adv": 3,
@@ -2104,6 +2691,9 @@
     }
    },
    "best": 1847,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 1.17,
    "oki": {
     "adv": 35,
@@ -2135,6 +2725,10 @@
     }
    },
    "best": 1740,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 2
+   },
    "max_dist": 1.16,
    "oki": {
     "adv": 47,
@@ -2166,6 +2760,9 @@
     }
    },
    "best": 1660,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.28,
    "oki": {
     "adv": 32,
@@ -2197,6 +2794,7 @@
     }
    },
    "best": 1510,
+   "flagged": {},
    "max_dist": 1.15,
    "oki": {
     "adv": 3,
@@ -2228,6 +2826,10 @@
     }
    },
    "best": 1400,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 1.21,
    "oki": {
     "adv": 55,
@@ -2244,11 +2846,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 17,
+   "seen": 19,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 11,
+     "n": 12,
      "best": 1060,
      "median": 1060
     },
@@ -2258,18 +2860,23 @@
      "median": 1160
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 1160,
      "median": 1160
     }
    },
    "best": 1160,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 3,
+    "clean hit": 7
+   },
    "max_dist": 1.31,
    "oki": {
     "adv": -4,
-    "min": -53,
+    "min": -4,
     "max": -2,
-    "n": 17,
+    "n": 19,
     "knockdown": "none"
    }
   },
@@ -2280,27 +2887,31 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 17,
+   "seen": 20,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 12,
      "best": 1060,
      "median": 1060
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 1160,
      "median": 1160
     }
    },
    "best": 1160,
+   "flagged": {
+    "counter hit": 8,
+    "clean hit": 10
+   },
    "max_dist": 1.29,
    "oki": {
-    "adv": 1,
+    "adv": 0,
     "min": 0,
     "max": 4,
-    "n": 17,
+    "n": 20,
     "knockdown": "none"
    }
   },
@@ -2326,6 +2937,10 @@
     }
    },
    "best": 1160,
+   "flagged": {
+    "clean hit": 5,
+    "counter hit": 2
+   },
    "max_dist": 1.33,
    "oki": {
     "adv": 0,
@@ -2336,59 +2951,36 @@
    }
   },
   {
-   "route": "2MK > Gou Hadoken",
-   "starter": "2MK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1060,
-     "median": 1060
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 1160,
-     "median": 1160
-    }
-   },
-   "best": 1160,
-   "max_dist": 1.38,
-   "oki": {
-    "adv": 0,
-    "min": -4,
-    "max": 2,
-    "n": 4,
-    "knockdown": "none"
-   }
-  },
-  {
    "route": "2MK > Gou Hadoken (H)",
    "starter": "2MK",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
      "n": 2,
      "best": 1160,
      "median": 1160
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1160,
+     "median": 1160
     }
    },
    "best": 1160,
-   "max_dist": 0.94,
+   "flagged": {
+    "punish counter": 1
+   },
+   "max_dist": 1.47,
    "oki": {
     "adv": -4,
     "min": -4,
-    "max": -4,
-    "n": 2,
+    "max": -1,
+    "n": 3,
     "knockdown": "none"
    }
   },
@@ -2414,6 +3006,10 @@
     }
    },
    "best": 1160,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.02,
    "oki": {
     "adv": 0,
@@ -2424,24 +3020,38 @@
    }
   },
   {
-   "route": "2MK > DRC > 2MP",
+   "route": "2MK > Gou Hadoken",
    "starter": "2MK",
-   "position": "corner",
-   "drive": 3,
+   "position": "midscreen",
+   "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
-   "killed": 2,
+   "seen": 5,
+   "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1060,
+     "median": 1060
+    },
     "counter hit": {
-     "n": 2,
-     "best": 1151,
-     "median": 1006
+     "n": 4,
+     "best": 1160,
+     "median": 1160
     }
    },
-   "best": 1151,
-   "max_dist": 1.19,
-   "oki": null
+   "best": 1160,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.38,
+   "oki": {
+    "adv": 0,
+    "min": -4,
+    "max": 2,
+    "n": 5,
+    "knockdown": "none"
+   }
   },
   {
    "route": "2MK > DRC > 2MP",
@@ -2460,7 +3070,33 @@
     }
    },
    "best": 1151,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.33,
+   "oki": null
+  },
+  {
+   "route": "2MK > DRC > 2MP",
+   "starter": "2MK",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1151,
+     "median": 1006
+    }
+   },
+   "best": 1151,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.19,
    "oki": null
   },
   {
@@ -2485,6 +3121,10 @@
     }
    },
    "best": 1090,
+   "flagged": {
+    "counter hit": 2,
+    "clean hit": 1
+   },
    "max_dist": 0.92,
    "oki": null
   },
@@ -2510,6 +3150,10 @@
     }
    },
    "best": 5673,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.58,
    "oki": {
     "adv": 18,
@@ -2541,8 +3185,41 @@
     }
    },
    "best": 4874,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.68,
    "oki": null
+  },
+  {
+   "route": "2MP > 5HP > Adamant Flame (OD) > Adamant Flame (OD) (OD) > 2HP > Gou Hadoken (L) > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4100,
+     "median": 4100
+    }
+   },
+   "best": 4100,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 1.3,
+   "oki": {
+    "adv": 31,
+    "min": 31,
+    "max": 31,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
   },
   {
    "route": "2MP > 5HP > Adamant Flame (OD) > Adamant Flame (OD) (OD) > 2HP > Gou Hadoken > Tatsumaki Zanku-Kyaku (H)",
@@ -2551,7 +3228,7 @@
    "drive": 4,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -2560,18 +3237,21 @@
      "median": 4100
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 4100,
      "median": 4100
     }
    },
    "best": 4100,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.23,
    "oki": {
     "adv": 31,
     "min": 31,
     "max": 31,
-    "n": 3,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -2597,6 +3277,7 @@
     }
    },
    "best": 4010,
+   "flagged": {},
    "max_dist": 1.38,
    "oki": {
     "adv": 7,
@@ -2633,6 +3314,10 @@
     }
    },
    "best": 3900,
+   "flagged": {
+    "punish counter": 3,
+    "clean hit": 1
+   },
    "max_dist": 1.37,
    "oki": {
     "adv": 31,
@@ -2659,6 +3344,7 @@
     }
    },
    "best": 3789,
+   "flagged": {},
    "max_dist": 0.93,
    "oki": null
   },
@@ -2679,6 +3365,9 @@
     }
    },
    "best": 3774,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.7,
    "oki": {
     "adv": 31,
@@ -2710,6 +3399,9 @@
     }
    },
    "best": 3662,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.23,
    "oki": null
   },
@@ -2720,7 +3412,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -2729,19 +3421,22 @@
      "median": 3411
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 3411,
      "median": 3411
     }
    },
    "best": 3411,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.18,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 34,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "n": 3,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -2766,6 +3461,9 @@
     }
    },
    "best": 3300,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.8,
    "oki": {
     "adv": 31,
@@ -2797,6 +3495,10 @@
     }
    },
    "best": 3249,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.74,
    "oki": {
     "adv": 31,
@@ -2813,7 +3515,7 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 16,
+   "seen": 17,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2822,8 +3524,8 @@
      "median": 2836
     },
     "counter hit": {
-     "n": 9,
-     "best": 2956,
+     "n": 10,
+     "best": 3211,
      "median": 2956
     },
     "punish counter": {
@@ -2832,13 +3534,18 @@
      "median": 2956
     }
    },
-   "best": 3091,
+   "best": 3211,
+   "flagged": {
+    "counter hit": 7,
+    "punish counter": 3,
+    "clean hit": 3
+   },
    "max_dist": 1.93,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 34,
-    "n": 14,
+    "n": 15,
     "knockdown": "back recovery"
    }
   },
@@ -2864,6 +3571,10 @@
     }
    },
    "best": 2996,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 2
+   },
    "max_dist": 1.77,
    "oki": {
     "adv": 30,
@@ -2874,13 +3585,36 @@
    }
   },
   {
+   "route": "2MP > 5HP > Adamant Flame (OD) > Adamant Flame (OD) (OD) > 6HP",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2950,
+     "median": 2775
+    }
+   },
+   "best": 2950,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 0.8,
+   "oki": null
+  },
+  {
    "route": "2MP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (M)",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 15,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -2894,18 +3628,23 @@
      "median": 2602
     },
     "punish counter": {
-     "n": 4,
+     "n": 5,
      "best": 2602,
      "median": 2602
     }
    },
    "best": 2918,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 7,
+    "punish counter": 5
+   },
    "max_dist": 1.98,
    "oki": {
     "adv": 41,
     "min": 31,
     "max": 64,
-    "n": 13,
+    "n": 14,
     "knockdown": "back recovery"
    }
   },
@@ -2936,6 +3675,11 @@
     }
    },
    "best": 2905,
+   "flagged": {
+    "punish counter": 3,
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 1.94,
    "oki": {
     "adv": 41,
@@ -2967,6 +3711,7 @@
     }
    },
    "best": 2900,
+   "flagged": {},
    "max_dist": 0.7,
    "oki": {
     "adv": 34,
@@ -2993,6 +3738,9 @@
     }
    },
    "best": 2900,
+   "flagged": {
+    "punish counter": 4
+   },
    "max_dist": 1.5,
    "oki": {
     "adv": 31,
@@ -3000,6 +3748,40 @@
     "max": 31,
     "n": 4,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "2MP > DRC > 6HP > 2HP > Adamant Flame (H)",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2423,
+     "median": 2423
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2849,
+     "median": 2696
+    }
+   },
+   "best": 2849,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 1.86,
+   "oki": {
+    "adv": 3,
+    "min": 3,
+    "max": 57,
+    "n": 3,
+    "knockdown": "none"
    }
   },
   {
@@ -3024,6 +3806,10 @@
     }
    },
    "best": 2849,
+   "flagged": {
+    "counter hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 1.53,
    "oki": {
     "adv": 25,
@@ -3055,6 +3841,10 @@
     }
    },
    "best": 2769,
+   "flagged": {
+    "counter hit": 2,
+    "punish counter": 2
+   },
    "max_dist": 1.52,
    "oki": {
     "adv": 41,
@@ -3063,6 +3853,35 @@
     "n": 4,
     "knockdown": "back recovery"
    }
+  },
+  {
+   "route": "2MP > DRC (burnout) > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L) > Gou Shoryuken (H)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2515,
+     "median": 2515
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2758,
+     "median": 2758
+    }
+   },
+   "best": 2758,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
+   "max_dist": 1.46,
+   "oki": null
   },
   {
    "route": "2MP > Adamant Flame (OD) > Adamant Flame (OD) (OD) > 2HP",
@@ -3081,6 +3900,9 @@
     }
    },
    "best": 2741,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.75,
    "oki": null
   },
@@ -3106,6 +3928,10 @@
     }
    },
    "best": 2679,
+   "flagged": {
+    "counter hit": 1,
+    "punish counter": 2
+   },
    "max_dist": 1.49,
    "oki": {
     "adv": 47,
@@ -3132,13 +3958,16 @@
     }
    },
    "best": 2679,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.79,
    "oki": {
     "adv": 47,
     "min": 47,
     "max": 47,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -3158,6 +3987,7 @@
     }
    },
    "best": 2669,
+   "flagged": {},
    "max_dist": 1.26,
    "oki": {
     "adv": 41,
@@ -3194,6 +4024,11 @@
     }
    },
    "best": 2660,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 1.36,
    "oki": {
     "adv": 47,
@@ -3230,6 +4065,10 @@
     }
    },
    "best": 2660,
+   "flagged": {
+    "punish counter": 5,
+    "counter hit": 1
+   },
    "max_dist": 1.36,
    "oki": {
     "adv": 47,
@@ -3256,6 +4095,9 @@
     }
    },
    "best": 2645,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 1.1,
    "oki": null
   },
@@ -3286,43 +4128,17 @@
     }
    },
    "best": 2543,
+   "flagged": {
+    "reversal": 1,
+    "counter hit": 4,
+    "punish counter": 1
+   },
    "max_dist": 1.73,
    "oki": {
     "adv": 3,
     "min": 3,
     "max": 3,
     "n": 6,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "2MP > DRC > 6HP > 2HP > Adamant Flame (H)",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2423,
-     "median": 2423
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2543,
-     "median": 2543
-    }
-   },
-   "best": 2543,
-   "max_dist": 1.86,
-   "oki": {
-    "adv": 3,
-    "min": 3,
-    "max": 3,
-    "n": 2,
     "knockdown": "none"
    }
   },
@@ -3343,6 +4159,9 @@
     }
    },
    "best": 2484,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.77,
    "oki": {
     "adv": 35,
@@ -3374,6 +4193,10 @@
     }
    },
    "best": 2432,
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 1
+   },
    "max_dist": 1.52,
    "oki": {
     "adv": 41,
@@ -3390,7 +4213,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
+   "seen": 13,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -3399,55 +4222,29 @@
      "median": 1880
     },
     "counter hit": {
-     "n": 9,
+     "n": 10,
      "best": 2380,
      "median": 2000
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2000,
      "median": 2000
     }
    },
    "best": 2380,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 7,
+    "punish counter": 2
+   },
    "max_dist": 1.82,
    "oki": {
     "adv": 32,
     "min": 2,
-    "max": 32,
-    "n": 11,
+    "max": 42,
+    "n": 13,
     "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "2MP > Adamant Flame (OD) > Adamant Flame (OD) (OD)",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 4,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 2370,
-     "median": 2370
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 2370,
-     "median": 2370
-    }
-   },
-   "best": 2370,
-   "max_dist": 0.8,
-   "oki": {
-    "adv": 63,
-    "min": 63,
-    "max": 63,
-    "n": 2,
-    "knockdown": "hard knockdown"
    }
   },
   {
@@ -3472,12 +4269,49 @@
     }
    },
    "best": 2370,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.52,
    "oki": {
     "adv": 45,
     "min": 45,
     "max": 45,
     "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "2MP > Adamant Flame (OD) > Adamant Flame (OD) (OD)",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2370,
+     "median": 2370
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2370,
+     "median": 2370
+    }
+   },
+   "best": 2370,
+   "flagged": {
+    "punish counter": 1
+   },
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 63,
+    "min": 63,
+    "max": 63,
+    "n": 2,
     "knockdown": "hard knockdown"
    }
   },
@@ -3503,6 +4337,9 @@
     }
    },
    "best": 2320,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.28,
    "oki": {
     "adv": 41,
@@ -3519,23 +4356,26 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 2320,
      "median": 2320
     }
    },
    "best": 2320,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.07,
    "oki": {
     "adv": 41,
     "min": 41,
-    "max": 41,
-    "n": 2,
-    "knockdown": "hard knockdown"
+    "max": 51,
+    "n": 3,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -3565,6 +4405,9 @@
     }
    },
    "best": 2260,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.34,
    "oki": {
     "adv": 32,
@@ -3591,6 +4434,9 @@
     }
    },
    "best": 2240,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 0.75,
    "oki": {
     "adv": 3,
@@ -3607,22 +4453,25 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 2120,
      "median": 2120
     }
    },
    "best": 2120,
+   "flagged": {
+    "counter hit": 4
+   },
    "max_dist": 0.88,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 41,
-    "n": 5,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -3648,6 +4497,9 @@
     }
    },
    "best": 2100,
+   "flagged": {
+    "punish counter": 14
+   },
    "max_dist": 1.82,
    "oki": {
     "adv": 57,
@@ -3679,6 +4531,9 @@
     }
    },
    "best": 2100,
+   "flagged": {
+    "punish counter": 4
+   },
    "max_dist": 1.54,
    "oki": {
     "adv": 47,
@@ -3710,6 +4565,10 @@
     }
    },
    "best": 2078,
+   "flagged": {
+    "punish counter": 4,
+    "counter hit": 1
+   },
    "max_dist": 1.51,
    "oki": null
   },
@@ -3730,6 +4589,9 @@
     }
    },
    "best": 1720,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.61,
    "oki": {
     "adv": 55,
@@ -3746,22 +4608,25 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1420,
      "median": 1420
     }
    },
    "best": 1420,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.39,
    "oki": {
     "adv": -3,
     "min": -4,
     "max": -2,
-    "n": 2,
+    "n": 3,
     "knockdown": "none"
    }
   },
@@ -3782,6 +4647,9 @@
     }
    },
    "best": 1420,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.53,
    "oki": {
     "adv": 7,
@@ -3792,9 +4660,9 @@
    }
   },
   {
-   "route": "2MP > Gou Hadoken (L)",
+   "route": "2MP > Gou Hadoken (M)",
    "starter": "2MP",
-   "position": "corner",
+   "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
@@ -3802,18 +4670,16 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
-     "best": 1420,
-     "median": 1420
-    },
-    "punish counter": {
-     "n": 1,
+     "n": 3,
      "best": 1420,
      "median": 1420
     }
    },
    "best": 1420,
-   "max_dist": 1.33,
+   "flagged": {
+    "counter hit": 3
+   },
+   "max_dist": 1.58,
    "oki": {
     "adv": 1,
     "min": 0,
@@ -3823,9 +4689,44 @@
    }
   },
   {
-   "route": "2MP > Gou Hadoken (M)",
+   "route": "2MP > Gou Hadoken (L)",
    "starter": "2MP",
-   "position": "midscreen",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1420,
+     "median": 1420
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 1420,
+     "median": 1420
+    }
+   },
+   "best": 1420,
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 1
+   },
+   "max_dist": 1.33,
+   "oki": {
+    "adv": 1,
+    "min": 0,
+    "max": 4,
+    "n": 4,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "4HK > Gou Hadoken > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "4HK",
+   "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
@@ -3834,42 +4735,19 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 1420,
-     "median": 1420
+     "best": 2720,
+     "median": 2720
     }
    },
-   "best": 1420,
-   "max_dist": 1.58,
-   "oki": {
-    "adv": 2,
-    "min": 1,
-    "max": 4,
-    "n": 2,
-    "knockdown": "none"
-   }
-  },
-  {
-   "route": "4HK > Gou Hadoken > DR > 2MK > Tatsumaki Zanku-Kyaku (H)",
-   "starter": "4HK",
-   "position": "midscreen",
-   "drive": 1,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 2,
-     "best": 2631,
-     "median": 2631
-    }
+   "best": 2720,
+   "flagged": {
+    "counter hit": 2
    },
-   "best": 2631,
    "max_dist": 0.7,
    "oki": {
-    "adv": 40,
-    "min": 35,
-    "max": 45,
+    "adv": 34,
+    "min": 34,
+    "max": 35,
     "n": 2,
     "knockdown": "hard knockdown"
    }
@@ -3891,6 +4769,9 @@
     }
    },
    "best": 2631,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 0.7,
    "oki": {
     "adv": 35,
@@ -3898,6 +4779,70 @@
     "max": 35,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "4HK > Gou Hadoken > DR > 2MK > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "4HK",
+   "position": "midscreen",
+   "drive": 1,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2631,
+     "median": 2631
+    }
+   },
+   "best": 2631,
+   "flagged": {
+    "counter hit": 1
+   },
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 40,
+    "min": 35,
+    "max": 45,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "4HK > Gou Hadoken",
+   "starter": "4HK",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1150,
+     "median": 1073
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1760,
+     "median": 1640
+    }
+   },
+   "best": 1760,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 2
+   },
+   "max_dist": 0.8,
+   "oki": {
+    "adv": 59,
+    "min": 46,
+    "max": 68,
+    "n": 4,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -3917,6 +4862,9 @@
     }
    },
    "best": 1520,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 0.78,
    "oki": {
     "adv": 66,
@@ -3924,6 +4872,35 @@
     "max": 71,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HK > 2HP > Aerial Tatsumaki Zanku-Kyaku (OD) > Tatsumaki Zanku-Kyaku (OD) > Gou Shoryuken (M)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3570,
+     "median": 3475
+    }
+   },
+   "best": 3570,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 0.7,
+   "oki": {
+    "adv": 32,
+    "min": 32,
+    "max": 32,
+    "n": 1,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -3948,6 +4925,7 @@
     }
    },
    "best": 3451,
+   "flagged": {},
    "max_dist": 1.37,
    "oki": {
     "adv": 34,
@@ -3974,6 +4952,9 @@
     }
    },
    "best": 3370,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.27,
    "oki": {
     "adv": 32,
@@ -4000,6 +4981,9 @@
     }
    },
    "best": 3240,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.25,
    "oki": {
     "adv": 30,
@@ -4016,7 +5000,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 6,
+   "seen": 8,
    "killed": 2,
    "damage": {
     "clean hit": {
@@ -4025,23 +5009,27 @@
      "median": 1570
     },
     "counter hit": {
-     "n": 2,
-     "best": 2281,
-     "median": 2140
+     "n": 3,
+     "best": 3140,
+     "median": 2281
     },
     "punish counter": {
-     "n": 3,
+     "n": 4,
      "best": 3140,
      "median": 1570
     }
    },
    "best": 3140,
-   "max_dist": 0.92,
+   "flagged": {
+    "punish counter": 4,
+    "counter hit": 1
+   },
+   "max_dist": 0.97,
    "oki": {
     "adv": 34,
     "min": 34,
-    "max": 34,
-    "n": 4,
+    "max": 44,
+    "n": 6,
     "knockdown": "back recovery"
    }
   },
@@ -4072,6 +5060,9 @@
     }
    },
    "best": 3000,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.85,
    "oki": {
     "adv": 3,
@@ -4082,13 +5073,76 @@
    }
   },
   {
+   "route": "5HK > 2HP > Adamant Flame (OD) > Adamant Flame (OD) (OD)",
+   "starter": "5HK",
+   "position": "corner",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2680,
+     "median": 2680
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2910,
+     "median": 2910
+    }
+   },
+   "best": 2910,
+   "flagged": {
+    "punish counter": 1
+   },
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 45,
+    "min": 45,
+    "max": 45,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5HK > 2HP > Adamant Flame (OD) > Adamant Flame (OD) (OD)",
+   "starter": "5HK",
+   "position": "midscreen",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2910,
+     "median": 2788
+    }
+   },
+   "best": 2910,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 50,
+    "min": 50,
+    "max": 50,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
    "route": "5HK > 2HP > Tatsumaki Zanku-Kyaku (M)",
    "starter": "5HK",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 11,
+   "seen": 12,
    "killed": 0,
    "damage": {
     "counter hit": {
@@ -4097,18 +5151,21 @@
      "median": 2660
     },
     "punish counter": {
-     "n": 10,
+     "n": 11,
      "best": 2660,
      "median": 1330
     }
    },
    "best": 2660,
+   "flagged": {
+    "punish counter": 11
+   },
    "max_dist": 1.48,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 51,
-    "n": 11,
+    "n": 12,
     "knockdown": "hard knockdown"
    }
   },
@@ -4129,6 +5186,9 @@
     }
    },
    "best": 2620,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.56,
    "oki": {
     "adv": 32,
@@ -4155,6 +5215,9 @@
     }
    },
    "best": 2560,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.54,
    "oki": {
     "adv": 41,
@@ -4186,6 +5249,10 @@
     }
    },
    "best": 2300,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.64,
    "oki": {
     "adv": 41,
@@ -4212,6 +5279,9 @@
     }
    },
    "best": 2200,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 2.37,
    "oki": {
     "adv": 43,
@@ -4243,6 +5313,10 @@
     }
    },
    "best": 1960,
+   "flagged": {
+    "clean hit": 3,
+    "counter hit": 2
+   },
    "max_dist": 1.37,
    "oki": {
     "adv": 42,
@@ -4274,6 +5348,9 @@
     }
    },
    "best": 1730,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.84,
    "oki": null
   },
@@ -4294,6 +5371,7 @@
     }
    },
    "best": 1665,
+   "flagged": {},
    "max_dist": 0.75,
    "oki": {
     "adv": 44,
@@ -4325,13 +5403,16 @@
     }
    },
    "best": 1250,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.8,
    "oki": {
     "adv": 40,
     "min": 35,
     "max": 45,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -4356,6 +5437,10 @@
     }
    },
    "best": 4070,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 2
+   },
    "max_dist": 1.52,
    "oki": {
     "adv": 31,
@@ -4382,6 +5467,7 @@
     }
    },
    "best": 3670,
+   "flagged": {},
    "max_dist": 1.53,
    "oki": {
     "adv": 31,
@@ -4413,6 +5499,9 @@
     }
    },
    "best": 3489,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 1.64,
    "oki": {
     "adv": 31,
@@ -4444,6 +5533,10 @@
     }
    },
    "best": 3489,
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 1
+   },
    "max_dist": 1.37,
    "oki": {
     "adv": 31,
@@ -4460,32 +5553,37 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 9,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 3036,
      "median": 3036
     },
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 3196,
      "median": 3196
     },
     "punish counter": {
-     "n": 1,
+     "n": 3,
      "best": 3196,
      "median": 3196
     }
    },
    "best": 3196,
+   "flagged": {
+    "counter hit": 2,
+    "punish counter": 3,
+    "clean hit": 1
+   },
    "max_dist": 1.57,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 44,
-    "n": 5,
+    "n": 9,
     "knockdown": "back recovery"
    }
   },
@@ -4506,6 +5604,9 @@
     }
    },
    "best": 3160,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 1.65,
    "oki": {
     "adv": 9,
@@ -4532,6 +5633,9 @@
     }
    },
    "best": 3140,
+   "flagged": {
+    "punish counter": 6
+   },
    "max_dist": 1.5,
    "oki": {
     "adv": 31,
@@ -4548,22 +5652,25 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3140,
      "median": 3140
     }
    },
    "best": 3140,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.45,
    "oki": {
     "adv": 31,
     "min": 31,
     "max": 31,
-    "n": 2,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -4589,6 +5696,7 @@
     }
    },
    "best": 3118,
+   "flagged": {},
    "max_dist": 1.46,
    "oki": {
     "adv": 40,
@@ -4605,27 +5713,36 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 2929,
-     "median": 2929
+     "median": 2776
     },
     "counter hit": {
+     "n": 1,
+     "best": 3089,
+     "median": 3089
+    },
+    "punish counter": {
      "n": 1,
      "best": 3089,
      "median": 3089
     }
    },
    "best": 3089,
-   "max_dist": 1.25,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 1
+   },
+   "max_dist": 1.51,
    "oki": {
     "adv": 47,
-    "min": 47,
+    "min": 3,
     "max": 47,
-    "n": 2,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -4651,6 +5768,7 @@
     }
    },
    "best": 3026,
+   "flagged": {},
    "max_dist": 1.64,
    "oki": {
     "adv": 34,
@@ -4677,6 +5795,7 @@
     }
    },
    "best": 2994,
+   "flagged": {},
    "max_dist": 1.32,
    "oki": {
     "adv": 34,
@@ -4713,6 +5832,10 @@
     }
    },
    "best": 2842,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 2
+   },
    "max_dist": 1.87,
    "oki": {
     "adv": 41,
@@ -4729,22 +5852,25 @@
    "drive": 3,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 2842,
      "median": 2842
     }
    },
    "best": 2842,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.03,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 41,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -4765,6 +5891,9 @@
     }
    },
    "best": 2724,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.24,
    "oki": {
     "adv": 35,
@@ -4775,14 +5904,48 @@
    }
   },
   {
+   "route": "5HP > DRC > 5MP > 2HP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "5HP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2512,
+     "median": 2512
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 2672,
+     "median": 2672
+    }
+   },
+   "best": 2672,
+   "flagged": {
+    "counter hit": 1
+   },
+   "max_dist": 1.47,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5HP > Adamant Flame (H)",
    "starter": "5HP",
    "position": "corner",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
-   "killed": 1,
+   "seen": 6,
+   "killed": 2,
    "damage": {
     "clean hit": {
      "n": 2,
@@ -4790,9 +5953,9 @@
      "median": 2180
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 2340,
-     "median": 2340
+     "median": 1823
     },
     "punish counter": {
      "n": 2,
@@ -4801,6 +5964,11 @@
     }
    },
    "best": 2340,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 2,
+    "clean hit": 1
+   },
    "max_dist": 1.31,
    "oki": {
     "adv": 47,
@@ -4817,7 +5985,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 16,
+   "seen": 17,
    "killed": 1,
    "damage": {
     "clean hit": {
@@ -4826,7 +5994,7 @@
      "median": 2180
     },
     "counter hit": {
-     "n": 5,
+     "n": 6,
      "best": 2340,
      "median": 2340
     },
@@ -4837,12 +6005,17 @@
     }
    },
    "best": 2340,
+   "flagged": {
+    "punish counter": 6,
+    "clean hit": 2,
+    "counter hit": 2
+   },
    "max_dist": 1.45,
    "oki": {
     "adv": 47,
     "min": 3,
     "max": 57,
-    "n": 13,
+    "n": 14,
     "knockdown": "back recovery"
    }
   },
@@ -4863,13 +6036,16 @@
     }
    },
    "best": 2340,
+   "flagged": {
+    "punish counter": 4
+   },
    "max_dist": 1.43,
    "oki": {
     "adv": 47,
     "min": 47,
     "max": 47,
     "n": 4,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -4889,6 +6065,9 @@
     }
    },
    "best": 2220,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.3,
    "oki": {
     "adv": 52,
@@ -4915,6 +6094,9 @@
     }
    },
    "best": 1860,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.39,
    "oki": {
     "adv": 3,
@@ -4946,6 +6128,9 @@
     }
    },
    "best": 1660,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.36,
    "oki": {
     "adv": 5,
@@ -4962,11 +6147,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 1660,
      "median": 1660
     },
@@ -4977,12 +6162,16 @@
     }
    },
    "best": 1660,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 2
+   },
    "max_dist": 1.72,
    "oki": {
-    "adv": 1,
+    "adv": 3,
     "min": -1,
     "max": 59,
-    "n": 3,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -5003,6 +6192,9 @@
     }
    },
    "best": 1660,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.55,
    "oki": {
     "adv": -1,
@@ -5034,6 +6226,10 @@
     }
    },
    "best": 1660,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.51,
    "oki": {
     "adv": 0,
@@ -5065,6 +6261,7 @@
     }
    },
    "best": 3840,
+   "flagged": {},
    "max_dist": 1.38,
    "oki": null
   },
@@ -5085,6 +6282,7 @@
     }
    },
    "best": 2115,
+   "flagged": {},
    "max_dist": 1.34,
    "oki": {
     "adv": 34,
@@ -5116,11 +6314,43 @@
     }
    },
    "best": 1911,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 0.95,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 34,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LK > DRC > 5MP > 2HP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "5LK",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 1809,
+     "median": 1809
+    }
+   },
+   "best": 1809,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.21,
+   "oki": {
+    "adv": 46,
+    "min": 41,
+    "max": 51,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -5147,6 +6377,7 @@
     }
    },
    "best": 1758,
+   "flagged": {},
    "max_dist": 1.33,
    "oki": {
     "adv": 3,
@@ -5178,6 +6409,9 @@
     }
    },
    "best": 1605,
+   "flagged": {
+    "counter hit": 5
+   },
    "max_dist": 1.27,
    "oki": {
     "adv": 41,
@@ -5209,6 +6443,7 @@
     }
    },
    "best": 1560,
+   "flagged": {},
    "max_dist": 1.22,
    "oki": {
     "adv": 30,
@@ -5240,6 +6475,7 @@
     }
    },
    "best": 1487,
+   "flagged": {},
    "max_dist": 1.36,
    "oki": {
     "adv": 41,
@@ -5271,6 +6507,10 @@
     }
    },
    "best": 1428,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.49,
    "oki": {
     "adv": 41,
@@ -5287,7 +6527,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 10,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5301,18 +6541,23 @@
      "median": 1270
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 1270,
      "median": 1270
     }
    },
    "best": 1270,
-   "max_dist": 1.51,
+   "flagged": {
+    "punish counter": 3,
+    "clean hit": 2,
+    "counter hit": 2
+   },
+   "max_dist": 1.79,
    "oki": {
     "adv": 3,
     "min": 1,
     "max": 3,
-    "n": 9,
+    "n": 10,
     "knockdown": "none"
    }
   },
@@ -5323,27 +6568,31 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 7,
    "killed": 1,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 1270,
      "median": 1270
     },
     "punish counter": {
-     "n": 1,
+     "n": 3,
      "best": 1270,
      "median": 1270
     }
    },
    "best": 1270,
-   "max_dist": 1.45,
+   "flagged": {
+    "punish counter": 3,
+    "counter hit": 1
+   },
+   "max_dist": 1.71,
    "oki": {
     "adv": 3,
     "min": 3,
     "max": 3,
-    "n": 3,
+    "n": 6,
     "knockdown": "none"
    }
   },
@@ -5369,6 +6618,9 @@
     }
    },
    "best": 1160,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.52,
    "oki": {
     "adv": 55,
@@ -5400,6 +6652,9 @@
     }
    },
    "best": 1160,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.42,
    "oki": {
     "adv": 41,
@@ -5436,6 +6691,10 @@
     }
    },
    "best": 920,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.43,
    "oki": {
     "adv": -3,
@@ -5452,7 +6711,7 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 15,
+   "seen": 17,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -5461,18 +6720,28 @@
      "median": 860
     },
     "counter hit": {
-     "n": 11,
+     "n": 12,
+     "best": 920,
+     "median": 920
+    },
+    "punish counter": {
+     "n": 1,
      "best": 920,
      "median": 920
     }
    },
    "best": 920,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 6,
+    "punish counter": 1
+   },
    "max_dist": 1.52,
    "oki": {
     "adv": -2,
     "min": -4,
     "max": 1,
-    "n": 15,
+    "n": 17,
     "knockdown": "none"
    }
   },
@@ -5483,11 +6752,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 7,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 6,
      "best": 2130,
      "median": 2130
     },
@@ -5498,12 +6767,16 @@
     }
    },
    "best": 2130,
-   "max_dist": 0.98,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 4
+   },
+   "max_dist": 1.15,
    "oki": {
     "adv": 44,
     "min": 34,
     "max": 44,
-    "n": 4,
+    "n": 7,
     "knockdown": "back recovery"
    }
   },
@@ -5524,6 +6797,9 @@
     }
    },
    "best": 1970,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 0.88,
    "oki": {
     "adv": 17,
@@ -5540,9 +6816,14 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1700,
+     "median": 1700
+    },
     "counter hit": {
      "n": 1,
      "best": 1760,
@@ -5555,12 +6836,17 @@
     }
    },
    "best": 1942,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1,
+    "reversal": 1
+   },
    "max_dist": 1.12,
    "oki": {
     "adv": 32,
     "min": 32,
     "max": 32,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -5586,6 +6872,10 @@
     }
    },
    "best": 1830,
+   "flagged": {
+    "counter hit": 2,
+    "punish counter": 1
+   },
    "max_dist": 1.2,
    "oki": {
     "adv": 41,
@@ -5617,6 +6907,10 @@
     }
    },
    "best": 1760,
+   "flagged": {
+    "counter hit": 2,
+    "punish counter": 2
+   },
    "max_dist": 1.37,
    "oki": {
     "adv": 32,
@@ -5648,6 +6942,10 @@
     }
    },
    "best": 1730,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1
+   },
    "max_dist": 0.92,
    "oki": {
     "adv": 2,
@@ -5674,6 +6972,9 @@
     }
    },
    "best": 1680,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.37,
    "oki": {
     "adv": 32,
@@ -5700,6 +7001,9 @@
     }
    },
    "best": 1540,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.0,
    "oki": {
     "adv": 41,
@@ -5710,17 +7014,51 @@
    }
   },
   {
+   "route": "5LP > 2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1350,
+     "median": 1350
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1410,
+     "median": 1410
+    }
+   },
+   "best": 1410,
+   "flagged": {
+    "clean hit": 2
+   },
+   "max_dist": 0.85,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
    "route": "5LP > 2LP > Tatsumaki Zanku-Kyaku (M)",
    "starter": "5LP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 2,
      "best": 1350,
      "median": 1350
     },
@@ -5731,12 +7069,16 @@
     }
    },
    "best": 1350,
+   "flagged": {
+    "clean hit": 2,
+    "punish counter": 1
+   },
    "max_dist": 0.85,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 41,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
   },
@@ -5757,6 +7099,9 @@
     }
    },
    "best": 1330,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.29,
    "oki": {
     "adv": 3,
@@ -5783,6 +7128,9 @@
     }
    },
    "best": 1300,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.22,
    "oki": {
     "adv": 41,
@@ -5790,6 +7138,40 @@
     "max": 41,
     "n": 1,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5LP > Gou Hadoken (H)",
+   "starter": "5LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 1160,
+     "median": 1160
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 920,
+     "median": 920
+    }
+   },
+   "best": 1160,
+   "flagged": {
+    "counter hit": 1
+   },
+   "max_dist": 1.26,
+   "oki": {
+    "adv": 19,
+    "min": -1,
+    "max": 39,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -5814,12 +7196,16 @@
     }
    },
    "best": 810,
+   "flagged": {
+    "reversal": 1,
+    "counter hit": 3
+   },
    "max_dist": 1.02,
    "oki": {
     "adv": 5,
-    "min": 5,
-    "max": 13,
-    "n": 5,
+    "min": -5,
+    "max": 5,
+    "n": 4,
     "knockdown": "none"
    }
   },
@@ -5845,6 +7231,9 @@
     }
    },
    "best": 600,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.79,
    "oki": {
     "adv": 5,
@@ -5871,12 +7260,107 @@
     }
    },
    "best": 2120,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 1.38,
    "oki": {
     "adv": 32,
     "min": 32,
     "max": 32,
     "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MK > Bone Crusher Axe Kick (5MK~HK)",
+   "starter": "5MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 1440,
+     "median": 1440
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 1440,
+     "median": 1440
+    }
+   },
+   "best": 1440,
+   "flagged": {
+    "punish counter": 1
+   },
+   "max_dist": 1.64,
+   "oki": {
+    "adv": 1,
+    "min": 1,
+    "max": 1,
+    "n": 2,
+    "knockdown": "none"
+   }
+  },
+  {
+   "route": "5MP > Viscera Piercer (5MP~MP) > Adamant Flame (M) > SA3 Sip of Calamity",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 4340,
+     "median": 3452
+    }
+   },
+   "best": 4340,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.27,
+   "oki": {
+    "adv": 18,
+    "min": 18,
+    "max": 18,
+    "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5MP > 2MP > Adamant Flame (OD) > Adamant Flame (OD) (OD) > 2HP > Gou Hadoken > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3900,
+     "median": 3900
+    }
+   },
+   "best": 3900,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 0.94,
+   "oki": {
+    "adv": 42,
+    "min": 31,
+    "max": 54,
+    "n": 2,
     "knockdown": "back recovery"
    }
   },
@@ -5897,13 +7381,14 @@
     }
    },
    "best": 3900,
+   "flagged": {},
    "max_dist": 1.04,
    "oki": {
     "adv": 31,
     "min": 31,
     "max": 31,
     "n": 2,
-    "knockdown": "hard knockdown"
+    "knockdown": "back recovery"
    }
   },
   {
@@ -5913,11 +7398,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 6,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
+     "n": 3,
      "best": 2360,
      "median": 2360
     },
@@ -5928,12 +7413,15 @@
     }
    },
    "best": 2980,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 0.83,
    "oki": {
     "adv": 32,
     "min": 32,
     "max": 32,
-    "n": 4,
+    "n": 6,
     "knockdown": "hard knockdown"
    }
   },
@@ -5944,11 +7432,11 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
+   "seen": 16,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 12,
      "best": 2420,
      "median": 2420
     },
@@ -5959,13 +7447,46 @@
     }
    },
    "best": 2840,
-   "max_dist": 1.11,
+   "flagged": {
+    "clean hit": 11,
+    "counter hit": 4
+   },
+   "max_dist": 1.18,
    "oki": {
     "adv": 34,
     "min": 34,
     "max": 44,
-    "n": 13,
+    "n": 15,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "5MP > Viscera Piercer (5MP~MP) > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 2840,
+     "median": 2690
+    }
+   },
+   "best": 2840,
+   "flagged": {
+    "counter hit": 2
+   },
+   "max_dist": 1.09,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -5990,6 +7511,10 @@
     }
    },
    "best": 2460,
+   "flagged": {
+    "counter hit": 4,
+    "clean hit": 4
+   },
    "max_dist": 0.99,
    "oki": {
     "adv": 32,
@@ -5997,6 +7522,40 @@
     "max": 32,
     "n": 8,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5MP > 2MP > Adamant Flame (M)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 5,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 2380,
+     "median": 2380
+    }
+   },
+   "best": 2380,
+   "flagged": {
+    "counter hit": 4
+   },
+   "max_dist": 1.03,
+   "oki": {
+    "adv": 32,
+    "min": 2,
+    "max": 32,
+    "n": 5,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -6021,6 +7580,10 @@
     }
    },
    "best": 2380,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 1
+   },
    "max_dist": 1.12,
    "oki": {
     "adv": 32,
@@ -6031,44 +7594,13 @@
    }
   },
   {
-   "route": "5MP > 2MP > Adamant Flame (M)",
-   "starter": "5MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 4,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 2260,
-     "median": 2260
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 2380,
-     "median": 2380
-    }
-   },
-   "best": 2380,
-   "max_dist": 1.03,
-   "oki": {
-    "adv": 32,
-    "min": 32,
-    "max": 32,
-    "n": 4,
-    "knockdown": "back recovery"
-   }
-  },
-  {
    "route": "5MP > Viscera Piercer (5MP~MP) > Adamant Flame (M)",
    "starter": "5MP",
    "position": "midscreen",
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 3,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
@@ -6077,18 +7609,21 @@
      "median": 1860
     },
     "counter hit": {
-     "n": 2,
+     "n": 4,
      "best": 2340,
-     "median": 2160
+     "median": 2340
     }
    },
    "best": 2340,
+   "flagged": {
+    "counter hit": 3
+   },
    "max_dist": 1.18,
    "oki": {
-    "adv": 2,
+    "adv": 32,
     "min": 2,
-    "max": 32,
-    "n": 3,
+    "max": 42,
+    "n": 5,
     "knockdown": "none"
    }
   },
@@ -6114,6 +7649,10 @@
     }
    },
    "best": 2120,
+   "flagged": {
+    "counter hit": 6,
+    "punish counter": 3
+   },
    "max_dist": 0.95,
    "oki": {
     "adv": 41,
@@ -6145,6 +7684,9 @@
     }
    },
    "best": 1960,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 0.87,
    "oki": {
     "adv": 41,
@@ -6171,6 +7713,9 @@
     }
    },
    "best": 1930,
+   "flagged": {
+    "counter hit": 5
+   },
    "max_dist": 0.94,
    "oki": {
     "adv": 3,
@@ -6197,6 +7742,9 @@
     }
    },
    "best": 1920,
+   "flagged": {
+    "clean hit": 3
+   },
    "max_dist": 0.83,
    "oki": {
     "adv": 37,
@@ -6204,6 +7752,41 @@
     "max": 37,
     "n": 3,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "5MP > Viscera Piercer (5MP~MP)",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 1,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1300,
+     "median": 1170
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 1839,
+     "median": 1839
+    }
+   },
+   "best": 1839,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
+   "max_dist": 1.28,
+   "oki": {
+    "adv": 19,
+    "min": 2,
+    "max": 37,
+    "n": 2,
+    "knockdown": "none"
    }
   },
   {
@@ -6228,6 +7811,9 @@
     }
    },
    "best": 1820,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 0.87,
    "oki": {
     "adv": 41,
@@ -6254,6 +7840,9 @@
     }
    },
    "best": 1750,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 0.7,
    "oki": {
     "adv": 1,
@@ -6280,11 +7869,14 @@
     }
    },
    "best": 1300,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 0.99,
    "oki": {
-    "adv": 10,
+    "adv": 1,
     "min": -1,
-    "max": 22,
+    "max": 4,
     "n": 2,
     "knockdown": "none"
    }
@@ -6306,6 +7898,7 @@
     }
    },
    "best": 3451,
+   "flagged": {},
    "max_dist": 0.92,
    "oki": {
     "adv": 45,
@@ -6332,6 +7925,9 @@
     }
    },
    "best": 2620,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 0.86,
    "oki": {
     "adv": 32,
@@ -6358,6 +7954,9 @@
     }
    },
    "best": 2610,
+   "flagged": {
+    "counter hit": 1
+   },
    "max_dist": 0.96,
    "oki": {
     "adv": 63,
@@ -6389,6 +7988,7 @@
     }
    },
    "best": 2600,
+   "flagged": {},
    "max_dist": 1.46,
    "oki": {
     "adv": 32,
@@ -6425,6 +8025,9 @@
     }
    },
    "best": 2260,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 1.09,
    "oki": {
     "adv": 40,
@@ -6441,32 +8044,37 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 15,
+   "seen": 19,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 6,
+     "n": 8,
      "best": 2100,
      "median": 2100
     },
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 2260,
      "median": 2260
     },
     "punish counter": {
-     "n": 5,
+     "n": 6,
      "best": 2260,
      "median": 2260
     }
    },
    "best": 2260,
-   "max_dist": 1.4,
+   "flagged": {
+    "counter hit": 4,
+    "punish counter": 6,
+    "clean hit": 5
+   },
+   "max_dist": 1.6,
    "oki": {
     "adv": 45,
     "min": 35,
     "max": 45,
-    "n": 15,
+    "n": 19,
     "knockdown": "back recovery"
    }
   },
@@ -6487,6 +8095,9 @@
     }
    },
    "best": 2144,
+   "flagged": {
+    "clean hit": 5
+   },
    "max_dist": 1.23,
    "oki": {
     "adv": 31,
@@ -6513,6 +8124,9 @@
     }
    },
    "best": 1824,
+   "flagged": {
+    "clean hit": 7
+   },
    "max_dist": 1.16,
    "oki": {
     "adv": 37,
@@ -6544,6 +8158,10 @@
     }
    },
    "best": 1560,
+   "flagged": {
+    "counter hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 0.86,
    "oki": {
     "adv": 39,
@@ -6575,6 +8193,10 @@
     }
    },
    "best": 1560,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.46,
    "oki": {
     "adv": 40,
@@ -6601,6 +8223,7 @@
     }
    },
    "best": 1520,
+   "flagged": {},
    "max_dist": 0.85,
    "oki": null
   },
@@ -6611,22 +8234,25 @@
    "drive": 4,
    "super": 0,
    "stocks": 0,
-   "seen": 4,
+   "seen": 5,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 5,
      "best": 3880,
      "median": 3880
     }
    },
    "best": 3880,
-   "max_dist": 0.75,
+   "flagged": {
+    "clean hit": 2
+   },
+   "max_dist": 0.86,
    "oki": {
     "adv": 31,
     "min": 31,
     "max": 41,
-    "n": 4,
+    "n": 5,
     "knockdown": "hard knockdown"
    }
   },
@@ -6647,6 +8273,7 @@
     }
    },
    "best": 2400,
+   "flagged": {},
    "max_dist": 0.7,
    "oki": {
     "adv": 34,
@@ -6678,6 +8305,10 @@
     }
    },
    "best": 2360,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 0.75,
    "oki": {
     "adv": 32,
@@ -6709,13 +8340,17 @@
     }
    },
    "best": 2220,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 3
+   },
    "max_dist": 0.92,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 41,
     "n": 4,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -6735,6 +8370,9 @@
     }
    },
    "best": 3623,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 0.7,
    "oki": {
     "adv": 40,
@@ -6742,6 +8380,40 @@
     "max": 40,
     "n": 2,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Adamant Flame (H) > 4HK > Tatsumaki Zanku-Kyaku (M) > Gou Shoryuken (H)",
+   "starter": "Adamant Flame (H)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3580,
+     "median": 3580
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3580,
+     "median": 3580
+    }
+   },
+   "best": 3580,
+   "flagged": {
+    "punish counter": 1
+   },
+   "max_dist": 0.75,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -6766,6 +8438,9 @@
     }
    },
    "best": 1700,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.75,
    "oki": null
   },
@@ -6786,11 +8461,12 @@
     }
    },
    "best": 1464,
+   "flagged": {},
    "max_dist": 1.24,
    "oki": {
-    "adv": 15,
-    "min": 15,
-    "max": 15,
+    "adv": 7,
+    "min": 7,
+    "max": 7,
     "n": 1,
     "knockdown": "none"
    }
@@ -6817,12 +8493,16 @@
     }
    },
    "best": 840,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 1.52,
    "oki": {
     "adv": 2,
-    "min": -43,
+    "min": -2,
     "max": 5,
-    "n": 7,
+    "n": 6,
     "knockdown": "none"
    }
   },
@@ -6848,6 +8528,9 @@
     }
    },
    "best": 2260,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 1.21,
    "oki": {
     "adv": 32,
@@ -6879,13 +8562,16 @@
     }
    },
    "best": 2120,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 1.49,
    "oki": {
     "adv": 52,
     "min": 41,
     "max": 64,
     "n": 2,
-    "knockdown": "back recovery"
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -6905,6 +8591,7 @@
     }
    },
    "best": 2030,
+   "flagged": {},
    "max_dist": 1.25,
    "oki": {
     "adv": 39,
@@ -6931,6 +8618,7 @@
     }
    },
    "best": 2010,
+   "flagged": {},
    "max_dist": 0.77,
    "oki": {
     "adv": 34,
@@ -6941,7 +8629,7 @@
    }
   },
   {
-   "route": "Demon Raid > Demon Blade Kick (L) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "route": "Demon Raid > Demon Blade Kick (L) > 2LP > Tatsumaki Zanku-Kyaku (L) > 2HK",
    "starter": "Demon Raid > Demon Blade Kick (L)",
    "position": "midscreen",
    "drive": 0,
@@ -6951,24 +8639,62 @@
    "killed": 0,
    "damage": {
     "clean hit": {
+     "n": 1,
+     "best": 1660,
+     "median": 1660
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1800,
+     "median": 1800
+    }
+   },
+   "best": 1800,
+   "flagged": {
+    "counter hit": 2,
+    "clean hit": 1
+   },
+   "max_dist": 1.22,
+   "oki": {
+    "adv": 47,
+    "min": 37,
+    "max": 47,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Demon Raid > Demon Blade Kick (L) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "Demon Raid > Demon Blade Kick (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
      "n": 2,
      "best": 1780,
      "median": 1685
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 1780,
-     "median": 1780
+     "median": 1755
     }
    },
    "best": 1780,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.22,
    "oki": {
     "adv": 41,
     "min": 41,
     "max": 41,
-    "n": 3,
-    "knockdown": "hard knockdown"
+    "n": 4,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -6993,6 +8719,10 @@
     }
    },
    "best": 1530,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 1.27,
    "oki": {
     "adv": 61,
@@ -7024,13 +8754,17 @@
     }
    },
    "best": 840,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.33,
    "oki": {
-    "adv": 1,
-    "min": -52,
+    "adv": 13,
+    "min": 1,
     "max": 45,
-    "n": 5,
-    "knockdown": "none"
+    "n": 3,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -7050,6 +8784,9 @@
     }
    },
    "best": 840,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 1.07,
    "oki": {
     "adv": 2,
@@ -7086,13 +8823,47 @@
     }
    },
    "best": 840,
+   "flagged": {
+    "counter hit": 2,
+    "punish counter": 1,
+    "clean hit": 1
+   },
    "max_dist": 1.84,
    "oki": {
-    "adv": 1,
-    "min": -44,
+    "adv": 4,
+    "min": 1,
     "max": 8,
-    "n": 3,
+    "n": 2,
     "knockdown": "none"
+   }
+  },
+  {
+   "route": "Demon Raid > Demon Guillotine",
+   "starter": "Demon Raid > Demon Guillotine",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 1300,
+     "median": 1300
+    }
+   },
+   "best": 1300,
+   "flagged": {
+    "clean hit": 3
+   },
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 38,
+    "min": 31,
+    "max": 38,
+    "n": 3,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -7102,16 +8873,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 9,
+   "seen": 11,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 4,
+     "n": 5,
      "best": 1560,
      "median": 1300
     },
     "counter hit": {
-     "n": 4,
+     "n": 5,
      "best": 1560,
      "median": 1560
     },
@@ -7122,12 +8893,17 @@
     }
    },
    "best": 1560,
+   "flagged": {
+    "clean hit": 3,
+    "counter hit": 5,
+    "punish counter": 1
+   },
    "max_dist": 1.85,
    "oki": {
     "adv": 40,
     "min": 30,
     "max": 41,
-    "n": 8,
+    "n": 10,
     "knockdown": "back recovery"
    }
   },
@@ -7138,16 +8914,16 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 34,
-   "killed": 0,
+   "seen": 35,
+   "killed": 2,
    "damage": {
     "clean hit": {
-     "n": 25,
+     "n": 24,
      "best": 1560,
      "median": 1560
     },
     "counter hit": {
-     "n": 7,
+     "n": 9,
      "best": 1560,
      "median": 1560
     },
@@ -7158,12 +8934,17 @@
     }
    },
    "best": 1560,
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 9,
+    "clean hit": 7
+   },
    "max_dist": 1.51,
    "oki": {
     "adv": 39,
     "min": -10,
     "max": 50,
-    "n": 31,
+    "n": 32,
     "knockdown": "hard knockdown"
    }
   },
@@ -7174,8 +8955,8 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 14,
-   "killed": 2,
+   "seen": 15,
+   "killed": 3,
    "damage": {
     "clean hit": {
      "n": 10,
@@ -7188,12 +8969,17 @@
      "median": 1424
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 1560,
      "median": 1560
     }
    },
    "best": 1560,
+   "flagged": {
+    "clean hit": 3,
+    "counter hit": 2,
+    "punish counter": 3
+   },
    "max_dist": 1.47,
    "oki": {
     "adv": 38,
@@ -7210,32 +8996,37 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 17,
+   "seen": 20,
    "killed": 1,
    "damage": {
     "clean hit": {
-     "n": 15,
+     "n": 16,
      "best": 1560,
-     "median": 1560
+     "median": 1430
     },
     "counter hit": {
-     "n": 1,
+     "n": 2,
      "best": 1560,
      "median": 1560
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 1560,
      "median": 1560
     }
    },
    "best": 1560,
+   "flagged": {
+    "counter hit": 2,
+    "clean hit": 6,
+    "punish counter": 2
+   },
    "max_dist": 1.94,
    "oki": {
     "adv": 38,
     "min": 35,
     "max": 42,
-    "n": 16,
+    "n": 19,
     "knockdown": "hard knockdown"
    }
   },
@@ -7246,22 +9037,31 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 5,
+   "seen": 8,
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 5,
+     "n": 6,
      "best": 1560,
      "median": 1300
+    },
+    "counter hit": {
+     "n": 2,
+     "best": 1560,
+     "median": 1560
     }
    },
    "best": 1560,
-   "max_dist": 1.29,
+   "flagged": {
+    "counter hit": 2,
+    "clean hit": 2
+   },
+   "max_dist": 1.32,
    "oki": {
     "adv": 38,
-    "min": 38,
+    "min": 30,
     "max": 40,
-    "n": 5,
+    "n": 8,
     "knockdown": "hard knockdown"
    }
   },
@@ -7277,17 +9077,165 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 4125,
-     "median": 4068
+     "best": 5085,
+     "median": 5028
     }
    },
-   "best": 4125,
+   "best": 5085,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 1.43,
    "oki": {
     "adv": 18,
     "min": 18,
     "max": 18,
     "n": 1,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Drive Impact > 4HK > Tatsumaki Zanku-Kyaku (M) > Gou Shoryuken (H)",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 3400,
+     "median": 3050
+    }
+   },
+   "best": 3400,
+   "flagged": {
+    "clean hit": 2
+   },
+   "max_dist": 0.9,
+   "oki": {
+    "adv": 35,
+    "min": 30,
+    "max": 40,
+    "n": 4,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Drive Impact > 4HK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3100,
+     "median": 2550
+    }
+   },
+   "best": 3100,
+   "flagged": {
+    "clean hit": 1
+   },
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 45,
+    "min": 31,
+    "max": 48,
+    "n": 3,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Drive Impact > 4HK > Tatsumaki Zanku-Kyaku (M) > Gou Shoryuken (H)",
+   "starter": "Drive Impact",
+   "position": "corner",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 3050,
+     "median": 3050
+    }
+   },
+   "best": 3050,
+   "flagged": {
+    "clean hit": 2
+   },
+   "max_dist": 0.74,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 40,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Drive Impact > 5HK > 2MP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 4,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 4,
+     "best": 3010,
+     "median": 2660
+    }
+   },
+   "best": 3010,
+   "flagged": {
+    "clean hit": 1
+   },
+   "max_dist": 0.82,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 4,
+    "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Drive Impact > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "Drive Impact",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 2800,
+     "median": 2800
+    }
+   },
+   "best": 2800,
+   "flagged": {
+    "clean hit": 3
+   },
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 34,
+    "n": 3,
     "knockdown": "hard knockdown"
    }
   },
@@ -7313,6 +9261,10 @@
     }
    },
    "best": 2560,
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1
+   },
    "max_dist": 0.7,
    "oki": {
     "adv": 34,
@@ -7320,136 +9272,6 @@
     "max": 35,
     "n": 2,
     "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Drive Impact > 4HK > Tatsumaki Zanku-Kyaku (M)",
-   "starter": "Drive Impact",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 2140,
-     "median": 1340
-    }
-   },
-   "best": 2140,
-   "max_dist": 0.74,
-   "oki": {
-    "adv": 45,
-    "min": 31,
-    "max": 48,
-    "n": 3,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "Drive Impact > 4HK > Tatsumaki Zanku-Kyaku (M) > Gou Shoryuken (H)",
-   "starter": "Drive Impact",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 2090,
-     "median": 2090
-    }
-   },
-   "best": 2090,
-   "max_dist": 0.79,
-   "oki": {
-    "adv": 30,
-    "min": 30,
-    "max": 40,
-    "n": 3,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Drive Impact > 4HK > Tatsumaki Zanku-Kyaku (M) > Gou Shoryuken (H)",
-   "starter": "Drive Impact",
-   "position": "corner",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2090,
-     "median": 2090
-    }
-   },
-   "best": 2090,
-   "max_dist": 0.74,
-   "oki": {
-    "adv": 40,
-    "min": 40,
-    "max": 40,
-    "n": 2,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Drive Impact > 2HP > Tatsumaki Zanku-Kyaku (H)",
-   "starter": "Drive Impact",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 1840,
-     "median": 1840
-    }
-   },
-   "best": 1840,
-   "max_dist": 1.37,
-   "oki": {
-    "adv": 34,
-    "min": 34,
-    "max": 34,
-    "n": 3,
-    "knockdown": "hard knockdown"
-   }
-  },
-  {
-   "route": "Drive Impact > 5HK > 2MP > Tatsumaki Zanku-Kyaku (M)",
-   "starter": "Drive Impact",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 3,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 3,
-     "best": 1700,
-     "median": 1700
-    }
-   },
-   "best": 1700,
-   "max_dist": 0.82,
-   "oki": {
-    "adv": 41,
-    "min": 41,
-    "max": 41,
-    "n": 3,
-    "knockdown": "hard knockdown"
    }
   },
   {
@@ -7464,11 +9286,14 @@
    "damage": {
     "clean hit": {
      "n": 3,
-     "best": 720,
-     "median": 720
+     "best": 1680,
+     "median": 1680
     }
    },
-   "best": 720,
+   "best": 1680,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 1.0,
    "oki": {
     "adv": 14,
@@ -7479,11 +9304,40 @@
    }
   },
   {
-   "route": "Gou Shoryuken > Misogi (level 2 super)",
+   "route": "Gou Hadoken (OD) > Gou Shoryuken (H)",
+   "starter": "Gou Hadoken",
+   "position": "corner",
+   "drive": 2,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 2400,
+     "median": 2400
+    }
+   },
+   "best": 2400,
+   "flagged": {
+    "counter hit": 3
+   },
+   "max_dist": 1.37,
+   "oki": {
+    "adv": 29,
+    "min": 28,
+    "max": 30,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Gou Shoryuken > Misogi (Gou Shoryuken follow-up)",
    "starter": "Gou Shoryuken",
    "position": "midscreen",
    "drive": 0,
-   "super": 2,
+   "super": 0,
    "stocks": 0,
    "seen": 4,
    "killed": 2,
@@ -7493,13 +9347,22 @@
      "best": 1760,
      "median": 1760
     },
-    "reversal": {
-     "n": 3,
-     "best": 1760,
+    "punish counter": {
+     "n": 1,
+     "best": 1521,
      "median": 1521
+    },
+    "reversal": {
+     "n": 2,
+     "best": 1760,
+     "median": 1237
     }
    },
    "best": 1760,
+   "flagged": {
+    "reversal": 2,
+    "punish counter": 1
+   },
    "max_dist": 1.62,
    "oki": {
     "adv": 14,
@@ -7510,11 +9373,11 @@
    }
   },
   {
-   "route": "Gou Shoryuken > Misogi (level 2 super)",
+   "route": "Gou Shoryuken > Misogi (Gou Shoryuken follow-up)",
    "starter": "Gou Shoryuken",
    "position": "corner",
    "drive": 0,
-   "super": 2,
+   "super": 0,
    "stocks": 0,
    "seen": 2,
    "killed": 1,
@@ -7531,6 +9394,7 @@
     }
    },
    "best": 1760,
+   "flagged": {},
    "max_dist": 1.4,
    "oki": {
     "adv": 14,
@@ -7557,6 +9421,9 @@
     }
    },
    "best": 4120,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 0.6,
    "oki": {
     "adv": 18,
@@ -7588,6 +9455,10 @@
     }
    },
    "best": 4120,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 0.95,
    "oki": {
     "adv": 18,
@@ -7598,13 +9469,13 @@
    }
   },
   {
-   "route": "Gou Shoryuken (OD) > Misogi (level 2 super)",
+   "route": "Gou Shoryuken (OD) > Misogi (Gou Shoryuken follow-up)",
    "starter": "Gou Shoryuken (OD)",
    "position": "midscreen",
    "drive": 2,
-   "super": 2,
+   "super": 0,
    "stocks": 0,
-   "seen": 101,
+   "seen": 128,
    "killed": 7,
    "damage": {
     "clean hit": {
@@ -7618,64 +9489,76 @@
      "median": 1760
     },
     "punish counter": {
-     "n": 4,
+     "n": 56,
      "best": 1760,
      "median": 1760
     },
     "reversal": {
-     "n": 84,
+     "n": 59,
      "best": 1760,
      "median": 1760
     }
    },
    "best": 1760,
-   "max_dist": 1.51,
+   "flagged": {
+    "punish counter": 56,
+    "reversal": 35,
+    "counter hit": 6,
+    "clean hit": 1
+   },
+   "max_dist": 1.76,
    "oki": {
     "adv": 14,
     "min": 14,
     "max": 37,
-    "n": 94,
+    "n": 121,
     "knockdown": "back recovery"
    }
   },
   {
-   "route": "Gou Shoryuken (OD) > Misogi (level 2 super)",
+   "route": "Gou Shoryuken (OD) > Misogi (Gou Shoryuken follow-up)",
    "starter": "Gou Shoryuken (OD)",
    "position": "corner",
    "drive": 2,
-   "super": 2,
+   "super": 0,
    "stocks": 0,
-   "seen": 78,
-   "killed": 13,
+   "seen": 98,
+   "killed": 15,
    "damage": {
     "clean hit": {
+     "n": 6,
+     "best": 1760,
+     "median": 1520
+    },
+    "counter hit": {
      "n": 5,
      "best": 1760,
      "median": 1760
     },
-    "counter hit": {
-     "n": 3,
+    "punish counter": {
+     "n": 41,
      "best": 1760,
      "median": 1760
     },
-    "punish counter": {
-     "n": 6,
-     "best": 1760,
-     "median": 877
-    },
     "reversal": {
-     "n": 64,
+     "n": 46,
      "best": 1760,
      "median": 1760
     }
    },
    "best": 1760,
+   "flagged": {
+    "punish counter": 41,
+    "counter hit": 5,
+    "reversal": 26,
+    "clean hit": 1
+   },
    "max_dist": 1.62,
    "oki": {
     "adv": 14,
     "min": 14,
     "max": 24,
-    "n": 64,
+    "n": 82,
     "knockdown": "back recovery"
    }
   },
@@ -7686,22 +9569,30 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 4,
    "killed": 0,
    "damage": {
     "clean hit": {
      "n": 2,
      "best": 2730,
      "median": 2650
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 2730,
+     "median": 2730
     }
    },
    "best": 2730,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 0.94,
    "oki": {
-    "adv": 39,
+    "adv": 44,
     "min": 34,
     "max": 44,
-    "n": 2,
+    "n": 4,
     "knockdown": "back recovery"
    }
   },
@@ -7722,11 +9613,43 @@
     }
    },
    "best": 1720,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.61,
    "oki": {
     "adv": 32,
     "min": 32,
     "max": 32,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "Zanku Hadoken (L) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "Zanku Hadoken (L)",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 1330,
+     "median": 1330
+    }
+   },
+   "best": 1330,
+   "flagged": {
+    "clean hit": 1
+   },
+   "max_dist": 1.14,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
     "n": 2,
     "knockdown": "back recovery"
    }
@@ -7753,6 +9676,10 @@
     }
    },
    "best": 1880,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.43,
    "oki": {
     "adv": 32,
@@ -7779,6 +9706,7 @@
     }
    },
    "best": 1450,
+   "flagged": {},
    "max_dist": 1.15,
    "oki": {
     "adv": 46,
@@ -7805,6 +9733,9 @@
     }
    },
    "best": 2839,
+   "flagged": {
+    "punish counter": 6
+   },
    "max_dist": 1.76,
    "oki": {
     "adv": 35,
@@ -7841,6 +9772,11 @@
     }
    },
    "best": 2839,
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1,
+    "punish counter": 1
+   },
    "max_dist": 1.63,
    "oki": {
     "adv": 34,
@@ -7848,6 +9784,35 @@
     "max": 35,
     "n": 3,
     "knockdown": "hard knockdown"
+   }
+  },
+  {
+   "route": "Zanku Hadoken (OD) > DR > 5MK > Bone Crusher Axe Kick (5MK~HK) > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "Zanku Hadoken (OD)",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 1,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 2533,
+     "median": 2496
+    }
+   },
+   "best": 2533,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 1.19,
+   "oki": {
+    "adv": 43,
+    "min": 43,
+    "max": 43,
+    "n": 1,
+    "knockdown": "back recovery"
    }
   },
   {
@@ -7872,38 +9837,16 @@
     }
    },
    "best": 2533,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 2
+   },
    "max_dist": 1.56,
    "oki": {
     "adv": 43,
     "min": 43,
     "max": 66,
     "n": 3,
-    "knockdown": "back recovery"
-   }
-  },
-  {
-   "route": "Zanku Hadoken (OD) > DR > 5MK > Bone Crusher Axe Kick (5MK~HK) > Tatsumaki Zanku-Kyaku (M)",
-   "starter": "Zanku Hadoken (OD)",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 1,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 2533,
-     "median": 2496
-    }
-   },
-   "best": 2533,
-   "max_dist": 1.19,
-   "oki": {
-    "adv": 43,
-    "min": 43,
-    "max": 43,
-    "n": 1,
     "knockdown": "back recovery"
    }
   },
@@ -7924,6 +9867,9 @@
     }
    },
    "best": 1420,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 2.26,
    "oki": {
     "adv": 56,
@@ -7931,6 +9877,93 @@
     "max": 58,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.HK > 2HP > Tatsumaki Zanku-Kyaku (H)",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 3,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 3,
+     "best": 3140,
+     "median": 3140
+    }
+   },
+   "best": 3140,
+   "flagged": {
+    "punish counter": 3
+   },
+   "max_dist": 0.88,
+   "oki": {
+    "adv": 34,
+    "min": 34,
+    "max": 44,
+    "n": 3,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.HK > 2HP > Adamant Flame (H)",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 3000,
+     "median": 3000
+    }
+   },
+   "best": 3000,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 0.71,
+   "oki": {
+    "adv": 52,
+    "min": 47,
+    "max": 57,
+    "n": 2,
+    "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.HK > 2HK",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 1860,
+     "median": 1860
+    }
+   },
+   "best": 1860,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 1.55,
+   "oki": {
+    "adv": 40,
+    "min": 40,
+    "max": 40,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -7950,6 +9983,7 @@
     }
    },
    "best": 4525,
+   "flagged": {},
    "max_dist": 0.71,
    "oki": {
     "adv": 31,
@@ -7981,6 +10015,9 @@
     }
    },
    "best": 4440,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 0.75,
    "oki": {
     "adv": 31,
@@ -8012,6 +10049,10 @@
     }
    },
    "best": 4140,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
    "max_dist": 1.13,
    "oki": {
     "adv": 31,
@@ -8043,6 +10084,9 @@
     }
    },
    "best": 3640,
+   "flagged": {
+    "clean hit": 1
+   },
    "max_dist": 0.76,
    "oki": {
     "adv": 31,
@@ -8069,6 +10113,7 @@
     }
    },
    "best": 3445,
+   "flagged": {},
    "max_dist": 0.83,
    "oki": {
     "adv": 41,
@@ -8085,24 +10130,56 @@
    "drive": 0,
    "super": 0,
    "stocks": 0,
-   "seen": 2,
+   "seen": 3,
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 2,
+     "n": 3,
      "best": 3080,
      "median": 3080
     }
    },
    "best": 3080,
+   "flagged": {
+    "counter hit": 2
+   },
    "max_dist": 1.06,
    "oki": {
-    "adv": 39,
+    "adv": 44,
     "min": 34,
     "max": 44,
-    "n": 2,
+    "n": 3,
     "knockdown": "back recovery"
    }
+  },
+  {
+   "route": "j.HP > 2HP > Adamant Flame (OD) > Adamant Flame (OD) (OD) > 2HP",
+   "starter": "j.HP",
+   "position": "corner",
+   "drive": 4,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 2,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 2065,
+     "median": 2065
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 3080,
+     "median": 3080
+    }
+   },
+   "best": 3080,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
+   "max_dist": 0.76,
+   "oki": null
   },
   {
    "route": "j.HP > 2HP > Adamant Flame (H)",
@@ -8121,6 +10198,9 @@
     }
    },
    "best": 3000,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.12,
    "oki": {
     "adv": 57,
@@ -8152,15 +10232,18 @@
     }
    },
    "best": 2200,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.69,
    "oki": null
   },
   {
-   "route": "j.LK > 2LK > 2LP > Gou Shoryuken (OD) > Misogi (level 2 super)",
+   "route": "j.LK > 2LK > 2LP > Gou Shoryuken (OD) > Misogi (Gou Shoryuken follow-up)",
    "starter": "j.LK",
    "position": "midscreen",
    "drive": 2,
-   "super": 2,
+   "super": 0,
    "stocks": 0,
    "seen": 2,
    "killed": 1,
@@ -8172,6 +10255,9 @@
     }
    },
    "best": 1990,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 0.51,
    "oki": {
     "adv": 14,
@@ -8198,6 +10284,9 @@
     }
    },
    "best": 1928,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 0.47,
    "oki": {
     "adv": 37,
@@ -8229,6 +10318,10 @@
     }
    },
    "best": 1780,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 2
+   },
    "max_dist": 0.24,
    "oki": {
     "adv": 1,
@@ -8236,32 +10329,6 @@
     "max": 3,
     "n": 3,
     "knockdown": "none"
-   }
-  },
-  {
-   "route": "j.LK > 2LP > Tatsumaki Zanku-Kyaku (M)",
-   "starter": "j.LK",
-   "position": "midscreen",
-   "drive": 0,
-   "super": 0,
-   "stocks": 0,
-   "seen": 2,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 1710,
-     "median": 1655
-    }
-   },
-   "best": 1710,
-   "max_dist": 0.18,
-   "oki": {
-    "adv": 41,
-    "min": 41,
-    "max": 41,
-    "n": 2,
-    "knockdown": "hard knockdown"
    }
   },
   {
@@ -8286,6 +10353,10 @@
     }
    },
    "best": 1710,
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 1
+   },
    "max_dist": 0.68,
    "oki": {
     "adv": 41,
@@ -8293,6 +10364,35 @@
     "max": 41,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.LK > 2LP > Tatsumaki Zanku-Kyaku (M)",
+   "starter": "j.LK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 1710,
+     "median": 1655
+    }
+   },
+   "best": 1710,
+   "flagged": {
+    "punish counter": 2
+   },
+   "max_dist": 0.18,
+   "oki": {
+    "adv": 41,
+    "min": 41,
+    "max": 41,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -8317,11 +10417,15 @@
     }
    },
    "best": 930,
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 1
+   },
    "max_dist": 0.44,
    "oki": {
-    "adv": 9,
-    "min": 9,
-    "max": 15,
+    "adv": -4,
+    "min": -25,
+    "max": -4,
     "n": 3,
     "knockdown": "none"
    }
@@ -8343,6 +10447,9 @@
     }
    },
    "best": 3283,
+   "flagged": {
+    "punish counter": 3
+   },
    "max_dist": 1.14,
    "oki": {
     "adv": 34,
@@ -8369,6 +10476,9 @@
     }
    },
    "best": 3238,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.12,
    "oki": {
     "adv": 30,
@@ -8400,6 +10510,9 @@
     }
    },
    "best": 2720,
+   "flagged": {
+    "punish counter": 1
+   },
    "max_dist": 0.5,
    "oki": {
     "adv": 34,
@@ -8407,6 +10520,41 @@
     "max": 34,
     "n": 2,
     "knockdown": "back recovery"
+   }
+  },
+  {
+   "route": "j.MK > 2MP > Adamant Flame (M)",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 0,
+   "stocks": 0,
+   "seen": 2,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 2600,
+     "median": 2600
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 2260,
+     "median": 2260
+    }
+   },
+   "best": 2600,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
+   "max_dist": 1.49,
+   "oki": {
+    "adv": 37,
+    "min": 32,
+    "max": 42,
+    "n": 2,
+    "knockdown": "hard knockdown"
    }
   },
   {
@@ -8426,6 +10574,9 @@
     }
    },
    "best": 2380,
+   "flagged": {
+    "punish counter": 2
+   },
    "max_dist": 1.25,
    "oki": {
     "adv": 41,
@@ -8452,6 +10603,7 @@
     }
    },
    "best": 2110,
+   "flagged": {},
    "max_dist": 0.72,
    "oki": {
     "adv": 3,
@@ -8483,6 +10635,10 @@
     }
    },
    "best": 1850,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "max_dist": 0.6,
    "oki": {
     "adv": 41,
@@ -8509,6 +10665,9 @@
     }
    },
    "best": 1740,
+   "flagged": {
+    "clean hit": 2
+   },
    "max_dist": 0.21,
    "oki": {
     "adv": 53,
@@ -8532,17 +10691,53 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 4037,
-     "median": 3422
+     "best": 4105,
+     "median": 3490
     }
    },
-   "best": 4037,
+   "flagged": {
+    "punish counter": 2
+   },
+   "best": 4105,
    "max_dist": 0.74,
    "oki": null,
    "composed_from": "2HP > Adamant Flame (H)",
-   "super_add": 1577,
-   "super_add_n": 16,
-   "transition_seen": 29
+   "super_add": 1645,
+   "super_add_n": 17,
+   "transition_seen": 31
+  },
+  {
+   "route": "2LK > 2LP > Adamant Flame (L) > SA3 Sip of Calamity",
+   "starter": "2LK",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3150,
+     "median": 3150
+    },
+    "counter hit": {
+     "n": 1,
+     "best": 3270,
+     "median": 3270
+    }
+   },
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
+   },
+   "best": 3270,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "2LK > 2LP > Adamant Flame (L)",
+   "super_add": 1910,
+   "super_add_n": 3,
+   "transition_seen": 4
   },
   {
    "route": "2LK > 2LP > Adamant Flame (L) > SA3 Sip of Calamity",
@@ -8565,6 +10760,10 @@
      "median": 3180
     }
    },
+   "flagged": {
+    "clean hit": 1,
+    "reversal": 1
+   },
    "best": 3180,
    "max_dist": 0.94,
    "oki": null,
@@ -8583,6 +10782,11 @@
    "seen": 0,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3980,
+     "median": 3980
+    },
     "counter hit": {
      "n": 2,
      "best": 3760,
@@ -8599,13 +10803,46 @@
      "median": 3760
     }
    },
-   "best": 3760,
+   "flagged": {
+    "punish counter": 2,
+    "reversal": 1,
+    "clean hit": 1,
+    "counter hit": 2
+   },
+   "best": 3980,
    "max_dist": 1.2,
    "oki": null,
    "composed_from": "2LP > 2MP > Adamant Flame (M)",
    "super_add": 2000,
+   "super_add_n": 4,
+   "transition_seen": 7
+  },
+  {
+   "route": "2LP > 5LK > Adamant Flame (L) > SA3 Sip of Calamity",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 3,
+     "best": 3800,
+     "median": 3300
+    }
+   },
+   "flagged": {
+    "counter hit": 3
+   },
+   "best": 3800,
+   "max_dist": 1.36,
+   "oki": null,
+   "composed_from": "2LP > 5LK > Adamant Flame (L)",
+   "super_add": 1910,
    "super_add_n": 3,
-   "transition_seen": 5
+   "transition_seen": 4
   },
   {
    "route": "2LP > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -8633,13 +10870,18 @@
      "median": 3760
     }
    },
+   "flagged": {
+    "counter hit": 4,
+    "punish counter": 3,
+    "reversal": 1
+   },
    "best": 3760,
    "max_dist": 1.27,
    "oki": null,
    "composed_from": "2LP > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "2LP > Adamant Flame (L) > SA3 Sip of Calamity",
@@ -8657,12 +10899,42 @@
      "median": 3369
     }
    },
+   "flagged": {
+    "counter hit": 1
+   },
    "best": 3659,
    "max_dist": 1.53,
    "oki": null,
    "composed_from": "2LP > Adamant Flame (L)",
    "super_add": 1889,
    "super_add_n": 4,
+   "transition_seen": 4
+  },
+  {
+   "route": "2LP > 5LK > Adamant Flame (L) > SA3 Sip of Calamity",
+   "starter": "2LP",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 2,
+     "best": 3390,
+     "median": 3345
+    }
+   },
+   "flagged": {
+    "counter hit": 2
+   },
+   "best": 3390,
+   "max_dist": 1.26,
+   "oki": null,
+   "composed_from": "2LP > 5LK > Adamant Flame (L)",
+   "super_add": 1910,
+   "super_add_n": 3,
    "transition_seen": 4
   },
   {
@@ -8680,11 +10952,21 @@
      "best": 3369,
      "median": 3369
     },
+    "punish counter": {
+     "n": 1,
+     "best": 3369,
+     "median": 3369
+    },
     "reversal": {
      "n": 1,
      "best": 3060,
      "median": 3060
     }
+   },
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 1,
+    "reversal": 1
    },
    "best": 3369,
    "max_dist": 0.76,
@@ -8705,28 +10987,33 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 1830,
-     "median": 1830
+     "n": 2,
+     "best": 3007,
+     "median": 2682
     },
     "counter hit": {
      "n": 4,
-     "best": 1890,
-     "median": 1740
+     "best": 2417,
+     "median": 2267
     },
     "punish counter": {
-     "n": 3,
-     "best": 2540,
-     "median": 1410
+     "n": 4,
+     "best": 3067,
+     "median": 2502
     }
    },
-   "best": 2540,
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 4,
+    "clean hit": 2
+   },
+   "best": 3067,
    "max_dist": 1.23,
    "oki": null,
    "composed_from": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 720,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "super_add": 1247,
+   "super_add_n": 2,
+   "transition_seen": 17
   },
   {
    "route": "2LP > 2LK > 2LP > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
@@ -8740,75 +11027,20 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 2390,
-     "median": 2390
+     "best": 2917,
+     "median": 2917
     }
    },
-   "best": 2390,
+   "flagged": {
+    "clean hit": 2
+   },
+   "best": 2917,
    "max_dist": 0.75,
    "oki": null,
    "composed_from": "2LP > 2LK > 2LP > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 720,
-   "super_add_n": 4,
-   "transition_seen": 13
-  },
-  {
-   "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 1464,
-     "median": 1464
-    },
-    "counter hit": {
-     "n": 4,
-     "best": 1524,
-     "median": 1374
-    },
-    "punish counter": {
-     "n": 3,
-     "best": 2174,
-     "median": 1044
-    }
-   },
-   "best": 2174,
-   "max_dist": 1.23,
-   "oki": null,
-   "composed_from": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
-  },
-  {
-   "route": "2LP > 2LK > 2LP > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
-   "starter": "2LP",
-   "position": "corner",
-   "drive": 0,
-   "super": 1,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 2,
-     "best": 2024,
-     "median": 2024
-    }
-   },
-   "best": 2024,
-   "max_dist": 0.75,
-   "oki": null,
-   "composed_from": "2LP > 2LK > 2LP > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
+   "super_add": 1247,
+   "super_add_n": 2,
+   "transition_seen": 17
   },
   {
    "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
@@ -8822,32 +11054,104 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 1680,
-     "median": 1680
+     "best": 2207,
+     "median": 2207
     },
     "counter hit": {
-     "n": 3,
-     "best": 1890,
-     "median": 1740
+     "n": 4,
+     "best": 2417,
+     "median": 2267
     },
     "punish counter": {
      "n": 1,
-     "best": 1890,
-     "median": 1890
+     "best": 2417,
+     "median": 2417
     },
     "reversal": {
      "n": 1,
-     "best": 1890,
-     "median": 1890
+     "best": 2417,
+     "median": 2417
     }
    },
-   "best": 1890,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 4,
+    "reversal": 1,
+    "punish counter": 1
+   },
+   "best": 2417,
    "max_dist": 1.33,
    "oki": null,
    "composed_from": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 720,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "super_add": 1247,
+   "super_add_n": 2,
+   "transition_seen": 17
+  },
+  {
+   "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2149,
+     "median": 1824
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 1559,
+     "median": 1409
+    },
+    "punish counter": {
+     "n": 4,
+     "best": 2209,
+     "median": 1644
+    }
+   },
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 4,
+    "clean hit": 2
+   },
+   "best": 2209,
+   "max_dist": 1.23,
+   "oki": null,
+   "composed_from": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
+   "super_add": 389,
+   "super_add_n": 8,
+   "transition_seen": 20
+  },
+  {
+   "route": "2LP > 2LK > 2LP > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
+   "starter": "2LP",
+   "position": "corner",
+   "drive": 0,
+   "super": 1,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 2,
+     "best": 2059,
+     "median": 2059
+    }
+   },
+   "flagged": {
+    "clean hit": 2
+   },
+   "best": 2059,
+   "max_dist": 0.75,
+   "oki": null,
+   "composed_from": "2LP > 2LK > 2LP > Tatsumaki Zanku-Kyaku (L)",
+   "super_add": 389,
+   "super_add_n": 8,
+   "transition_seen": 20
   },
   {
    "route": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
@@ -8861,32 +11165,38 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 1314,
-     "median": 1314
+     "best": 1349,
+     "median": 1349
     },
     "counter hit": {
-     "n": 3,
-     "best": 1524,
-     "median": 1374
+     "n": 4,
+     "best": 1559,
+     "median": 1409
     },
     "punish counter": {
      "n": 1,
-     "best": 1524,
-     "median": 1524
+     "best": 1559,
+     "median": 1559
     },
     "reversal": {
      "n": 1,
-     "best": 1524,
-     "median": 1524
+     "best": 1559,
+     "median": 1559
     }
    },
-   "best": 1524,
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 4,
+    "reversal": 1,
+    "punish counter": 1
+   },
+   "best": 1559,
    "max_dist": 1.33,
    "oki": null,
    "composed_from": "2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
+   "super_add": 389,
+   "super_add_n": 8,
+   "transition_seen": 20
   },
   {
    "route": "2MK > DRC > 5MP > Viscera Piercer (5MP~MP) > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -8909,13 +11219,16 @@
      "median": 3908
     }
    },
+   "flagged": {
+    "counter hit": 1
+   },
    "best": 4041,
    "max_dist": 0.8,
    "oki": null,
    "composed_from": "2MK > DRC > 5MP > Viscera Piercer (5MP~MP) > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "2MK > DRC > 5MP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -8929,22 +11242,26 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3645,
-     "median": 3645
+     "best": 3760,
+     "median": 3760
     },
     "punish counter": {
      "n": 1,
-     "best": 3745,
-     "median": 3745
+     "best": 3860,
+     "median": 3860
     }
    },
-   "best": 3745,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
+   "best": 3860,
    "max_dist": 1.16,
    "oki": null,
    "composed_from": "2MK > DRC > 5MP > 2HP > Adamant Flame (H)",
-   "super_add": 1495,
-   "super_add_n": 14,
-   "transition_seen": 29
+   "super_add": 1610,
+   "super_add_n": 15,
+   "transition_seen": 31
   },
   {
    "route": "2MK > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -8967,13 +11284,16 @@
      "median": 3660
     }
    },
+   "flagged": {
+    "punish counter": 2
+   },
    "best": 3660,
    "max_dist": 1.28,
    "oki": null,
    "composed_from": "2MK > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "2MK > Adamant Flame (L) > SA3 Sip of Calamity",
@@ -8996,6 +11316,7 @@
      "median": 3399
     }
    },
+   "flagged": {},
    "best": 3399,
    "max_dist": 1.15,
    "oki": null,
@@ -9016,22 +11337,26 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3217,
-     "median": 3217
+     "best": 3285,
+     "median": 3285
     },
     "punish counter": {
      "n": 3,
-     "best": 3317,
-     "median": 3317
+     "best": 3385,
+     "median": 3385
     }
    },
-   "best": 3317,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 2
+   },
+   "best": 3385,
    "max_dist": 1.16,
    "oki": null,
    "composed_from": "2MK > Adamant Flame (H)",
-   "super_add": 1577,
-   "super_add_n": 16,
-   "transition_seen": 29
+   "super_add": 1645,
+   "super_add_n": 17,
+   "transition_seen": 31
   },
   {
    "route": "2MK > DRC > 2MP > 2HP > DRC (burnout) > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
@@ -9054,13 +11379,16 @@
      "median": 3173
     }
    },
+   "flagged": {
+    "counter hit": 1
+   },
    "best": 3173,
    "max_dist": 1.18,
    "oki": null,
    "composed_from": "2MK > DRC > 2MP > 2HP > DRC (burnout) > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L)",
    "super_add": 720,
    "super_add_n": 4,
-   "transition_seen": 13
+   "transition_seen": 17
   },
   {
    "route": "2MK > Gou Hadoken (L) > SA1 Messatsu Gohado",
@@ -9073,15 +11401,19 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 10,
+     "n": 12,
      "best": 2415,
      "median": 2415
     },
     "counter hit": {
-     "n": 7,
+     "n": 8,
      "best": 2515,
      "median": 2515
     }
+   },
+   "flagged": {
+    "counter hit": 8,
+    "clean hit": 10
    },
    "best": 2515,
    "max_dist": 1.29,
@@ -9111,6 +11443,10 @@
      "best": 2515,
      "median": 2515
     }
+   },
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1
    },
    "best": 2515,
    "max_dist": 1.02,
@@ -9146,13 +11482,18 @@
      "median": 4870
     }
    },
+   "flagged": {
+    "counter hit": 1,
+    "clean hit": 1,
+    "punish counter": 1
+   },
    "best": 4870,
    "max_dist": 1.36,
    "oki": null,
    "composed_from": "2MP > 5HP > Adamant Flame (H)",
    "super_add": 2210,
    "super_add_n": 2,
-   "transition_seen": 29
+   "transition_seen": 31
   },
   {
    "route": "2MP > 5HP > Adamant Flame > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -9180,13 +11521,82 @@
      "median": 4870
     }
    },
+   "flagged": {
+    "punish counter": 5,
+    "counter hit": 1
+   },
    "best": 4870,
    "max_dist": 1.36,
    "oki": null,
    "composed_from": "2MP > 5HP > Adamant Flame > Adamant Flame (H)",
    "super_add": 2210,
    "super_add_n": 2,
-   "transition_seen": 29
+   "transition_seen": 31
+  },
+  {
+   "route": "2MP > DRC > 6HP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
+   "starter": "2MP",
+   "position": "corner",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4033,
+     "median": 4033
+    },
+    "punish counter": {
+     "n": 2,
+     "best": 4459,
+     "median": 4306
+    }
+   },
+   "flagged": {
+    "punish counter": 2
+   },
+   "best": 4459,
+   "max_dist": 1.86,
+   "oki": null,
+   "composed_from": "2MP > DRC > 6HP > 2HP > Adamant Flame (H)",
+   "super_add": 1610,
+   "super_add_n": 15,
+   "transition_seen": 31
+  },
+  {
+   "route": "2MP > DRC > 6HP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4459,
+     "median": 4459
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4153,
+     "median": 4153
+    }
+   },
+   "flagged": {
+    "counter hit": 1,
+    "punish counter": 1
+   },
+   "best": 4459,
+   "max_dist": 1.53,
+   "oki": null,
+   "composed_from": "2MP > DRC > 6HP > 2HP > Adamant Flame (H)",
+   "super_add": 1610,
+   "super_add_n": 15,
+   "transition_seen": 31
   },
   {
    "route": "2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -9204,26 +11614,31 @@
      "median": 3880
     },
     "counter hit": {
-     "n": 9,
+     "n": 10,
      "best": 4380,
      "median": 4000
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 4000,
      "median": 4000
     }
+   },
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 7,
+    "punish counter": 2
    },
    "best": 4380,
    "max_dist": 1.82,
    "oki": null,
    "composed_from": "2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
-   "route": "2MP > DRC > 6HP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
+   "route": "2MP > DRC (burnout) > 2MP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
    "starter": "2MP",
    "position": "midscreen",
    "drive": 3,
@@ -9234,22 +11649,53 @@
    "damage": {
     "counter hit": {
      "n": 1,
-     "best": 4344,
-     "median": 4344
+     "best": 3850,
+     "median": 3850
     },
     "punish counter": {
-     "n": 1,
-     "best": 4038,
-     "median": 4038
+     "n": 2,
+     "best": 4289,
+     "median": 4180
     }
    },
-   "best": 4344,
-   "max_dist": 1.53,
+   "flagged": {
+    "counter hit": 1,
+    "punish counter": 2
+   },
+   "best": 4289,
+   "max_dist": 1.49,
    "oki": null,
-   "composed_from": "2MP > DRC > 6HP > 2HP > Adamant Flame (H)",
-   "super_add": 1495,
-   "super_add_n": 14,
-   "transition_seen": 29
+   "composed_from": "2MP > DRC (burnout) > 2MP > 2HP > Adamant Flame (H)",
+   "super_add": 1610,
+   "super_add_n": 15,
+   "transition_seen": 31
+  },
+  {
+   "route": "2MP > DRC > 2MP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
+   "starter": "2MP",
+   "position": "midscreen",
+   "drive": 3,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 4289,
+     "median": 4289
+    }
+   },
+   "flagged": {
+    "punish counter": 2
+   },
+   "best": 4289,
+   "max_dist": 1.79,
+   "oki": null,
+   "composed_from": "2MP > DRC > 2MP > 2HP > Adamant Flame (H)",
+   "super_add": 1610,
+   "super_add_n": 15,
+   "transition_seen": 31
   },
   {
    "route": "2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -9277,95 +11723,16 @@
      "median": 4000
     }
    },
+   "flagged": {
+    "punish counter": 3
+   },
    "best": 4260,
    "max_dist": 1.34,
    "oki": null,
    "composed_from": "2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
-  },
-  {
-   "route": "2MP > DRC (burnout) > 2MP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "counter hit": {
-     "n": 1,
-     "best": 3735,
-     "median": 3735
-    },
-    "punish counter": {
-     "n": 2,
-     "best": 4174,
-     "median": 4065
-    }
-   },
-   "best": 4174,
-   "max_dist": 1.49,
-   "oki": null,
-   "composed_from": "2MP > DRC (burnout) > 2MP > 2HP > Adamant Flame (H)",
-   "super_add": 1495,
-   "super_add_n": 14,
-   "transition_seen": 29
-  },
-  {
-   "route": "2MP > DRC > 2MP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
-   "starter": "2MP",
-   "position": "midscreen",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "punish counter": {
-     "n": 2,
-     "best": 4174,
-     "median": 4174
-    }
-   },
-   "best": 4174,
-   "max_dist": 1.79,
-   "oki": null,
-   "composed_from": "2MP > DRC > 2MP > 2HP > Adamant Flame (H)",
-   "super_add": 1495,
-   "super_add_n": 14,
-   "transition_seen": 29
-  },
-  {
-   "route": "2MP > DRC > 6HP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
-   "starter": "2MP",
-   "position": "corner",
-   "drive": 3,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 3918,
-     "median": 3918
-    },
-    "punish counter": {
-     "n": 1,
-     "best": 4038,
-     "median": 4038
-    }
-   },
-   "best": 4038,
-   "max_dist": 1.86,
-   "oki": null,
-   "composed_from": "2MP > DRC > 6HP > 2HP > Adamant Flame (H)",
-   "super_add": 1495,
-   "super_add_n": 14,
-   "transition_seen": 29
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "2MP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -9379,22 +11746,25 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 2387,
-     "median": 2387
+     "best": 2455,
+     "median": 2455
     },
     "punish counter": {
      "n": 14,
-     "best": 3677,
-     "median": 3677
+     "best": 3745,
+     "median": 3745
     }
    },
-   "best": 3677,
+   "flagged": {
+    "punish counter": 14
+   },
+   "best": 3745,
    "max_dist": 1.82,
    "oki": null,
    "composed_from": "2MP > Adamant Flame (H)",
-   "super_add": 1577,
-   "super_add_n": 16,
-   "transition_seen": 29
+   "super_add": 1645,
+   "super_add_n": 17,
+   "transition_seen": 31
   },
   {
    "route": "2MP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -9408,22 +11778,25 @@
    "damage": {
     "counter hit": {
      "n": 2,
-     "best": 3677,
-     "median": 3437
+     "best": 3745,
+     "median": 3505
     },
     "punish counter": {
      "n": 4,
-     "best": 3677,
-     "median": 3677
+     "best": 3745,
+     "median": 3745
     }
    },
-   "best": 3677,
+   "flagged": {
+    "punish counter": 4
+   },
+   "best": 3745,
    "max_dist": 1.54,
    "oki": null,
    "composed_from": "2MP > Adamant Flame (H)",
-   "super_add": 1577,
-   "super_add_n": 16,
-   "transition_seen": 29
+   "super_add": 1645,
+   "super_add_n": 17,
+   "transition_seen": 31
   },
   {
    "route": "2MP > DRC (burnout) > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
@@ -9441,13 +11814,16 @@
      "median": 3224
     }
    },
+   "flagged": {
+    "punish counter": 1
+   },
    "best": 3365,
    "max_dist": 1.1,
    "oki": null,
    "composed_from": "2MP > DRC (burnout) > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L)",
    "super_add": 720,
    "super_add_n": 4,
-   "transition_seen": 13
+   "transition_seen": 17
   },
   {
    "route": "2MP > DRC (burnout) > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
@@ -9461,17 +11837,20 @@
    "damage": {
     "punish counter": {
      "n": 2,
-     "best": 2999,
-     "median": 2858
+     "best": 3013,
+     "median": 2872
     }
    },
-   "best": 2999,
+   "flagged": {
+    "punish counter": 1
+   },
+   "best": 3013,
    "max_dist": 1.1,
    "oki": null,
    "composed_from": "2MP > DRC (burnout) > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
+   "super_add": 368,
+   "super_add_n": 7,
+   "transition_seen": 20
   },
   {
    "route": "2MP > Gou Hadoken (L) > SA1 Messatsu Gohado",
@@ -9488,6 +11867,9 @@
      "best": 2775,
      "median": 2775
     }
+   },
+   "flagged": {
+    "counter hit": 1
    },
    "best": 2775,
    "max_dist": 1.53,
@@ -9513,10 +11895,14 @@
      "median": 2775
     },
     "punish counter": {
-     "n": 1,
+     "n": 2,
      "best": 2775,
      "median": 2775
     }
+   },
+   "flagged": {
+    "punish counter": 2,
+    "counter hit": 1
    },
    "best": 2775,
    "max_dist": 1.33,
@@ -9541,6 +11927,9 @@
      "best": 2875,
      "median": 2875
     }
+   },
+   "flagged": {
+    "counter hit": 2
    },
    "best": 2875,
    "max_dist": 0.78,
@@ -9576,13 +11965,16 @@
      "median": 3500
     }
    },
+   "flagged": {
+    "punish counter": 1
+   },
    "best": 5210,
    "max_dist": 0.85,
    "oki": null,
    "composed_from": "5HK > 2HP > Adamant Flame (H)",
    "super_add": 2210,
    "super_add_n": 2,
-   "transition_seen": 29
+   "transition_seen": 31
   },
   {
    "route": "5HK > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -9600,13 +11992,16 @@
      "median": 4620
     }
    },
+   "flagged": {
+    "counter hit": 2
+   },
    "best": 4620,
    "max_dist": 1.56,
    "oki": null,
    "composed_from": "5HK > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "5HP > DRC > 6HP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -9619,23 +12014,32 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 4424,
-     "median": 4424
+     "n": 2,
+     "best": 4539,
+     "median": 4386
     },
     "counter hit": {
      "n": 1,
-     "best": 4584,
-     "median": 4584
+     "best": 4699,
+     "median": 4699
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4699,
+     "median": 4699
     }
    },
-   "best": 4584,
-   "max_dist": 1.25,
+   "flagged": {
+    "punish counter": 1,
+    "clean hit": 1
+   },
+   "best": 4699,
+   "max_dist": 1.51,
    "oki": null,
    "composed_from": "5HP > DRC > 6HP > 2HP > Adamant Flame (H)",
-   "super_add": 1495,
-   "super_add_n": 14,
-   "transition_seen": 29
+   "super_add": 1610,
+   "super_add_n": 15,
+   "transition_seen": 31
   },
   {
    "route": "5HP > Adamant Flame > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -9653,13 +12057,16 @@
      "median": 4550
     }
    },
+   "flagged": {
+    "punish counter": 4
+   },
    "best": 4550,
    "max_dist": 1.43,
    "oki": null,
    "composed_from": "5HP > Adamant Flame > Adamant Flame (H)",
    "super_add": 2210,
    "super_add_n": 2,
-   "transition_seen": 29
+   "transition_seen": 31
   },
   {
    "route": "5HP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -9673,27 +12080,32 @@
    "damage": {
     "clean hit": {
      "n": 2,
-     "best": 3757,
-     "median": 3757
+     "best": 3825,
+     "median": 3825
     },
     "counter hit": {
-     "n": 1,
-     "best": 3917,
-     "median": 3917
+     "n": 2,
+     "best": 3985,
+     "median": 3468
     },
     "punish counter": {
      "n": 2,
-     "best": 3917,
-     "median": 3307
+     "best": 3985,
+     "median": 3375
     }
    },
-   "best": 3917,
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 2,
+    "clean hit": 1
+   },
+   "best": 3985,
    "max_dist": 1.31,
    "oki": null,
    "composed_from": "5HP > Adamant Flame (H)",
-   "super_add": 1577,
-   "super_add_n": 16,
-   "transition_seen": 29
+   "super_add": 1645,
+   "super_add_n": 17,
+   "transition_seen": 31
   },
   {
    "route": "5HP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -9707,27 +12119,32 @@
    "damage": {
     "clean hit": {
      "n": 5,
-     "best": 3757,
-     "median": 3757
+     "best": 3825,
+     "median": 3825
     },
     "counter hit": {
-     "n": 5,
-     "best": 3917,
-     "median": 3917
+     "n": 6,
+     "best": 3985,
+     "median": 3985
     },
     "punish counter": {
      "n": 6,
-     "best": 3917,
-     "median": 3917
+     "best": 3985,
+     "median": 3985
     }
    },
-   "best": 3917,
+   "flagged": {
+    "punish counter": 6,
+    "clean hit": 2,
+    "counter hit": 2
+   },
+   "best": 3985,
    "max_dist": 1.45,
    "oki": null,
    "composed_from": "5HP > Adamant Flame (H)",
-   "super_add": 1577,
-   "super_add_n": 16,
-   "transition_seen": 29
+   "super_add": 1645,
+   "super_add_n": 17,
+   "transition_seen": 31
   },
   {
    "route": "5HP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
@@ -9750,13 +12167,14 @@
      "median": 3326
     }
    },
+   "flagged": {},
    "best": 3838,
    "max_dist": 1.46,
    "oki": null,
    "composed_from": "5HP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L)",
    "super_add": 720,
    "super_add_n": 4,
-   "transition_seen": 13
+   "transition_seen": 17
   },
   {
    "route": "5HP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
@@ -9770,22 +12188,23 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 3472,
-     "median": 3472
+     "best": 3486,
+     "median": 3486
     },
     "counter hit": {
      "n": 1,
-     "best": 2960,
-     "median": 2960
+     "best": 2974,
+     "median": 2974
     }
    },
-   "best": 3472,
+   "flagged": {},
+   "best": 3486,
    "max_dist": 1.46,
    "oki": null,
    "composed_from": "5HP > DRC > 6HP > 2HP > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
+   "super_add": 368,
+   "super_add_n": 7,
+   "transition_seen": 20
   },
   {
    "route": "5HP > Gou Hadoken (L) > SA1 Messatsu Gohado",
@@ -9807,6 +12226,9 @@
      "best": 3015,
      "median": 3015
     }
+   },
+   "flagged": {
+    "counter hit": 1
    },
    "best": 3015,
    "max_dist": 1.36,
@@ -9837,13 +12259,18 @@
      "median": 3159
     },
     "punish counter": {
-     "n": 2,
+     "n": 3,
      "best": 3159,
      "median": 3159
     }
    },
+   "flagged": {
+    "punish counter": 3,
+    "clean hit": 2,
+    "counter hit": 2
+   },
    "best": 3159,
-   "max_dist": 1.51,
+   "max_dist": 1.79,
    "oki": null,
    "composed_from": "5LK > Adamant Flame (L)",
    "super_add": 1889,
@@ -9861,18 +12288,22 @@
    "killed": 0,
    "damage": {
     "counter hit": {
-     "n": 3,
+     "n": 4,
      "best": 3159,
      "median": 3159
     },
     "punish counter": {
-     "n": 1,
+     "n": 3,
      "best": 3159,
      "median": 3159
     }
    },
+   "flagged": {
+    "punish counter": 3,
+    "counter hit": 1
+   },
    "best": 3159,
-   "max_dist": 1.45,
+   "max_dist": 1.71,
    "oki": null,
    "composed_from": "5LK > Adamant Flame (L)",
    "super_add": 1889,
@@ -9889,6 +12320,11 @@
    "seen": 0,
    "killed": 0,
    "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 3700,
+     "median": 3700
+    },
     "counter hit": {
      "n": 1,
      "best": 3760,
@@ -9900,13 +12336,18 @@
      "median": 3942
     }
    },
+   "flagged": {
+    "clean hit": 1,
+    "counter hit": 1,
+    "reversal": 1
+   },
    "best": 3942,
    "max_dist": 1.12,
    "oki": null,
    "composed_from": "5LP > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "5LP > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -9929,13 +12370,17 @@
      "median": 3760
     }
    },
+   "flagged": {
+    "counter hit": 2,
+    "punish counter": 2
+   },
    "best": 3760,
    "max_dist": 1.37,
    "oki": null,
    "composed_from": "5LP > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "5LP > 2MK > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -9953,13 +12398,16 @@
      "median": 3594
     }
    },
+   "flagged": {
+    "punish counter": 2
+   },
    "best": 3680,
    "max_dist": 1.37,
    "oki": null,
    "composed_from": "5LP > 2MK > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "5MK > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -9977,13 +12425,48 @@
      "median": 4120
     }
    },
+   "flagged": {
+    "counter hit": 1
+   },
    "best": 4120,
    "max_dist": 1.38,
    "oki": null,
    "composed_from": "5MK > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
+  },
+  {
+   "route": "5MP > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 1,
+     "best": 4260,
+     "median": 4260
+    },
+    "counter hit": {
+     "n": 4,
+     "best": 4380,
+     "median": 4380
+    }
+   },
+   "flagged": {
+    "counter hit": 4
+   },
+   "best": 4380,
+   "max_dist": 1.03,
+   "oki": null,
+   "composed_from": "5MP > 2MP > Adamant Flame (M)",
+   "super_add": 2000,
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "5MP > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -10006,42 +12489,17 @@
      "median": 4380
     }
    },
+   "flagged": {
+    "counter hit": 3,
+    "punish counter": 1
+   },
    "best": 4380,
    "max_dist": 1.12,
    "oki": null,
    "composed_from": "5MP > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
-  },
-  {
-   "route": "5MP > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
-   "starter": "5MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 3,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 1,
-     "best": 4260,
-     "median": 4260
-    },
-    "counter hit": {
-     "n": 3,
-     "best": 4380,
-     "median": 4380
-    }
-   },
-   "best": 4380,
-   "max_dist": 1.03,
-   "oki": null,
-   "composed_from": "5MP > 2MP > Adamant Flame (M)",
-   "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "5MP > Viscera Piercer (5MP~MP) > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -10059,18 +12517,53 @@
      "median": 3860
     },
     "counter hit": {
-     "n": 2,
+     "n": 4,
      "best": 4340,
-     "median": 4160
+     "median": 4340
     }
+   },
+   "flagged": {
+    "counter hit": 3
    },
    "best": 4340,
    "max_dist": 1.18,
    "oki": null,
    "composed_from": "5MP > Viscera Piercer (5MP~MP) > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
+  },
+  {
+   "route": "5MP > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
+   "starter": "5MP",
+   "position": "corner",
+   "drive": 0,
+   "super": 2,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "clean hit": {
+     "n": 3,
+     "best": 3607,
+     "median": 3607
+    },
+    "counter hit": {
+     "n": 3,
+     "best": 4227,
+     "median": 3727
+    }
+   },
+   "flagged": {
+    "clean hit": 2
+   },
+   "best": 4227,
+   "max_dist": 0.83,
+   "oki": null,
+   "composed_from": "5MP > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
+   "super_add": 1247,
+   "super_add_n": 2,
+   "transition_seen": 17
   },
   {
    "route": "5MP > 2LP > Adamant Flame (L) > SA3 Sip of Calamity",
@@ -10088,6 +12581,9 @@
      "median": 3840
     }
    },
+   "flagged": {
+    "counter hit": 5
+   },
    "best": 3840,
    "max_dist": 0.94,
    "oki": null,
@@ -10097,7 +12593,7 @@
    "transition_seen": 4
   },
   {
-   "route": "5MP > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
+   "route": "5MP > 2LP > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
    "starter": "5MP",
    "position": "corner",
    "drive": 0,
@@ -10107,23 +12603,27 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 3080,
-     "median": 3080
+     "n": 4,
+     "best": 3587,
+     "median": 3587
     },
     "counter hit": {
-     "n": 3,
-     "best": 3700,
-     "median": 3200
+     "n": 4,
+     "best": 3707,
+     "median": 3707
     }
    },
-   "best": 3700,
-   "max_dist": 0.83,
+   "flagged": {
+    "counter hit": 4,
+    "clean hit": 4
+   },
+   "best": 3707,
+   "max_dist": 0.99,
    "oki": null,
-   "composed_from": "5MP > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 720,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "composed_from": "5MP > 2LP > Tatsumaki Zanku-Kyaku (L)",
+   "super_add": 1247,
+   "super_add_n": 2,
+   "transition_seen": 17
   },
   {
    "route": "5MP > 2LP > 5LK > Adamant Flame (L) > SA3 Sip of Calamity",
@@ -10140,6 +12640,9 @@
      "best": 3660,
      "median": 3425
     }
+   },
+   "flagged": {
+    "counter hit": 1
    },
    "best": 3660,
    "max_dist": 0.7,
@@ -10160,52 +12663,26 @@
    "killed": 0,
    "damage": {
     "clean hit": {
-     "n": 1,
-     "best": 2714,
-     "median": 2714
+     "n": 3,
+     "best": 2749,
+     "median": 2749
     },
     "counter hit": {
      "n": 3,
-     "best": 3334,
-     "median": 2834
+     "best": 3369,
+     "median": 2869
     }
    },
-   "best": 3334,
+   "flagged": {
+    "clean hit": 2
+   },
+   "best": 3369,
    "max_dist": 0.83,
    "oki": null,
    "composed_from": "5MP > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
-  },
-  {
-   "route": "5MP > 2LP > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
-   "starter": "5MP",
-   "position": "corner",
-   "drive": 0,
-   "super": 2,
-   "stocks": 0,
-   "seen": 0,
-   "killed": 0,
-   "damage": {
-    "clean hit": {
-     "n": 4,
-     "best": 3060,
-     "median": 3060
-    },
-    "counter hit": {
-     "n": 4,
-     "best": 3180,
-     "median": 3180
-    }
-   },
-   "best": 3180,
-   "max_dist": 0.99,
-   "oki": null,
-   "composed_from": "5MP > 2LP > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 720,
-   "super_add_n": 4,
-   "transition_seen": 13
+   "super_add": 389,
+   "super_add_n": 8,
+   "transition_seen": 20
   },
   {
    "route": "5MP > 2LP > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
@@ -10219,22 +12696,26 @@
    "damage": {
     "clean hit": {
      "n": 4,
-     "best": 2694,
-     "median": 2694
+     "best": 2729,
+     "median": 2729
     },
     "counter hit": {
      "n": 4,
-     "best": 2814,
-     "median": 2814
+     "best": 2849,
+     "median": 2849
     }
    },
-   "best": 2814,
+   "flagged": {
+    "counter hit": 4,
+    "clean hit": 4
+   },
+   "best": 2849,
    "max_dist": 0.99,
    "oki": null,
    "composed_from": "5MP > 2LP > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
+   "super_add": 389,
+   "super_add_n": 8,
+   "transition_seen": 20
   },
   {
    "route": "6HP > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -10252,13 +12733,16 @@
      "median": 4620
     }
    },
+   "flagged": {
+    "punish counter": 2
+   },
    "best": 4620,
    "max_dist": 0.86,
    "oki": null,
    "composed_from": "6HP > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "6HP > Kikoku Combination (6HP~6HP) > Gou Shoryuken (L) > SA3 Sip of Calamity",
@@ -10276,13 +12760,16 @@
      "median": 4147
     }
    },
+   "flagged": {
+    "clean hit": 7
+   },
    "best": 4147,
    "max_dist": 1.16,
    "oki": null,
    "composed_from": "6HP > Kikoku Combination (6HP~6HP) > Gou Shoryuken (L)",
    "super_add": 2323,
    "super_add_n": 5,
-   "transition_seen": 30
+   "transition_seen": 35
   },
   {
    "route": "6MP > 5MK > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -10305,13 +12792,17 @@
      "median": 3624
     }
    },
+   "flagged": {
+    "clean hit": 2,
+    "counter hit": 1
+   },
    "best": 4360,
    "max_dist": 0.75,
    "oki": null,
    "composed_from": "6MP > 5MK > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "Adamant Flame (H) > 4HK > Gou Hadoken > DR > 5HP > Adamant Flame > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -10325,17 +12816,20 @@
    "damage": {
     "punish counter": {
      "n": 3,
-     "best": 5118,
-     "median": 5118
+     "best": 5233,
+     "median": 5233
     }
    },
-   "best": 5118,
+   "flagged": {
+    "punish counter": 3
+   },
+   "best": 5233,
    "max_dist": 0.7,
    "oki": null,
    "composed_from": "Adamant Flame (H) > 4HK > Gou Hadoken > DR > 5HP > Adamant Flame > Adamant Flame (H)",
-   "super_add": 1495,
-   "super_add_n": 14,
-   "transition_seen": 29
+   "super_add": 1610,
+   "super_add_n": 15,
+   "transition_seen": 31
   },
   {
    "route": "Demon Raid > Demon Blade Kick (L) > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -10358,13 +12852,16 @@
      "median": 4260
     }
    },
+   "flagged": {
+    "punish counter": 1
+   },
    "best": 4260,
    "max_dist": 1.21,
    "oki": null,
    "composed_from": "Demon Raid > Demon Blade Kick (L) > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "Demon Raid > Demon Blade Kick (L) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA2 Empyrean's End",
@@ -10387,13 +12884,17 @@
      "median": 2250
     }
    },
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
    "best": 2250,
    "max_dist": 1.27,
    "oki": null,
    "composed_from": "Demon Raid > Demon Blade Kick (L) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
    "super_add": 720,
    "super_add_n": 4,
-   "transition_seen": 13
+   "transition_seen": 17
   },
   {
    "route": "Demon Raid > Demon Blade Kick (L) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L) > SA1 Messatsu Gohado",
@@ -10407,22 +12908,26 @@
    "damage": {
     "clean hit": {
      "n": 1,
-     "best": 1744,
-     "median": 1744
+     "best": 1758,
+     "median": 1758
     },
     "punish counter": {
      "n": 1,
-     "best": 1884,
-     "median": 1884
+     "best": 1898,
+     "median": 1898
     }
    },
-   "best": 1884,
+   "flagged": {
+    "clean hit": 1,
+    "punish counter": 1
+   },
+   "best": 1898,
    "max_dist": 1.27,
    "oki": null,
    "composed_from": "Demon Raid > Demon Blade Kick (L) > 2LP > 5LK > Tatsumaki Zanku-Kyaku (L)",
-   "super_add": 354,
-   "super_add_n": 6,
-   "transition_seen": 19
+   "super_add": 368,
+   "super_add_n": 7,
+   "transition_seen": 20
   },
   {
    "route": "Zanku Hadoken (H) > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -10440,13 +12945,16 @@
      "median": 3720
     }
    },
+   "flagged": {
+    "counter hit": 2
+   },
    "best": 3720,
    "max_dist": 1.61,
    "oki": null,
    "composed_from": "Zanku Hadoken (H) > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "Zanku Hadoken (M) > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
@@ -10469,13 +12977,44 @@
      "median": 3516
     }
    },
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
    "best": 3880,
    "max_dist": 1.43,
    "oki": null,
    "composed_from": "Zanku Hadoken (M) > 2MP > Adamant Flame (M)",
    "super_add": 2000,
-   "super_add_n": 3,
-   "transition_seen": 5
+   "super_add_n": 4,
+   "transition_seen": 7
+  },
+  {
+   "route": "j.HK > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
+   "starter": "j.HK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "punish counter": {
+     "n": 2,
+     "best": 5210,
+     "median": 5210
+    }
+   },
+   "flagged": {
+    "punish counter": 2
+   },
+   "best": 5210,
+   "max_dist": 0.71,
+   "oki": null,
+   "composed_from": "j.HK > 2HP > Adamant Flame (H)",
+   "super_add": 2210,
+   "super_add_n": 2,
+   "transition_seen": 31
   },
   {
    "route": "j.HP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -10493,13 +13032,16 @@
      "median": 5210
     }
    },
+   "flagged": {
+    "punish counter": 3
+   },
    "best": 5210,
    "max_dist": 1.12,
    "oki": null,
    "composed_from": "j.HP > 2HP > Adamant Flame (H)",
    "super_add": 2210,
    "super_add_n": 2,
-   "transition_seen": 29
+   "transition_seen": 31
   },
   {
    "route": "j.HP > 2HP > Adamant Flame (H) > SA3 Sip of Calamity",
@@ -10522,13 +13064,16 @@
      "median": 4410
     }
    },
+   "flagged": {
+    "punish counter": 1
+   },
    "best": 4410,
    "max_dist": 0.69,
    "oki": null,
    "composed_from": "j.HP > 2HP > Adamant Flame (H)",
    "super_add": 2210,
    "super_add_n": 2,
-   "transition_seen": 29
+   "transition_seen": 31
   },
   {
    "route": "j.LK > 2LP > Adamant Flame (L) > SA3 Sip of Calamity",
@@ -10551,6 +13096,10 @@
      "median": 3690
     }
    },
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 2
+   },
    "best": 3690,
    "max_dist": 0.24,
    "oki": null,
@@ -10558,6 +13107,39 @@
    "super_add": 1910,
    "super_add_n": 3,
    "transition_seen": 4
+  },
+  {
+   "route": "j.MK > 2MP > Adamant Flame (M) > SA3 Sip of Calamity",
+   "starter": "j.MK",
+   "position": "midscreen",
+   "drive": 0,
+   "super": 3,
+   "stocks": 0,
+   "seen": 0,
+   "killed": 0,
+   "damage": {
+    "counter hit": {
+     "n": 1,
+     "best": 4600,
+     "median": 4600
+    },
+    "punish counter": {
+     "n": 1,
+     "best": 4260,
+     "median": 4260
+    }
+   },
+   "flagged": {
+    "punish counter": 1,
+    "counter hit": 1
+   },
+   "best": 4600,
+   "max_dist": 1.49,
+   "oki": null,
+   "composed_from": "j.MK > 2MP > Adamant Flame (M)",
+   "super_add": 2000,
+   "super_add_n": 4,
+   "transition_seen": 7
   },
   {
    "route": "j.MK > 2MP > Adamant Flame (L) > SA3 Sip of Calamity",
@@ -10575,6 +13157,7 @@
      "median": 4020
     }
    },
+   "flagged": {},
    "best": 4020,
    "max_dist": 0.72,
    "oki": null,
