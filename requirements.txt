@@ -4,3 +4,6 @@ obsws-python
 python-dotenv
 # Optional: page checks (tools/check_page.py)
 playwright
+
+# Tests (py tools/cli.py test):
+pytest
