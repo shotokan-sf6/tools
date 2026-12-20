@@ -2,6 +2,24 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-19 (DB lock wait list and backup retention, mid-set character switch, round win chance, Quick reads fixes)
+- Reports: the neutral and oki coaching sections name each player column by its own `label`, else its own player, instead of the report subject's name; labels with brackets are no longer cut short in the button tables (T-142).
+- T-150: the sf6.db writer lock gets a wait list with automatic hand-over (short jobs first, then the yielding batch, then waiting long jobs), and `db lock acquire LABEL --short --wait` (10-minute cap). Batches (queue run, reanalyze, the package backfills) offer the lock at a clean point every 25 sets or 10 minutes. There's one full backup per lock window, and none for short jobs. Backup retention is now: today all, 3 a day for 3 days, 1 a day for 14 days, the first of each month forever, within a 30 GB budget. The publish auto-prunes only after the first manual `--apply`. The publish build reads a `VACUUM INTO` temp copy and needs no lock; the hourly publish skips while a long job holds the lock, but not for a short hold.
+- Mid-set character switch (T-152): a set's character per player is now the one played most games (ties to the first), not game 1's; the ingest warns on a switch; migration 0027 recomputes stored sets; new `shotokan/chars.py`; the MR step takes MR start / end from the set's character and observes no MR change across a switch; the 2HP flow (okiflow) and the report sections `hardest_matchups` / `matchups` count by each game's character; tests `test_set_main_char.py`.
+- Round win chance (T-12 step 2): new `shotokan/winchance.py`. It gives P(win the round) from one game-state timeline row at read time, from health, Drive, burnout, super, corner and round / game point. It is state only and antisymmetric, so the two players' chances add up to 1.
+- New weights file `winchance_weights.json` (versioned). The new commands are `cli.py winchance fit [--since DATE] [--dry]` and `cli.py winchance show SET_KEY [--game N]`.
+  - `fit` uses mirrored rows, weights each round once and runs a 5-fold CV grouped by set. It prints log loss, Brier and ECE against a health-only baseline.
+  - `show` prints the per-round line and the 3 biggest swings per game (combo, burnout, super, wake-up).
+- Game-state timeline: ticks every second over the whole round (`TICK_UNDER` 40 -> 100). Run `cli.py timeline backfill` to bring older sets up to date.
+- Tests: `test_winchance.py` (antisymmetry, monotonic in health, swing sign, game point, fit round-trip) and `test_timeline_ticks.py` (full-round ticks).
+- quick_review_reads (T-153): "Counter hits in pressure" (habit and story row) counts only counter hits in the player's pressure (it counted every counter hit and punish counter in the set); punish counters in pressure are named apart in the fix text.
+- quick_review_reads (T-153): the "N anti-airs" story row is Worked well only with a real edge (no fewer anti-airs than the opponent, an anti-air rate on free jump-ins at the pool median or better and no worse than the opponent's); never beside the "Anti-airs X vs Y" leak.
+- quick_review_reads (T-153): "Throws landed" is a strength only when the throws outnumber the opponent's techs; the Drive Rush leak drops "Raw" (it counts every Drive Rush hit); the summary finding and read evidence say "Counter hits + punish counters".
+- tests: test_quick_reads_t153.py (8 tests on a hand-built set).
+- New `py tools\cli.py reads regen [--sets KEY,...] [--dry]` (`shotokan/readsregen.py`): re-writes the generated Quick reads and habits of every stored set whose rows were all generated (source label kept; hand-written reads, Full / Tournament sets and review_docs untouched), as a long job under the T-150 lock rules (session lock, one backup, a chunk per set), and prints rows changed / added / removed per habit; `--dry` runs on a temp copy.
+- quick_review_reads: the "Hit out of your Drive Rush or Drive Impact" leak, its fix and training block now come out; its key didn't match the analyzer's lens name "Drive Rush / Impact checked".
+- Removed `ranked_build.py` (the retired quick-dashboard's ranked-set builder, unused) and `SHOTOKAN_RANKED_DIR` from `.env.example`; a test checks nothing in tools/ names it.
+
 ## 2026-12-18 (Terry Burning Knuckle labels, relabel-aware capture extras)
 - Terry: 214LP (Quick Burn) is now labelled 'Burning Knuckle (Quick Burn) (L)' / '(OD)', beside Burning Knuckle (M) / (H) / (OD) (T-140, Sean). The frame data aliases and `invuln.NAME_ALIASES` follow.
 - capture_extras redoes a game when either character's labels change. Migration 0026 adds `capture_extras_done.labels`, the per-character `label_signature`, so a relabel no longer needs `extras --force` (T-140).

@@ -232,7 +232,7 @@ When a player has history in the database, the dashboard compares this set with 
 | `tools/archetype_calibrate.py` | Calibrates the generated archetype reads from the pool (without you) and rewrites every Quick set's read; `--dry` prints the split first. |
 | `tools/corner_time.py` | Corner time per round from a capture (also run by the analyzer); `--backfill` fills `corner_time` and the stats for sets already in the database. |
 | `tools/full_review_fireball_drive_rush.py` | Fireball Drive Rush value per character and player (damage both ways, Drive cost, mixup after a blocked button, round win rates). |
-| `tools/quick_review_reads.py`, `overview_from_db.py`, `profiles_from_db.py`, `sf6db_export.py`, `ranked_build.py` | Build dashboard datasets, overviews and player profiles from the database. The quick-dashboard they fed is retired ([archive](docs/archive/quick-dashboard.md)); `quick_review_reads.py --write-reads` is still run after a Quick review to write its reads and habits to the database. |
+| `tools/quick_review_reads.py`, `overview_from_db.py`, `profiles_from_db.py`, `sf6db_export.py` | Build dashboard datasets, overviews and player profiles from the database. The quick-dashboard they fed is retired ([archive](docs/archive/quick-dashboard.md)); `quick_review_reads.py --write-reads` is still run after a Quick review to write its reads and habits to the database. |
 | `tools/standalone.py`, `standalone_head.html`, `standalone_shim.js`, `summary_md.py`, `check_page.py` | Offline HTML copies of dashboards, summaries and page checks. |
 | `tools/drive_contact.py`, `drive_measure.py` | Drive gauge measurement helpers. |
 | `tools/base_damage.json`, `tools/enums.json` | Base damage per move and the game enums the analyzer reads. |
@@ -252,7 +252,6 @@ No script has a machine-specific path in its code. They read environment variabl
 | `SHOTOKAN_REPLAYS` | Capture files and videos | `$SHOTOKAN_HOME/replays` |
 | `SHOTOKAN_DB` | The history database | `$SHOTOKAN_HOME/history/sf6.db` |
 | `SHOTOKAN_CAPTURE_DIRS` | Extra folders to search for captures (`;`-separated on Windows) | none |
-| `SHOTOKAN_RANKED_DIR` | `ranked_build.py`'s working folder | `$SHOTOKAN_HOME/ranked` |
 | `SF6_MOVES` | Move-name files (`data/sf6_moves` from the mods repo) | none (action IDs instead of names) |
 
 ### Player
@@ -262,7 +261,7 @@ The player in focus (you) is set once, not in code. `tools/paths.py` reads `SHOT
 {"player_name": ".shog", "other_names": ["shog"], "cfn_id": "1307078698", "main_character": "Cammy", "control": "Classic"}
 ```
 
-`player_name` is your in-game name; `other_names` lists names you've used before (full_review_decision_presses.py counts them as you); `cfn_id` is your Buckler short ID. The Claude plugin's setup skill writes this file. Tools that need a player (`shared_core_db.py history`, `profiles_from_db.py`, `quick_review_reads.py`, `overview_from_db.py`, `ranked_build.py`, `spectra_backfill.py`, `full_review_decision_presses.py`) use it when you don't pass one, and stop with a clear message when neither is set. `batch/buckler_replays.py` uses `cfn_id` when no CFN ID is given. Reviewing someone else: pass their name (`--player`, `--me`) as before.
+`player_name` is your in-game name; `other_names` lists names you've used before (full_review_decision_presses.py counts them as you); `cfn_id` is your Buckler short ID. The Claude plugin's setup skill writes this file. Tools that need a player (`shared_core_db.py history`, `profiles_from_db.py`, `quick_review_reads.py`, `overview_from_db.py`, `spectra_backfill.py`, `full_review_decision_presses.py`) use it when you don't pass one, and stop with a clear message when neither is set. `batch/buckler_replays.py` uses `cfn_id` when no CFN ID is given. Reviewing someone else: pass their name (`--player`, `--me`) as before.
 
 Captures are found by replay ID or file name in those folders, as `.json` or `.json.gz`, so a capture path stored in the database on another machine still resolves. The batch recorder reads the same `SHOTOKAN_HOME` / `SHOTOKAN_REPLAYS` from `batch/.env` (`REPLAYS_DIR` still works). Paths in the docs and skills, like `D:\SF6-Claude-Coaching`, are examples.
 
