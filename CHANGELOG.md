@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-20 (T-158: block punishes wording; mid-range punish windows internal)
+- "Block punishes" instead of "close punishes" in the metric labels (close_punish_pct, close_punish_mv_pct, punish_windows_close[_mv]; ids unchanged), with the block punish / whiff punish definitions in the meanings; ranged (mid) block punish metrics stay internal (metrics.INTERNAL: left out of reports' group tables) and the generated Quick reads name them only as a leak ("Unsafe moves at range not punished", 5+ windows, at most 1 in 10 punished) (T-158).
+
 ## 2026-12-20 (Overnight batch 2026-12-20: T-105, T-138, T-141, T-145, T-146, T-148, T-149, T-151, T-155)
 - Patch eras for the combo route libraries (T-105): `combo_library.py` writes each route's `patches` (uses per patch), `by_patch` (per-patch damage, kills, reach when two or more patches saw it) and the file's `patch_order`. The lethal check and the punish starter check judge each game against its own patch's routes: a route seen only on a later patch doesn't apply, and a route last seen before the patch still counts, marked "not seen since the patch" (it might have changed). New `lethal_chances.route_patch` / `route_stale` (migration 0029). The 2MK~Drive Rush break-even file gets per-patch entries (`_patches`, `_patch_order`); the analyzer reads the set's patch entry and marks a carried one.
 - Code gate (T-138): `code land` merges an approved live change in other lines three ways against `orig\` (an unapproved live change, overlapping or touching changes, the same insertion in two places or mixed line endings still refuse), and gives a staged migration named for its ticket (`NNNN_tNNN_name.py` / `.sql`) the next free number, rewriting the references to the old number (the migration's own file, and its file name elsewhere). The approval fingerprint is unchanged.
