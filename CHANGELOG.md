@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-20 (T-159, T-160, T-161: safe by spacing, lights thrown, findings by patch)
+- Safe by spacing (T-159): internal attacker metrics `unsafe_at_range_pct` (share of the player's blocked -5-or-worse moves within close / mid range that ended at mid range, the same line as the mid block-punish windows) and `unsafe_at_range_punished_pct` (how often those got punished), counters `unsafe_blocked` / `unsafe_at_range` / `unsafe_at_range_punished` from `punish.attacker_counts` in the ingest's set_stats and `punish rescore`; tests in tests/test_unsafe_at_range_t159.py.
+- Lights thrown (T-160): `shotokan/lightsthrown.py` and the ingest step `lightsthrown` (set_stats / game_stats `lights_thrown`, internal per-round metric): 5LP / 2LP / 5LK / 2LK pressed on wake-up or after blocking that got thrown, likely Drive Rush and Drive Parry grabs left out; Quick reads habit "<move> on wake-up got thrown N times" at 3+ in a set, for either player; tests in tests/test_lights_thrown_t160.py.
+- Migration 0030 backfills both counter families from sf6.db (about 3 s). (T-159)
+- `findings recount --by-patch` (T-161): the winner-vs-loser table per patch era (sets.patch; a set spanning two patches split by games.patch over game_stats), then the measures whose winner-higher share moved 8+ points between consecutive eras (100+ sets on both sides); tests in tests/test_findings_by_patch_t161.py.
+
 ## 2026-12-20 (T-158: block punishes wording; mid-range punish windows internal)
 - "Block punishes" instead of "close punishes" in the metric labels (close_punish_pct, close_punish_mv_pct, punish_windows_close[_mv]; ids unchanged), with the block punish / whiff punish definitions in the meanings; ranged (mid) block punish metrics stay internal (metrics.INTERNAL: left out of reports' group tables) and the generated Quick reads name them only as a leak ("Unsafe moves at range not punished", 5+ windows, at most 1 in 10 punished) (T-158).
 
