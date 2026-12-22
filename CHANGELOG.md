@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-22 (Guard type per move and low / overhead starter metrics (T-173))
+- Guard type per move (T-173): `shotokan/guard.py` and `cli.py guard build FAT_JSON | show CHAR | backfill | coverage` read each move's guard (low / mid / overhead / throw / none, the first hit's, with a jump flag for air moves) from the FAT app's `atkLvl` into an internal `guard` key of the local frame data (never shipped); new column `hits.starter_guard` (migration `0034_t173_starter_guard`, ingest step `guard`); metrics `low_starts`, `low_start_damage`, `overhead_starts`, `overhead_start_damage` (ground overheads, jump-ins left out).
+
 ## 2026-12-22 (prompt audit fixes; one more local skill)
 - shared-core-review: the backup text follows the one-backup-per-lock-window rule (T-150): a batch or chain backs up once at its start, a single-set ingest takes no full backup (its review export is the restore path), and `cli.py db backup LABEL` takes an extra one by hand. Removes the old "backs up unless a backup is under 2 hours old" claim.
 - Skills: one more player-preference skill (`shotokan-coach-*`) listed as LOCAL in `shotokan/skills.py`, so it is never exported.
