@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-22 (prompt audit fixes; one more local skill)
+- shared-core-review: the backup text follows the one-backup-per-lock-window rule (T-150): a batch or chain backs up once at its start, a single-set ingest takes no full backup (its review export is the restore path), and `cli.py db backup LABEL` takes an extra one by hand. Removes the old "backs up unless a backup is under 2 hours old" claim.
+- Skills: one more player-preference skill (`shotokan-coach-*`) listed as LOCAL in `shotokan/skills.py`, so it is never exported.
+
 ## 2026-12-22 (T-167: oki first press, real meaty timing, 12-frame oki window)
 - Oki strings (T-167): the first real press of an oki string is kind `first press` (was `meaty`, which marked the first press whatever its timing); new `oki_strings.wake_active` (first active frame minus the defender's first free frame; startup from the wiki `frames`, else the measured move reference by move id) and `oki_strings.meaty` (active on or before the first free frame and still active on it); only a first press active within 12 frames of the wake-up (`shared_core_turns.OKI_WINDOW`) is oki, later strings are dropped and their presses can be pressure strings or pokes; metrics `oki_meaty`, `oki_first_timed`, `oki_meaty_pct`; migration `0033_t167_first_press` renames stored rows; old analyzer output is renamed on a re-store.
 
