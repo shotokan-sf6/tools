@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-22 (Queue planner groups sets per player pair; queue regroup; subfolder IDs and logs (T-175, T-176))
+- queue plan groups each player pair's games on their own (both CFN IDs + characters, battle type), so other players' games in between no longer split a set; a pair's run ends at a gap over 5 minutes (30 in a custom room; uploads inside a set are 1-5 minutes apart, rematches after a decided set 6-10) or at 3 ranked games; untimed sets are grouped within the pair and marked `"untimed": true` (T-175).
+- New `queue regroup RUN_DIR [--apply] | --scan`: re-plans an ingested run with the per-pair rule; the dry run lists the sets whose grouping changes (`regroup.json`), `--apply` exports the old sets' review layer, deletes them and writes `regroup\sets.json` for `queue run` with fresh blind predictions; groups touching a Full / excluded set or a decided ranked set are held, and `--scan --held-out FILE` lists them in one file (T-175).
+- `store.delete_set` also clears the set's games from `capture_extras_done`, so a deleted set re-ingested with other games gets its press outcomes and fireball rushes back (T-175).
+- `battle_log_times` reads battle logs (`*.json`) and `ids_*.txt` in `tools\batch` subfolders, and `queue plan --ids-file` reads that file's timestamp comments wherever it is (T-176). (T-175)
+
 ## 2026-12-22 (Guard type per move and low / overhead starter metrics (T-173))
 - Guard type per move (T-173): `shotokan/guard.py` and `cli.py guard build FAT_JSON | show CHAR | backfill | coverage` read each move's guard (low / mid / overhead / throw / none, the first hit's, with a jump flag for air moves) from the FAT app's `atkLvl` into an internal `guard` key of the local frame data (never shipped); new column `hits.starter_guard` (migration `0034_t173_starter_guard`, ingest step `guard`); metrics `low_starts`, `low_start_damage`, `overhead_starts`, `overhead_start_damage` (ground overheads, jump-ins left out).
 
