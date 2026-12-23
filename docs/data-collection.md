@@ -16,7 +16,7 @@ Related documents:
 | Step | Tool | Output |
 |---|---|---|
 | Find replay IDs | `batch/buckler_replays.py` (a player's battle log on Buckler) | `ids_<CFN ID>.txt` (+ optional JSON with players, characters, MR, round results) |
-| Play and record them | `batch/batch_record.py` + `batch_replays.lua` (in game) + OBS | `<ID>.mp4` |
+| Play and record them | `batch/batch_record.py` + `batch_replays.lua` (in game) + OBS; `--no-obs` = fast, no video | `<ID>.mp4` |
 | Capture every frame | `capture_replay.lua` (in game, runs during any replay) | `<ID>.json` (gzip it: `<ID>.json.gz`) |
 | Analyze | `tools/shared_core_analyze.py OUTDIR FOCUS_PLAYER FT2 capture...` | hits, combos, presses, punish and whiff windows, jump-ins, report.md |
 | Store | `tools/shared_core_db.py ingest DB OUTDIR META.json` | SQLite database |
@@ -41,10 +41,21 @@ The in-game scripts are in the [mods repo](https://github.com/shotokan-sf6/mods)
   don't print it first: it gives results away (we did this once).
 
 ## 3. Recording
-- One replay takes about 2.5-3 minutes with intros and menus, so 100 replays is 4-5 hours. Recorded IDs are skipped on a rerun.
+- With OBS one replay takes about 2.5-3 minutes with intros and menus, so 100 replays is 4-5 hours. Without video (`--no-obs`) it
+  takes about a minute, so 100 replays is under 2 hours. Recorded IDs are skipped on a rerun.
+- **Why no-video recording can be fast (2026-12-23).** Speeding up the game's clock would lose data: a script that reads once per drawn frame misses
+  the battle frames in between. So the capture script reads inside the game's own battle loop, once per battle frame, and lets
+  the game run up to 15 of them before it draws. In our tests every field was the same as in normal-speed captures during the fight. The end of each round and the
+  time after a K.O. stay at normal speed: fast-forward there made the game wait longer before the next round.
+- **Check a capture before you trust it.** A replay is the game playing the inputs again, and now and then it ends up in another
+  fight than the match ("drift"). It was seen after 25 or more replays in one game session, and a restart cured it. The capture looks normal,
+  so compare it with the replay's own data: `RoundInfo[n].SAGaugeStart` holds both super gauges at the *end* of round n, despite its name.
+  Read it when the match starts: the game writes into `RoundInfo` while it plays. `batch/capture_check.py` does this for every
+  capture, plus who has health left and, in fast captures, the round's length, missing frames and failed readings.
+- Write into each capture which script version and mode made it. We didn't until version 4.0, which made older problems hard to trace.
 - The batch script presses keys in the game: keep the mouse pointer off the game window (menus follow the pointer) and don't play
   while it runs. Only one run at a time.
-- OBS is optional (`--no-obs` captures only). Videos are about 140 MB each; captures about 20 MB raw and 0.4 MB gzipped (about
+- OBS is optional. Videos are about 140 MB each; captures about 20 MB raw and 0.4 MB gzipped (about
   50x smaller), so gzip captures as soon as they're filed.
 - A replay left before the end never saves (the capture only writes at match end) and its frames are thrown away.
 
@@ -65,6 +76,8 @@ Each of these cost us a wrong number at some point.
 - Positions are fixed point: divide by 6,553,600. **2 units = 1 training-room square**; walls are at about ±7.65.
 - Gauges: Drive and super are 10,000 a bar (Drive 60,000 = 6 bars). Life is 10,000 for most characters.
 - `round` is 0-based in frames; `round_timer` is the clock the players see (99 down), which is what to quote ("R2 @77").
+- Two captures of the same replay can differ by a few frames right after each K.O. (drawn-frame reading). Compare them by round and
+  `stage_timer`, never by frame index.
 - Frames with no change are dropped (pauses, hitstop), so count time with `stage_timer` / `round_timer`, not frame indexes.
 - Live play is `fight_st == 4`; round intros and KO / outro frames are other values. Filter to live play for corner time,
   burnouts and punish windows.
@@ -168,10 +181,10 @@ Many characters have a resource that changes what combos and set-ups are possibl
 - C. Viper: her super jumps aren't counted as jumps, and her Drive Rush isn't labelled, so her jump and Drive Rush numbers are wrong.
 
 **Game state not in the capture**
-- `finish_type` (how a round ended: KO, time out, Critical Art, perfect...) isn't mapped to names yet.
+- `finish_type` (how a round ended) is only partly mapped: 6 super art, 7 Critical Art, 3 likely time over.
 - `margin_frame`, the `stance` values and most of `damage_info` haven't been worked out.
-- Projectiles: the work-slot dump is experimental and isn't read by the analyzer, so fireball hits are only seen through the
-  attacker's action, and a projectile's position and timing aren't used (for example to judge fireball spacing).
+- Projectiles: captures from script versions before 4.0 hold only the first 16 objects of each round. The game gives every object
+  a new slot until the round is over, and we read 16 slots, so long rounds with many fireballs lack the later ones.
 - Hitboxes and hurtboxes aren't captured. `box_probe.lua` measures them per character in training mode, but only Cammy, Mai and
   Luke are done; the rest use reach estimated from hits that connected.
 
