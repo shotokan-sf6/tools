@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-23 (T-179, T-180, T-181, T-186: wiki values out of the snapshot, economy counters, Capcom frame data)
+- Docs (T-179): ARCHITECTURE.md "Frame data: ours vs internal" says which wiki values sf6.db keeps in the copied tables and how the site snapshot leaves them out; the diagram's publish node says so too.
+- T-181: economy counters (shotokan/economy.py, ingest step `economy`, migration 0035): Drive / OD / super bars spent, Drive lost and gained on block, press share, damage dealt by situation and lost rounds with full super (round loser from the round results) are registry metrics over stored counters instead of page formulas; `metric_defs.internal` flags metrics.INTERNAL for the site and MCP.
+- T-180: the mr-band report's oki section reads our measured move property reference (move_frames.json): "Startup / on block (measured)", a dash where samples are too few; no wiki frame values in generated reports. (T-181)
+- Capcom's official frame data as an internal source (T-186): `shotokan/capcom.py` builds `frame_data/capcom/<char>.json` from a browser scrape of streetfighter.com (kept local, never synced); `cli.py framedata capcom-build / capcom-match / capcom-diff / capcom-guard / lookup`; `framedata.lookup` gives measured > Capcom > wiki; guard type reads Capcom's Properties ahead of FAT; `guard show` no longer crashes.
+
 ## 2026-12-22 (Queue planner groups sets per player pair; queue regroup; subfolder IDs and logs (T-175, T-176))
 - queue plan groups each player pair's games on their own (both CFN IDs + characters, battle type), so other players' games in between no longer split a set; a pair's run ends at a gap over 5 minutes (30 in a custom room; uploads inside a set are 1-5 minutes apart, rematches after a decided set 6-10) or at 3 ranked games; untimed sets are grouped within the pair and marked `"untimed": true` (T-175).
 - New `queue regroup RUN_DIR [--apply] | --scan`: re-plans an ingested run with the per-pair rule; the dry run lists the sets whose grouping changes (`regroup.json`), `--apply` exports the old sets' review layer, deletes them and writes `regroup\sets.json` for `queue run` with fresh blind predictions; groups touching a Full / excluded set or a decided ranked set are held, and `--scan --held-out FILE` lists them in one file (T-175).
