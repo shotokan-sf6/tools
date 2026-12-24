@@ -4,6 +4,7 @@ Notable changes to the SHOTOKAN review tooling and skills, newest first. Every p
 
 ## 2026-12-24 (README thanks)
 - README: thanks to Satorha, Schmiddy, DoYouWannaTaste, Cheez and Exous for their feedback and help testing SHOTOKAN.
+- README: one more thank-you, for technical support and resources.
 
 ## 2026-12-24 (Hands-off batches, faster round endings, Ed's Flicker, players who changed name, lengths end with the round)
 - T-192: special strengths on Classic sides no longer depend on the capture playing the special's OD version: `shared_core_analyze.map_strength_names` takes "comes in strengths" per character and special from the move id map (`frame_data/action_ids.json`: a raw name whose ids are pinned to 2+ different strengths), unioned with the capture's own sign as before; Elena's Spinning Scythe / Rhino Horn, Luke's Sand Blast, Ryu's Tatsumaki, C.Viper's Burn Kick and about 90 more specials now get L / M / H from the button in every capture; Modern sides, OD and normals unchanged; tests `test_special_strength_map_t192.py`; ARCHITECTURE.md updated.
