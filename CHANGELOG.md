@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-24 (Replays from the main menu with an optional add-on, check of hand-made copies)
+- T-207: `batch_record.py --start search|menu`. The search stays the default; `menu` needs an optional local add-on that isn't part of the tools, and says so when it isn't there. `hands_off.py` switches an add-on's scripts together with ours. A replay the game doesn't start this way isn't counted as failed.
+- T-207: `code check` also compares the copies made by hand (the batch and game scripts) with ours and names those that differ, and fails when a file marked as local only is in a repo folder. `code sync` never writes such a file. `code ship` lists each check under its own name.
+- `export_moves.lua` reads the character names from `char_names.json`, like the copy in the mods repo. (T-207)
+- `batch\buckler_replays.py` and `batch\buckler_ranking.py` brought up to date (the POST route for phase MR, T-190). (T-207)
+
 ## 2026-12-24 (README thanks)
 - README: thanks to Satorha, Schmiddy, DoYouWannaTaste, Cheez and Exous for their feedback and help testing SHOTOKAN.
 - README: one more thank-you, for technical support and resources.

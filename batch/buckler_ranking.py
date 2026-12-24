@@ -90,9 +90,9 @@ def slim(row):
 
 
 class Puller:
-    def __init__(self, cookie, delay, raw):
+    def __init__(self, cookie, delay, raw, build=True):
         self.cookie, self.delay, self.raw = cookie, delay, raw
-        self.bid, self.first = build_id(cookie), True
+        self.bid, self.first = (build_id(cookie) if build else None), True   # build=False: API-only callers (T-190 phase MR)
         self.requests, self.retries, self.rate_limited, self.t0 = 0, 0, 0, time.time()
 
     # Pacing (shog, 2026-12-09: spread the ~94 calls out, watch for rate limiting): each request waits delay + up to 1 s of jitter.
@@ -101,11 +101,15 @@ class Puller:
     BACKOFF = (20, 60)
 
     def get(self, url):
+        return self.call(lambda: get(url(), self.cookie))
+
+    def call(self, fn):
+        """fn() (one Buckler request) with the retry and rate-limit policy above; get() and the phase MR pull (T-190) use it."""
         tries = 0
         while True:
             self.requests += 1
             try:
-                return get(url(), self.cookie)
+                return fn()
             except (BucklerError, OSError) as e:   # OSError: timeouts and connection errors (urllib's URLError is one)
                 msg = str(e) if isinstance(e, BucklerError) else f"Connection {type(e).__name__}: {e}"
                 if msg == "stale-build":
