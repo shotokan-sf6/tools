@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-24 (README thanks)
+- README: thanks to Satorha, Schmiddy, DoYouWannaTaste, Cheez and Exous for their feedback and help testing SHOTOKAN.
+
 ## 2026-12-24 (Hands-off batches, faster round endings, Ed's Flicker, players who changed name, lengths end with the round)
 - T-192: special strengths on Classic sides no longer depend on the capture playing the special's OD version: `shared_core_analyze.map_strength_names` takes "comes in strengths" per character and special from the move id map (`frame_data/action_ids.json`: a raw name whose ids are pinned to 2+ different strengths), unioned with the capture's own sign as before; Elena's Spinning Scythe / Rhino Horn, Luke's Sand Blast, Ryu's Tatsumaki, C.Viper's Burn Kick and about 90 more specials now get L / M / H from the button in every capture; Modern sides, OD and normals unchanged; tests `test_special_strength_map_t192.py`; ARCHITECTURE.md updated.
 - T-192 (second part): the strength label's "comes in strengths" gate is the same on Classic and Modern sides, so a Modern side's special takes its strength from the move id map in every capture (the input is still never read); specials the map knows as one version whatever the button (`shared_core_analyze.map_one_version`: A.K.I.'s Sinister Slide, Blanka's Electric Thunder, Kimberly's Sprint, E. Honda's Sumo Step, Ed's Psycho Spark, Dee Jay's Jus Cool, M. Bison's Head Press and others) no longer read (L) / (M) / (H) in some captures and plain in others; a follow-up its own button picks (`button_followup`: Elena's Leopard Snap / Mallet Smash, Yasmine's Ulan / Kulog) no longer takes the starter's strength; tests `test_special_strength_gate_t192b.py`; ARCHITECTURE.md updated.

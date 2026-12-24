@@ -269,4 +269,5 @@ Captures are found by replay ID or file name in those folders, as `.json` or `.j
 A note from .shog, who made SHOTOKAN:
 - My training partners in the AZFGC (Arizona FGC).
 - The Newbie Fight Club players, for helping beta test SHOTOKAN.
+- Satorha, Schmiddy, DoYouWannaTaste, Cheez and Exous, for their feedback and help testing SHOTOKAN.
 - E.X. Dojo, for data gathering, discussion and training.
