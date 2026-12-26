@@ -2,6 +2,21 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-26 (Automatic import from a second PC, faster reviews, Ryu's Denjin Charge)
+- T-242: Ryu's moves done with a Denjin Charge are moves of their own: Hadoken (Denjin) (H) / (OD), Hashogeki (Denjin) (H) / (OD), SA1 Shinku Hadoken (Denjin), SA2 Shin Hashogeki (Denjin). They get their own startup and block advantage (Hashogeki (H): 20 frames instead of 30; Hadoken (H): -1 on block instead of -9). A plain one right after a charged one keeps its own strength.
+- T-242: `denjin_charge.py` reads the charge from the move ids (gained at the end of Denjin Charge, one at most, used up by a charged move, gone at the end of the round); `combo_routes.stocks_before` is 0 / 1 for Ryu.
+- T-242: the lethal check suggests a charged route only when Ryu had the charge, and never the plain version while the charge was there (the game does the charged one). The combo sheet has a "Denjin routes" section.
+- T-242: `punish rescore --sets KEY,...`.
+- After updating: `frames build`, re-analyze the Ryu sets with a charge, `combo_library.py DB Ryu`, `lethal_check.py` and `punish rescore` on the Ryu sets, `reanalyze --post`. (T-242)
+- T-244: `inbox pull` fetches finished captures from another PC's shared folder (`capture_shares` in `shotokan.json`), checks each one against its sidecar's hash and files it; every 10 minutes with `batch\pc2_import.ps1`. It only reads over there, never replaces a capture that is here (`--differs` lists the ones that are not the same), and has switches (`--off`, `--reviews-off`), `--dry` and `--status`.
+- T-244: `review-lists approve | status | hold | release | cancel`: Quick reviews start by themselves for a list with a stored approval, once it is complete; your own games, unfinished sets and sets to split are left to you. New tables `review_lists` and `review_list_ids` (migration, both empty).
+- T-244: `inbox import`: one damaged capture no longer stops the others (it is named, and the command ends with exit code 1).
+- T-230: `bundle export --folder DIR`; it prints the folder it looks in, and 0 captures is an error instead of an empty zip. (T-244)
+- `queue run` rebuilds the personal baseline, combo sheets and archetypes once, after its last set, instead of after every set (T-245): about 10 s a set instead of 60. A stopped run leaves `sf6.db.global-pending`; the next queue run, `review ingest`, `publish auto` or `queue finish` (new) does the rebuild, and the site is not built before that.
+- Faster per-set steps with the same results: per-set `game_stats` statements use the replay IDs, `history` reads the played times in one query, only the info block of a capture is read for the manifest and the ingest, Buckler battle logs are read once, quick_review_reads runs in the queue's process. (T-245)
+- `queue run --workers N` (3 by default; 0 = one set at a time as before) analyzes predicted sets in worker processes while one process predicts and stores them in order (T-245): about 2 s a set, same tables. A worker refuses a set whose blind prediction isn't stored. A worker that hangs or dies is replaced and logged, and a set someone else ingested meanwhile is left as it is.
+- `capturefacts.py` reads each capture once for every ingest step, shared by `queue run` and `reanalyze`; `reanalyze` no longer reads the captures again for Drive Impacts, extras and behaviour counts. (T-245)
+
 ## 2026-12-26 (Lethal check: okizeme helps links, not cancels; two coaching rules)
 - T-239: an okizeme hit gives links +4 but not cancels, Drive Rush cancels or target combos, which start at contact and get what the hit type gives (Terry 2MP > Power Charge (H) is no longer suggested on an okizeme counter hit). After a raw Drive Rush or perfect parry everything still gets +4. One rule (`combo_efficiency.start_cond`, `Links.works`) for the lethal check, the efficiency table and the combo sheets; when a route drops out, the next one that works is suggested.
 - T-239: what an opening needs is still learned without okizeme hits, so no opening's requirement changes (the efficiency table's per-route `requires` does, where an okizeme cancel now stands under its hit type). After updating run `combo_library.py DB --all`, `lethal_check.py DB --all`, then `character_combos.py DB`.
