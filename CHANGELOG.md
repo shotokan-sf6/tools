@@ -2,6 +2,14 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-26 (Lethal check: okizeme helps links, not cancels; two coaching rules)
+- T-239: an okizeme hit gives links +4 but not cancels, Drive Rush cancels or target combos, which start at contact and get what the hit type gives (Terry 2MP > Power Charge (H) is no longer suggested on an okizeme counter hit). After a raw Drive Rush or perfect parry everything still gets +4. One rule (`combo_efficiency.start_cond`, `Links.works`) for the lethal check, the efficiency table and the combo sheets; when a route drops out, the next one that works is suggested.
+- T-239: what an opening needs is still learned without okizeme hits, so no opening's requirement changes (the efficiency table's per-route `requires` does, where an okizeme cancel now stands under its hit type). After updating run `combo_library.py DB --all`, `lethal_check.py DB --all`, then `character_combos.py DB`.
+- T-239: "Missed lethals: super left unspent" no longer counts misses where the route taken did spend a super (a broken pattern never matched). About 10% fewer.
+- `shotokan/skills.py`: one more local-only skill listed. (T-239)
+- T-239: `combos/*.json` rebuilt with the sets added since.
+- T-239: skills: `sf6-coach-shog` gets two rules, a meaty button pays through links and not cancels, and when to spend super that doesn't kill (SA3 on a solid confirm in a round that would end the game). `sf6-character-notes` gets `meaty-links.md`, the links that combo almost only on okizeme, by character.
+
 ## 2026-12-25 (Lethal check: combos only on the hits they work from)
 - T-238: the lethal check no longer offers combos that need a punish counter or counter hit on a weaker hit (Terry 2MP > Power Charge (H)). A button cancelled into a special is timed from the frame data (startup against the hitstun left at the cancel) and checked against where the link has been landed; target combos too (Sagat 2MP > Tiger Slash needs a punish counter); links the frame data can't judge go by their uses. A special's own follow-up and a target combo's later hits are natural (`movelabels.parents`). Older captures' estimated hit types, oki, Drive Rush (raw, or cancelled from an earlier button), perfect parry, install and stun starts don't count as proof.
 - T-238: one rule (`combo_efficiency.Links`) for the lethal check, the light confirms, the efficiency table and the combo sheets. `combos/<char>.json` carries the counts as `links`: rebuild with `combo_library.py DB --all`, then `lethal_check.py DB --all` and `character_combos.py DB`.
