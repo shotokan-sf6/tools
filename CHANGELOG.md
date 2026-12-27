@@ -2,6 +2,24 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-27 (Whiff lengths, knockdown advantage, repeated moves in combos)
+- One press is one press (T-263): a normal that finishes its whiff on a second action id (Cammy 2MP, Sagat 2MP and about 75 more) no longer counts as two pokes. A whiff punished in its recovery is one `got punish counter` row. Whiff rates of pokes drop, net damage per poke no longer counts a punish twice, and a blocked normal with a second id no longer reads as the attacker going on.
+- New: `turns backfill [--read]` recounts the oki strings, pressure strings, pokes and after-block rows, and the steps that read them, from the captures without a full re-analysis; it resumes and holds the database only while it writes (`shotokan/turnsfill.py`; `turns_backfill.py` is a wrapper now). (T-263)
+- A whiff is as long as its own let-go (T-264): whiff-punish windows run to the real end of the whiff (many normals recover 1-8 frames later when they touch nothing), so more of them reach the 15 frames that count as a chance; the 15-frame floor is unchanged. Whiffs that finish on an unnamed action id are counted too.
+- A whiffed 2MK's own recovery no longer reads as a cancel, or as another 2MK (C. Viper, Ed, Elena, Blanka, Marisa). (T-264)
+- Frame data: a normal's total frames when it whiffs, hits and is blocked (`len_whiff`, `len_hit`, `len_block`), from 10+ presses agreeing 90%+; `total` no longer reads the whiff's length for normals that are often cancelled. Drill dummies wait out a whiffed button's whiff length. (T-264)
+- The frame data cross-check compares a reference's total and recovery with ours on whiff, hit and block, and withholds the lengths when none matches. (T-264)
+- `turns backfill` recounts the whiff windows, the length facts and the 2MK count in the same pass; run `frames build` after it. (T-264)
+- Zangief's j.2HP and Ed's 5[HP] are one press on their second action id. (T-264)
+- Combo routes: a move used twice in a row is two steps (two Psycho Uppercuts, 2LP > 2LP > a special); a later part or a later hit of one use still isn't (T-267). `py tools\cli.py routes backfill` puts the repeats back into the stored routes from the captures. (T-265)
+- Ed's Kill Switch Break (6P after 11-12 frames of Kill Rush) and Kill Switch Chaser (13 or more) are two moves with their own names, startup and block advantage (T-265). `combo_routes` keeps the Kill Rush frame and the opponent's height before the rush (`kill_rush_frame`, `kill_rush_height`; migration 0038).
+- `reanalyze --char NAME`: every set with one character, after a change to its move names. (T-265)
+- Knockdown advantage no longer depends on what the attacker does next (T-266): a special the game gives an unusual name (Ed's Kill Rush and Flicker, Ken's run, E. Honda's, Jamie's, M. Bison's and Ingrid's specials) counts as a new move, and so does the same move again right after itself. It read up to 50 frames too low (Ed's Psycho Blitz (H) +9 before Kill Rush, +40 before anything else).
+- It also no longer ends too early on a later part of the same move, which read too high: Blanka Ball (H) +30 (was +66), Electric Thunder +39 (was +54), Ken's level 2 +36 (was +109), C. Viper's Burn Kick, Lily's Condor Dive, Cammy's OD Cannon Spike. (T-266)
+- Safe jump availability, the first oki choice, the knockdown advantage per move and the Drive counted into a combo follow the corrected frame. (T-266)
+- When the attacker cancels the knockdown move into something that keeps them busy (Cammy's Swing Combination into a Hooligan), the combo keeps the advantage they really had, marked `kd_busy`, and the knockdown advantage of the move and of the route (move table, combo libraries, combo efficiency) leaves it out; with only cancelled uses it shows nothing. An attacker hit or thrown before they were free has no knockdown advantage. Migration 0039. (T-266)
+- New `hits backfill [--read | --set KEY] [--workers N] [--again]`: recounts these numbers for the stored combos from the captures, without a re-analysis; labels and routes stay. (T-266)
+
 ## 2026-12-27 (Metric descriptions without a personal name)
 - T-268: metric descriptions no longer carry a personal name; a test keeps it that way.
 
