@@ -2,6 +2,25 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-27 (Full re-read: throw techs on wake-up, knockdown advantage without freezes, measured startups)
+- Active on wake-up and Active under pressure (T-250): how often a player does something other than block or wait at a real decision on defense, by kind of choice (reversal, Drive Reversal, button, throw tech, Drive Parry, back dash, jump, Drive Impact). New `activity.py`, ingest step `activity`, `cli.py activity show / backfill`.
+- `after_block` stores the frames to the attacker's next contact and the gap before the next strike (`next_contact`, `gap`). Gaps of 1 or 2 frames have their own rate: reversals through them. Needs one `reanalyze` for older sets. (T-250)
+- These metrics are internal: publishing takes their counters out of the copy the site is built from. (T-250)
+- T-251: a move's measured startup no longer comes from stray contacts. The player's own projectile landing while the next button came out was counted as that button's hit (Terry's 5HK read 3 frames, it's 12; 5HP 4, it's 9; Mai's 6MP 4, it's 20). Those contacts are left out now, and a startup needs 5% of the move's contacts, or two on Capcom's own frame.
+- T-251: a super's projectile startup counts from after the flash (Ryu's SA1: 7, was 64), a Drive Reversal's leaves its flash out (20, was 24), an OD move whose second button came a frame late counts as the OD version, and a move that hits before its object appears starts with the hit (M. Bison's Backfist Combo).
+- T-251: a measured startup more than 2 frames from Capcom's stays out of `move_frames.json` with a mark (`startup_doubt`: the object appears long before it hits, another version's startup, or no known cause), so readers get Capcom's.
+- T-251: Capcom's row for a move is found by the move's own name before its input: air moves, follow-ups and OD versions that share an input no longer read another move's numbers (Ken's OD Kazekama: 6, not Jinrai's 13).
+- T-251: a startup or damage that equals Capcom's is shown even when the wiki or FAT gives another version's number (Lily's wind Condor Spire (H): 17; most of Jamie's damages, which FAT lists 10% low).
+- After updating: `frames backfill`, `frames build`, then the steps in the ticket's after.md. (T-251)
+- T-254: a throw tech on wake-up counts as a throw tech. When the throw was already on the player, the capture shows only the hold, and the wake-up option read "block". Also fixed: an action after a moment of standing guard, a parry on the first frame, a press that was counter-hit at once, and a button that turned into a throw tech.
+- T-248: knockdown advantage no longer counts the freeze of the attacker's Drive Rush (10 frames) or super, in `knockdowns` and `hits`, for every character. Safe-jump chances follow. (T-254)
+- T-255: an invincible wake-up reversal that beats a meaty has the lens "Own offense beaten by an invincible reversal", not "Whiff punished". The generated habit "Whiffed buttons punished" leaves out throws and throw techs, which have their own habits. (T-254)
+- Whiff punishes leave out throws: a punished throw or throw tech has its own lens ("Whiffed throw punished", "Throw tech punished"), so `wp_hits`, the sweep and slide shares and the "Whiff punished" damage no longer count them. (T-254)
+- The safe-jump check no longer reads some landed throws as teched. (T-254)
+- `reanalyze --strict`: every other set is done, then exit 5 when a set failed. (T-254)
+- The style label "Reversal gambler" is now "Reversal-happy", same rule. (T-254)
+- After updating: `frames backfill`, `frames build`, `reanalyze` for every set, `frames build`. (T-254)
+
 ## 2026-12-26 (Automatic import from a second PC, faster reviews, Ryu's Denjin Charge)
 - T-242: Ryu's moves done with a Denjin Charge are moves of their own: Hadoken (Denjin) (H) / (OD), Hashogeki (Denjin) (H) / (OD), SA1 Shinku Hadoken (Denjin), SA2 Shin Hashogeki (Denjin). They get their own startup and block advantage (Hashogeki (H): 20 frames instead of 30; Hadoken (H): -1 on block instead of -9). A plain one right after a charged one keeps its own strength.
 - T-242: `denjin_charge.py` reads the charge from the move ids (gained at the end of Denjin Charge, one at most, used up by a charged move, gone at the end of the round); `combo_routes.stocks_before` is 0 / 1 for Ryu.
