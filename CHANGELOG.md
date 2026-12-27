@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-27 (Metric descriptions without a personal name)
+- T-268: metric descriptions no longer carry a personal name; a test keeps it that way.
+
 ## 2026-12-27 (Full re-read: throw techs on wake-up, knockdown advantage without freezes, measured startups)
 - Active on wake-up and Active under pressure (T-250): how often a player does something other than block or wait at a real decision on defense, by kind of choice (reversal, Drive Reversal, button, throw tech, Drive Parry, back dash, jump, Drive Impact). New `activity.py`, ingest step `activity`, `cli.py activity show / backfill`.
 - `after_block` stores the frames to the attacker's next contact and the gap before the next strike (`next_contact`, `gap`). Gaps of 1 or 2 frames have their own rate: reversals through them. Needs one `reanalyze` for older sets. (T-250)
