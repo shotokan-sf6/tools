@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-28 (Manual: ordinary words that are also player names)
+- The public manual no longer replaces ordinary words, characters and moves that a player happens to be named after (Over, Power, Sagat, ...), and such a name no longer stops a publish. Other player names are still replaced and checked (T-282).
+
 ## 2026-12-28 (Blanka notes: which blocked specials to punish)
 - Blanka notes in `sf6-character-notes` corrected: blocked heavy and OD Blanka Balls are rarely punished (3 of 1,046), and the move once listed as the most punished ball is OD Vertical Rolling (181 of 200 blocked).
 
