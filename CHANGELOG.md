@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-27 (The pause after a round when the game draws faster (T-227))
+- T-227: capture_replay.lua v4.4 (mods repo): the pause after a round keeps its length when the game draws more than 60 frames a second; at 60 and below nothing changes. `info.capture.draw_rate` holds the drawn frames a second of the match. Batch README, ARCHITECTURE.md and tests updated.
+
 ## 2026-12-27 (Faster recording without OBS (T-227))
 - T-227: recordings without OBS are fast in three more places: before a super ending until the super starts (`super-live`), 80 frames of the last round's K.O. (`last-ko`), and from the end of the match to the result menu once the capture is saved (`after-match`). About 6 to 7 seconds less a replay by our estimate. `batch_record.py --without NAME` leaves one out. Needs capture_replay.lua v4.3; an older script records as before and the run says so.
 - T-227: Critical Arts longer than 600 battle frames (C.Viper, Juri, Manon) no longer start while the game is still fast: the script looks at the last 700 frames.
