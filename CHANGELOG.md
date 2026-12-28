@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-27 (Faster recording without OBS (T-227))
+- T-227: recordings without OBS are fast in three more places: before a super ending until the super starts (`super-live`), 80 frames of the last round's K.O. (`last-ko`), and from the end of the match to the result menu once the capture is saved (`after-match`). About 6 to 7 seconds less a replay by our estimate. `batch_record.py --without NAME` leaves one out. Needs capture_replay.lua v4.3; an older script records as before and the run says so.
+- T-227: Critical Arts longer than 600 battle frames (C.Viper, Juri, Manon) no longer start while the game is still fast: the script looks at the last 700 frames.
+- T-227: `capture_status.json` names the last saved capture (`saved`, `saved_at`). `capture_check.py` prints which faster parts were on and where a round went back to normal speed.
+
 ## 2026-12-27 (Whiff lengths, knockdown advantage, repeated moves in combos)
 - One press is one press (T-263): a normal that finishes its whiff on a second action id (Cammy 2MP, Sagat 2MP and about 75 more) no longer counts as two pokes. A whiff punished in its recovery is one `got punish counter` row. Whiff rates of pokes drop, net damage per poke no longer counts a punish twice, and a blocked normal with a second id no longer reads as the attacker going on.
 - New: `turns backfill [--read]` recounts the oki strings, pressure strings, pokes and after-block rows, and the steps that read them, from the captures without a full re-analysis; it resumes and holds the database only while it writes (`shotokan/turnsfill.py`; `turns_backfill.py` is a wrapper now). (T-263)
