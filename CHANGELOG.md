@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-28 (Findings recount: count every wording of a right prediction)
+- `cli.py findings recount`: the prediction line counts every wording of a right call and leaves ungraded sets out; it read about a point too low (T-284).
+
 ## 2026-12-28 (Manual: ordinary words that are also player names)
 - The public manual no longer replaces ordinary words, characters and moves that a player happens to be named after (Over, Power, Sagat, ...), and such a name no longer stops a publish. Other player names are still replaced and checked (T-282).
 
