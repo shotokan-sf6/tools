@@ -2,6 +2,15 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-27 (Blanka's rolls by move id, and more drill options)
+- Blanka's rolls are named by move id (T-274): the landing of a blocked Vertical Rolling no longer reads as Blanka Ball, the bounce of a Blanka Ball no longer as Vertical Rolling, and Backstep Rolling's own roll no longer as a plain Blanka Ball, at every strength. A roll counts as one use (it counted again at each part with another name), also when it is pressed straight out of the roll before, each with its own strength (such a roll was missing from usage, strings and some combo routes), and a blocked roll has its block punish window (it had none, so punishing it counted nowhere). Wild Hunt (H) no longer starts as Blanka Ball (H), and the follow-up roll after SA2 is its own move in the frame table. Stored sets need `reanalyze --live --char Blanka`, then `frames build`.
+- Tests that a player held by a super isn't credited with the animation they are held in, and that Sagat's 5MK target combo reads 5MK~HK; the old Sagat name is gone from the analyzer's table (T-275). (T-274)
+- `focus --json` prints the tracker as data, with `--peers` too; before, only `--set` read the flag (T-276). (T-274)
+- `drill neutral` (T-278): `--dr-button B` picks the button after the raw Drive Rush, and the extra `normal` with `--normal B` records one ground normal of your choice (weight 1), for a slow overhead such as Kimberly 4HK; it walks in far enough to reach you. A button without frame data on that character is refused.
+- `drill neutral` (T-278, T-189): the dummy moves the way the players who tested it liked. Every attack is recorded as move, attack, move, walks end in a crouch block, and forward and back walks cancel out over the random picks, so the dummy no longer creeps in (calculated drift under 1 square a minute for most characters with the recordings that are on, at most about 2; before, 11 to 33 for the two characters measured). The notes give the calculated pace and drift.
+- `drill neutral` (T-278): the description says how to answer the extras that are on: anti-air the jump-in, block a low crouching and an overhead standing.
+- Drill descriptions say how to play them (T-189): keep the loop running and hold the distance (neutral), reset after each try (wake-up, on block, on hit), and a reminder names the extras that are off (`drill.ON_REMINDER`). `frame_data\fat\` never ships (`framedata.INTERNAL_DIRS`). (T-278)
+
 ## 2026-12-27 (The pause after a round when the game draws faster (T-227))
 - T-227: capture_replay.lua v4.4 (mods repo): the pause after a round keeps its length when the game draws more than 60 frames a second; at 60 and below nothing changes. `info.capture.draw_rate` holds the drawn frames a second of the match. Batch README, ARCHITECTURE.md and tests updated.
 
