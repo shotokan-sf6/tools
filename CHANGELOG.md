@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-28 (Lethal check: scale borrowed super damage to the route's length)
+- Lethal check: an estimated super route no longer borrows a super's damage from shorter combos unscaled, which put some long routes too high and counted missed kills that weren't there (T-285).
+
 ## 2026-12-28 (Findings recount: count every wording of a right prediction)
 - `cli.py findings recount`: the prediction line counts every wording of a right call and leaves ungraded sets out; it read about a point too low (T-284).
 
