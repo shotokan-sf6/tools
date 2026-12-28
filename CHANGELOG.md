@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-28 (Blanka notes: which blocked specials to punish)
+- Blanka notes in `sf6-character-notes` corrected: blocked heavy and OD Blanka Balls are rarely punished (3 of 1,046), and the move once listed as the most punished ball is OD Vertical Rolling (181 of 200 blocked).
+
 ## 2026-12-27 (Blanka's rolls by move id, and more drill options)
 - Blanka's rolls are named by move id (T-274): the landing of a blocked Vertical Rolling no longer reads as Blanka Ball, the bounce of a Blanka Ball no longer as Vertical Rolling, and Backstep Rolling's own roll no longer as a plain Blanka Ball, at every strength. A roll counts as one use (it counted again at each part with another name), also when it is pressed straight out of the roll before, each with its own strength (such a roll was missing from usage, strings and some combo routes), and a blocked roll has its block punish window (it had none, so punishing it counted nowhere). Wild Hunt (H) no longer starts as Blanka Ball (H), and the follow-up roll after SA2 is its own move in the frame table. Stored sets need `reanalyze --live --char Blanka`, then `frames build`.
 - Tests that a player held by a super isn't credited with the animation they are held in, and that Sagat's 5MK target combo reads 5MK~HK; the old Sagat name is gone from the analyzer's table (T-275). (T-274)
