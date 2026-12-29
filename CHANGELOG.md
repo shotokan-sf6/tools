@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-29 (Hitbox libraries for Ken, Sagat, Akuma and M. Bison (T-295, T-296))
+- Hitbox libraries for Ken and Sagat (T-295): whiff punishes in their games against the other recorded characters are judged with real reach instead of the learned contact distance.
+- Hitbox libraries for Akuma and M. Bison (T-296), used the same way.
+
 ## 2026-12-29 (Wake-up reversals and OD labels corrected)
 - Wake-up reversals: a special, OD or super done right as a crouch, a walk or a guard is let go of, or one whose second button came a frame late (a normal shows first), now counts as the reversal it is. 365 of 200,040 wake-ups were missed (182 ODs, 115 meterless specials, 68 supers), and 9 supers were named after the one-frame normal. A real normal cancelled into an OD or a super isn't a reversal; 11 stored ones cancelled into a super, and a Drive Reversal done after a normal and a parry, were counted and no longer are. `cli.py reversal backfill --missed` corrects the stored ones in under two minutes (T-289).
 - OD labels: when the second button of an OD came a frame late, the plain id it started on was read as OD too, so every other use of that plain special in the game read (OD). The id the special turns into now carries the cost (T-290).
