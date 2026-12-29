@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-29 (Round win chance refitted; Juri notes from Cheez)
+- Round win chance: weights v3, refitted on 33,884 rounds (17,603 before). Being burnt out costs about 3.9% of health on top of the empty gauge, not 2.1%; life leads, the corner (713 damage at 10,000 health, 742 before) and accuracy are practically unchanged. v2 stays readable with `--version 2`. Run `cli.py carry backfill` once to refresh stored corner carry flags (T-12).
+- `sf6-drive-efficiency`: the corner is worth about 7% of max health, about 710 damage (T-12).
+- `sf6-character-notes`, Juri: Fuha stocks, how the 236K specials chain, and Feng Shui Engine routes, credit Cheez. Not checked against captures yet. In these notes `,` is a link and `>` a cancel. (T-12)
+
 ## 2026-12-28 (T-286: OD wake-up reversals paid with the last Drive count as ODs; practice group rule)
 - Wake-up reversals: an OD done with under 2 Drive bars, which takes the last of the gauge and burns the player out, counts as an OD with its real Drive cost and burnout. It was stored as a meterless special, so reversals faced, hit and baited read about 3% low. `cli.py reversal backfill --low-drive` corrects the stored ones in about a minute (T-286).
 - `skills.py`: one more player-preferences skill is listed as local, so `skills check` passes. (T-286)
