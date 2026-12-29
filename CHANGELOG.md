@@ -2,6 +2,13 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-29 (Wake-up reversals and OD labels corrected)
+- Wake-up reversals: a special, OD or super done right as a crouch, a walk or a guard is let go of, or one whose second button came a frame late (a normal shows first), now counts as the reversal it is. 365 of 200,040 wake-ups were missed (182 ODs, 115 meterless specials, 68 supers), and 9 supers were named after the one-frame normal. A real normal cancelled into an OD or a super isn't a reversal; 11 stored ones cancelled into a super, and a Drive Reversal done after a normal and a parry, were counted and no longer are. `cli.py reversal backfill --missed` corrects the stored ones in under two minutes (T-289).
+- OD labels: when the second button of an OD came a frame late, the plain id it started on was read as OD too, so every other use of that plain special in the game read (OD). The id the special turns into now carries the cost (T-290).
+- The opposite case: E. Honda's OD Sumo Smash and whiffed OD Oicho Throw and M. Bison's OD Shadow Rise never read (OD), because their names in the game's files carry no OD or special mark. They're named by move id now, and a late second button is read for E. Honda's, M. Bison's and Ingrid's specials with such names too (T-290).
+- Coaching rules: anti-air advice now compares the situation that led to the jump (neutral, after blocking, after attacking, or a repeat jump). (T-290)
+- Juri notes: how the 236K follow-ups are entered, and that a link resets the chain (from Cheez, not checked against captures yet). (T-290)
+
 ## 2026-12-29 (Round win chance refitted; Juri notes from Cheez)
 - Round win chance: weights v3, refitted on 33,884 rounds (17,603 before). Being burnt out costs about 3.9% of health on top of the empty gauge, not 2.1%; life leads, the corner (713 damage at 10,000 health, 742 before) and accuracy are practically unchanged. v2 stays readable with `--version 2`. Run `cli.py carry backfill` once to refresh stored corner carry flags (T-12).
 - `sf6-drive-efficiency`: the corner is worth about 7% of max health, about 710 damage (T-12).
