@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-28 (T-286: OD wake-up reversals paid with the last Drive count as ODs; practice group rule)
+- Wake-up reversals: an OD done with under 2 Drive bars, which takes the last of the gauge and burns the player out, counts as an OD with its real Drive cost and burnout. It was stored as a meterless special, so reversals faced, hit and baited read about 3% low. `cli.py reversal backfill --low-drive` corrects the stored ones in about a minute (T-286).
+- `skills.py`: one more player-preferences skill is listed as local, so `skills check` passes. (T-286)
+- `sf6-coach-shog`: Structure note #12 (likely), what a practice group never shows its players: list what ranked opponents do often and the group rarely does, and drill the answers before a session. (T-286)
+
 ## 2026-12-28 (Lethal check: scale borrowed super damage to the route's length)
 - Lethal check: an estimated super route no longer borrows a super's damage from shorter combos unscaled, which put some long routes too high and counted missed kills that weren't there (T-285).
 
