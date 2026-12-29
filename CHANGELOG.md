@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-29 (Hitbox libraries for eight more characters; target-combo reach fix (T-297, T-298))
+- Hitbox libraries for Blanka, Yasmine, C. Viper, Arjun, Elena, Ingrid, A.K.I. and Ed, and 2LP added to Sagat (T-297).
+- Whiff punishes: the later hits of a target combo no longer lend their reach to the button that starts it, e.g. Sagat 5MK > MK (T-298). (T-297)
+
 ## 2026-12-29 (Perfect parried jump-ins are their own result (T-292))
 - Jump-ins: a perfect parried jump-in is its own result now, `perfect parried`. It was stored as "empty" (or "landing punished" when the punish hit), because a perfect parry leaves no blockstun; it's read from the capture's ParryJust stat. It counts as stopped, and `parried` stays regular parries only. A fireball perfect parried under a jump counts only when that jump threw it (read from the projectile log). `defense_backfill.py history\sf6.db --jumps` corrects the stored rows: 1,109 jump-ins in 889 sets (T-292).
 - The same correction moves other values: 13 anti-airs become perfect parries (the first contact decides, the air hit came after it), 4 parried, 2 blocked and 1 hit air fireballs become perfect parried, and 28 jumps that weren't stored get a row (27 of them air fireballs, which the default counters leave out). Not from T-292: 29 older rows in 6 sets take their current labels, 26 of them jump > arc special, so those jumps leave the default jump-in counters.
