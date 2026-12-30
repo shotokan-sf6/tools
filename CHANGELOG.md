@@ -2,6 +2,21 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-30 (Button names by move id, hitboxes for every character, style ratings of renamed players)
+- Buttons the game's own move list calls by a wrong direction have their right names, by move id: Guile's 3HK (was "4HK"), JP's 6MK and 6HK ("3MK", "4HK"), Rashid's and Ryu's 6HK ("3HK"), Dee Jay's 6MK ("3MK"), and Dhalsim's low kicks: the down-back ones are 1LK / 1MK / 1HK (were "2LK" / "2MK" / "2HK") and his slides 2LK / 2MK / 2HK (were "3LK" / "3MK" / "3HK"). They are judged with their own block advantage and startup now (T-306).
+- Blanka's 5HP and 6HP have their right names. The game calls his 5HP "4HP" and his 6HP "5HP", so a blocked 6HP was judged as -3 (it is -15) and its missed punishes were left out, and 5HP was judged as -8 (it is -3) (T-305, T-306).
+- Blanka's 6HP is timed as the 18-frame button it is: hits during its startup are counter hits, and it is no longer offered as a whiff punish it's too slow for. At -15 on block it doesn't count as a neutral poke any more (T-305, T-306).
+- Hitbox files for nine more characters (Alex, Dee Jay, Dhalsim, Guile, Jamie, JP, Lily, Rashid, Zangief) and more of E. Honda, Marisa and seven others, so every character has one: whiffed long buttons now count as reachable while the limb is still out, and more whiffs count as a missed chance (T-306).
+- C. Viper's hitboxes are under the right buttons (her 6MP was filed as 6HK), and games from before the 12.17 patch find the right hitbox of C. Viper, Ken and Yasmine, whose moves got new ids with it (T-306).
+- A.K.I.'s 6HK and 6HP and Terry's 6HP count with their own reach in whiff punishes (T-306).
+- A new hitbox or reach run names moves by id for every character, and a hitbox file says which patch its ids are from (T-305, T-306).
+- `whiffs backfill --char A,B [--without C,D]` redoes the whiff step for the sets of some characters, and `reanalyze --char` takes a list (T-306).
+- A long run on more than about 1,200 chosen sets starts again: the list went over what a Windows command line holds (T-306).
+- Neutral drills walk the dummy back after Blanka's 5HP, which moves forward, and not after 6HP, which doesn't (T-305, T-306).
+- A player who changed their name keeps all style spectra when an older set is read again: the behaviour counts, corner time, decision presses and pokes are matched by player ID, not by the current name (T-308).
+- `spectra_backfill.py DB --renamed` fills the gaps in stored sets without reading captures again; scores of other players don't move (T-308).
+- Hand-written reviews that carry a player's older name get their spectra and the reviewer's own scores again (T-308).
+
 ## 2026-12-29 (Move names (Ken's OD Tatsumaki, Quick Dash Dragonlash), missing denjin_charge.py, faster rescores and re-ingests)
 - OD labels, the leftovers: the end of Cammy's Spiral Arrow and Cannon Spike and the landing of Reverse Edge, and the landing of Rashid's Spinning Mixer, no longer turn a plain use into (OD). JP's OD Amnesia and M. Bison's Head Press out of OD Shadow Rise read (OD) every time (T-294).
 - Ken's Dragonlash Kick out of Quick Dash costs no Drive and is its own move now: Dragonlash Kick (Quick Dash). It read Dragonlash Kick (OD): 609 uses in 330 sets (T-294).
