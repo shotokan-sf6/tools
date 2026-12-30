@@ -2,6 +2,18 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-29 (Move names (Ken's OD Tatsumaki, Quick Dash Dragonlash), missing denjin_charge.py, faster rescores and re-ingests)
+- OD labels, the leftovers: the end of Cammy's Spiral Arrow and Cannon Spike and the landing of Reverse Edge, and the landing of Rashid's Spinning Mixer, no longer turn a plain use into (OD). JP's OD Amnesia and M. Bison's Head Press out of OD Shadow Rise read (OD) every time (T-294).
+- Ken's Dragonlash Kick out of Quick Dash costs no Drive and is its own move now: Dragonlash Kick (Quick Dash). It read Dragonlash Kick (OD): 609 uses in 330 sets (T-294).
+- Ken's OD Tatsumaki read Dragonlash Kick (OD); it reads Tatsumaki (OD) now: 265 uses in 234 games, 180 sets (T-294).
+- Kimberly's plain Sprint right after an OD Sprint follow-up, and what comes out of it, no longer reads (OD): 84 Sprints in 48 games, 36 sets (T-294).
+- Added the missing `denjin_charge.py` (Ryu's Denjin Charge). Without it the analyzer, the combo libraries and the lethal check stopped with "No module named 'denjin_charge'" in the copies from 2026-12-26 on (T-294, T-302).
+- `punish rescore` and every re-ingest are much faster: 13 per-set tables had no index on `set_key`, so each set read them whole (13 million `game_stats` rows). Migration 0040 adds the indexes: a rescore of all 5,633 sets takes 3 minutes instead of about 3.6 hours, a re-ingest 0.7 s a set instead of 4 (the analyzer comes on top); no number changes. sf6.db grows by 0.7 GB (T-303).
+- `code finish` keeps its sf6.db lock while a step runs (renewed for up to 12 hours per step); before, the lock could run out under a step that was still writing (T-303).
+- A waiting short job (an import, one review) gets in during a long `code finish` step, between two sets, instead of waiting for the whole run (T-303).
+- `finish.log` and the screen show a step's lines as they come, not when the step ends (T-303).
+- `code sync` takes a new script along when shipped code imports it, and `code check` and `code ship` stop on an import of ours that a repo copy can't find. `--help` on `code sync`, `code check` and `code changed` shows the help and does nothing else (T-302, T-303).
+
 ## 2026-12-29 (Hitbox libraries for eight more characters; target-combo reach fix (T-297, T-298))
 - Hitbox libraries for Blanka, Yasmine, C. Viper, Arjun, Elena, Ingrid, A.K.I. and Ed, and 2LP added to Sagat (T-297).
 - Whiff punishes: the later hits of a target combo no longer lend their reach to the button that starts it, e.g. Sagat 5MK > MK (T-298). (T-297)
