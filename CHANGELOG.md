@@ -2,6 +2,11 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-31 (Landed command grabs: real strength and Drive cost (T-309))
+- Blanka's Wild Hunt that lands has the strength it was pressed with. The game gives the grab that connects one name at every strength, and that name was read as OD, so nearly every landed one was stored as (OD) (T-309).
+- Cammy's Fatal Leg Twister out of a charged Hooligan reads (H), not (OD): the same cause, and it costs no Drive (T-309).
+- The Drive an OD command grab costs is counted. The 2 bars are paid as the grab starts, long before its damage, so Screw Piledriver, Power Bomb, Oicho Throw, Embrace and others showed 0 Drive spent. A Drive Rush right before a throw or grab counts too, as it does for a strike. The Drive spent per round was right all along (T-309).
+
 ## 2026-12-30 (MR band coaching: full recount)
 - MR band coaching skill recounted on 30 December (1,282 / 988 / 696 / 632 players at 1600 or below, 1601-1799, 1800+ and notables; 947 and 3,006 decided sets in the two winner splits). The priorities and their order stay the same.
 - Whiff punishes now read 24 / 29 / 30 / 31% by band. Every character has a hitbox file since 30 December, so more whiffs count as missed chances: don't compare with earlier rates. Between two players at 1600 or below, the rate no longer separates the winner (51% of 567 sets).
