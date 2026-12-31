@@ -2,6 +2,18 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-31 (Combo cost, OD names and hit confirms)
+- A combo that starts with a super has the super bars it cost. The bars leave on the super's first frame, long before its first hit, so nearly all of these combos showed 0. Each super bar counts for one combo only. Sonic Breaks during Guile's SA2 still show 0: the install paid for them (T-310).
+- The same for a combo that starts with an OD special that is slow or has to travel (fireballs, Gladius, Phalanx, traps): its 2 Drive bars count now. When the move first absorbs a hit with armor or is absorbed by it, the bars stay on that row and the combo after it still shows 0. Spending per round was right all along (T-310).
+- `hits backfill --sets A,B` recounts only some sets, and `--sets` there and on `reanalyze` can read a file (`--sets @FILE`) (T-310).
+- Hits and knockdowns from the later part of an OD special read (OD): Cannon Spike, Vertical Rolling, Sun Veil, Gou Hadoken, Scutum step, Air Slasher, most Siberian Express and others were stored under the plain name. A few OD Siberian Express and Teppo Double Slap hits still are (T-311). (T-310)
+- New: hit confirm windows for every button. `cli.py confirm build` works out how many frames each cancelable button and each real link gives to see the hit, from our own captures and box libraries, into `frame_data\confirm_windows.json` and the table `confirm_windows`. Where the latest cancel seen is 1-2 frames under the formula the formula is used, 3 or more under it the seen one (the button closes early); both numbers and the reason are kept. Under 15 frames, and any cancelable 2MK, is marked as not reliably confirmable. Links also carry a press window: link leniency plus the 4 frame input buffer, measured in our captures (T-313).
+- New: three hit confirm numbers per player, each from 25 hits and 25 blocks, never combined. Light strings and links: the share that commits on hit minus the share on block. Cancels: the two shares side by side, with Drive Rush cancels the same way beside them. DP-type moves without a block advantage of our own count as committing (a list by move id, `confirm.DP`). Buttons that hit more than once are left out, and what a player did next never decides whether a contact counts. Only games that mark every punish counter; anything started by a punish is left out (T-313).
+- New ingest step `confirm`, `cli.py confirm backfill / build / rescore / windows / moves / show`, tables `confirm_obs` and `confirm_chances`, migration 0041 (T-313).
+- The reading cache of the backfills (`turnsfill.code_sig`) no longer goes stale when `confirm build` writes its own file (T-313).
+- The metrics registry has a new kind, `gap` (one rate minus another), and `min_n` (no value under that many, on both sides where a second one is named). The new metrics stay internal and out of the publish copy until the site can show them (T-313).
+- GLOSSARY: hit confirm window, hit observation window, link leniency, input buffer, press window, hit confirm gap, hit share and block share, committing (T-313).
+
 ## 2026-12-31 (Coaching: which link after Cammy 5MP)
 - Cammy notes: which link to use after 5MP, by the kind of hit. On a clean hit that isn't meaty, 5MP, 5LK or 5LP; on a counter hit or a meaty, 2MP, 5HP or 2MK.
 - Hit confirm theory: check the choice of link before blaming the timing of a dropped one, with Cammy 5MP > 2MP as the example.
