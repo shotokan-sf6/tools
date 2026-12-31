@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-31 (Oki: a shown habit is a nudge, not a full switch)
+- Coaching rule for oki follow-ups changed: when the defender gives the same wake-up response 2 of the last 3 times, add the option that beats it to the mix instead of switching to it. Something else still happens about 75-90% of the time, and players repeat their last choice no more than a shuffle would. The counter becomes the main option only when the count over the whole set backs it up, or when the payoff is big.
+
 ## 2026-12-31 (Landed command grabs: real strength and Drive cost (T-309))
 - Blanka's Wild Hunt that lands has the strength it was pressed with. The game gives the grab that connects one name at every strength, and that name was read as OD, so nearly every landed one was stored as (OD) (T-309).
 - Cammy's Fatal Leg Twister out of a charged Hooligan reads (H), not (OD): the same cause, and it costs no Drive (T-309).
