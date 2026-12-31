@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-30 (Block and hit advantage without cancelled presses (T-307))
+- Our own block advantage, hit advantage, total and recovery frames no longer count a button that was cancelled before it changed length: Blanka's 5HP measures -3 on block (it read -8), Ed's 5MK -5 (-9), Marisa's 5MP -1 (-3), Luke's 5HP -4, Juri's 5MK -4 (it read -8). One or two full presses are enough to keep a number when the move has the same length everywhere else; with none it says few samples, and Capcom's or the wiki's value is used where there is one (T-307).
+- A move its player is hit out of before it ends still counts as a full sample when there are few others, such as a blocked reversal that is always punished (T-307).
+- A number that changes, or that had too few samples before, is only published when the patch's own uncancelled presses show it; otherwise it says few samples (T-307).
+- For moves whose cancelled buttons are now left out, a doubtful value that was held back on one patch is checked on the later ones too (T-307).
+
 ## 2026-12-30 (Button names by move id, hitboxes for every character, style ratings of renamed players)
 - Buttons the game's own move list calls by a wrong direction have their right names, by move id: Guile's 3HK (was "4HK"), JP's 6MK and 6HK ("3MK", "4HK"), Rashid's and Ryu's 6HK ("3HK"), Dee Jay's 6MK ("3MK"), and Dhalsim's low kicks: the down-back ones are 1LK / 1MK / 1HK (were "2LK" / "2MK" / "2HK") and his slides 2LK / 2MK / 2HK (were "3LK" / "3MK" / "3HK"). They are judged with their own block advantage and startup now (T-306).
 - Blanka's 5HP and 6HP have their right names. The game calls his 5HP "4HP" and his 6HP "5HP", so a blocked 6HP was judged as -3 (it is -15) and its missed punishes were left out, and 5HP was judged as -8 (it is -3) (T-305, T-306).
