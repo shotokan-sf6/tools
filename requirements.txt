@@ -1,4 +1,6 @@
-# Analysis and database tools use the Python standard library only.
+# Analysis and database tools use the Python standard library only, except:
+# tools/optimize_combos.py and tools/optimize_confirms.py (what better combos or more confirms are worth):
+numpy
 # Batch recording (batch/batch_record.py):
 obsws-python
 python-dotenv

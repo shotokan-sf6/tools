@@ -2,6 +2,16 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-31 (Hit confirms on the site, and three optimization skills)
+- The hit confirm metrics are public, so the site shows them: `confirm_cancel_*`, `confirm_drc_*`, `confirm_light_gap` and `confirm_link_gap`, each from 25 hits and 25 blocks. Late cancels and Drive Rush cancels at low Drive stay internal. Their base counters have clearer descriptions. (T-313)
+- `sf6-coach-shog`: a "press window" term for links, the link's own frames plus 4 of input buffer. It makes a link easier to time, not easier to confirm. (T-313)
+- Two new scripts: `optimize_combos.py` (what better combo routing is worth to a player) and `optimize_confirms.py` (what confirming more hits is worth), with `optimize_core.py` behind both. They read sf6.db only and print. They need numpy, now in `requirements.txt`. (T-317)
+- Two new skills that explain how to read them: `coach-shog-optimization-combo-efficiency` and `coach-shog-optimization-confirm-efficiency`. (T-317)
+- `optimize_combos.py improve`: a player's most common combos, and for each the best overall, most damage, best oki and most corner carry among routes that 1800+ and notable players use, with the reason. (T-318)
+- `optimize_confirms.py bands`: what every confirmable starter is worth a round for a player, each MR band and the notables, and where the gap comes from. (T-318)
+- New script `optimize_neutral.py` and skill `coach-shog-optimization-neutralskip-defense`: what anti-airing jump-ins, checking raw Drive Rush and stopping neutral skips is worth. (T-318)
+- Combos after a perfect parry (half damage) are left out, and combos that start with the attacker's own back to the corner are kept apart from midscreen ones. (T-318)
+
 ## 2026-12-31 (Combo cost, OD names and hit confirms)
 - A combo that starts with a super has the super bars it cost. The bars leave on the super's first frame, long before its first hit, so nearly all of these combos showed 0. Each super bar counts for one combo only. Sonic Breaks during Guile's SA2 still show 0: the install paid for them (T-310).
 - The same for a combo that starts with an OD special that is slow or has to travel (fireballs, Gladius, Phalanx, traps): its 2 Drive bars count now. When the move first absorbs a hit with armor or is absorbed by it, the bars stay on that row and the combo after it still shows 0. Spending per round was right all along (T-310).
