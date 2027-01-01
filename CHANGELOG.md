@@ -2,6 +2,16 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2027-01-01 (What the defender did about a jump)
+- Jump-ins say what the defender did about a jump they were free to anti-air: stopped, stopped by a button that was already out, parried, anti-air lost, misinput, another button, a button with no move, moved, or none of these ("not ready": they stood, crouched, blocked or walked back). New `jump_ins` columns `answer`, `answer_move`, `aa_special`; `result`, `context` and `anti_air_pct` keep their meaning. Migration 0042. (T-321)
+- What counts as a misinput was read off the DPs that came out and checked against the same stick and button with no jump on screen, so a walk up into a kick is not one; a quarter circle that gives a special can't be read and is not one either. (T-321)
+- `jump_ins.after_whiff`: a jump from neutral that came right after the defender's or the jumper's own whiffed normal (still out, or ended at most 30 frames before). (T-321)
+- New metrics, each with a minimum sample: `anti_air_ready_pct`, `anti_air_worked_pct`, `anti_air_misinput_pct`, `anti_air_not_ready_<situation>_pct`. (T-321)
+- `cli.py jumps backfill [--read]` fills the stored sets from their captures (resumable), `cli.py jumps answers` prints the split by MR band and by situation. (T-321)
+- `shotokan.invuln.anti_air` / `anti_air_motions`: which specials are anti-airs, and their motion, from the invincibility notes in the frame data. (T-321)
+- `sf6-coach-shog`: where the stored anti-air split is and how the MR bands compare; what to do about a jump during your own button, by frames left (under 7 / 7-14 / 15 or more); judging yourself by B and C game nights; practising the situation, not only the move. (T-321)
+- `cli.py jumps answers --player`: the comparison groups leave that player out, and every group says how many players it has and the busiest one's share of its jumps. (T-327)
+
 ## 2026-12-31 (expectations for improvement)
 - Coaching rules: set realistic expectations with every fix, plan or progress answer. Most concepts need a week or more of practice, a shift in focus can show right away, and progress often isn't linear. Name the step the player is on: identify, study, practise, or use it in sets with stakes.
 
