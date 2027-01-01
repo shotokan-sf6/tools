@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-31 (anti-air wording)
+- Coaching rules: the anti-air rule now separates "went for it and it went wrong" (a misinput, or the move lost) from "free to anti-air, but wasn't ready". For the second, name the situations where those jumps come, so the player knows when to look for them. Never tell a player they didn't try.
+
 ## 2026-12-31 (OD names and Drive cost, second part)
 - E. Honda's follow-ups of OD Sumo Step always read (OD): Teppo Double Slap, Teppo Triple Slap and Taiho Cannon Lift. About half of them read as the plain move. Combo routes with them now show the 2 bars they cost (T-315).
 - Zangief's OD Siberian Express reads (OD) when it comes out of another special or the second button comes a frame late. In all 1,351 games with either character no plain version became OD (T-315).
