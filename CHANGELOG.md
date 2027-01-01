@@ -2,6 +2,16 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2026-12-31 (OD names and Drive cost, second part)
+- E. Honda's follow-ups of OD Sumo Step always read (OD): Teppo Double Slap, Teppo Triple Slap and Taiho Cannon Lift. About half of them read as the plain move. Combo routes with them now show the 2 bars they cost (T-315).
+- Zangief's OD Siberian Express reads (OD) when it comes out of another special or the second button comes a frame late. In all 1,351 games with either character no plain version became OD (T-315).
+- When an OD move absorbs a hit with armor and then starts a combo, its Drive bars count for that combo. They stayed on the armor row, and the combo showed 0 (19 combos) (T-315, T-316).
+- When a hit is cancelled into an OD move that gets absorbed and starts nothing, the hit has the bars, the same as when the OD move is blocked (T-315, T-316).
+- Each Drive bar counts for one combo. Two combos close together could both have the same bar; now the one that spent it has it (T-315, T-316).
+- E. Honda's combos that start with an OD Sumo Headbutt, Sumo Smash or Hundred-Hand Slap have the Drive of that move: 81 combos were too low, 76 of them at 0 (T-315, T-316).
+- Coaching rules: split a low anti-air rate into how often the player tried something and how often it worked before giving advice. Trying more is most of the gap between 1400-1599 and 1800+ MR. The Drive efficiency skill says which combo each bar counts for (T-315).
+- Move names and ordinary words that match a player's name (Devil, Cancel, Early, Element, Mirror, Silent, Snake) no longer stop the site update or get blanked in the site's manual (T-319).
+
 ## 2026-12-31 (Hit confirms on the site, and three optimization skills)
 - The hit confirm metrics are public, so the site shows them: `confirm_cancel_*`, `confirm_drc_*`, `confirm_light_gap` and `confirm_link_gap`, each from 25 hits and 25 blocks. Late cancels and Drive Rush cancels at low Drive stay internal. Their base counters have clearer descriptions. (T-313)
 - `sf6-coach-shog`: a "press window" term for links, the link's own frames plus 4 of input buffer. It makes a link easier to time, not easier to confirm. (T-313)
