@@ -2,6 +2,13 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2027-01-01 (Late anti-airs, throws at a jump and time left)
+- Jump-ins: an anti-air special whose button came 1 to 3 frames after the jump hit is its own answer, `late`, apart from "not ready"; a throw input (throw or tech) at the jump is `throw`, apart from "other button". `result`, `context`, `anti_air_pct` and the misinput share keep their meaning. (T-326)
+- New `jump_ins` columns: `frames_left` (from being free of the defender's own normal or throw to the jump's usual arrival; zones no time / 1-6 / 7-14 / 15 or more; no time, 0 or fewer, would take inhuman reaction time and is not a missed anti-air) and `dp_input` (frames from the first direction of a 623 to its button). Migration 0043. (T-326)
+- New metrics, the shares and the average with a minimum sample: `anti_air_late_pct`, `anti_air_threw_pct`, `jump_faced_nt / f1 / f7 / f15`, `anti_air_not_ready_f1 / f7 / f15_pct`, `dp_input_frames`. The late share is of the jumps where a late one can be read; the others have no value. (T-326)
+- `cli.py jumps answers` shows late, throws, the zones, and the DP input time (median and average) with how many jumps left no time for a DP, time only when its motion begins during the recovery, or time for the whole input (8 frames, or the player's own average). (T-326)
+- `sf6-coach-shog`: a late DP and a throw or tech beaten by a jump are their own cases; was there time for a DP (8 frames to input it, most players take about 10); jumps with no time left would take inhuman reaction time. (T-326)
+
 ## 2027-01-01 (What the defender did about a jump)
 - Jump-ins say what the defender did about a jump they were free to anti-air: stopped, stopped by a button that was already out, parried, anti-air lost, misinput, another button, a button with no move, moved, or none of these ("not ready": they stood, crouched, blocked or walked back). New `jump_ins` columns `answer`, `answer_move`, `aa_special`; `result`, `context` and `anti_air_pct` keep their meaning. Migration 0042. (T-321)
 - What counts as a misinput was read off the DPs that came out and checked against the same stick and button with no jump on screen, so a walk up into a kick is not one; a quarter circle that gives a special can't be read and is not one either. (T-321)
