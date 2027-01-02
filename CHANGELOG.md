@@ -2,6 +2,12 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2027-01-02 (Fireballs that hit a jumper, and jumps at your own fireball)
+- Jump-ins: a jumper hit by the defender's own fireball has a result of its own, `fireball`, and is no longer an anti-air. No anti-air was needed, so these jumps are on neither side of `anti_air_pct` and `jump_in_stopped_pct` (nor among the busy ones): `jump_ins_by_fireball`, and `own_jumps_by_fireball_pct` for own jumps. Read from the projectile log's contact, not from the move label; a fireball that trades with the jump attack counts, a button that trades under a fireball stays a trade. Anti-air rates move: everyone -1.2 points, Ingrid -7.4, Dhalsim -3.6, Akuma -3.0, Guile -2.8; characters without a fireball not at all. (T-329)
+- Jumps at a player's own fireball: `jump_ins.fireball_situation` (one fireball in neutral, a fireball trap, other), `fireball_move`, `fireball_left` (from being free of the throw, as seen, to the jump's usual arrival; 0 or fewer would take inhuman reaction time and is not a missed anti-air) and `fireball_hit`. Metrics `jump_fireball_n_* / _t_*`, `anti_air_fireball_n_pct / _t_pct`; a trap share needs 20 jumps, one fireball 10. A.K.I. has no trap numbers. Migration 0044. (T-329)
+- `projectiles.block_adv` (the measured block advantage of each blocked fireball thrown from the ground; empty in burnout and when a super or a Drive Rush froze time on the way) and `next_delay` (frames before the next fireball); `fireball_trap_open_pct` / `_full_pct`: the share of blocked fireballs from which a trap is open, or leaves time for a whole DP input. (T-329)
+- `cli.py jumps fireballs [--player CFN|NAME] [--char C] [--since DATE] [--ranked]` prints both by character; `jumps backfill` fills the new columns and counts all jump-in counters of a set again from its rows, and exits 1 when a set had to be left as it was. (T-329)
+
 ## 2027-01-01 (Coaching rule: notice, don't judge)
 - `sf6-coach-shog`: "Notice, don't judge", from W. Timothy Gallwey's *The Inner Game of Tennis*. When a player is tilted or upset with themselves, bring their attention back to the current game and stay positive; describe instead of grading, one thing to notice per session, mechanics in training mode. With when it fits and when it doesn't.
 
