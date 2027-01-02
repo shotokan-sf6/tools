@@ -2,6 +2,10 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2027-01-01 (Second prediction for comparison, and buffer the DP after a throw)
+- A second blind prediction (MR plus head to head, character matchup and recent form) is stored beside the MR one for ranked sets, for a later comparison only. Nothing grades or shows it, and the current predictions do not change (T-331).
+- Coaching rule: buffer the DP motion after every throw attempt and press the button on a jump, with the numbers behind it.
+
 ## 2027-01-01 (Review lists read labelled comments; DP during recovery)
 - Review lists: labels in square brackets after the players' names in an IDs file are ignored. They made every game nameless, so games waited for other lists and sets were cut in two. `review-lists approve` refuses a list when it can't read most of its comments (`--unnamed` goes on), and the reason for a wait says when names are missing. (T-330)
 - `sf6-coach-shog`: start the DP while your own button is still recovering, with how often each MR band does it. (T-330)
