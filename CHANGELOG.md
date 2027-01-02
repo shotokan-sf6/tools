@@ -2,6 +2,9 @@
 
 Notable changes to the SHOTOKAN review tooling and skills, newest first. Every push adds its changes here.
 
+## 2027-01-01 (Coaching rule: notice, don't judge)
+- `sf6-coach-shog`: "Notice, don't judge", from W. Timothy Gallwey's *The Inner Game of Tennis*. When a player is tilted or upset with themselves, bring their attention back to the current game and stay positive; describe instead of grading, one thing to notice per session, mechanics in training mode. With when it fits and when it doesn't.
+
 ## 2027-01-01 (Second prediction for comparison, and buffer the DP after a throw)
 - A second blind prediction (MR plus head to head, character matchup and recent form) is stored beside the MR one for ranked sets, for a later comparison only. Nothing grades or shows it, and the current predictions do not change (T-331).
 - Coaching rule: buffer the DP motion after every throw attempt and press the button on a jump, with the numbers behind it.
